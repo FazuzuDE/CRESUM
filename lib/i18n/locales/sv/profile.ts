@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'Importera',
+  'csv.identityVerified': 'Bekräftade dubbletter',
+  'csv.identityReady': 'Klara att importera',
+  'csv.identityNeedsReview': 'Behöver granskas',
+  'csv.identityUnits': 'Viktenheter',
+  'csv.identityCollision': 'Pass med samma starttid',
+  'csv.identityHint':
+    'Det finns redan ett pass i historiken. Jämför filens uppgifter före import.',
+  'csv.identityReview': 'Jämför poster ({{count}})',
+  'csv.identityTitle': 'Jämför träningspass',
+  'csv.identityHistory': 'I HISTORIKEN',
+  'csv.identitySaved': 'Sparat',
+  'csv.identityPreserve': 'Det sparade passet ändras inte.',
+  'csv.identityFile': 'FRÅN FILEN',
+  'csv.identityChanged': 'Uppgifterna har ändrats',
+  'csv.identityUncertain':
+    'Det går inte att säkert avgöra om detta är ett separat pass. Den sparade posten förblir oförändrad.',
+  'csv.identitySkip': 'Hoppa över',
+  'csv.identitySeparate': 'Lägg till separat',
+  'csv.identityFurtherReview': 'Separat tillägg kräver ytterligare granskning.',
+  'csv.identitySelected': 'Lägg till: {{added}} · Hoppa över: {{skipped}}',
+  'csv.identityChoose': 'Välj en åtgärd för varje post.',
+  'csv.identityBeforeConfirm': 'Inget sparas innan du bekräftar importen.',
+  'csv.identitySkipped': 'Avsiktligt överhoppade poster',
+  'csv.identityStale':
+    'Uppgifterna har ändrats. Granska posterna igen före import.',
   'csv.export': 'Exportera träningshistorik som CSV',
   'csv.undoUnavailable':
     'Den här importen innehåller inga träningspass vars ursprungliga uppgifter kan verifieras.',
@@ -42,6 +68,12 @@ export default {
   'feedback.shareWithMedia': 'Dela med bilagor',
   'feedback.attachmentError':
     'Det gick inte att lägga till filerna. Kontrollera gränserna och försök igen.',
+  'exerciseAction.notes': 'Anteckn.',
+  'exerciseAction.weight': 'Vikt',
+  'exerciseAction.report': 'Anmäl',
+  'gym.new': 'Nytt gym',
+  'exerciseAction.art': 'Illustration',
+  'gym.saved': 'Sparat',
   'gym.title': 'Gym',
   'gym.next': 'Gym för nästa träningspass',
   'gym.none': 'Inget gym',
@@ -290,6 +322,8 @@ export default {
   'error.localRecovery':
     'Lokala data har inte återställts helt. Låt appen vara öppen och försök återställa igen innan du fortsätter.',
   'error.reset': 'Lokala data kan inte återställas. Försök igen.',
+  'error.backupProcessingLimit':
+    'Den här säkerhetskopian är för stor för att kunna bearbetas säkert.',
   'error.backupTooLarge': 'Välj en säkerhetskopia som är mindre än 20 MiB.',
   'error.backupShare': 'Fildelning är inte tillgänglig på den här enheten.',
   'error.backupRead': 'Den valda filen kunde inte läsas.',

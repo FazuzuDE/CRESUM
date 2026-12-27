@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Імпортувати',
+  'csv.identityVerified': 'Підтверджені дублікати',
+  'csv.identityReady': 'Готові до імпорту',
+  'csv.identityNeedsReview': 'Потребують звірки',
+  'csv.identityUnits': 'Одиниці ваги',
+  'csv.identityCollision': 'Записи з однаковим часом',
+  'csv.identityHint':
+    'В історії вже є тренування. Звірте дані з файлу перед імпортом.',
+  'csv.identityReview': 'Звірити записи ({{count}})',
+  'csv.identityTitle': 'Звірка тренувань',
+  'csv.identityHistory': 'В ІСТОРІЇ',
+  'csv.identitySaved': 'Збережено',
+  'csv.identityPreserve': 'Збережене тренування не зміниться.',
+  'csv.identityFile': 'З ФАЙЛУ',
+  'csv.identityChanged': 'Дані змінилися',
+  'csv.identityUncertain':
+    'Неможливо однозначно визначити, чи це окреме тренування. Збережений запис залишиться без змін.',
+  'csv.identitySkip': 'Пропустити',
+  'csv.identitySeparate': 'Додати окремо',
+  'csv.identityFurtherReview':
+    'Окреме додавання потребує додаткової перевірки.',
+  'csv.identitySelected': 'Додати: {{added}} · Пропустити: {{skipped}}',
+  'csv.identityChoose': 'Виберіть дію для кожного запису.',
+  'csv.identityBeforeConfirm':
+    'До підтвердження імпорту нічого не буде збережено.',
+  'csv.identitySkipped': 'Свідомо пропущені записи',
+  'csv.identityStale': 'Дані змінилися. Звірте записи знову перед імпортом.',
   'csv.export': 'Експортувати історію тренувань у CSV',
   'csv.undoUnavailable':
     'У цьому імпорті немає тренувань, початкові дані яких можна перевірити.',
@@ -42,6 +69,12 @@ export default {
   'feedback.shareWithMedia': 'Поділитися з вкладеннями',
   'feedback.attachmentError':
     'Не вдалося додати файли. Перевірте обмеження і спробуйте ще раз.',
+  'exerciseAction.notes': 'Нотатки',
+  'exerciseAction.weight': 'Вага',
+  'exerciseAction.report': 'Відгук',
+  'gym.new': 'Новий зал',
+  'exerciseAction.art': 'Ілюстрація',
+  'gym.saved': 'Збережено',
   'gym.title': 'Спортивні зали',
   'gym.next': 'Зал для наступного тренування',
   'gym.none': 'Без залу',
@@ -290,6 +323,8 @@ export default {
   'error.localRecovery':
     'Відновлення локальних даних не завершено. Залиште застосунок відкритим і повторіть відновлення, перш ніж продовжити.',
   'error.reset': 'Не вдалося скинути локальні дані. Спробуйте ще раз.',
+  'error.backupProcessingLimit':
+    'Ця резервна копія завелика для безпечної обробки.',
   'error.backupTooLarge': 'Виберіть резервну копію розміром менше ніж 20 МіБ.',
   'error.backupShare': 'Поширення файлів недоступне на цьому пристрої.',
   'error.backupRead': 'Не вдалося прочитати вибраний файл.',

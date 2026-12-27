@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Importar',
+  'csv.identityVerified': 'Duplicados confirmados',
+  'csv.identityReady': 'Listos para importar',
+  'csv.identityNeedsReview': 'Precisan revisión',
+  'csv.identityUnits': 'Unidades de peso',
+  'csv.identityCollision': 'Rexistros coa mesma hora de inicio',
+  'csv.identityHint':
+    'Xa hai un adestramento no historial. Compara os datos do ficheiro antes de importar.',
+  'csv.identityReview': 'Comparar rexistros ({{count}})',
+  'csv.identityTitle': 'Comparar adestramentos',
+  'csv.identityHistory': 'NO HISTORIAL',
+  'csv.identitySaved': 'Gardado',
+  'csv.identityPreserve': 'O adestramento gardado non cambiará.',
+  'csv.identityFile': 'DO FICHEIRO',
+  'csv.identityChanged': 'Os datos cambiaron',
+  'csv.identityUncertain':
+    'Non se pode determinar con certeza se é un adestramento distinto. O rexistro gardado permanecerá sen cambios.',
+  'csv.identitySkip': 'Omitir',
+  'csv.identitySeparate': 'Engadir por separado',
+  'csv.identityFurtherReview':
+    'Engadir por separado require unha comprobación adicional.',
+  'csv.identitySelected': 'Engadir: {{added}} · Omitir: {{skipped}}',
+  'csv.identityChoose': 'Escolle unha acción para cada rexistro.',
+  'csv.identityBeforeConfirm':
+    'Non se gardará nada ata confirmar a importación.',
+  'csv.identitySkipped': 'Rexistros omitidos expresamente',
+  'csv.identityStale':
+    'Os datos cambiaron. Revisa de novo os rexistros antes de importar.',
   'csv.export': 'Exportar historial de adestramentos como CSV',
   'csv.undoUnavailable':
     'Esta importación non ten adestramentos cuxos contidos orixinais poidan verificarse.',
@@ -43,6 +71,12 @@ export default {
   'feedback.shareWithMedia': 'Compartir con anexos',
   'feedback.attachmentError':
     'Non se puideron engadir os ficheiros. Comproba os límites e téntao de novo.',
+  'exerciseAction.notes': 'Notas',
+  'exerciseAction.weight': 'Peso',
+  'exerciseAction.report': 'Avisar',
+  'gym.new': 'Novo ximnasio',
+  'exerciseAction.art': 'Ilustración',
+  'gym.saved': 'Gardado',
   'gym.title': 'Ximnasios',
   'gym.next': 'Ximnasio para o seguinte adestramento',
   'gym.none': 'Sen ximnasio',
@@ -296,6 +330,8 @@ export default {
   'error.localRecovery':
     'A recuperación dos datos locais está incompleta. Mantén aberta a aplicación e volve tentar a recuperación antes de continuar.',
   'error.reset': 'Non se puideron restablecer os datos locais. Téntao de novo.',
+  'error.backupProcessingLimit':
+    'Esta copia de seguranza é demasiado grande para procesala de forma segura.',
   'error.backupTooLarge': 'Escolle unha copia de seguranza de menos de 20 MiB.',
   'error.backupShare':
     'A opción de compartir ficheiros non está dispoñible neste dispositivo.',

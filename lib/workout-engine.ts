@@ -868,6 +868,15 @@ export const finishWorkout = (
       ? {
           gym: {
             ...session.gym,
+            ...(session.gym.weights
+              ? {
+                  weights: Object.fromEntries(
+                    Object.entries(session.gym.weights).filter(([id]) =>
+                      session.exercises.some((e) => e.libraryId === id),
+                    ),
+                  ),
+                }
+              : {}),
             settings: Object.fromEntries(
               Object.entries(session.gym.settings).filter(([id]) =>
                 session.exercises.some(({ libraryId }) => libraryId === id),

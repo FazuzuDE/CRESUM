@@ -299,9 +299,11 @@ export function csvHistoryIndex(
       const time = start.wallTime - (start.offsetMinutes ?? 0) * 60_000;
       const eligible = (candidate: CsvFactCandidate) =>
         candidate.fact === fact && !matched.has(sourceId(candidate.id));
-      const candidate =
-        candidates?.find((value) => value.time === time && eligible(value)) ??
-        candidates?.find(eligible);
+      // Identical facts at a different start are not proof of identity.
+      // A minute-only preview hint may flag these sessions, but do not omit one.
+      const candidate = candidates?.find(
+        (value) => value.time === time && eligible(value),
+      );
       if (!candidate) return undefined;
       matched.add(sourceId(candidate.id));
       return candidate.id;

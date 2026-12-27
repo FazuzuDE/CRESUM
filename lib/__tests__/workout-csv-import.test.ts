@@ -1339,3 +1339,122 @@ it('unsupported changed grouped identity can be explicitly skipped but not impor
   expect(blocked.identityConflicts).toHaveLength(1);
   expect(blocked.entries).toHaveLength(0);
 });
+
+it('distinct identical-fact sessions with different starts inside or across a minute are not silently omitted', async () => {
+  const header =
+    'Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps';
+  const first =
+    '2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,100,8';
+  const original = await finalizeCsvHistory(
+    csvImportReview(
+      await prepareWorkoutCsvPreview([header, first].join('\n'), []),
+      [],
+      new Map(),
+      'kg',
+    ).entries,
+  );
+  const prior = original[0].workout;
+  const before = JSON.stringify(prior);
+  for (const alternate of [
+    first.replace('52:01', '52:45'),
+    first.replace('52:01', '53:01'),
+  ]) {
+    const review = csvImportReview(
+      await prepareWorkoutCsvPreview([header, alternate].join('\n'), [prior]),
+      [prior],
+      new Map(),
+      'kg',
+    );
+    // There is no stable provider identifier for a time-edited export. The
+    // review may identify a possible match, but no exact duplicate is proven.
+    expect(review.duplicates).toBe(0);
+    expect(review.entries).toHaveLength(1);
+    const addition = await finalizeCsvHistory(review.entries);
+    let durable = JSON.stringify({ ...emptyWorkoutState(), history: [prior] });
+    const store = new WorkoutStore(
+      new WorkoutRepository({
+        getItem: async () => durable,
+        setItem: async (_key, value) => {
+          durable = value;
+        },
+      }),
+    );
+    await store.load();
+    const storedBefore = JSON.stringify(store.getSnapshot().data.history[0]);
+    await expect(store.appendCsvHistory(addition)).resolves.toEqual({
+      added: 1,
+      duplicates: 0,
+    });
+    expect(JSON.stringify(store.getSnapshot().data.history[0])).toBe(
+      storedBefore,
+    );
+  }
+  expect(JSON.stringify(prior)).toBe(before);
+});
+
+it('separates a verified repeat, an explicitly skipped conflict and a new session in one file', async () => {
+  const header =
+    'Workout #,Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps';
+  const first =
+    '1,2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,100,8';
+  const second =
+    '2,2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,60,15';
+  const third =
+    '3,2026-07-16T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,70,10';
+  const full = await finalizeCsvHistory(
+    csvImportReview(
+      await prepareWorkoutCsvPreview([header, first, second].join('\n'), []),
+      [],
+      new Map(),
+      'kg',
+    ).entries,
+  );
+  const history = full.map((e) => e.workout);
+  const before = JSON.stringify(history);
+  const preview = await prepareWorkoutCsvPreview(
+    [header, first.replace('100,8', '90,9'), second, third].join('\n'),
+    history,
+  );
+  const unresolved = csvImportReview(preview, history, new Map(), 'kg');
+  expect(unresolved.duplicates).toBe(1);
+  expect(unresolved.entries).toHaveLength(1);
+  const conflict = unresolved.identityConflicts[0];
+  expect(conflict.resolutionSupported).toBe(false);
+  const reviewed = csvImportReview(
+    preview,
+    history,
+    new Map(),
+    'kg',
+    new Map([
+      [
+        conflict.legacyId,
+        {
+          reviewToken: conflict.reviewToken,
+          choices: new Map([[conflict.incoming[0].sourceKey, 'skip' as const]]),
+        },
+      ],
+    ]),
+  );
+  expect(reviewed.identityConflicts).toEqual([]);
+  expect(reviewed.duplicates).toBe(1);
+  expect(reviewed.identitySkipped).toBe(1);
+  expect(reviewed.entries).toHaveLength(1);
+  let durable = JSON.stringify({ ...emptyWorkoutState(), history });
+  const store = new WorkoutStore(
+    new WorkoutRepository({
+      getItem: async () => durable,
+      setItem: async (_key, value) => {
+        durable = value;
+      },
+    }),
+  );
+  await store.load();
+  const storedBefore = JSON.stringify(store.getSnapshot().data.history);
+  await expect(
+    store.appendCsvHistory(await finalizeCsvHistory(reviewed.entries)),
+  ).resolves.toEqual({ added: 1, duplicates: 0 });
+  expect(JSON.stringify(store.getSnapshot().data.history.slice(0, 2))).toBe(
+    storedBefore,
+  );
+  expect(JSON.stringify(history)).toBe(before);
+});

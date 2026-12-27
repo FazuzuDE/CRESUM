@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Import qilish',
+  'csv.identityVerified': 'Tasdiqlangan takroriy yozuvlar',
+  'csv.identityReady': 'Importga tayyor',
+  'csv.identityNeedsReview': 'Tekshirish kerak',
+  'csv.identityUnits': 'Og‘irlik birliklari',
+  'csv.identityCollision': 'Bir xil vaqtda boshlangan mashg‘ulotlar',
+  'csv.identityHint':
+    'Tarixda allaqachon mashg‘ulot bor. Importdan oldin fayldagi ma’lumotlarni solishtiring.',
+  'csv.identityReview': 'Yozuvlarni solishtirish ({{count}})',
+  'csv.identityTitle': 'Mashg‘ulotlarni solishtirish',
+  'csv.identityHistory': 'TARIXDA',
+  'csv.identitySaved': 'Saqlangan',
+  'csv.identityPreserve': 'Saqlangan mashg‘ulot o‘zgarmaydi.',
+  'csv.identityFile': 'FAYLDAN',
+  'csv.identityChanged': 'Ma’lumotlar o‘zgargan',
+  'csv.identityUncertain':
+    'Bu alohida mashg‘ulot ekanini aniq aniqlab bo‘lmaydi. Saqlangan yozuv o‘zgarishsiz qoladi.',
+  'csv.identitySkip': 'O‘tkazib yuborish',
+  'csv.identitySeparate': 'Alohida qo‘shish',
+  'csv.identityFurtherReview':
+    'Alohida qo‘shish qo‘shimcha tekshiruvni talab qiladi.',
+  'csv.identitySelected': 'Qo‘shish: {{added}} · O‘tkazish: {{skipped}}',
+  'csv.identityChoose': 'Har bir yozuv uchun amalni tanlang.',
+  'csv.identityBeforeConfirm':
+    'Importni tasdiqlamaguningizcha hech narsa saqlanmaydi.',
+  'csv.identitySkipped': 'Ataylab o‘tkazib yuborilgan yozuvlar',
+  'csv.identityStale':
+    'Ma’lumotlar o‘zgargan. Importdan oldin yozuvlarni qayta tekshiring.',
   'csv.export': 'Mashgʻulotlar tarixini CSV formatida eksport qilish',
   'csv.undoUnavailable':
     'Bu importda dastlabki mazmunini tekshirish mumkin boʻlgan mashgʻulot yoʻq.',
@@ -46,6 +74,12 @@ export default {
   'feedback.shareWithMedia': 'Biriktirmalar bilan ulashish',
   'feedback.attachmentError':
     'Fayllarni qoʻshib boʻlmadi. Cheklovlarni tekshirib, qayta urinib koʻring.',
+  'exerciseAction.notes': 'Qaydlar',
+  'exerciseAction.weight': 'Vazn',
+  'exerciseAction.report': 'Xabar',
+  'gym.new': 'Yangi zal',
+  'exerciseAction.art': 'Rasm',
+  'gym.saved': 'Saqlandi',
   'gym.title': 'Sport zallari',
   'gym.next': 'Keyingi mashgʻulot uchun zal',
   'gym.none': 'Zal tanlanmagan',
@@ -296,6 +330,8 @@ export default {
     'Mahalliy maʼlumotlarni tiklash yakunlanmadi. Ilovani ochiq qoldiring va davom etishdan oldin tiklashga qayta urinib koʻring.',
   'error.reset':
     'Mahalliy maʼlumotlarni tozalab boʻlmadi. Qayta urinib koʻring.',
+  'error.backupProcessingLimit':
+    'Bu zaxira nusxasi xavfsiz qayta ishlash uchun juda katta.',
   'error.backupTooLarge': '20 MiB dan kichik zaxira nusxasini tanlang.',
   'error.backupShare': 'Bu qurilmada fayl ulashish mavjud emas.',
   'error.backupRead': 'Tanlangan faylni oʻqib boʻlmadi.',

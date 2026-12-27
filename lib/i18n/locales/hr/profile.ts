@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'Uvezi',
+  'csv.identityVerified': 'Potvrđeni duplikati',
+  'csv.identityReady': 'Spremno za uvoz',
+  'csv.identityNeedsReview': 'Potrebna provjera',
+  'csv.identityUnits': 'Jedinice težine',
+  'csv.identityCollision': 'Treninzi s istim vremenom početka',
+  'csv.identityHint':
+    'U povijesti već postoji trening. Usporedite podatke iz datoteke prije uvoza.',
+  'csv.identityReview': 'Usporedi zapise ({{count}})',
+  'csv.identityTitle': 'Usporedba treninga',
+  'csv.identityHistory': 'U POVIJESTI',
+  'csv.identitySaved': 'Spremljeno',
+  'csv.identityPreserve': 'Spremljeni trening neće se promijeniti.',
+  'csv.identityFile': 'IZ DATOTEKE',
+  'csv.identityChanged': 'Podaci su promijenjeni',
+  'csv.identityUncertain':
+    'Nije moguće pouzdano utvrditi radi li se o zasebnom treningu. Spremljeni zapis ostat će nepromijenjen.',
+  'csv.identitySkip': 'Preskoči',
+  'csv.identitySeparate': 'Dodaj zasebno',
+  'csv.identityFurtherReview': 'Zasebno dodavanje zahtijeva dodatnu provjeru.',
+  'csv.identitySelected': 'Dodaj: {{added}} · Preskoči: {{skipped}}',
+  'csv.identityChoose': 'Odaberite radnju za svaki zapis.',
+  'csv.identityBeforeConfirm': 'Ništa se neće spremiti dok ne potvrdite uvoz.',
+  'csv.identitySkipped': 'Izričito preskočeni zapisi',
+  'csv.identityStale':
+    'Podaci su promijenjeni. Ponovno provjerite zapise prije uvoza.',
   'csv.export': 'Izvezi povijest treninga u CSV',
   'csv.undoUnavailable':
     'Ovaj uvoz ne sadrži treninge čiji se izvorni podaci mogu provjeriti.',
@@ -42,6 +68,12 @@ export default {
   'feedback.shareWithMedia': 'Podijeli s privicima',
   'feedback.attachmentError':
     'Datoteke nisu dodane. Provjeri ograničenja i pokušaj ponovno.',
+  'exerciseAction.notes': 'Bilješke',
+  'exerciseAction.weight': 'Težina',
+  'exerciseAction.report': 'Prijavi',
+  'gym.new': 'Nova teretana',
+  'exerciseAction.art': 'Ilustracija',
+  'gym.saved': 'Spremljeno',
   'gym.title': 'Teretane',
   'gym.next': 'Teretana za sljedeći trening',
   'gym.none': 'Bez teretane',
@@ -287,6 +319,8 @@ export default {
   'error.localRecovery':
     'Oporavak lokalnih podataka nije dovršen. Ostavi aplikaciju otvorenu i ponovno pokreni oporavak prije nastavka.',
   'error.reset': 'Lokalne podatke nije bilo moguće izbrisati. Pokušaj ponovno.',
+  'error.backupProcessingLimit':
+    'Ova sigurnosna kopija prevelika je za sigurnu obradu.',
   'error.backupTooLarge': 'Odaberi sigurnosnu kopiju manju od 20 MiB.',
   'error.backupShare': 'Dijeljenje datoteka nije dostupno na ovom uređaju.',
   'error.backupRead': 'Odabranu datoteku nije moguće pročitati.',

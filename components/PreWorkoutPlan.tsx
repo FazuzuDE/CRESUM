@@ -1,3 +1,5 @@
+import { useNextGym } from './ExerciseGym';
+import { gymStep, gymPlates } from '@/lib/gym-profiles';
 import { useRef, useState } from 'react';
 import { AppButton } from './AppButton';
 import { AppScrollView } from './AppScrollView';
@@ -83,9 +85,14 @@ function PreWorkoutPlan({
     [stack, openStack] = useState(false);
   const entryBack = useRef<(() => void) | null>(null);
   const exercise = draft.exercises[draft.currentExerciseIndex];
+  const gym = useNextGym();
   const key = JSON.stringify([exercise?.id, unit]);
   const step =
-    steps[key] ?? (exercise ? entryStep(exercise.libraryId, unit) : 1);
+    steps[key] ??
+    (exercise
+      ? (gymStep(gym, exercise.libraryId, unit) ??
+        entryStep(exercise.libraryId, unit))
+      : 1);
   const change = (amount: WeightStep) =>
     setSteps((current) => ({ ...current, [key]: amount }));
   const added = (next: WorkoutSession) => {
@@ -181,6 +188,7 @@ function PreWorkoutPlan({
       libraryId={exercise.libraryId}
       quickExerciseName={name}
       setNumber={setNumberInGroup(draft, draft.currentExerciseIndex, index)}
+      plateSetup={gymPlates(gym, exercise.libraryId, unit)}
       weightStep={step}
       onScale={exercise.exerciseGroup ? undefined : change}
       busy={busy}

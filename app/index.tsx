@@ -1,3 +1,4 @@
+import { ExerciseGyms } from '@/components/ExerciseGym';
 import type { WeightStep } from '@/lib/plate-chain';
 import { clearWorkoutPhotos } from '@/components/WorkoutCover';
 import { useRawFace } from '@/components/RawPerformance';
@@ -1675,6 +1676,15 @@ function AppContent({
     !(onboardingError && showOnboarding) &&
     (showOnboarding || acceptingProgram);
   const focusEdges = ['left', 'right', 'bottom'] as const;
+  const gymControls: import('@/components/GymProfilePage').GymProfileControls =
+    {
+      value: data.gyms,
+      disabled: !ready || busy || !!pendingSet || !localDataAccess.ready,
+      change: (action) =>
+        localDataAccess.isReady()
+          ? store.changeGyms(action)
+          : Promise.resolve(false),
+    };
   const content = (
     <SafeAreaView
       edges={
@@ -2462,15 +2472,7 @@ function AppContent({
                   }}
                   history={data.history}
                   templates={visibleTemplates}
-                  gyms={{
-                    value: data.gyms,
-                    disabled:
-                      !ready || busy || !!pendingSet || !localDataAccess.ready,
-                    change: (action) =>
-                      localDataAccess.isReady()
-                        ? store.changeGyms(action)
-                        : Promise.resolve(false),
-                  }}
+                  gyms={gymControls}
                   busy={busy || hiddenBusy || characterSaving}
                   version={manifest.expo.version}
                   createTemplate={(draft) => store.createTemplate(draft)}
@@ -2626,7 +2628,9 @@ function AppContent({
             <KeyboardControls
               bottomOverlay={showDock && !hideDock ? dockSpace : 0}
             >
-              {content}
+              <ExerciseGyms.Provider value={gymControls}>
+                {content}
+              </ExerciseGyms.Provider>
             </KeyboardControls>
           </WeightUnitsProvider>
         </ScrollReturnTransparency.Provider>

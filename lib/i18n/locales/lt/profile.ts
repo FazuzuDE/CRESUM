@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Importuoti',
+  'csv.identityVerified': 'Patvirtinti dublikatai',
+  'csv.identityReady': 'Paruošta importuoti',
+  'csv.identityNeedsReview': 'Reikia patikrinti',
+  'csv.identityUnits': 'Svorio vienetai',
+  'csv.identityCollision': 'Treniruotės tuo pačiu pradžios laiku',
+  'csv.identityHint':
+    'Istorijoje jau yra treniruotė. Prieš importuodami palyginkite failo duomenis.',
+  'csv.identityReview': 'Palyginti įrašus ({{count}})',
+  'csv.identityTitle': 'Treniruočių palyginimas',
+  'csv.identityHistory': 'ISTORIJOJE',
+  'csv.identitySaved': 'Išsaugota',
+  'csv.identityPreserve': 'Išsaugota treniruotė nepasikeis.',
+  'csv.identityFile': 'IŠ FAILO',
+  'csv.identityChanged': 'Duomenys pasikeitė',
+  'csv.identityUncertain':
+    'Negalima patikimai nustatyti, ar tai atskira treniruotė. Išsaugotas įrašas liks nepakeistas.',
+  'csv.identitySkip': 'Praleisti',
+  'csv.identitySeparate': 'Pridėti atskirai',
+  'csv.identityFurtherReview': 'Pridedant atskirai reikia papildomos patikros.',
+  'csv.identitySelected': 'Pridėti: {{added}} · Praleisti: {{skipped}}',
+  'csv.identityChoose': 'Pasirinkite veiksmą kiekvienam įrašui.',
+  'csv.identityBeforeConfirm':
+    'Nieko nebus išsaugota, kol nepatvirtinsite importo.',
+  'csv.identitySkipped': 'Sąmoningai praleisti įrašai',
+  'csv.identityStale':
+    'Duomenys pasikeitė. Prieš importuodami dar kartą patikrinkite įrašus.',
   'csv.export': 'Eksportuoti treniruočių istoriją CSV formatu',
   'csv.undoUnavailable':
     'Šiame importe nėra treniruočių, kurių pradinius duomenis būtų galima patikrinti.',
@@ -45,6 +72,12 @@ export default {
   'feedback.shareWithMedia': 'Bendrinti su priedais',
   'feedback.attachmentError':
     'Nepavyko pridėti failų. Patikrinkite, ar neviršyti apribojimai, ir bandykite dar kartą.',
+  'exerciseAction.notes': 'Pastabos',
+  'exerciseAction.weight': 'Svoris',
+  'exerciseAction.report': 'Pranešti',
+  'gym.new': 'Nauja sporto salė',
+  'exerciseAction.art': 'Iliustracija',
+  'gym.saved': 'Išsaugota',
   'gym.title': 'Sporto salės',
   'gym.next': 'Kitos treniruotės sporto salė',
   'gym.none': 'Be sporto salės',
@@ -296,6 +329,8 @@ export default {
   'error.localRecovery':
     'Vietiniai duomenys atkurti nevisiškai. Neužverkite programėlės ir prieš tęsdami bandykite atkurti dar kartą.',
   'error.reset': 'Nepavyko pašalinti vietinių duomenų. Bandykite dar kartą.',
+  'error.backupProcessingLimit':
+    'Ši atsarginė kopija per didelė, kad ją būtų galima saugiai apdoroti.',
   'error.backupTooLarge': 'Pasirinkite mažesnę nei 20 MiB atsarginę kopiją.',
   'error.backupShare': 'Šiame įrenginyje failų bendrinti negalima.',
   'error.backupRead': 'Nepavyko perskaityti pasirinkto failo.',

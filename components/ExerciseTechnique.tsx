@@ -3,19 +3,26 @@ import { exerciseMuscleLabel, catalogLabel } from '@/lib/i18n/catalog';
 import {
   createThemedStyles,
   useAppColors,
+  useAppTheme,
 } from '@/components/AppThemeProvider';
 import {
   LocalizedText as Text,
   DirectionalIcon as Ionicons,
 } from '@/components/LayoutDirection';
-import { PersonalNotes } from './PersonalNotes';
+import {
+  ExerciseHeader,
+  ExerciseActions,
+  type ExerciseAction,
+} from './ExerciseActions';
+
+import { useBackSwipeAction } from './BackSwipe';
 import { ScreenModal } from './ScreenModal';
 import { useState, type ReactNode } from 'react';
 import { BrandHeader } from './BrandHeader';
 import { ExerciseMuscles } from './ExerciseMuscles';
 import { ExerciseStatistics } from './ExerciseStatistics';
 import { ExerciseArtwork } from './ExerciseArtwork';
-import { Linking, Pressable, View } from 'react-native';
+import { Linking, Pressable, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppScrollView } from './AppScrollView';
@@ -60,6 +67,20 @@ export function ExerciseTechnique({
   renderAction?: (exercise: LibraryExercise, name: string) => ReactNode;
   onEquipmentChange?: (id: string) => void;
 }) {
+  const { t, locale } = useLocalization();
+  const raw = useAppTheme().palette === 'raw';
+  const { width } = useWindowDimensions();
+  const compact = raw && width < 360;
+  const thumbnailSize = compact ? 60 : 76;
+  const back = {
+    accessibilityLabel: t(
+      history !== undefined ? 'technique.closeDetails' : 'technique.close',
+    ),
+    onPress: onClose,
+  };
+  useBackSwipeAction(raw ? back : undefined);
+  const [action, setAction] = useState<ExerciseAction>();
+  const [hasNote, setHasNote] = useState(false);
   const colors = useAppColors();
   const s = useStyles();
   const [viewedId, setViewedId] = useState(initialExercise.id);
@@ -67,7 +88,7 @@ export function ExerciseTechnique({
   const [equipmentOpen, setEquipmentOpen] = useState(false);
   const equipmentFocus = useEquipmentFocus(equipmentOpen);
   const equipmentPolicy = equipmentPolicyFor(exercise.id);
-  const { t, locale } = useLocalization();
+
   const exerciseName = catalogLabel(
     locale,
     'exercise',
@@ -114,23 +135,21 @@ export function ExerciseTechnique({
           }
         >
           <View style={s.grabber} />
-          <BrandHeader
-            back={{
-              accessibilityLabel:
-                history !== undefined
-                  ? t('technique.closeDetails')
-                  : t('technique.close'),
-              onPress: onClose,
-            }}
-          />
-          <View style={s.header}>
-            <Text accessibilityRole="header" style={s.headerTitle}>
-              {tab === 'Technique'
+          {!raw && <BrandHeader back={back} />}
+          <ExerciseHeader
+            key={exercise.id}
+            exercise={exercise}
+            title={
+              tab === 'Technique'
                 ? t('technique.title')
-                : t('technique.statistics')}
-            </Text>
-            {renderAction?.(exercise, exerciseName)}
-          </View>
+                : t('technique.statistics')
+            }
+            back={raw ? back : undefined}
+            action={action}
+            select={setAction}
+            hasNote={hasNote}
+            setHasNote={setHasNote}
+          />
           <AppScrollView
             safeAreaEdges={['bottom']}
             keyboardShouldPersistTaps="handled"
@@ -138,10 +157,13 @@ export function ExerciseTechnique({
           >
             <View style={s.detailHeading}>
               <View style={s.headingCopy}>
-                <Text accessibilityRole="header" style={s.title}>
+                <Text
+                  accessibilityRole="header"
+                  style={[s.title, compact && typography.title2]}
+                >
                   {exerciseName}
                 </Text>
-                <Text style={s.metadata}>
+                <Text style={[s.metadata, compact && typography.caption]}>
                   {exerciseMuscleRoles(exercise)
                     .primary.map((id) => exerciseMuscleLabel(locale, id))
                     .join(' · ')}{' '}
@@ -158,16 +180,25 @@ export function ExerciseTechnique({
                   accessibilityRole="button"
                   accessibilityLabel={t('technique.expand')}
                   onPress={() => setViewer(true)}
-                  style={s.thumbnail}
+                  style={{ minWidth: thumbnailSize, minHeight: thumbnailSize }}
                 >
-                  <ExerciseArtwork imageKey={exercise.imageKey} size={76} />
+                  <ExerciseArtwork
+                    imageKey={exercise.imageKey}
+                    size={thumbnailSize}
+                  />
                 </Pressable>
               ) : null}
             </View>
-            <PersonalNotes
+            {renderAction?.(exercise, exerciseName)}
+            <ExerciseActions
               key={exercise.id}
-              scope="exercise"
-              id={exercise.id}
+              action={action}
+              exercise={exercise}
+              name={exerciseName}
+              phase={phase}
+              changePhase={changePhase}
+              close={() => setAction(undefined)}
+              onSaved={setHasNote}
             />
             {history !== undefined ? (
               <View style={s.tabs}>
@@ -356,6 +387,8 @@ export function ExerciseTechnique({
             selectedVariantId={exercise.id}
             onSelect={(id) => {
               setVideoSelected(false);
+              setAction(undefined);
+              setHasNote(false);
               setViewedId(id);
               onEquipmentChange?.(id);
             }}
@@ -443,19 +476,6 @@ const useStyles = createThemedStyles((colors) => ({
     alignSelf: 'center',
     marginTop: spacing.xs,
   },
-  header: {
-    paddingHorizontal: spacing.md,
-    paddingVertical: spacing.xs,
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    flexWrap: 'wrap',
-  },
-  headerTitle: {
-    flexShrink: 1,
-    ...typography.headline,
-    color: colors.textPrimary,
-  },
   content: { padding: spacing.md, gap: spacing.md },
   techniqueContent: { gap: spacing.md },
   detailHeading: {
@@ -465,7 +485,7 @@ const useStyles = createThemedStyles((colors) => ({
     flexWrap: 'wrap',
   },
   headingCopy: { flex: 1, minWidth: 120 },
-  thumbnail: { minWidth: 76, minHeight: 76 },
+
   tabs: {
     flexDirection: 'row',
     backgroundColor: colors.surfaceSubtle,

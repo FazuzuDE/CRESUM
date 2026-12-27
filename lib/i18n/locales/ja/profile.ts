@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'インポート',
+  'csv.identityVerified': '確認済みの重複',
+  'csv.identityReady': 'インポート可能',
+  'csv.identityNeedsReview': '確認が必要',
+  'csv.identityUnits': '重量の単位',
+  'csv.identityCollision': '開始時刻が同じワークアウト',
+  'csv.identityHint':
+    '履歴にワークアウトがすでにあります。インポート前にファイルの内容と比較してください。',
+  'csv.identityReview': '記録を比較 ({{count}})',
+  'csv.identityTitle': 'ワークアウトの比較',
+  'csv.identityHistory': '履歴内',
+  'csv.identitySaved': '保存済み',
+  'csv.identityPreserve': '保存済みのワークアウトは変更されません。',
+  'csv.identityFile': 'ファイル内',
+  'csv.identityChanged': 'データが変更されました',
+  'csv.identityUncertain':
+    '別のワークアウトかどうかを確実に判断できません。保存済みの記録は変更されません。',
+  'csv.identitySkip': 'スキップ',
+  'csv.identitySeparate': '別の記録として追加',
+  'csv.identityFurtherReview':
+    '別の記録として追加するには追加の確認が必要です。',
+  'csv.identitySelected': '追加：{{added}} · スキップ：{{skipped}}',
+  'csv.identityChoose': '記録ごとに操作を選択してください。',
+  'csv.identityBeforeConfirm': 'インポートを確定するまで何も保存されません。',
+  'csv.identitySkipped': '明示的にスキップした記録',
+  'csv.identityStale':
+    'データが変更されました。インポート前に記録を再確認してください。',
   'csv.export': 'トレーニング履歴をCSVで書き出す',
   'csv.undoUnavailable':
     'このインポートには元のデータを確認できるワークアウトがありません。',
@@ -44,6 +71,12 @@ export default {
   'feedback.shareWithMedia': '添付ファイルと共有',
   'feedback.attachmentError':
     'ファイルを追加できませんでした。上限を確認して、もう一度お試しください。',
+  'exerciseAction.notes': 'メモ',
+  'exerciseAction.weight': '重量',
+  'exerciseAction.report': '報告',
+  'gym.new': '新しいジム',
+  'exerciseAction.art': 'イラスト',
+  'gym.saved': '保存済み',
   'gym.title': 'ジム',
   'gym.next': '次回のワークアウトで使うジム',
   'gym.none': 'ジムなし',
@@ -293,6 +326,8 @@ export default {
     'ローカルデータの復旧が完了していません。アプリを開いたまま、先に復旧を再試行してください。',
   'error.reset':
     'ローカルデータをリセットできませんでした。再試行してください。',
+  'error.backupProcessingLimit':
+    'このバックアップは安全に処理できるサイズを超えています。',
   'error.backupTooLarge': '20 MiB未満のバックアップを選んでください。',
   'error.backupShare': 'このデバイスではファイル共有を利用できません。',
   'error.backupRead': '選択したファイルを読み込めませんでした。',

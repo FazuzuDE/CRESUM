@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Importa',
+  'csv.identityVerified': 'Duplicats confirmats',
+  'csv.identityReady': 'A punt per importar',
+  'csv.identityNeedsReview': 'Cal revisar',
+  'csv.identityUnits': 'Unitats de pes',
+  'csv.identityCollision': 'Entrades amb la mateixa hora',
+  'csv.identityHint':
+    'Ja hi ha un entrenament a l’historial. Compara les dades del fitxer abans d’importar.',
+  'csv.identityReview': 'Compara les entrades ({{count}})',
+  'csv.identityTitle': 'Compara els entrenaments',
+  'csv.identityHistory': 'A L’HISTORIAL',
+  'csv.identitySaved': 'Desat',
+  'csv.identityPreserve': 'L’entrenament desat no canviarà.',
+  'csv.identityFile': 'DEL FITXER',
+  'csv.identityChanged': 'Les dades han canviat',
+  'csv.identityUncertain':
+    'No es pot determinar amb certesa si és un entrenament diferent. El registre desat quedarà intacte.',
+  'csv.identitySkip': 'Omet',
+  'csv.identitySeparate': 'Afegeix per separat',
+  'csv.identityFurtherReview':
+    'Afegir per separat requereix una comprovació addicional.',
+  'csv.identitySelected': 'Afegeix: {{added}} · Omet: {{skipped}}',
+  'csv.identityChoose': 'Tria una acció per a cada entrada.',
+  'csv.identityBeforeConfirm':
+    'No es desarà res fins que confirmis la importació.',
+  'csv.identitySkipped': 'Entrades omeses expressament',
+  'csv.identityStale':
+    'Les dades han canviat. Torna a revisar les entrades abans d’importar.',
   'csv.export': 'Exporta l’historial d’entrenaments en CSV',
   'csv.undoUnavailable':
     'Aquesta importació no conté cap entrenament del qual es pugui verificar el contingut original.',
@@ -45,6 +73,12 @@ export default {
   'feedback.shareWithMedia': 'Comparteix amb els fitxers adjunts',
   'feedback.attachmentError':
     'No s’han pogut afegir els fitxers. Comprova els límits i torna-ho a provar.',
+  'exerciseAction.notes': 'Apunts',
+  'exerciseAction.weight': 'Pes',
+  'exerciseAction.report': 'Avisa',
+  'gym.new': 'Gimnàs nou',
+  'exerciseAction.art': 'Il·lustració',
+  'gym.saved': 'Desat',
   'gym.title': 'Gimnasos',
   'gym.next': 'Gimnàs del proper entrenament',
   'gym.none': 'Sense gimnàs',
@@ -300,6 +334,8 @@ export default {
     'La recuperació de dades locals no s’ha completat. Mantén l’aplicació oberta i torna a provar la recuperació abans de continuar.',
   'error.reset':
     'No s’han pogut restablir les dades locals. Torna-ho a provar.',
+  'error.backupProcessingLimit':
+    'Aquesta còpia de seguretat és massa gran per processar-la amb seguretat.',
   'error.backupTooLarge': 'Tria una còpia de seguretat de menys de 20 MiB.',
   'error.backupShare': 'No es poden compartir fitxers en aquest dispositiu.',
   'error.backupRead': 'No s’ha pogut llegir el fitxer seleccionat.',

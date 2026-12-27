@@ -1,3 +1,4 @@
+import { gymStep, gymPlates, gymSetting } from '@/lib/gym-profiles';
 import { PlanLauncher, type StartPrepared } from './PreWorkoutPlan';
 import { WeightStepControls } from './WeightStepControls';
 import { PlateChainSheet } from './PlateChainSheet';
@@ -6,7 +7,7 @@ import { duration } from '@/lib/workout-time';
 import { CoverThumbnail, CoverPicker, storePhoto } from './WorkoutCover';
 import { RawSetPlan } from './RawSetPlan';
 import { useRawFace } from './RawPerformance';
-import { gymSetting } from '@/lib/gym-profiles';
+
 import { PersonalRecordBanner } from './PersonalRecordBanner';
 import type { PersonalRecordNotice } from '@/lib/personal-record';
 import type { SetWriteMarker } from '@/lib/workout-store';
@@ -235,7 +236,7 @@ export function Workout({
     label: weightLabel,
   } = useWeightUnits();
   const [plateSetups, setPlateSetups] = useState<
-    Partial<Record<WeightUnit, PlateSetup>>
+    Partial<Record<string, PlateSetup>>
   >({});
   const [stackFor, openStack] = useState<string>();
   const [showOverview, setShowOverview] = useState(false);
@@ -496,6 +497,7 @@ export function Workout({
   const stepKey = JSON.stringify([exercise?.id, unit]);
   const step = exercise
     ? ((raw ? weightSteps?.[stepKey] : undefined) ??
+      gymStep(session.gym, exercise.libraryId, unit) ??
       entryStep(exercise.libraryId, unit))
     : 1;
   const stackId = JSON.stringify([session.id, stepKey]);
@@ -1056,13 +1058,14 @@ export function Workout({
             : undefined
         }
         weightStep={
-          raw
-            ? (weightSteps?.[JSON.stringify([editedExercise.id, unit])] ??
-              (!editedExercise.exerciseGroup &&
-              editedExercise.libraryId !== 'bodyweight-step-up'
-                ? entryStep(editedExercise.libraryId, unit)
-                : undefined))
-            : undefined
+          (raw
+            ? weightSteps?.[JSON.stringify([editedExercise.id, unit])]
+            : undefined) ??
+          (!editedExercise.exerciseGroup &&
+          editedExercise.libraryId !== 'bodyweight-step-up'
+            ? (gymStep(session.gym, editedExercise.libraryId, unit) ??
+              (raw ? entryStep(editedExercise.libraryId, unit) : undefined))
+            : undefined)
         }
         key={`${editing.sessionId}:${editing.exerciseId}:${editing.setId}`}
         set={
@@ -1076,9 +1079,20 @@ export function Workout({
           editedIndex,
         )}
         libraryId={editedExercise.libraryId}
-        plateSetup={plateSetups[unit]}
+        plateSetup={
+          plateSetups[
+            session.gym
+              ? JSON.stringify([session.id, editedExercise.libraryId, unit])
+              : unit
+          ] ?? gymPlates(session.gym, editedExercise.libraryId, unit)
+        }
         onPlateSetup={(setup) =>
-          setPlateSetups((current) => ({ ...current, [unit]: setup }))
+          setPlateSetups((current) => ({
+            ...current,
+            [session.gym
+              ? JSON.stringify([session.id, editedExercise.libraryId, unit])
+              : unit]: setup,
+          }))
         }
         previous={
           lastCompleted(editedExercise, editedIndex) ??

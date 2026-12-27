@@ -1,4 +1,29 @@
 export default {
+  'csv.identityImport': 'Importér',
+  'csv.identityVerified': 'Bekræftede dubletter',
+  'csv.identityReady': 'Klar til import',
+  'csv.identityNeedsReview': 'Kræver gennemgang',
+  'csv.identityUnits': 'Vægtenheder',
+  'csv.identityCollision': 'Træninger med samme starttid',
+  'csv.identityHint':
+    'Der findes allerede en træning i historikken. Sammenlign filens oplysninger før import.',
+  'csv.identityReview': 'Sammenlign poster ({{count}})',
+  'csv.identityTitle': 'Sammenlign træninger',
+  'csv.identityHistory': 'I HISTORIKKEN',
+  'csv.identitySaved': 'Gemt',
+  'csv.identityPreserve': 'Den gemte træning ændres ikke.',
+  'csv.identityFile': 'FRA FILEN',
+  'csv.identityChanged': 'Data er ændret',
+  'csv.identityUncertain':
+    'Det kan ikke afgøres sikkert, om dette er en separat træning. Den gemte post forbliver uændret.',
+  'csv.identitySkip': 'Spring over',
+  'csv.identitySeparate': 'Tilføj separat',
+  'csv.identityFurtherReview': 'Separat tilføjelse kræver yderligere kontrol.',
+  'csv.identitySelected': 'Tilføj: {{added}} · Spring over: {{skipped}}',
+  'csv.identityChoose': 'Vælg en handling for hver post.',
+  'csv.identityBeforeConfirm': 'Intet gemmes, før du bekræfter importen.',
+  'csv.identitySkipped': 'Bevidst oversprungne poster',
+  'csv.identityStale': 'Data er ændret. Gennemgå posterne igen før import.',
   'csv.export': 'Eksportér træningshistorik som CSV',
   'csv.undoUnavailable':
     'Denne import indeholder ingen træninger, hvis oprindelige data kan bekræftes.',
@@ -42,6 +67,12 @@ export default {
   'feedback.shareWithMedia': 'Del med bilag',
   'feedback.attachmentError':
     'Filerne kunne ikke tilføjes. Kontrollér grænserne, og prøv igen.',
+  'exerciseAction.notes': 'Noter',
+  'exerciseAction.weight': 'Vægt',
+  'exerciseAction.report': 'Rapportér',
+  'gym.new': 'Nyt træningscenter',
+  'exerciseAction.art': 'Illustration',
+  'gym.saved': 'Gemt',
   'gym.title': 'Træningscentre',
   'gym.next': 'Center til næste træning',
   'gym.none': 'Intet center',
@@ -291,6 +322,8 @@ export default {
   'error.localRecovery':
     'Gendannelsen af lokale data er ikke fuldført. Hold appen åben, og prøv at gendanne igen, før du fortsætter.',
   'error.reset': 'Lokale data kunne ikke nulstilles. Prøv igen.',
+  'error.backupProcessingLimit':
+    'Denne sikkerhedskopi er for stor til at kunne behandles sikkert.',
   'error.backupTooLarge': 'Vælg en sikkerhedskopi på under 20 MiB.',
   'error.backupShare': 'Fildeling er ikke tilgængelig på denne enhed.',
   'error.backupRead': 'Den valgte fil kunne ikke læses.',

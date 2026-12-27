@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Importkan',
+  'csv.identityVerified': 'Pendua disahkan',
+  'csv.identityReady': 'Sedia untuk diimport',
+  'csv.identityNeedsReview': 'Perlu disemak',
+  'csv.identityUnits': 'Unit berat',
+  'csv.identityCollision': 'Latihan dengan masa mula yang sama',
+  'csv.identityHint':
+    'Sudah ada latihan dalam sejarah. Bandingkan data fail sebelum mengimport.',
+  'csv.identityReview': 'Bandingkan rekod ({{count}})',
+  'csv.identityTitle': 'Bandingkan latihan',
+  'csv.identityHistory': 'DALAM SEJARAH',
+  'csv.identitySaved': 'Disimpan',
+  'csv.identityPreserve': 'Latihan yang disimpan tidak akan berubah.',
+  'csv.identityFile': 'DARIPADA FAIL',
+  'csv.identityChanged': 'Data telah berubah',
+  'csv.identityUncertain':
+    'Tidak dapat dipastikan sama ada ini latihan yang berasingan. Rekod yang disimpan kekal tanpa perubahan.',
+  'csv.identitySkip': 'Langkau',
+  'csv.identitySeparate': 'Tambah secara berasingan',
+  'csv.identityFurtherReview':
+    'Penambahan secara berasingan memerlukan semakan lanjut.',
+  'csv.identitySelected': 'Tambah: {{added}} · Langkau: {{skipped}}',
+  'csv.identityChoose': 'Pilih tindakan untuk setiap rekod.',
+  'csv.identityBeforeConfirm':
+    'Tiada apa-apa akan disimpan sehingga anda mengesahkan import.',
+  'csv.identitySkipped': 'Rekod yang sengaja dilangkau',
+  'csv.identityStale':
+    'Data telah berubah. Semak rekod sekali lagi sebelum mengimport.',
   'csv.export': 'Eksport sejarah latihan sebagai CSV',
   'csv.undoUnavailable':
     'Import ini tidak mengandungi senaman yang data asalnya boleh disahkan.',
@@ -41,6 +69,12 @@ export default {
   'feedback.shareWithMedia': 'Kongsi dengan lampiran',
   'feedback.attachmentError':
     'Fail tidak dapat ditambah. Semak had dan cuba lagi.',
+  'exerciseAction.notes': 'Nota',
+  'exerciseAction.weight': 'Beban',
+  'exerciseAction.report': 'Lapor',
+  'gym.new': 'Gim baharu',
+  'exerciseAction.art': 'Ilustrasi',
+  'gym.saved': 'Disimpan',
   'gym.title': 'Gim',
   'gym.next': 'Gim untuk sesi latihan seterusnya',
   'gym.none': 'Tiada gim',
@@ -284,6 +318,8 @@ export default {
   'error.localRecovery':
     'Pemulihan data setempat belum selesai. Biarkan aplikasi terbuka dan cuba pulihkan semula sebelum meneruskan.',
   'error.reset': 'Data setempat tidak dapat ditetapkan semula. Cuba lagi.',
+  'error.backupProcessingLimit':
+    'Sandaran ini terlalu besar untuk diproses dengan selamat.',
   'error.backupTooLarge': 'Pilih sandaran yang lebih kecil daripada 20 MiB.',
   'error.backupShare': 'Perkongsian fail tidak tersedia pada peranti ini.',
   'error.backupRead': 'Fail yang dipilih tidak dapat dibaca.',

@@ -1,4 +1,29 @@
 export default {
+  'csv.identityImport': 'Імпартаваць',
+  'csv.identityVerified': 'Пацверджаныя дублікаты',
+  'csv.identityReady': 'Гатовыя да імпарту',
+  'csv.identityNeedsReview': 'Патрабуюць зверкі',
+  'csv.identityUnits': 'Адзінкі вагі',
+  'csv.identityCollision': 'Запісы з аднолькавым часам',
+  'csv.identityHint':
+    'У гісторыі ўжо ёсць трэніроўка. Зверце даныя з файла перад імпартам.',
+  'csv.identityReview': 'Зверыць запісы ({{count}})',
+  'csv.identityTitle': 'Зверка трэніровак',
+  'csv.identityHistory': 'У ГІСТОРЫІ',
+  'csv.identitySaved': 'Захавана',
+  'csv.identityPreserve': 'Захаваная трэніроўка не зменіцца.',
+  'csv.identityFile': 'З ФАЙЛА',
+  'csv.identityChanged': 'Даныя змяніліся',
+  'csv.identityUncertain':
+    'Немагчыма адназначна вызначыць, ці гэта асобная трэніроўка. Захаваны запіс застанецца без змен.',
+  'csv.identitySkip': 'Прапусціць',
+  'csv.identitySeparate': 'Дадаць асобна',
+  'csv.identityFurtherReview': 'Асобнае даданне патрабуе дадатковай праверкі.',
+  'csv.identitySelected': 'Дадаць: {{added}} · Прапусціць: {{skipped}}',
+  'csv.identityChoose': 'Выберыце дзеянне для кожнага запісу.',
+  'csv.identityBeforeConfirm': 'Нічога не захаваецца да пацвярджэння імпарту.',
+  'csv.identitySkipped': 'Запісы, прапушчаныя свядома',
+  'csv.identityStale': 'Даныя змяніліся. Зноў зверце запісы перад імпартам.',
   'csv.export': 'Экспартаваць гісторыю трэніровак у CSV',
   'csv.undoUnavailable':
     'У гэтым імпарце няма трэніровак, для якіх можна праверыць зыходнае змесціва.',
@@ -44,6 +69,12 @@ export default {
   'feedback.shareWithMedia': 'Падзяліцца з укладаннямі',
   'feedback.attachmentError':
     'Не ўдалося дадаць файлы. Праверце ліміты і паспрабуйце яшчэ раз.',
+  'exerciseAction.notes': 'Нататкі',
+  'exerciseAction.weight': 'Вага',
+  'exerciseAction.report': 'Водгук',
+  'gym.new': 'Новая зала',
+  'exerciseAction.art': 'Ілюстрацыя',
+  'gym.saved': 'Захавана',
   'gym.title': 'Трэнажорныя залы',
   'gym.next': 'Зала для наступнай трэніроўкі',
   'gym.none': 'Без залы',
@@ -293,6 +324,8 @@ export default {
   'error.localRecovery':
     'Аднаўленне лакальных даных не завершана. Не закрывайце праграму і паўтарыце аднаўленне, перш чым працягваць.',
   'error.reset': 'Не ўдалося скінуць лакальныя даныя. Паспрабуйце яшчэ раз.',
+  'error.backupProcessingLimit':
+    'Гэтая рэзервовая копія занадта вялікая для бяспечнай апрацоўкі.',
   'error.backupTooLarge': 'Выберыце рэзервовую копію памерам менш за 20 МіБ.',
   'error.backupShare': 'Абагульванне файлаў недаступнае на гэтай прыладзе.',
   'error.backupRead': 'Не ўдалося прачытаць выбраны файл.',

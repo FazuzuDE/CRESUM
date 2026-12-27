@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Importeren',
+  'csv.identityVerified': 'Bevestigde duplicaten',
+  'csv.identityReady': 'Klaar voor import',
+  'csv.identityNeedsReview': 'Controle nodig',
+  'csv.identityUnits': 'Gewichtseenheden',
+  'csv.identityCollision': 'Trainingen met dezelfde starttijd',
+  'csv.identityHint':
+    'Er staat al een training in je geschiedenis. Vergelijk de gegevens uit het bestand vóór de import.',
+  'csv.identityReview': 'Invoer vergelijken ({{count}})',
+  'csv.identityTitle': 'Trainingen vergelijken',
+  'csv.identityHistory': 'IN GESCHIEDENIS',
+  'csv.identitySaved': 'Opgeslagen',
+  'csv.identityPreserve': 'De opgeslagen training blijft ongewijzigd.',
+  'csv.identityFile': 'UIT BESTAND',
+  'csv.identityChanged': 'Gegevens gewijzigd',
+  'csv.identityUncertain':
+    'Het is niet zeker of dit een afzonderlijke training is. De opgeslagen registratie blijft ongewijzigd.',
+  'csv.identitySkip': 'Overslaan',
+  'csv.identitySeparate': 'Apart toevoegen',
+  'csv.identityFurtherReview': 'Apart toevoegen vereist een extra controle.',
+  'csv.identitySelected': 'Toevoegen: {{added}} · Overslaan: {{skipped}}',
+  'csv.identityChoose': 'Kies een actie voor elke registratie.',
+  'csv.identityBeforeConfirm':
+    'Er wordt niets opgeslagen totdat je de import bevestigt.',
+  'csv.identitySkipped': 'Bewust overgeslagen registraties',
+  'csv.identityStale':
+    'De gegevens zijn gewijzigd. Controleer de registraties opnieuw vóór de import.',
   'csv.export': 'Trainingsgeschiedenis exporteren als CSV',
   'csv.undoUnavailable':
     'Deze import bevat geen trainingen waarvan de oorspronkelijke gegevens kunnen worden geverifieerd.',
@@ -45,6 +72,12 @@ export default {
   'feedback.shareWithMedia': 'Delen met bijlagen',
   'feedback.attachmentError':
     'De bestanden konden niet worden toegevoegd. Controleer de limieten en probeer het opnieuw.',
+  'exerciseAction.notes': 'Notities',
+  'exerciseAction.weight': 'Gewicht',
+  'exerciseAction.report': 'Melden',
+  'gym.new': 'Nieuwe sportschool',
+  'exerciseAction.art': 'Afbeelding',
+  'gym.saved': 'Opgeslagen',
   'gym.title': 'Sportscholen',
   'gym.next': 'Sportschool voor de volgende training',
   'gym.none': 'Geen sportschool',
@@ -295,6 +328,8 @@ export default {
     'Lokale data recovery is onvolledig. Houd de app open en probeer herstel voordat u verder gaat.',
   'error.reset':
     'Lokale gegevens konden niet opnieuw worden ingesteld. Probeer het opnieuw.',
+  'error.backupProcessingLimit':
+    'Deze back-up is te groot om veilig te verwerken.',
   'error.backupTooLarge': 'Kies een reservekopie kleiner dan 20 MiB.',
   'error.backupShare': 'Bestanden delen is niet beschikbaar op dit apparaat.',
   'error.backupRead': 'Het geselecteerde bestand kon niet worden gelezen.',

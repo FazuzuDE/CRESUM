@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': '가져오기',
+  'csv.identityVerified': '확인된 중복 기록',
+  'csv.identityReady': '가져오기 준비 완료',
+  'csv.identityNeedsReview': '검토 필요',
+  'csv.identityUnits': '중량 단위',
+  'csv.identityCollision': '시작 시간이 같은 운동',
+  'csv.identityHint':
+    '기록에 이미 운동이 있습니다. 가져오기 전에 파일의 데이터를 비교하세요.',
+  'csv.identityReview': '기록 비교 ({{count}})',
+  'csv.identityTitle': '운동 비교',
+  'csv.identityHistory': '운동 기록',
+  'csv.identitySaved': '저장됨',
+  'csv.identityPreserve': '저장된 운동은 변경되지 않습니다.',
+  'csv.identityFile': '파일에서',
+  'csv.identityChanged': '데이터가 변경됨',
+  'csv.identityUncertain':
+    '별개의 운동인지 확실하게 판단할 수 없습니다. 저장된 기록은 변경되지 않습니다.',
+  'csv.identitySkip': '건너뛰기',
+  'csv.identitySeparate': '별도로 추가',
+  'csv.identityFurtherReview': '별도로 추가하려면 추가 검토가 필요합니다.',
+  'csv.identitySelected': '추가: {{added}} · 건너뛰기: {{skipped}}',
+  'csv.identityChoose': '각 기록에 대해 작업을 선택하세요.',
+  'csv.identityBeforeConfirm':
+    '가져오기를 확인하기 전까지 아무것도 저장되지 않습니다.',
+  'csv.identitySkipped': '직접 건너뛴 기록',
+  'csv.identityStale':
+    '데이터가 변경되었습니다. 가져오기 전에 기록을 다시 검토하세요.',
   'csv.export': '운동 기록을 CSV로 내보내기',
   'csv.undoUnavailable':
     '이 가져오기에는 원본 데이터를 확인할 수 있는 운동 기록이 없습니다.',
@@ -42,6 +69,12 @@ export default {
   'feedback.shareWithMedia': '첨부 파일과 함께 공유',
   'feedback.attachmentError':
     '파일을 추가하지 못했습니다. 제한을 확인하고 다시 시도해 주세요.',
+  'exerciseAction.notes': '메모',
+  'exerciseAction.weight': '무게',
+  'exerciseAction.report': '신고',
+  'gym.new': '새 헬스장',
+  'exerciseAction.art': '그림',
+  'gym.saved': '저장됨',
   'gym.title': '헬스장',
   'gym.next': '다음 운동에 사용할 헬스장',
   'gym.none': '헬스장 없음',
@@ -283,6 +316,7 @@ export default {
   'error.localRecovery':
     '기기 데이터 복구가 완료되지 않았습니다. 앱을 열어 둔 채 복구를 다시 시도한 후 계속하세요.',
   'error.reset': '기기 데이터를 초기화할 수 없습니다. 다시 시도하세요.',
+  'error.backupProcessingLimit': '이 백업은 안전하게 처리하기에는 너무 큽니다.',
   'error.backupTooLarge': '20 MiB보다 작은 백업을 선택하세요.',
   'error.backupShare': '이 기기에서 파일 공유를 이용할 수 없습니다.',
   'error.backupRead': '선택한 파일을 읽을 수 없습니다.',

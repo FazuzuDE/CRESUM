@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Importieren',
+  'csv.identityVerified': 'Bestätigte Duplikate',
+  'csv.identityReady': 'Bereit zum Import',
+  'csv.identityNeedsReview': 'Abgleich erforderlich',
+  'csv.identityUnits': 'Gewichtseinheiten',
+  'csv.identityCollision': 'Einträge mit gleicher Startzeit',
+  'csv.identityHint':
+    'Im Verlauf gibt es bereits ein Training. Vergleiche die Datei vor dem Import.',
+  'csv.identityReview': 'Einträge abgleichen ({{count}})',
+  'csv.identityTitle': 'Trainings abgleichen',
+  'csv.identityHistory': 'IM VERLAUF',
+  'csv.identitySaved': 'Gespeichert',
+  'csv.identityPreserve': 'Das gespeicherte Training bleibt unverändert.',
+  'csv.identityFile': 'AUS DER DATEI',
+  'csv.identityChanged': 'Daten geändert',
+  'csv.identityUncertain':
+    'Es lässt sich nicht eindeutig feststellen, ob dies ein separates Training ist. Der gespeicherte Eintrag bleibt unverändert.',
+  'csv.identitySkip': 'Überspringen',
+  'csv.identitySeparate': 'Separat hinzufügen',
+  'csv.identityFurtherReview':
+    'Separates Hinzufügen erfordert eine weitere Prüfung.',
+  'csv.identitySelected': 'Hinzufügen: {{added}} · Überspringen: {{skipped}}',
+  'csv.identityChoose': 'Wähle für jeden Eintrag eine Aktion.',
+  'csv.identityBeforeConfirm':
+    'Bis zur Bestätigung des Imports wird nichts gespeichert.',
+  'csv.identitySkipped': 'Bewusst übersprungene Einträge',
+  'csv.identityStale':
+    'Die Einträge wurden geändert. Gleiche sie vor dem Import erneut ab.',
   'csv.export': 'Trainingsverlauf als CSV exportieren',
   'csv.undoUnavailable':
     'Dieser Import enthält keine Trainings, deren ursprüngliche Daten sich prüfen lassen.',
@@ -44,6 +72,12 @@ export default {
   'feedback.shareWithMedia': 'Mit Anhängen teilen',
   'feedback.attachmentError':
     'Die Dateien konnten nicht hinzugefügt werden. Prüfe die Limits und versuche es erneut.',
+  'exerciseAction.notes': 'Notizen',
+  'exerciseAction.weight': 'Gewicht',
+  'exerciseAction.report': 'Melden',
+  'gym.new': 'Neues Studio',
+  'exerciseAction.art': 'Abbildung',
+  'gym.saved': 'Gespeichert',
   'gym.title': 'Fitnessstudios',
   'gym.next': 'Studio für das nächste Training',
   'gym.none': 'Kein Studio',
@@ -296,6 +330,8 @@ export default {
     'Die Wiederherstellung lokaler Daten ist unvollständig. Lass die App geöffnet und wiederhole die Wiederherstellung, bevor du fortfährst.',
   'error.reset':
     'Lokale Daten konnten nicht zurückgesetzt werden. Bitte erneut versuchen.',
+  'error.backupProcessingLimit':
+    'Diese Sicherung ist zu groß, um sie sicher zu verarbeiten.',
   'error.backupTooLarge': 'Wähle eine Sicherung unter 20 MiB.',
   'error.backupShare': 'Dateifreigabe ist auf diesem Gerät nicht verfügbar.',
   'error.backupRead': 'Die ausgewählte Datei konnte nicht gelesen werden.',

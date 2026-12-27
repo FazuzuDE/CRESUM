@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Importer',
+  'csv.identityVerified': 'Bekreftede duplikater',
+  'csv.identityReady': 'Klare til import',
+  'csv.identityNeedsReview': 'Må gjennomgås',
+  'csv.identityUnits': 'Vektenheter',
+  'csv.identityCollision': 'Økter med samme starttid',
+  'csv.identityHint':
+    'Det finnes allerede en økt i historikken. Sammenlign opplysningene i filen før import.',
+  'csv.identityReview': 'Sammenlign poster ({{count}})',
+  'csv.identityTitle': 'Sammenlign økter',
+  'csv.identityHistory': 'I HISTORIKKEN',
+  'csv.identitySaved': 'Lagret',
+  'csv.identityPreserve': 'Den lagrede økten endres ikke.',
+  'csv.identityFile': 'FRA FILEN',
+  'csv.identityChanged': 'Dataene er endret',
+  'csv.identityUncertain':
+    'Det er ikke mulig å avgjøre sikkert om dette er en separat økt. Den lagrede posten forblir uendret.',
+  'csv.identitySkip': 'Hopp over',
+  'csv.identitySeparate': 'Legg til separat',
+  'csv.identityFurtherReview':
+    'Separat tillegg krever ytterligere gjennomgang.',
+  'csv.identitySelected': 'Legg til: {{added}} · Hopp over: {{skipped}}',
+  'csv.identityChoose': 'Velg en handling for hver post.',
+  'csv.identityBeforeConfirm': 'Ingenting lagres før du bekrefter importen.',
+  'csv.identitySkipped': 'Poster hoppet over med vilje',
+  'csv.identityStale':
+    'Dataene er endret. Gjennomgå postene på nytt før import.',
   'csv.export': 'Eksporter treningshistorikk som CSV',
   'csv.undoUnavailable':
     'Denne importen inneholder ingen økter der de opprinnelige dataene kan bekreftes.',
@@ -43,6 +70,12 @@ export default {
   'feedback.shareWithMedia': 'Del med vedlegg',
   'feedback.attachmentError':
     'Kunne ikke legge til filene. Sjekk grensene og prøv igjen.',
+  'exerciseAction.notes': 'Notater',
+  'exerciseAction.weight': 'Vekt',
+  'exerciseAction.report': 'Rapporter',
+  'gym.new': 'Nytt treningssenter',
+  'exerciseAction.art': 'Illustrasjon',
+  'gym.saved': 'Lagret',
   'gym.title': 'Treningssentre',
   'gym.next': 'Senter for neste økt',
   'gym.none': 'Ingen senter',
@@ -289,6 +322,8 @@ export default {
   'error.localRecovery':
     'Gjenopprettingen av lokale data er ikke fullført. Hold appen åpen og prøv å gjenopprette på nytt før du fortsetter.',
   'error.reset': 'Kunne ikke tilbakestille lokale data. Prøv igjen.',
+  'error.backupProcessingLimit':
+    'Denne sikkerhetskopien er for stor til å behandles trygt.',
   'error.backupTooLarge': 'Velg en sikkerhetskopi som er mindre enn 20 MiB.',
   'error.backupShare': 'Fildeling er utilgjengelig på denne enheten.',
   'error.backupRead': 'Kunne ikke lese den valgte fila.',

@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Impor',
+  'csv.identityVerified': 'Duplikat terverifikasi',
+  'csv.identityReady': 'Siap diimpor',
+  'csv.identityNeedsReview': 'Perlu ditinjau',
+  'csv.identityUnits': 'Satuan berat',
+  'csv.identityCollision': 'Latihan dengan waktu mulai yang sama',
+  'csv.identityHint':
+    'Sudah ada latihan di riwayat. Bandingkan data dalam berkas sebelum mengimpor.',
+  'csv.identityReview': 'Bandingkan catatan ({{count}})',
+  'csv.identityTitle': 'Bandingkan latihan',
+  'csv.identityHistory': 'DALAM RIWAYAT',
+  'csv.identitySaved': 'Tersimpan',
+  'csv.identityPreserve': 'Latihan yang tersimpan tidak akan berubah.',
+  'csv.identityFile': 'DARI BERKAS',
+  'csv.identityChanged': 'Data berubah',
+  'csv.identityUncertain':
+    'Tidak dapat dipastikan apakah ini latihan yang terpisah. Catatan yang tersimpan tidak akan berubah.',
+  'csv.identitySkip': 'Lewati',
+  'csv.identitySeparate': 'Tambahkan secara terpisah',
+  'csv.identityFurtherReview':
+    'Penambahan secara terpisah memerlukan pemeriksaan lebih lanjut.',
+  'csv.identitySelected': 'Tambahkan: {{added}} · Lewati: {{skipped}}',
+  'csv.identityChoose': 'Pilih tindakan untuk setiap catatan.',
+  'csv.identityBeforeConfirm':
+    'Tidak ada yang disimpan sampai Anda mengonfirmasi impor.',
+  'csv.identitySkipped': 'Catatan yang sengaja dilewati',
+  'csv.identityStale':
+    'Data berubah. Tinjau kembali catatan sebelum mengimpor.',
   'csv.export': 'Ekspor riwayat latihan sebagai CSV',
   'csv.undoUnavailable':
     'Impor ini tidak berisi latihan yang data aslinya dapat diverifikasi.',
@@ -42,6 +70,12 @@ export default {
   'feedback.shareWithMedia': 'Bagikan dengan lampiran',
   'feedback.attachmentError':
     'File tidak dapat ditambahkan. Periksa batasnya, lalu coba lagi.',
+  'exerciseAction.notes': 'Catatan',
+  'exerciseAction.weight': 'Beban',
+  'exerciseAction.report': 'Laporkan',
+  'gym.new': 'Gym baru',
+  'exerciseAction.art': 'Ilustrasi',
+  'gym.saved': 'Tersimpan',
   'gym.title': 'Gym',
   'gym.next': 'Gym untuk latihan berikutnya',
   'gym.none': 'Tanpa gym',
@@ -283,6 +317,8 @@ export default {
   'error.localRecovery':
     'Pemulihan data lokal belum selesai. Biarkan aplikasi terbuka dan coba pemulihan lagi sebelum melanjutkan.',
   'error.reset': 'Data lokal tidak dapat diatur ulang. Coba lagi.',
+  'error.backupProcessingLimit':
+    'Cadangan ini terlalu besar untuk diproses dengan aman.',
   'error.backupTooLarge': 'Pilih cadangan yang lebih kecil dari 20 MiB.',
   'error.backupShare': 'Berbagi file tidak tersedia di perangkat ini.',
   'error.backupRead': 'File yang dipilih tidak dapat dibaca.',

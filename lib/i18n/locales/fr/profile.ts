@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Importer',
+  'csv.identityVerified': 'Doublons confirmés',
+  'csv.identityReady': 'Prêts à importer',
+  'csv.identityNeedsReview': 'À vérifier',
+  'csv.identityUnits': 'Unités de poids',
+  'csv.identityCollision': 'Séances à la même heure',
+  'csv.identityHint':
+    'Une séance existe déjà dans l’historique. Comparez les données du fichier avant l’importation.',
+  'csv.identityReview': 'Comparer les entrées ({{count}})',
+  'csv.identityTitle': 'Comparer les séances',
+  'csv.identityHistory': 'DANS L’HISTORIQUE',
+  'csv.identitySaved': 'Enregistrée',
+  'csv.identityPreserve': 'La séance enregistrée restera inchangée.',
+  'csv.identityFile': 'DU FICHIER',
+  'csv.identityChanged': 'Données modifiées',
+  'csv.identityUncertain':
+    'Impossible de déterminer avec certitude s’il s’agit d’une séance distincte. L’entrée enregistrée restera inchangée.',
+  'csv.identitySkip': 'Ignorer',
+  'csv.identitySeparate': 'Ajouter séparément',
+  'csv.identityFurtherReview':
+    'L’ajout séparé nécessite une vérification supplémentaire.',
+  'csv.identitySelected': 'Ajouter : {{added}} · Ignorer : {{skipped}}',
+  'csv.identityChoose': 'Choisissez une action pour chaque entrée.',
+  'csv.identityBeforeConfirm':
+    'Rien ne sera enregistré avant la confirmation de l’importation.',
+  'csv.identitySkipped': 'Entrées ignorées volontairement',
+  'csv.identityStale':
+    'Les données ont changé. Vérifiez à nouveau les entrées avant l’importation.',
   'csv.export': 'Exporter l’historique des entraînements en CSV',
   'csv.undoUnavailable':
     'Cet import ne contient aucune séance dont les données d’origine peuvent être vérifiées.',
@@ -42,6 +70,12 @@ export default {
   'feedback.shareWithMedia': 'Partager avec les pièces jointes',
   'feedback.attachmentError':
     'Impossible d’ajouter les fichiers. Vérifiez les limites et réessayez.',
+  'exerciseAction.notes': 'Notes',
+  'exerciseAction.weight': 'Poids',
+  'exerciseAction.report': 'Signaler',
+  'gym.new': 'Nouvelle salle',
+  'exerciseAction.art': 'Illustration',
+  'gym.saved': 'Enregistré',
   'gym.title': 'Salles de sport',
   'gym.next': 'Salle pour la prochaine séance',
   'gym.none': 'Aucune salle',
@@ -291,6 +325,8 @@ export default {
   'error.localRecovery':
     'La récupération des données locales est incomplète. Gardez l’application ouverte et réessayez la récupération avant de continuer.',
   'error.reset': 'Impossible de réinitialiser les données locales. Réessayez.',
+  'error.backupProcessingLimit':
+    'Cette sauvegarde est trop volumineuse pour être traitée en toute sécurité.',
   'error.backupTooLarge': 'Choisissez une sauvegarde de moins de 20 Mio.',
   'error.backupShare':
     'Le partage de fichiers est indisponible sur cet appareil.',

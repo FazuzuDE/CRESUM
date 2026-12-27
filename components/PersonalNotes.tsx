@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import { Linking, View } from 'react-native';
+import { Linking, View, Pressable } from 'react-native';
 import {
+  DirectionalIcon as Icon,
   LocalizedText as Text,
   LocalizedTextInput as TextInput,
 } from './LayoutDirection';
@@ -45,10 +46,21 @@ export function PersonalNotes({ scope, id }: NoteProps) {
   );
 }
 
-function NoteEditor({ scope, id, close }: NoteProps & { close: () => void }) {
+export function NoteEditor({
+  scope,
+  id,
+  close,
+  inline,
+  onSaved,
+}: NoteProps & {
+  close: () => void;
+  inline?: boolean;
+  onSaved?: (hasNote: boolean) => void;
+}) {
   const { t } = useLocalization();
   const s = useStyles();
   const colors = useAppColors();
+  const [formatting, showFormatting] = useState(false);
   const [saved, setSaved] = useState<PersonalNote>();
   const [draft, setDraft] = useState<PersonalNote>();
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>(
@@ -71,6 +83,7 @@ function NoteEditor({ scope, id, close }: NoteProps & { close: () => void }) {
       (note) => {
         if (!active) return;
         setSaved(note);
+        if (inline && !note) setDraft({ text: '' });
         setStatus('ready');
       },
       () => {
@@ -80,7 +93,7 @@ function NoteEditor({ scope, id, close }: NoteProps & { close: () => void }) {
     return () => {
       active = false;
     };
-  }, [scope, id, retry]);
+  }, [scope, id, retry, inline]);
 
   const edit = () => {
     const value = saved ?? { text: '' };
@@ -164,7 +177,9 @@ function NoteEditor({ scope, id, close }: NoteProps & { close: () => void }) {
     setSaving(true);
     setError(undefined);
     try {
-      setSaved(await personalNotesRepository.save(scope, id, draft));
+      const note = await personalNotesRepository.save(scope, id, draft);
+      setSaved(note);
+      onSaved?.(!!note);
       setDraft(undefined);
     } catch {
       setError('operation');
@@ -181,9 +196,32 @@ function NoteEditor({ scope, id, close }: NoteProps & { close: () => void }) {
 
   return (
     <View style={s.panel}>
-      <Text style={s.title} accessibilityRole="header">
-        {t('notes.title')}
-      </Text>
+      <View style={s.top}>
+        <Text style={s.title} accessibilityRole="header">
+          {t('notes.title')}
+        </Text>
+        {inline && draft ? (
+          <Pressable
+            style={s.format}
+            accessibilityRole="button"
+            disabled={!!linkDraft || saving}
+            accessibilityState={{ expanded: formatting }}
+            accessibilityLabel={[
+              t('notes.bold'),
+              t('notes.italic'),
+              t('notes.list'),
+              t('notes.link'),
+            ].join(', ')}
+            onPress={() => showFormatting(!formatting)}
+          >
+            <Icon
+              name="text-outline"
+              size={21}
+              color={formatting ? colors.accentText : colors.textSecondary}
+            />
+          </Pressable>
+        ) : null}
+      </View>
       {status === 'loading' ? (
         <Text style={s.copy}>{t('common.loading')}</Text>
       ) : null}
@@ -207,7 +245,7 @@ function NoteEditor({ scope, id, close }: NoteProps & { close: () => void }) {
           <TextInput
             multiline
             accessibilityLabel={t('notes.title')}
-            style={[s.input, s.note]}
+            style={[s.input, s.note, inline && s.inlineNote]}
             selectionColor={colors.primary}
             value={draft.text}
             maxLength={maxNoteLength}
@@ -226,35 +264,37 @@ function NoteEditor({ scope, id, close }: NoteProps & { close: () => void }) {
                 setNextSelection(undefined);
             }}
           />
-          <View style={s.actions}>
-            <AppButton
-              title={t('notes.bold')}
-              secondary
-              onPress={() => format('bold')}
-              disabled={saving || Boolean(linkDraft)}
-            />
-            <AppButton
-              title={t('notes.italic')}
-              secondary
-              onPress={() => format('italic')}
-              disabled={saving || Boolean(linkDraft)}
-            />
-            <AppButton
-              title={t('notes.list')}
-              secondary
-              onPress={() => format('list')}
-              disabled={saving || Boolean(linkDraft)}
-            />
-            <AppButton
-              title={t('notes.link')}
-              secondary
-              onPress={() => {
-                setError(undefined);
-                setLinkDraft({ value: '', range: range() });
-              }}
-              disabled={saving || Boolean(linkDraft)}
-            />
-          </View>
+          {(!inline || formatting) && (
+            <View style={s.actions}>
+              <AppButton
+                title={t('notes.bold')}
+                secondary
+                onPress={() => format('bold')}
+                disabled={saving || Boolean(linkDraft)}
+              />
+              <AppButton
+                title={t('notes.italic')}
+                secondary
+                onPress={() => format('italic')}
+                disabled={saving || Boolean(linkDraft)}
+              />
+              <AppButton
+                title={t('notes.list')}
+                secondary
+                onPress={() => format('list')}
+                disabled={saving || Boolean(linkDraft)}
+              />
+              <AppButton
+                title={t('notes.link')}
+                secondary
+                onPress={() => {
+                  setError(undefined);
+                  setLinkDraft({ value: '', range: range() });
+                }}
+                disabled={saving || Boolean(linkDraft)}
+              />
+            </View>
+          )}
           {linkDraft ? (
             <View style={s.panel}>
               <TextInput
@@ -368,6 +408,22 @@ const useStyles = createThemedStyles((colors) => ({
     borderRadius: radius.md,
     padding: spacing.sm,
     minHeight: 44,
+  },
+  top: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+  },
+  format: {
+    width: 44,
+    minHeight: 44,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  inlineNote: {
+    minHeight: 80,
+    backgroundColor: colors.surfaceSubtle,
+    borderWidth: 0,
   },
   note: { minHeight: 120, textAlignVertical: 'top' },
 }));

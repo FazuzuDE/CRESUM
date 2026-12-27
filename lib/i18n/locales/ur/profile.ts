@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'درآمد کریں',
+  'csv.identityVerified': 'تصدیق شدہ نقل ریکارڈز',
+  'csv.identityReady': 'درآمد کے لیے تیار',
+  'csv.identityNeedsReview': 'جائزہ ضروری ہے',
+  'csv.identityUnits': 'وزن کی اکائیاں',
+  'csv.identityCollision': 'ایک ہی وقت پر شروع ہونے والی ورزشیں',
+  'csv.identityHint':
+    'تاریخچے میں پہلے سے ایک ورزش موجود ہے۔ درآمد کرنے سے پہلے فائل کے ڈیٹا کا موازنہ کریں۔',
+  'csv.identityReview': 'ریکارڈز کا موازنہ کریں ({{count}})',
+  'csv.identityTitle': 'ورزشوں کا موازنہ',
+  'csv.identityHistory': 'تاریخچے میں',
+  'csv.identitySaved': 'محفوظ',
+  'csv.identityPreserve': 'محفوظ ورزش تبدیل نہیں ہوگی۔',
+  'csv.identityFile': 'فائل سے',
+  'csv.identityChanged': 'ڈیٹا تبدیل ہو گیا ہے',
+  'csv.identityUncertain':
+    'یقینی طور پر معلوم نہیں کیا جا سکتا کہ یہ ایک الگ ورزش ہے۔ محفوظ ریکارڈ بدلا نہیں جائے گا۔',
+  'csv.identitySkip': 'چھوڑ دیں',
+  'csv.identitySeparate': 'الگ شامل کریں',
+  'csv.identityFurtherReview': 'الگ شامل کرنے کے لیے مزید جانچ ضروری ہے۔',
+  'csv.identitySelected': 'شامل کریں: {{added}} · چھوڑ دیں: {{skipped}}',
+  'csv.identityChoose': 'ہر ریکارڈ کے لیے ایک عمل منتخب کریں۔',
+  'csv.identityBeforeConfirm': 'درآمد کی تصدیق تک کچھ بھی محفوظ نہیں ہوگا۔',
+  'csv.identitySkipped': 'جان بوجھ کر چھوڑے گئے ریکارڈز',
+  'csv.identityStale':
+    'ڈیٹا تبدیل ہو گیا ہے۔ درآمد سے پہلے ریکارڈز دوبارہ چیک کریں۔',
   'csv.export': 'ورزشوں کی تاریخ CSV میں برآمد کریں',
   'csv.undoUnavailable':
     'اس درآمد میں کوئی ایسی ورزش نہیں جس کے اصل ڈیٹا کی تصدیق کی جا سکے۔',
@@ -42,6 +68,12 @@ export default {
   'feedback.shareWithMedia': 'منسلکات کے ساتھ شیئر کریں',
   'feedback.attachmentError':
     'فائلیں شامل نہیں ہو سکیں۔ حد چیک کر کے دوبارہ کوشش کریں۔',
+  'exerciseAction.notes': 'نوٹس',
+  'exerciseAction.weight': 'وزن',
+  'exerciseAction.report': 'رپورٹ',
+  'gym.new': 'نیا جم',
+  'exerciseAction.art': 'تصویر',
+  'gym.saved': 'محفوظ ہو گیا',
   'gym.title': 'جم',
   'gym.next': 'اگلی ورزش کے لیے جم',
   'gym.none': 'کوئی جم نہیں',
@@ -284,6 +316,8 @@ export default {
   'error.localRecovery':
     'آلے کے ڈیٹا کی بحالی نامکمل ہے۔ ایپ کھلی رکھیں اور آگے بڑھنے سے پہلے بحالی دوبارہ آزمائیں۔',
   'error.reset': 'آلے کا ڈیٹا ری سیٹ نہیں ہو سکا۔ دوبارہ کوشش کریں۔',
+  'error.backupProcessingLimit':
+    'یہ بیک اپ محفوظ طریقے سے پراسیس کرنے کے لیے بہت بڑا ہے۔',
   'error.backupTooLarge': '20 MiB سے چھوٹا بیک اپ منتخب کریں۔',
   'error.backupShare': 'اس آلے پر فائل شیئر کرنا دستیاب نہیں۔',
   'error.backupRead': 'منتخب فائل پڑھی نہیں جا سکی۔',

@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Ворид кардан',
+  'csv.identityVerified': 'Сабтҳои такрории тасдиқшуда',
+  'csv.identityReady': 'Омода барои воридот',
+  'csv.identityNeedsReview': 'Санҷиш лозим',
+  'csv.identityUnits': 'Воҳидҳои вазн',
+  'csv.identityCollision': 'Машқҳо бо вақти оғози якхела',
+  'csv.identityHint':
+    'Дар таърих аллакай машқ мавҷуд аст. Пеш аз воридот маълумоти файлро муқоиса кунед.',
+  'csv.identityReview': 'Муқоисаи сабтҳо ({{count}})',
+  'csv.identityTitle': 'Муқоисаи машқҳо',
+  'csv.identityHistory': 'ДАР ТАЪРИХ',
+  'csv.identitySaved': 'Сабт шудааст',
+  'csv.identityPreserve': 'Машқи сабтшуда тағйир намеёбад.',
+  'csv.identityFile': 'АЗ ФАЙЛ',
+  'csv.identityChanged': 'Маълумот тағйир ёфт',
+  'csv.identityUncertain':
+    'Муайян кардан душвор аст, ки оё ин машқи алоҳида аст. Сабти пешина бетағйир мемонад.',
+  'csv.identitySkip': 'Гузарондан',
+  'csv.identitySeparate': 'Алоҳида илова кардан',
+  'csv.identityFurtherReview':
+    'Иловаи алоҳида санҷиши иловагиро талаб мекунад.',
+  'csv.identitySelected': 'Илова: {{added}} · Гузарондан: {{skipped}}',
+  'csv.identityChoose': 'Барои ҳар сабт амалеро интихоб кунед.',
+  'csv.identityBeforeConfirm': 'То тасдиқи воридот чизе сабт намешавад.',
+  'csv.identitySkipped': 'Сабтҳои қасдан гузаронидашуда',
+  'csv.identityStale':
+    'Маълумот тағйир ёфтааст. Пеш аз воридот сабтҳоро боз санҷед.',
   'csv.export': 'Содир кардани таърихи тамринҳо ҳамчун CSV',
   'csv.undoUnavailable':
     'Дар ин воридот тамрине нест, ки муҳтавои аслиашро санҷидан мумкин бошад.',
@@ -42,6 +69,12 @@ export default {
   'feedback.shareWithMedia': 'Мубодила бо замимаҳо',
   'feedback.attachmentError':
     'Файлҳо илова нашуданд. Маҳдудиятҳоро санҷед ва дубора кӯшиш кунед.',
+  'exerciseAction.notes': 'Қайдҳо',
+  'exerciseAction.weight': 'Вазн',
+  'exerciseAction.report': 'Хабар',
+  'gym.new': 'Толори нав',
+  'exerciseAction.art': 'Расм',
+  'gym.saved': 'Сабт шуд',
   'gym.title': 'Толорҳои варзишӣ',
   'gym.next': 'Толор барои тамрини навбатӣ',
   'gym.none': 'Бе толор',
@@ -290,6 +323,8 @@ export default {
   'error.localRecovery':
     'Барқароркунии маълумоти маҳаллӣ тамом нашудааст. Барномаро набандед ва пеш аз идома дубора барқарор кунед.',
   'error.reset': 'Маълумоти маҳаллӣ тоза нашуд. Дубора кӯшиш кунед.',
+  'error.backupProcessingLimit':
+    'Ин нусхаи эҳтиётӣ барои коркарди бехатар аз ҳад зиёд калон аст.',
   'error.backupTooLarge': 'Нусхаи эҳтиётии хурдтар аз 20 МиБ-ро интихоб кунед.',
   'error.backupShare': 'Дар ин дастгоҳ мубодилаи файл дастрас нест.',
   'error.backupRead': 'Файли интихобшуда хонда нашуд.',

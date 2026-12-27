@@ -6,11 +6,7 @@ import {
   projectProgramExerciseOrder,
   type WorkoutOrderMove,
 } from './training-programs/exercise-order';
-import {
-  isGymProfiles,
-  type GymProfile,
-  type GymProfiles,
-} from './gym-profiles';
+import { editGyms, type GymChange } from './gym-profiles';
 import {
   createWorkoutSnapshotId,
   csvSourceWorkoutId,
@@ -624,33 +620,15 @@ export class WorkoutStore {
     }
   }
 
-  async changeGyms(
-    change:
-      | { select: string | undefined }
-      | { save: Omit<GymProfile, 'id'>; id?: string }
-      | { remove: string },
-  ) {
+  async changeGyms(change: GymChange) {
     const { data, ready, busy } = this.snapshot;
     if (!ready || busy || this.pendingSetData) return false;
-    const current: GymProfiles = data.gyms ?? { profiles: [] };
-    let { profiles, selectedId } = current;
-    if ('select' in change) {
-      selectedId = change.select;
-    } else if ('remove' in change) {
-      profiles = profiles.filter(({ id }) => id !== change.remove);
-      if (selectedId === change.remove) selectedId = undefined;
-    } else {
-      const id = change.id ?? createWorkoutSnapshotId();
-      const gym: GymProfile = { ...change.save, id };
-      if (change.id && !profiles.some((profile) => profile.id === id))
-        return false;
-      profiles = change.id
-        ? profiles.map((profile) => (profile.id === id ? gym : profile))
-        : [...profiles, gym];
-    }
-
-    const gyms = { profiles, selectedId };
-    if (!isGymProfiles(gyms)) return false;
+    const gyms = editGyms(
+      data.gyms ?? { profiles: [] },
+      change,
+      createWorkoutSnapshotId,
+    );
+    if (!gyms) return false;
     ++this.revision;
     this.publish({ busy: true });
     try {
@@ -920,7 +898,8 @@ export class WorkoutStore {
           fact === undefined ||
           csvFactSignature(candidates[0]) !== fact
         )
-          throw Error(
+          throw new AppError(
+            'csv_identity_review',
             'A previously imported workout group changed. Review the matching workouts before importing.',
           );
         groupedDuplicateIds.add(workout.id);
@@ -936,7 +915,10 @@ export class WorkoutStore {
         const candidates = bySource.get(legacyAlias.id);
         if (!candidates?.length) {
           if (legacyAlias.matched || legacyAlias.explicitSeparate)
-            throw Error('The previous imported workout changed after review.');
+            throw new AppError(
+              'csv_identity_review',
+              'The previous imported workout changed after review.',
+            );
           continue;
         }
         const existing = candidates[0];
@@ -947,7 +929,8 @@ export class WorkoutStore {
           JSON.stringify(readCompletedWorkout(existing)) !==
             legacyAlias.matched.snapshot
         )
-          throw Error(
+          throw new AppError(
+            'csv_identity_review',
             'The previous imported workout cannot be identified safely. Review the matching workouts before importing.',
           );
         existingIndex?.reserveId(existing.id);
@@ -980,7 +963,10 @@ export class WorkoutStore {
         !legacyReviewedIds.has(workout.id) &&
         existingIndex?.sameStartImported(workout.name, start).length
       )
-        throw Error('A matching imported workout requires review.');
+        throw new AppError(
+          'csv_identity_review',
+          'A matching imported workout requires review.',
+        );
       let id = workout.id;
       for (let generation = 1; retiredIds.has(id); generation++)
         id = workout.id + '-' + generation;

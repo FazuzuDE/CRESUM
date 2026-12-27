@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Nhập',
+  'csv.identityVerified': 'Bản ghi trùng đã xác minh',
+  'csv.identityReady': 'Sẵn sàng nhập',
+  'csv.identityNeedsReview': 'Cần đối chiếu',
+  'csv.identityUnits': 'Đơn vị khối lượng',
+  'csv.identityCollision': 'Các buổi tập có cùng giờ bắt đầu',
+  'csv.identityHint':
+    'Đã có một buổi tập trong lịch sử. Hãy đối chiếu dữ liệu trong tệp trước khi nhập.',
+  'csv.identityReview': 'Đối chiếu bản ghi ({{count}})',
+  'csv.identityTitle': 'Đối chiếu buổi tập',
+  'csv.identityHistory': 'TRONG LỊCH SỬ',
+  'csv.identitySaved': 'Đã lưu',
+  'csv.identityPreserve': 'Buổi tập đã lưu sẽ không thay đổi.',
+  'csv.identityFile': 'TỪ TỆP',
+  'csv.identityChanged': 'Dữ liệu đã thay đổi',
+  'csv.identityUncertain':
+    'Không thể xác định chắc chắn đây có phải là một buổi tập riêng hay không. Bản ghi đã lưu sẽ giữ nguyên.',
+  'csv.identitySkip': 'Bỏ qua',
+  'csv.identitySeparate': 'Thêm riêng',
+  'csv.identityFurtherReview': 'Cần kiểm tra thêm trước khi thêm riêng.',
+  'csv.identitySelected': 'Thêm: {{added}} · Bỏ qua: {{skipped}}',
+  'csv.identityChoose': 'Chọn thao tác cho từng bản ghi.',
+  'csv.identityBeforeConfirm':
+    'Không có gì được lưu cho đến khi bạn xác nhận nhập.',
+  'csv.identitySkipped': 'Các bản ghi được chủ động bỏ qua',
+  'csv.identityStale':
+    'Dữ liệu đã thay đổi. Hãy kiểm tra lại các bản ghi trước khi nhập.',
   'csv.export': 'Xuất lịch sử tập luyện dưới dạng CSV',
   'csv.undoUnavailable':
     'Lần nhập này không có buổi tập nào có dữ liệu gốc xác minh được.',
@@ -40,6 +67,12 @@ export default {
   'feedback.shareWithMedia': 'Chia sẻ kèm tệp đính kèm',
   'feedback.attachmentError':
     'Không thể thêm tệp. Hãy kiểm tra giới hạn và thử lại.',
+  'exerciseAction.notes': 'Ghi chú',
+  'exerciseAction.weight': 'Tạ',
+  'exerciseAction.report': 'Báo lỗi',
+  'gym.new': 'Phòng tập mới',
+  'exerciseAction.art': 'Hình minh họa',
+  'gym.saved': 'Đã lưu',
   'gym.title': 'Phòng tập',
   'gym.next': 'Phòng tập cho buổi tập tiếp theo',
   'gym.none': 'Không chọn phòng tập',
@@ -282,6 +315,8 @@ export default {
   'error.localRecovery':
     'Chưa khôi phục xong dữ liệu cục bộ. Giữ ứng dụng mở và thử khôi phục lại trước khi tiếp tục.',
   'error.reset': 'Không đặt lại được dữ liệu cục bộ. Vui lòng thử lại.',
+  'error.backupProcessingLimit':
+    'Bản sao lưu này quá lớn để xử lý một cách an toàn.',
   'error.backupTooLarge': 'Chọn bản sao lưu nhỏ hơn 20 MiB.',
   'error.backupShare': 'Thiết bị này không hỗ trợ chia sẻ tệp.',
   'error.backupRead': 'Không đọc được tệp đã chọn.',

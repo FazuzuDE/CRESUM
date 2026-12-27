@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'Import',
+  'csv.identityVerified': 'Verified repeats',
+  'csv.identityReady': 'Ready to import',
+  'csv.identityNeedsReview': 'Need review',
+  'csv.identityUnits': 'Weight units',
+  'csv.identityCollision': 'Review matching workouts',
+  'csv.identityHint':
+    'There is already a workout in your history. Compare the file before importing.',
+  'csv.identityReview': 'Review records ({{count}})',
+  'csv.identityTitle': 'Review workouts',
+  'csv.identityHistory': 'IN HISTORY',
+  'csv.identitySaved': 'Saved',
+  'csv.identityPreserve': 'The saved workout will not change.',
+  'csv.identityFile': 'FROM FILE',
+  'csv.identityChanged': 'Data changed',
+  'csv.identityUncertain':
+    'It is not possible to determine whether this is a separate workout. The saved record will stay unchanged.',
+  'csv.identitySkip': 'Skip record',
+  'csv.identitySeparate': 'Add separately',
+  'csv.identityFurtherReview': 'Adding separately requires further review.',
+  'csv.identitySelected': 'Add: {{added}} · Skip: {{skipped}}',
+  'csv.identityChoose': 'Choose an action for each record.',
+  'csv.identityBeforeConfirm': 'Nothing is saved until you confirm the import.',
+  'csv.identitySkipped': 'Records explicitly skipped',
+  'csv.identityStale':
+    'The records changed. Review them again before importing.',
   'csv.export': 'Export workout history as CSV',
   'csv.undoUnavailable':
     'This import has no workouts whose original contents can be verified.',
@@ -41,6 +67,12 @@ export default {
   'feedback.shareWithMedia': 'Share with attachments',
   'feedback.attachmentError':
     'Could not add the files. Check the limits and try again.',
+  'exerciseAction.notes': 'Notes',
+  'exerciseAction.weight': 'Weight',
+  'exerciseAction.report': 'Report',
+  'gym.new': 'New gym',
+  'exerciseAction.art': 'Artwork',
+  'gym.saved': 'Saved',
   'gym.title': 'Gyms',
   'gym.next': 'Gym for the next workout',
   'gym.none': 'No gym',
@@ -284,6 +316,7 @@ export default {
   'error.localRecovery':
     'Local data recovery is incomplete. Keep the app open and retry recovery before continuing.',
   'error.reset': 'Local data could not be reset. Try again.',
+  'error.backupProcessingLimit': 'This backup is too large to process safely.',
   'error.backupTooLarge': 'Choose a backup smaller than 20 MiB.',
   'error.backupShare': 'File sharing is unavailable on this device.',
   'error.backupRead': 'The selected file could not be read.',

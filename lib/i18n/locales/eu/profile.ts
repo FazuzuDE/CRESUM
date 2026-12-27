@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Inportatu',
+  'csv.identityVerified': 'Berretsitako bikoiztuak',
+  'csv.identityReady': 'Inportatzeko prest',
+  'csv.identityNeedsReview': 'Aztertu beharrekoak',
+  'csv.identityUnits': 'Pisu-unitateak',
+  'csv.identityCollision': 'Hasiera-ordu bera duten entrenamenduak',
+  'csv.identityHint':
+    'Entrenamendu bat badago jada historian. Alderatu fitxategiko datuak inportatu aurretik.',
+  'csv.identityReview': 'Alderatu erregistroak ({{count}})',
+  'csv.identityTitle': 'Entrenamenduak alderatu',
+  'csv.identityHistory': 'HISTORIAN',
+  'csv.identitySaved': 'Gordeta',
+  'csv.identityPreserve': 'Gordetako entrenamendua ez da aldatuko.',
+  'csv.identityFile': 'FITXATEGITIK',
+  'csv.identityChanged': 'Datuak aldatu dira',
+  'csv.identityUncertain':
+    'Ezin da ziurtasunez zehaztu beste entrenamendu bat den. Gordetako erregistroa aldatu gabe geratuko da.',
+  'csv.identitySkip': 'Saltatu',
+  'csv.identitySeparate': 'Gehitu bereiz',
+  'csv.identityFurtherReview':
+    'Bereiz gehitzeak egiaztapen osagarria behar du.',
+  'csv.identitySelected': 'Gehitu: {{added}} · Saltatu: {{skipped}}',
+  'csv.identityChoose': 'Hautatu ekintza bat erregistro bakoitzerako.',
+  'csv.identityBeforeConfirm': 'Ez da ezer gordeko inportazioa berretsi arte.',
+  'csv.identitySkipped': 'Berariaz saltatutako erregistroak',
+  'csv.identityStale':
+    'Datuak aldatu dira. Egiaztatu erregistroak berriro inportatu aurretik.',
   'csv.export': 'Esportatu entrenamendu-historia CSV formatuan',
   'csv.undoUnavailable':
     'Inportazio honetan ez dago jatorrizko edukia egiazta dakiokeen entrenamendurik.',
@@ -45,6 +72,12 @@ export default {
   'feedback.shareWithMedia': 'Partekatu eranskinekin',
   'feedback.attachmentError':
     'Ezin izan dira fitxategiak gehitu. Egiaztatu mugak eta saiatu berriro.',
+  'exerciseAction.notes': 'Oharrak',
+  'exerciseAction.weight': 'Pisua',
+  'exerciseAction.report': 'Jakinarazi',
+  'gym.new': 'Gimnasio berria',
+  'exerciseAction.art': 'Irudia',
+  'gym.saved': 'Gordeta',
   'gym.title': 'Gimnasioak',
   'gym.next': 'Hurrengo entrenamendurako gimnasioa',
   'gym.none': 'Gimnasiorik ez',
@@ -292,6 +325,8 @@ export default {
   'error.localRecovery':
     'Gailuko datuak ez dira guztiz berreskuratu. Utzi aplikazioa irekita eta saiatu berriro datuak berreskuratzen jarraitu aurretik.',
   'error.reset': 'Ezin izan dira gailuko datuak berrezarri. Saiatu berriro.',
+  'error.backupProcessingLimit':
+    'Babeskopia hau handiegia da segurtasunez prozesatzeko.',
   'error.backupTooLarge': 'Aukeratu 20 MiB baino txikiagoa den babeskopia bat.',
   'error.backupShare': 'Ezin da gailu honetan fitxategirik partekatu.',
   'error.backupRead': 'Ezin izan da hautatutako fitxategia irakurri.',

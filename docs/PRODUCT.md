@@ -1,5 +1,18 @@
 # CRESUM — Product Definition
 
+## 2026-12-27 — Exercise actions and shared gyms (#641)
+
+The exercise header opens personal notes, equipment weight settings and
+artwork/instruction reports. The gym list is the local Profile list. Adding a
+trimmed, non-empty name selects it across exercises. It creates no weights.
+Only explicit Save writes the exact variant and display unit under that gym.
+The existing gym snapshot is taken at workout start. The next session uses the
+new choice, and a session override wins over the captured preset. Removing a
+gym clears its future presets after confirmation and preserves recorded history.
+Exercise feedback excludes gym profiles, weights, notes and workout logs.
+It opens the existing system share flow with optional attachments and opt-in
+diagnostics. Opening or dismissing it does not confirm delivery.
+
 ## 2026-12-26 — C14-01 history sync status
 
 A completed workout gets its local confirmation after the store commits.

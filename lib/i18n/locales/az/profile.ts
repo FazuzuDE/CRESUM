@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'İdxal et',
+  'csv.identityVerified': 'Təsdiqlənmiş təkrar qeydlər',
+  'csv.identityReady': 'İdxala hazır',
+  'csv.identityNeedsReview': 'Yoxlama tələb olunur',
+  'csv.identityUnits': 'Çəki vahidləri',
+  'csv.identityCollision': 'Eyni başlama vaxtı olan məşqlər',
+  'csv.identityHint':
+    'Tarixçədə artıq bir məşq var. İdxaldan əvvəl fayldakı məlumatları müqayisə edin.',
+  'csv.identityReview': 'Qeydləri müqayisə et ({{count}})',
+  'csv.identityTitle': 'Məşqlərin müqayisəsi',
+  'csv.identityHistory': 'TARİXÇƏDƏ',
+  'csv.identitySaved': 'Saxlanılıb',
+  'csv.identityPreserve': 'Saxlanmış məşq dəyişməyəcək.',
+  'csv.identityFile': 'FAYLDAN',
+  'csv.identityChanged': 'Məlumatlar dəyişib',
+  'csv.identityUncertain':
+    'Bunun ayrıca məşq olub-olmadığını dəqiq müəyyən etmək mümkün deyil. Saxlanmış qeyd dəyişməz qalacaq.',
+  'csv.identitySkip': 'Ötür',
+  'csv.identitySeparate': 'Ayrıca əlavə et',
+  'csv.identityFurtherReview': 'Ayrıca əlavə etmək əlavə yoxlama tələb edir.',
+  'csv.identitySelected': 'Əlavə et: {{added}} · Ötür: {{skipped}}',
+  'csv.identityChoose': 'Hər qeyd üçün bir əməl seçin.',
+  'csv.identityBeforeConfirm': 'İdxalı təsdiqləyənədək heç nə saxlanmayacaq.',
+  'csv.identitySkipped': 'Qəsdən ötürülmüş qeydlər',
+  'csv.identityStale':
+    'Məlumatlar dəyişib. İdxaldan əvvəl qeydləri yenidən yoxlayın.',
   'csv.export': 'Məşq tarixçəsini CSV kimi ixrac et',
   'csv.undoUnavailable':
     'Bu idxalda ilkin məzmunu yoxlanıla bilən məşq yoxdur.',
@@ -42,6 +68,12 @@ export default {
   'feedback.shareWithMedia': 'Qoşmalarla paylaş',
   'feedback.attachmentError':
     'Faylları əlavə etmək mümkün olmadı. Hədləri yoxla və yenidən cəhd et.',
+  'exerciseAction.notes': 'Qeydlər',
+  'exerciseAction.weight': 'Çəki',
+  'exerciseAction.report': 'Bildir',
+  'gym.new': 'Yeni zal',
+  'exerciseAction.art': 'Şəkil',
+  'gym.saved': 'Saxlanıldı',
   'gym.title': 'İdman zalları',
   'gym.next': 'Növbəti məşq üçün zal',
   'gym.none': 'Zal seçilməyib',
@@ -287,6 +319,8 @@ export default {
   'error.localRecovery':
     'Yerli məlumatların bərpası yarımçıq qalıb. Davam etməzdən əvvəl tətbiqi açıq saxla və bərpanı yenidən sına.',
   'error.reset': 'Yerli məlumatları sıfırlamaq mümkün olmadı. Yenidən cəhd et.',
+  'error.backupProcessingLimit':
+    'Bu ehtiyat nüsxə təhlükəsiz emal üçün həddindən artıq böyükdür.',
   'error.backupTooLarge': '20 MiB-dan kiçik ehtiyat nüsxə seç.',
   'error.backupShare': 'Bu cihazda fayl paylaşımı mümkün deyil.',
   'error.backupRead': 'Seçilmiş faylı oxumaq mümkün olmadı.',

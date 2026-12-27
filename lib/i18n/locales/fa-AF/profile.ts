@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'وارد کردن',
+  'csv.identityVerified': 'ثبت‌های تکراری تأییدشده',
+  'csv.identityReady': 'آماده برای وارد کردن',
+  'csv.identityNeedsReview': 'نیاز به بررسی دارد',
+  'csv.identityUnits': 'واحدهای وزن',
+  'csv.identityCollision': 'تمرین‌ها با زمان آغاز یکسان',
+  'csv.identityHint':
+    'یک تمرین از پیش در تاریخچه وجود دارد. پیش از وارد کردن، معلومات فایل را مقایسه کنید.',
+  'csv.identityReview': 'مقایسهٔ ثبت‌ها ({{count}})',
+  'csv.identityTitle': 'مقایسهٔ تمرین‌ها',
+  'csv.identityHistory': 'در تاریخچه',
+  'csv.identitySaved': 'ذخیره شده',
+  'csv.identityPreserve': 'تمرین ذخیره‌شده تغییر نمی‌کند.',
+  'csv.identityFile': 'از فایل',
+  'csv.identityChanged': 'معلومات تغییر کرده است',
+  'csv.identityUncertain':
+    'نمی‌توان با اطمینان تعیین کرد که این یک تمرین جداگانه است یا نه. ثبت ذخیره‌شده بدون تغییر می‌ماند.',
+  'csv.identitySkip': 'رد کردن',
+  'csv.identitySeparate': 'افزودن جداگانه',
+  'csv.identityFurtherReview': 'افزودن جداگانه به بررسی بیشتر نیاز دارد.',
+  'csv.identitySelected': 'افزودن: {{added}} · رد کردن: {{skipped}}',
+  'csv.identityChoose': 'برای هر ثبت یک عمل انتخاب کنید.',
+  'csv.identityBeforeConfirm':
+    'تا زمان تأیید وارد کردن، هیچ چیز ذخیره نمی‌شود.',
+  'csv.identitySkipped': 'ثبت‌هایی که عمداً رد شده‌اند',
+  'csv.identityStale':
+    'معلومات تغییر کرده است. پیش از وارد کردن، ثبت‌ها را دوباره بررسی کنید.',
   'csv.export': 'خروجی CSV از تاریخچهٔ تمرین',
   'csv.undoUnavailable':
     'در این پروسهٔ وارد کردن، تمرینی که بتوان محتوای اولیهٔ آن را تأیید کرد وجود ندارد.',
@@ -44,6 +71,12 @@ export default {
   'feedback.shareWithMedia': 'اشتراک با پیوست‌ها',
   'feedback.attachmentError':
     'افزودن فایل‌ها ممکن نشد. محدودیت‌ها را بررسی کنید و دوباره کوشش کنید.',
+  'exerciseAction.notes': 'یادداشت',
+  'exerciseAction.weight': 'وزن',
+  'exerciseAction.report': 'گزارش',
+  'gym.new': 'باشگاه جدید',
+  'exerciseAction.art': 'تصویر',
+  'gym.saved': 'ذخیره شد',
   'gym.title': 'کلپ ورزشی‌ها',
   'gym.next': 'کلپ ورزشی برای تمرین بعدی',
   'gym.none': 'بدون کلپ ورزشی',
@@ -290,6 +323,8 @@ export default {
   'error.localRecovery':
     'بازیابی معلومات روی دستگاه هنوز کامل نشده است. برنامه را باز نگه دارید و قبل از ادامه، بازیابی را دوباره آزمایش کنید.',
   'error.reset': 'معلومات روی دستگاه بازنشانی نشدند. دوباره کوشش کنید.',
+  'error.backupProcessingLimit':
+    'این نسخهٔ پشتیبان برای پردازش مصون بیش از حد بزرگ است.',
   'error.backupTooLarge':
     'نسخهٔ پشتیبانی کوچک‌تر از ۲۰ میبی‌بایت (MiB) انتخاب کنید.',
   'error.backupShare': 'اشتراک‌گذاری فایل در این دستگاه در دسترس نیست.',

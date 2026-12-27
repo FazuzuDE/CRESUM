@@ -1,4 +1,29 @@
 export default {
+  'csv.identityImport': 'استيراد',
+  'csv.identityVerified': 'السجلات المكررة المؤكدة',
+  'csv.identityReady': 'جاهزة للاستيراد',
+  'csv.identityNeedsReview': 'تحتاج إلى مراجعة',
+  'csv.identityUnits': 'وحدات الوزن',
+  'csv.identityCollision': 'تمارين لها وقت البدء نفسه',
+  'csv.identityHint':
+    'يوجد تمرين بالفعل في السجل. قارن بيانات الملف قبل الاستيراد.',
+  'csv.identityReview': 'مقارنة السجلات ({{count}})',
+  'csv.identityTitle': 'مقارنة التمارين',
+  'csv.identityHistory': 'في السجل',
+  'csv.identitySaved': 'محفوظ',
+  'csv.identityPreserve': 'لن يتغير التمرين المحفوظ.',
+  'csv.identityFile': 'من الملف',
+  'csv.identityChanged': 'تغيّرت البيانات',
+  'csv.identityUncertain':
+    'لا يمكن التأكد من أن هذا تمرين منفصل. سيبقى السجل المحفوظ دون تغيير.',
+  'csv.identitySkip': 'تخطٍّ',
+  'csv.identitySeparate': 'إضافة بشكل منفصل',
+  'csv.identityFurtherReview': 'تتطلب الإضافة بشكل منفصل مراجعة إضافية.',
+  'csv.identitySelected': 'إضافة: {{added}} · تخطٍّ: {{skipped}}',
+  'csv.identityChoose': 'اختر إجراءً لكل سجل.',
+  'csv.identityBeforeConfirm': 'لن يتم حفظ أي شيء قبل تأكيد الاستيراد.',
+  'csv.identitySkipped': 'السجلات المتخطاة عن قصد',
+  'csv.identityStale': 'تغيّرت البيانات. راجع السجلات مرة أخرى قبل الاستيراد.',
   'csv.export': 'تصدير سجل التمارين بصيغة CSV',
   'csv.undoUnavailable':
     'لا تحتوي هذه العملية على تمارين يمكن التحقق من بياناتها الأصلية.',
@@ -41,6 +66,12 @@ export default {
   'feedback.shareWithMedia': 'المشاركة مع المرفقات',
   'feedback.attachmentError':
     'تعذّرت إضافة الملفات. تحقّق من الحدود وحاول مرة أخرى.',
+  'exerciseAction.notes': 'ملاحظات',
+  'exerciseAction.weight': 'الوزن',
+  'exerciseAction.report': 'إبلاغ',
+  'gym.new': 'صالة جديدة',
+  'exerciseAction.art': 'رسم توضيحي',
+  'gym.saved': 'تم الحفظ',
   'gym.title': 'الصالات الرياضية',
   'gym.next': 'الصالة للتمرين القادم',
   'gym.none': 'بدون صالة',
@@ -278,6 +309,8 @@ export default {
   'error.localRecovery':
     'استعادة البيانات المحلية غير مكتملة. أبقِ التطبيق مفتوحًا وأعد الاستعادة قبل المتابعة.',
   'error.reset': 'تعذّر تصفير البيانات المحلية. أعد المحاولة.',
+  'error.backupProcessingLimit':
+    'هذه النسخة الاحتياطية كبيرة جدًا بحيث لا يمكن معالجتها بأمان.',
   'error.backupTooLarge': 'اختر نسخة أصغر من ٢٠ MiB.',
   'error.backupShare': 'مشاركة الملفات غير متاحة على هذا الجهاز.',
   'error.backupRead': 'تعذّر قراءة الملف المختار.',

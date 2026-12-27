@@ -13218,5 +13218,445 @@
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:stamp",
     "kind": "internal",
     "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 218,
+    "text": "Widget layout write and previous copy could not be verified.",
+    "context": "StringLiteral/CallExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal layout storage recovery diagnostic. useHomeLayout catches it and displays the existing localized home.saveError; raw exception text is never rendered."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 221,
+    "text": "Widget layout write could not be verified.",
+    "context": "StringLiteral/CallExpression/BinaryExpression/ThrowStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal layout storage recovery diagnostic. useHomeLayout catches it and displays the existing localized home.saveError; raw exception text is never rendered."
+  },
+  {
+    "file": "lib/automatic-backup-files.ts",
+    "line": 11,
+    "text": "The automatic backup file could not be verified.",
+    "context": "StringLiteral/CallExpression/ArrowFunction/VariableDeclaration/VariableDeclarationList",
+    "kind": "diagnostic",
+    "reason": "Internal archive verification exception. Backup operation errors use existing localized presentations; BackupPage uses error.backupSettings for settings errors rather than displaying exception text."
+  },
+  {
+    "file": "lib/local-backup.ts",
+    "line": 119,
+    "text": "Backup exceeds the safe processing limit.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Typed AppError backup_processing_limit is presented by presentAppError with the localized error.backupProcessingLimit catalog key; raw diagnostic is not rendered."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 56,
+    "text": "bodyweight",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 57,
+    "text": "bench",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 58,
+    "text": "step-platform",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 59,
+    "text": "glute-ham-developer",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 63,
+    "text": "notes",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 63,
+    "text": "weight",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 63,
+    "text": "report",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 64,
+    "text": "notes",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 64,
+    "text": "report",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 199,
+    "text": "START",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/CallExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 199,
+    "text": "start",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/PrefixUnaryExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 199,
+    "text": "finish",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/PrefixUnaryExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 207,
+    "text": "START",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 212,
+    "text": "character.male",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrayLiteralExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Exercise action message key resolved through the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 212,
+    "text": "character.female",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrayLiteralExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Exercise action message key resolved through the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 241,
+    "text": "START",
+    "context": "StringLiteral/PropertyAssignment:value/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 242,
+    "text": "FINISH",
+    "context": "StringLiteral/PropertyAssignment:value/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 249,
+    "text": "setup",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 249,
+    "text": "movement",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 249,
+    "text": "checks",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 249,
+    "text": "mistakes",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseGym.tsx",
+    "line": 177,
+    "text": "yes",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:importantForAccessibility/JsxAttributes",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseGym.tsx",
+    "line": 177,
+    "text": "no-hide-descendants",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:importantForAccessibility/JsxAttributes",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseGym.tsx",
+    "line": 309,
+    "text": "chevron-up",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseGym.tsx",
+    "line": 309,
+    "text": "chevron-down",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseGym.tsx",
+    "line": 503,
+    "text": "marks",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseGym.tsx",
+    "line": 503,
+    "text": "step",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseTechnique.tsx",
+    "line": 77,
+    "text": "technique.closeDetails",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/PropertyAssignment:accessibilityLabel/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Exercise action message key resolved through the locale catalog."
+  },
+  {
+    "file": "components/ExerciseTechnique.tsx",
+    "line": 77,
+    "text": "technique.close",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/PropertyAssignment:accessibilityLabel/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Exercise action message key resolved through the locale catalog."
+  },
+  {
+    "file": "components/ExerciseTechnique.tsx",
+    "line": 143,
+    "text": "Technique",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 94,
+    "text": "`${time} · UTC${offset < 0 ? '−' : '+'}${hours}:${minutes}`",
+    "context": "TemplateExpression/ReturnStatement/Block/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Standard timestamp, numeric/source-group separator or interpolated locale message; not independent prose."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 100,
+    "text": "entry.singleSummary",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Locale catalog message key passed to t; translated in current locale registry."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 101,
+    "text": "entry.bilateralSummary",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Locale catalog message key passed to t; translated in current locale registry."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 142,
+    "text": "` · ${t('common.setCount', { count: sets.length })}`",
+    "context": "TemplateExpression/ConditionalExpression/JsxExpression/JsxElement/JsxFragment",
+    "kind": "internal",
+    "reason": "Standard timestamp, numeric/source-group separator or interpolated locale message; not independent prose."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 148,
+    "text": "`${number(index + 1)} · `",
+    "context": "TemplateExpression/ConditionalExpression/JsxExpression/JsxElement/JsxElement",
+    "kind": "internal",
+    "reason": "Standard timestamp, numeric/source-group separator or interpolated locale message; not independent prose."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 229,
+    "text": "` · №${incoming.groupNumber}`",
+    "context": "TemplateExpression/ConditionalExpression/JsxExpression/JsxElement/JsxElement",
+    "kind": "internal",
+    "reason": "Standard timestamp, numeric/source-group separator or interpolated locale message; not independent prose."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 329,
+    "text": "radio-button-on",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons glyph name, with localized accessibility label."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 329,
+    "text": "radio-button-off",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons glyph name, with localized accessibility label."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 162,
+    "text": "CSV review changed before confirmation.",
+    "context": "StringLiteral/NewExpression/PropertyAssignment:problem/ObjectLiteralExpression/CallExpression",
+    "kind": "diagnostic",
+    "reason": "Typed csv_identity_review AppError; UI renders the localized csv.identityStale via presentAppError, never the diagnostic."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 176,
+    "text": "CSV review changed before confirmation.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Typed csv_identity_review AppError; UI renders the localized csv.identityStale via presentAppError, never the diagnostic."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 205,
+    "text": "csv.identityReady",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrayLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Locale catalog message key passed to t; translated in current locale registry."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 206,
+    "text": "backup.new",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrayLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Locale catalog message key passed to t; translated in current locale registry."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 340,
+    "text": "csv.identityUnits",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Locale catalog message key passed to t; translated in current locale registry."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 341,
+    "text": "csv.units",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Locale catalog message key passed to t; translated in current locale registry."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 285,
+    "text": "CRESUM",
+    "context": "StringLiteral/BinaryExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Existing CSV source discriminator or external header literal; not app copy."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 383,
+    "text": "CRESUM",
+    "context": "StringLiteral/BinaryExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Existing CSV source discriminator or external header literal; not app copy."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 561,
+    "text": "workout #",
+    "context": "StringLiteral/CallExpression/BinaryExpression/PropertyAssignment:externalGroupNumber/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Existing CSV source discriminator or external header literal; not app copy."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 925,
+    "text": "A previously imported workout group changed. Review the matching workouts before importing.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Typed csv_identity_review AppError; UI renders the localized csv.identityStale via presentAppError, never the diagnostic."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 942,
+    "text": "The previous imported workout changed after review.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Typed csv_identity_review AppError; UI renders the localized csv.identityStale via presentAppError, never the diagnostic."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 956,
+    "text": "The previous imported workout cannot be identified safely. Review the matching workouts before importing.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Typed csv_identity_review AppError; UI renders the localized csv.identityStale via presentAppError, never the diagnostic."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 990,
+    "text": "A matching imported workout requires review.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Typed csv_identity_review AppError; UI renders the localized csv.identityStale via presentAppError, never the diagnostic."
   }
 ]

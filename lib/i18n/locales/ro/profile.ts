@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Importă',
+  'csv.identityVerified': 'Duplicate confirmate',
+  'csv.identityReady': 'Gata de import',
+  'csv.identityNeedsReview': 'Necesită verificare',
+  'csv.identityUnits': 'Unități de greutate',
+  'csv.identityCollision': 'Antrenamente cu aceeași oră de începere',
+  'csv.identityHint':
+    'Există deja un antrenament în istoric. Compară datele din fișier înainte de import.',
+  'csv.identityReview': 'Compară înregistrările ({{count}})',
+  'csv.identityTitle': 'Compararea antrenamentelor',
+  'csv.identityHistory': 'ÎN ISTORIC',
+  'csv.identitySaved': 'Salvat',
+  'csv.identityPreserve': 'Antrenamentul salvat nu va fi modificat.',
+  'csv.identityFile': 'DIN FIȘIER',
+  'csv.identityChanged': 'Date modificate',
+  'csv.identityUncertain':
+    'Nu se poate stabili cu certitudine dacă este un antrenament separat. Înregistrarea salvată va rămâne neschimbată.',
+  'csv.identitySkip': 'Omite',
+  'csv.identitySeparate': 'Adaugă separat',
+  'csv.identityFurtherReview':
+    'Adăugarea separată necesită o verificare suplimentară.',
+  'csv.identitySelected': 'Adaugă: {{added}} · Omite: {{skipped}}',
+  'csv.identityChoose': 'Alege o acțiune pentru fiecare înregistrare.',
+  'csv.identityBeforeConfirm':
+    'Nimic nu se salvează până la confirmarea importului.',
+  'csv.identitySkipped': 'Înregistrări omise explicit',
+  'csv.identityStale':
+    'Datele s-au schimbat. Verifică din nou înregistrările înainte de import.',
   'csv.export': 'Exportă istoricul antrenamentelor în format CSV',
   'csv.undoUnavailable':
     'Acest import nu conține antrenamente ale căror date originale pot fi verificate.',
@@ -44,6 +72,12 @@ export default {
   'feedback.shareWithMedia': 'Distribuie cu atașamente',
   'feedback.attachmentError':
     'Nu am putut adăuga fișierele. Verifică limitele și încearcă din nou.',
+  'exerciseAction.notes': 'Notițe',
+  'exerciseAction.weight': 'Greutate',
+  'exerciseAction.report': 'Raport',
+  'gym.new': 'Sală nouă',
+  'exerciseAction.art': 'Ilustrație',
+  'gym.saved': 'Salvat',
   'gym.title': 'Săli de sport',
   'gym.next': 'Sala pentru următorul antrenament',
   'gym.none': 'Nicio sală',
@@ -295,6 +329,8 @@ export default {
   'error.localRecovery':
     'Recuperarea datelor locale nu s-a încheiat. Lasă aplicația deschisă și reîncearcă recuperarea înainte de a continua.',
   'error.reset': 'Datele locale nu au putut fi resetate. Încearcă din nou.',
+  'error.backupProcessingLimit':
+    'Această copie de rezervă este prea mare pentru a fi procesată în siguranță.',
   'error.backupTooLarge': 'Alege o copie de rezervă mai mică de 20 MiB.',
   'error.backupShare':
     'Distribuirea fișierelor nu este disponibilă pe acest dispozitiv.',

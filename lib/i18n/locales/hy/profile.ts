@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Ներմուծել',
+  'csv.identityVerified': 'Հաստատված կրկնօրինակներ',
+  'csv.identityReady': 'Պատրաստ է ներմուծման',
+  'csv.identityNeedsReview': 'Ստուգման կարիք ունի',
+  'csv.identityUnits': 'Քաշի միավորներ',
+  'csv.identityCollision': 'Նույն մեկնարկի ժամով մարզումներ',
+  'csv.identityHint':
+    'Պատմության մեջ արդեն կա մարզում։ Ներմուծելուց առաջ համեմատեք ֆայլի տվյալները։',
+  'csv.identityReview': 'Համեմատել գրառումները ({{count}})',
+  'csv.identityTitle': 'Մարզումների համեմատում',
+  'csv.identityHistory': 'ՊԱՏՄՈՒԹՅԱՆ ՄԵՋ',
+  'csv.identitySaved': 'Պահված է',
+  'csv.identityPreserve': 'Պահված մարզումը չի փոխվի։',
+  'csv.identityFile': 'ՖԱՅԼԻՑ',
+  'csv.identityChanged': 'Տվյալները փոխվել են',
+  'csv.identityUncertain':
+    'Հնարավոր չէ վստահորեն որոշել՝ արդյոք սա առանձին մարզում է։ Պահված գրառումը կմնա անփոփոխ։',
+  'csv.identitySkip': 'Բաց թողնել',
+  'csv.identitySeparate': 'Ավելացնել առանձին',
+  'csv.identityFurtherReview':
+    'Առանձին ավելացնելու համար անհրաժեշտ է լրացուցիչ ստուգում։',
+  'csv.identitySelected': 'Ավելացնել՝ {{added}} · Բաց թողնել՝ {{skipped}}',
+  'csv.identityChoose': 'Յուրաքանչյուր գրառման համար ընտրեք գործողություն։',
+  'csv.identityBeforeConfirm':
+    'Ոչինչ չի պահպանվի, քանի դեռ չեք հաստատել ներմուծումը։',
+  'csv.identitySkipped': 'Գիտակցաբար բաց թողնված գրառումներ',
+  'csv.identityStale':
+    'Տվյալները փոխվել են։ Ներմուծելուց առաջ կրկին ստուգեք գրառումները։',
   'csv.export': 'Արտահանել մարզումների պատմությունը CSV ձևաչափով',
   'csv.undoUnavailable':
     'Այս ներմուծման մեջ չկա մարզում, որի սկզբնական բովանդակությունը հնարավոր է ստուգել։',
@@ -44,6 +72,12 @@ export default {
   'feedback.shareWithMedia': 'Կիսվել կցորդներով',
   'feedback.attachmentError':
     'Չհաջողվեց ավելացնել ֆայլերը։ Ստուգեք սահմանաչափերը և կրկին փորձեք։',
+  'exerciseAction.notes': 'Նշումներ',
+  'exerciseAction.weight': 'Քաշ',
+  'exerciseAction.report': 'Հայտնել',
+  'gym.new': 'Նոր մարզասրահ',
+  'exerciseAction.art': 'Նկար',
+  'gym.saved': 'Պահպանված է',
   'gym.title': 'Մարզասրահներ',
   'gym.next': 'Հաջորդ մարզման մարզասրահը',
   'gym.none': 'Առանց մարզասրահի',
@@ -290,6 +324,8 @@ export default {
   'error.localRecovery':
     'Տեղային տվյալների վերականգնումը չի ավարտվել։ Հավելվածը բաց պահեք և շարունակելուց առաջ կրկին փորձեք վերականգնել դրանք։',
   'error.reset': 'Չհաջողվեց մաքրել տեղային տվյալները։ Կրկին փորձեք։',
+  'error.backupProcessingLimit':
+    'Այս պահուստային պատճենը չափազանց մեծ է անվտանգ մշակման համար։',
   'error.backupTooLarge': 'Ընտրեք 20 MiB-ից փոքր պահուստային պատճեն։',
   'error.backupShare': 'Այս սարքում հնարավոր չէ կիսվել ֆայլերով։',
   'error.backupRead': 'Չհաջողվեց կարդալ ընտրված ֆայլը։',

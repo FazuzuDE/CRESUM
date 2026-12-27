@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Импортировать',
+  'csv.identityVerified': 'Подтверждённые дубли',
+  'csv.identityReady': 'Готовы к импорту',
+  'csv.identityNeedsReview': 'Требуют сверки',
+  'csv.identityUnits': 'Единицы веса',
+  'csv.identityCollision': 'Записи с одинаковым временем начала',
+  'csv.identityHint':
+    'В истории уже есть тренировка. Сверьте данные из файла перед импортом.',
+  'csv.identityReview': 'Сверить записи ({{count}})',
+  'csv.identityTitle': 'Сверка тренировок',
+  'csv.identityHistory': 'В ИСТОРИИ',
+  'csv.identitySaved': 'Сохранена',
+  'csv.identityPreserve': 'Сохранённая тренировка не изменится.',
+  'csv.identityFile': 'ИЗ ФАЙЛА',
+  'csv.identityChanged': 'Данные изменились',
+  'csv.identityUncertain':
+    'Нельзя однозначно определить, является ли это отдельной тренировкой. Сохранённая запись останется без изменений.',
+  'csv.identitySkip': 'Пропустить',
+  'csv.identitySeparate': 'Добавить отдельно',
+  'csv.identityFurtherReview':
+    'Добавление отдельно требует дополнительной проверки.',
+  'csv.identitySelected': 'Добавить: {{added}} · Пропустить: {{skipped}}',
+  'csv.identityChoose': 'Выберите действие для каждой записи.',
+  'csv.identityBeforeConfirm': 'Ничего не сохранится до подтверждения импорта.',
+  'csv.identitySkipped': 'Записи пропущены по выбору',
+  'csv.identityStale':
+    'Данные изменились. Сверьте записи заново перед импортом.',
   'csv.export': 'Экспорт истории тренировок в CSV',
   'csv.undoUnavailable':
     'В этом импорте нет тренировок, исходные данные которых можно проверить.',
@@ -43,6 +70,12 @@ export default {
   'feedback.shareWithMedia': 'Поделиться с вложениями',
   'feedback.attachmentError':
     'Не удалось добавить файлы. Проверьте ограничения и попробуйте ещё раз.',
+  'exerciseAction.notes': 'Заметки',
+  'exerciseAction.weight': 'Вес',
+  'exerciseAction.report': 'Отзыв',
+  'gym.new': 'Новый зал',
+  'exerciseAction.art': 'Иллюстрация',
+  'gym.saved': 'Сохранено',
   'gym.title': 'Спортивные залы',
   'gym.next': 'Зал для следующей тренировки',
   'gym.none': 'Без зала',
@@ -289,6 +322,8 @@ export default {
   'error.localRecovery':
     'Восстановление локальных данных не завершено. Оставьте приложение открытым и повторите восстановление перед продолжением.',
   'error.reset': 'Не удалось сбросить локальные данные. Попробуйте ещё раз.',
+  'error.backupProcessingLimit':
+    'Эта резервная копия слишком велика для безопасной обработки.',
   'error.backupTooLarge': 'Выберите копию размером менее 20 МиБ.',
   'error.backupShare': 'Отправка файлов недоступна на этом устройстве.',
   'error.backupRead': 'Не удалось прочитать выбранный файл.',

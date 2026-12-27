@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'Увези',
+  'csv.identityVerified': 'Потврђени дупликати',
+  'csv.identityReady': 'Спремно за увоз',
+  'csv.identityNeedsReview': 'Потребна провера',
+  'csv.identityUnits': 'Јединице тежине',
+  'csv.identityCollision': 'Тренинзи са истим временом почетка',
+  'csv.identityHint':
+    'У историји већ постоји тренинг. Упоредите податке из датотеке пре увоза.',
+  'csv.identityReview': 'Упореди записе ({{count}})',
+  'csv.identityTitle': 'Поређење тренинга',
+  'csv.identityHistory': 'У ИСТОРИЈИ',
+  'csv.identitySaved': 'Сачувано',
+  'csv.identityPreserve': 'Сачувани тренинг неће се променити.',
+  'csv.identityFile': 'ИЗ ДАТОТЕКЕ',
+  'csv.identityChanged': 'Подаци су промењени',
+  'csv.identityUncertain':
+    'Не може се поуздано утврдити да ли је ово засебан тренинг. Сачувани запис остаће непромењен.',
+  'csv.identitySkip': 'Прескочи',
+  'csv.identitySeparate': 'Додај засебно',
+  'csv.identityFurtherReview': 'Засебно додавање захтева додатну проверу.',
+  'csv.identitySelected': 'Додај: {{added}} · Прескочи: {{skipped}}',
+  'csv.identityChoose': 'Изаберите радњу за сваки запис.',
+  'csv.identityBeforeConfirm': 'Ништа се неће сачувати док не потврдите увоз.',
+  'csv.identitySkipped': 'Изричито прескочени записи',
+  'csv.identityStale':
+    'Подаци су промењени. Поново проверите записе пре увоза.',
   'csv.export': 'Извези историју тренинга у CSV',
   'csv.undoUnavailable':
     'Овај увоз не садржи тренинге чији се изворни подаци могу проверити.',
@@ -42,6 +68,12 @@ export default {
   'feedback.shareWithMedia': 'Подели с прилозима',
   'feedback.attachmentError':
     'Датотеке нису додате. Провери ограничења и пробај поново.',
+  'exerciseAction.notes': 'Белешке',
+  'exerciseAction.weight': 'Тежина',
+  'exerciseAction.report': 'Пријави',
+  'gym.new': 'Нова теретана',
+  'exerciseAction.art': 'Илустрација',
+  'gym.saved': 'Сачувано',
   'gym.title': 'Теретане',
   'gym.next': 'Теретана за следећи тренинг',
   'gym.none': 'Без теретане',
@@ -285,6 +317,8 @@ export default {
   'error.localRecovery':
     'Опоравак локалних података није довршен. Остави апликацију отворену и понови опоравак пре него што наставиш.',
   'error.reset': 'Локални подаци нису ресетовани. Пробај поново.',
+  'error.backupProcessingLimit':
+    'Ова резервна копија је превелика за безбедну обраду.',
   'error.backupTooLarge': 'Изабери резервну копију мању од 20 MiB.',
   'error.backupShare': 'Дељење датотека није доступно на овом уређају.',
   'error.backupRead': 'Изабрана датотека није могла бити прочитана.',

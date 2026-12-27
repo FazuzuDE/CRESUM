@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'وارد کردن',
+  'csv.identityVerified': 'رکوردهای تکراری تأییدشده',
+  'csv.identityReady': 'آمادهٔ وارد کردن',
+  'csv.identityNeedsReview': 'نیازمند بررسی',
+  'csv.identityUnits': 'واحدهای وزن',
+  'csv.identityCollision': 'تمرین‌ها با زمان شروع یکسان',
+  'csv.identityHint':
+    'یک تمرین از قبل در تاریخچه وجود دارد. پیش از وارد کردن، اطلاعات فایل را مقایسه کنید.',
+  'csv.identityReview': 'مقایسهٔ رکوردها ({{count}})',
+  'csv.identityTitle': 'مقایسهٔ تمرین‌ها',
+  'csv.identityHistory': 'در تاریخچه',
+  'csv.identitySaved': 'ذخیره شده',
+  'csv.identityPreserve': 'تمرین ذخیره‌شده تغییر نمی‌کند.',
+  'csv.identityFile': 'از فایل',
+  'csv.identityChanged': 'داده‌ها تغییر کرده‌اند',
+  'csv.identityUncertain':
+    'نمی‌توان با اطمینان تعیین کرد که این تمرین جداگانه است یا نه. رکورد ذخیره‌شده بدون تغییر می‌ماند.',
+  'csv.identitySkip': 'رد کردن',
+  'csv.identitySeparate': 'افزودن جداگانه',
+  'csv.identityFurtherReview': 'افزودن جداگانه نیازمند بررسی بیشتر است.',
+  'csv.identitySelected': 'افزودن: {{added}} · رد کردن: {{skipped}}',
+  'csv.identityChoose': 'برای هر رکورد یک اقدام انتخاب کنید.',
+  'csv.identityBeforeConfirm': 'تا تأیید وارد کردن، هیچ چیز ذخیره نمی‌شود.',
+  'csv.identitySkipped': 'رکوردهایی که عمداً رد شده‌اند',
+  'csv.identityStale':
+    'داده‌ها تغییر کرده‌اند. پیش از وارد کردن دوباره رکوردها را بررسی کنید.',
   'csv.export': 'خروجی CSV از تاریخچهٔ تمرین',
   'csv.undoUnavailable':
     'در این درون‌ریزی، تمرینی که بتوان محتوای اولیهٔ آن را تأیید کرد وجود ندارد.',
@@ -42,6 +68,12 @@ export default {
   'feedback.shareWithMedia': 'اشتراک با پیوست‌ها',
   'feedback.attachmentError':
     'افزودن فایل‌ها ممکن نشد. محدودیت‌ها را بررسی کنید و دوباره تلاش کنید.',
+  'exerciseAction.notes': 'یادداشت',
+  'exerciseAction.weight': 'وزن',
+  'exerciseAction.report': 'گزارش',
+  'gym.new': 'باشگاه جدید',
+  'exerciseAction.art': 'تصویر',
+  'gym.saved': 'ذخیره شد',
   'gym.title': 'باشگاه‌ها',
   'gym.next': 'باشگاه برای تمرین بعدی',
   'gym.none': 'بدون باشگاه',
@@ -288,6 +320,8 @@ export default {
   'error.localRecovery':
     'بازیابی داده‌های روی دستگاه هنوز کامل نشده است. برنامه را باز نگه دارید و قبل از ادامه، بازیابی را دوباره امتحان کنید.',
   'error.reset': 'داده‌های روی دستگاه بازنشانی نشدند. دوباره تلاش کنید.',
+  'error.backupProcessingLimit':
+    'این نسخهٔ پشتیبان برای پردازش ایمن بیش از حد بزرگ است.',
   'error.backupTooLarge':
     'نسخهٔ پشتیبانی کوچک‌تر از ۲۰ مِبی‌بایت (MiB) انتخاب کنید.',
   'error.backupShare': 'اشتراک‌گذاری فایل در این دستگاه در دسترس نیست.',

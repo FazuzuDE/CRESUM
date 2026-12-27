@@ -1,9 +1,16 @@
-# C24-01 / C24-02 — external CSV identity review (PROVISIONAL)
+# C24-01 / C24-02 — external CSV identity review (#646)
 
-This branch is an isolated **prototype, not a merge candidate**. Issue #646
-records the four failing regressions from exact develop 067c4256 (0.6.42).
-It is distinct from #644 (replacement-file actions and Web runtime identity).
-No change to an existing saved workout is authorized here.
+Current state: **owner-approved design and implemented review candidate**.
+The verified local candidate preserves existing history, provides explicit
+choices for ambiguous incoming groups, and requires final confirmation.
+Publication still requires the preceding develop CI, exact candidate CI and
+actual visual comparison. Native device acceptance remains separate. Issue
+#646 records the original four failing regressions from exact develop
+067c4256 (0.6.42). It is distinct from #644 (replacement-file actions and
+Web runtime identity). No existing saved workout may be rewritten.
+
+The first sections below preserve the earlier prototype and decision history;
+use the dated owner-approved implementation checkpoint for current behavior.
 
 ## Proposed data boundary
 
@@ -33,7 +40,7 @@ No change to an existing saved workout is authorized here.
   same record. Exact immutable imported IDs retain user edits and existing
   duplicate safeguards until the user chooses otherwise.
 
-## Review experience — proposal, not approved
+## Historical review proposal — before owner approval
 
 Reuse the existing import review and confirmation. A distinct section for
 ambiguous identities shows the current saved workout and incoming group(s)
@@ -125,3 +132,57 @@ review is ready. Both original legacy choices and the restricted
 safe-skip-only ambiguous cases still require confirmed visual direction,
 complete localized UI integration, exact stamped CI and device acceptance.
 Do not merge or publish a conflict UI on the basis of these model tests.
+
+## 2026-12-27 — owner-approved review implemented
+
+The owner approved all four review states on 27 December: the inline
+mapping summary, comparison with an unchanged stored workout and explicit
+choices for each incoming group, resolved choices before Continue, and the
+restricted changed-data state with only safe skip enabled. Actual approved
+references are in the private design review; do not publish those private
+attachments. The design is not authorization to rewrite existing History.
+
+The review screen uses file-group labels, actual mapped exercises and
+canonical kilogram values, timestamps and explicit choices. Changing mappings,
+units or matching history invalidates an applicable transient review receipt.
+No database or schema change. Nothing is written before final confirmation;
+all-skip confirms the result without a store write. Verified repeats, explicitly
+skipped records and skipped rows remain distinct. The model additionally
+requires an exact start when using factual equality to identify a repeated
+record rather than treating identical exercises at different seconds as
+proof. With no stable provider ID, a Strong export with an altered start can
+represent a distinct workout; it is not silently reconciled to a nearby time.
+The existing preview hint is not an authoritative duplicate result. General
+source reconciliation and reversible saved-history merging remain P1, separate
+from this P0 import review.
+
+Synthetic mounted and model tests include the changed-start boundary,
+identical-fact distinct sessions, explicit skip and separate import,
+all-skip without writing, stale history, and a mixed verified-repeat /
+explicitly-skipped / added batch. Rendered comparison and exact stamped CI
+are separate publication gates. The 75 locale variants include the existing
+manual Preview language. These strings are authored/localization-checked,
+not independently native-speaker certified. Native file picker, device
+appearance, accessibility and store release are still separate acceptance.
+
+## 2026-12-27 — verified local review and actual merged-base preparation
+
+On local source 80e199fd, seven focused suites passed 87/87, the final
+mounted tests passed 15/15, TypeScript, scoped lint and localization
+(4,750 inventoried / zero unclassified) passed. Twenty-three new keys were
+authored in all 75 registered locale variants. Actual Expo Web used
+synthetic Strong files and stored workouts in Raw Russian at 398/374/320,
+and Light, Dark and Lime Tempo at 398. All 12 full file-selection,
+comparison, confirmation and add/undo or safe-skip flows passed with no
+preliminary write or horizontal overflow. All 48 repeat screenshots were
+pixel-identical. Compared actual Raw screenshots with the approved reference.
+
+After #662 merged at e30ad75f74bc48745d09d3ac158e45d6d4757e7c, its exact tree
+matched the independently tested candidate. Reconciled only 50 shared
+localization documents; validated the exact union of all 75 profile catalogs,
+49 English-source review snapshots and both classification sets. The
+combined tree 935df7d812a85a3fcdab1a2891b0a77caeff8eba passed TypeScript,
+localization (4,779 / zero unclassified), 74 focused tests and all 12 actual
+Web flows. All 48 captures matched the previous candidate pixel for pixel.
+The exact numbered PR, final schema-independent source and its CI remain
+separate gates. No native device or store-release claim.

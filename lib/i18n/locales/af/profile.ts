@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Voer in',
+  'csv.identityVerified': 'Bevestigde duplikate',
+  'csv.identityReady': 'Gereed om in te voer',
+  'csv.identityNeedsReview': 'Moet nagegaan word',
+  'csv.identityUnits': 'Gewigseenhede',
+  'csv.identityCollision': 'Oefensessies met dieselfde begintyd',
+  'csv.identityHint':
+    'Daar is reeds ’n sessie in die geskiedenis. Vergelyk die lêer se besonderhede voor invoer.',
+  'csv.identityReview': 'Vergelyk rekords ({{count}})',
+  'csv.identityTitle': 'Vergelyk oefensessies',
+  'csv.identityHistory': 'IN GESKIEDENIS',
+  'csv.identitySaved': 'Gestoor',
+  'csv.identityPreserve': 'Die gestoorde oefensessie bly onveranderd.',
+  'csv.identityFile': 'UIT DIE LÊER',
+  'csv.identityChanged': 'Data het verander',
+  'csv.identityUncertain':
+    'Dit is nie moontlik om seker te bepaal of dit ’n aparte sessie is nie. Die gestoorde rekord bly onveranderd.',
+  'csv.identitySkip': 'Slaan oor',
+  'csv.identitySeparate': 'Voeg apart by',
+  'csv.identityFurtherReview': 'Aparte byvoeging vereis verdere kontrole.',
+  'csv.identitySelected': 'Voeg by: {{added}} · Slaan oor: {{skipped}}',
+  'csv.identityChoose': 'Kies ’n handeling vir elke rekord.',
+  'csv.identityBeforeConfirm':
+    'Niks word gestoor totdat jy die invoer bevestig nie.',
+  'csv.identitySkipped': 'Doelbewus oorgeslane rekords',
+  'csv.identityStale':
+    'Die data het verander. Gaan die rekords weer na voor invoer.',
   'csv.export': 'Voer oefengeskiedenis as CSV uit',
   'csv.undoUnavailable':
     'Die oorspronklike inhoud van geen oefensessie in dié invoer kan bevestig word nie.',
@@ -44,6 +71,12 @@ export default {
   'feedback.shareWithMedia': 'Deel met aanhegsels',
   'feedback.attachmentError':
     'Kon nie die lêers byvoeg nie. Kontroleer die perke en probeer weer.',
+  'exerciseAction.notes': 'Notas',
+  'exerciseAction.weight': 'Gewig',
+  'exerciseAction.report': 'Meld',
+  'gym.new': 'Nuwe gimnasium',
+  'exerciseAction.art': 'Illustrasie',
+  'gym.saved': 'Gestoor',
   'gym.title': 'Gimnasiums',
   'gym.next': 'Gimnasium vir die volgende oefensessie',
   'gym.none': 'Geen gimnasium nie',
@@ -289,6 +322,8 @@ export default {
   'error.localRecovery':
     'Herstel van plaaslike data is onvolledig. Hou die app oop en probeer herstel weer voordat jy voortgaan.',
   'error.reset': 'Kon nie plaaslike data terugstel nie. Probeer weer.',
+  'error.backupProcessingLimit':
+    'Hierdie rugsteun is te groot om veilig te verwerk.',
   'error.backupTooLarge': 'Kies ’n rugsteun kleiner as 20 MiB.',
   'error.backupShare': 'Jy kan nie lêers op dié toestel deel nie.',
   'error.backupRead': 'Kon nie die gekose lêer lees nie.',

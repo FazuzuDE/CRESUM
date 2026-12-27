@@ -1,5 +1,159 @@
 # CRESUM shift status
 
+## 2026-12-27 — CSV identity review after exercise settings
+
+[#662](https://github.com/FazuzuDE/CRESUM/pull/662) merged at `e30ad75f74bc48745d09d3ac158e45d6d4757e7c`; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52097428082) passed 13/13. Exact PR CI [52096076779](https://github.com/FazuzuDE/CRESUM/actions/runs/52096076779) passed 13/13; owner accepted exact rendered Raw RU 398/320 candidate after Lead correction of active gym step across themes. Native QA pending. Lead owns [#646](https://github.com/FazuzuDE/CRESUM/issues/646), owner approved four comparison states. Preserve existing history, explicit group choice and final confirmation; all 75 locale variants preserved alongside #662. Preliminary combined local checks and actual rendered review passed; exact published-candidate CI/visual verification still mandatory. Single numbered PR queue; no public release inferred.
+
+## 2026-12-27 — Exercise header and gym presets
+
+Agent B (Кузьма) · [#641](https://github.com/FazuzuDE/CRESUM/issues/641) ·
+work/issue-641 · [draft #662](https://github.com/FazuzuDE/CRESUM/pull/662) ·
+0.6.62 · [scope and checks](C26-01.md). Refreshed on develop
+88b4b8af5a2b01dfcb7ba77ba396d9a2ece1a9cd after #661, all 13 integrated
+checks passed. Confirm generated version, fresh parallel CI, Russian Raw
+visual review and exact-head Lead approval before integration. No change to
+workflows or production services.
+
+## 2026-12-27 — Preserve exact accepted decimal load text in CSV
+
+Base `8d547989d88937b935648c14f2cdd446fbf002cb` (0.6.59),
+[#659 exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52062288118)
+13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52063686956)
+passed 13/13, #656 closed. All four exact PR and develop search partitions
+verified 38/38/38/36, no change in mandatory job count or source coverage.
+Observed integrated job-log span 818.484 to 716.206 seconds (12.5% shorter,
+excluding initial queue); single trial, runner variation, not a future guarantee. Lead owns [#660](https://github.com/FazuzuDE/CRESUM/issues/660),
+work/issue-660, C24-07/C20-03. Actual red on unmodified #658: exact accepted
+converted pound input stores `11.3958083034327686` kg, CRESUM CSV export and
+reimport previously returned `11.39580830343277`. Keep canonical plain decimal
+text exact in numeric cells and imported records, including drop segments.
+Preserve older exponent inputs and their bounded conversion, spreadsheet
+formula protection, file structure, source IDs, numerical preview metrics,
+other provider behavior and data schema. No visible design or localization
+change. Five local suites 20/20 (including 10k portability), exact two-test
+regression, TypeScript, scoped lint/format and full localization 4729/0 on
+prior candidate; exact rebased five suites 20/20 (26.73s), TypeScript,
+full localization 4729/0 and version guard passed. Local online dependency
+check unavailable due to execution network policy; exact GitHub online Expo
+check remains mandatory. Native device acceptance separate.
+#646 external grouping/review remains separate and awaits owner approval;
+#641 B separate. Wait exact integrated all13 before opening a numbered PR.
+
+## 2026-12-27 — Redistribute exhaustive catalog search assertions
+
+Base `dca9ac124cf3b7756b1ea6dcb175313c3994afdc` (0.6.58),
+[#658 exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52058261443)
+13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52059985480)
+passed 13/13 on the exact merge SHA; #655 closed. Actual stamped Web proof for #658 16/16 repeat-identical; native
+capacity and interactions remain separate. Lead owns [#656](https://github.com/FazuzuDE/CRESUM/issues/656),
+work/issue-656. Redistribute exactly the same full catalog/first-synonym
+same-locale assertions into four existing exhaustive authored-search jobs.
+Keep four structural catalog tests in ordinary Jest, require both exact
+assertion titles for every selected locale, reject missing, duplicate,
+skipped or unexpected results. The four local trials covered all 75 locale
+variants; final verifier shards 1–3 passed 38/38 each, and exact rebased
+shard 4 passed 36/36. All 150 expected titles accounted for; ordinary
+structural/contract suites 10/10; TypeScript, scoped lint, format and version
+guard passed. Local online dependency check is unavailable due to execution
+network policy; fresh exact GitHub online Expo check remains mandatory.
+No production code, runner, timeouts, test
+coverage or mandatory CI jobs removed. Measure exact GitHub postmerge
+elapsed time and critical path; no speedup claimed yet. #646 awaits owner
+visual approval; #641 B separate. Wait exact integrated all13 before
+opening the next numbered draft.
+
+## 2026-12-27 — Backup processing-limit presentation
+
+Base `3af7d6baa34899ccf213243b5dc6d90c8cf30d75` (0.6.57),
+[#657 exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52054167085)
+13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52056103634)
+passed 13/13, #653 closed. Lead owns [#655](https://github.com/FazuzuDE/CRESUM/issues/655)
+work/issue-655. The established synthetic 10k multi-set archive safely refuses
+above the processing guard, below the separate byte guard; old user message
+incorrectly said invalid input. Distinct typed code and 75 authored locale
+variants (existing Preview unchanged), no cap, schema or data-write change.
+76/76 focused tests on the exact rebased candidate, including mounted UI,
+backup files and automatic archive; i18n 4729/0, TypeScript and online Expo compatible. Actual synthetic Expo Web
+proof at 398/374/320 EN and 320 RU: failed replacement cleared stale controls,
+malformed file distinct, valid retry, same stored history. A scrolled preview
+formerly hid the RU error at y=-11; separate scroll keys plus one-time card
+reveal made it visible at y=394–430 (no layout/control styling change).
+Repeat actual visual check on the exact numbered candidate, native capacity
+and interaction separate. #656 remains a separate CI optimization, no
+measured GitHub speedup yet. #646 awaits owner design approval; #641 B separate.
+Keep one numbered PR, wait exact integrated all13 before opening.
+
+## 2026-12-27 — Native automatic archive verification
+
+Base `f760a5efd5ddaae2f4874e506952de2b06bcf866` (0.6.54),
+[#654 exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52050065600)
+13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52052030834)
+passed 13/13, #651 closed. The exact corrected candidate passed 72/72 focused
+checks. Lead owns [#653](https://github.com/FazuzuDE/CRESUM/issues/653),
+work/issue-653, native archive read/write exact UTF-8 bytes in bounded reads,
+all existing formats/caps unchanged. Two actual red cases confirmed malformed
+bytes could decode to the intended replacement character and be accepted.
+The prior verified alternate is retained; malformed existing bytes cannot
+qualify as a verified copy. No new UI or locale catalog strings. 29/29 focused
+checks, full i18n (4728/0) and online Expo compatibility on the exact rebased candidate. Physical native
+capacity and valid UTF-8 changes to prior files without independent checksum
+remain separate. Run full `npm run i18n:check` before every new source-changing
+draft, including internal diagnostics. #655 processing-limit presentation
+separately prepared (57/57, 75 variants); #656 CI search-partition improvement
+prepared separately (actual shard 4, 36/36 titles; no speed claim); #646 identity review awaits design.
+Agent B retains #641. No concurrent numbered PR; wait exact develop green.
+
+## 2026-12-27 — Verified widget preference persistence
+
+Base `17e3eb94443b7bde3bc75f9d58ed2761e37e3e57` (0.6.52),
+[#652 PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52045643158)
+13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52047090719)
+passed 13/13 on the exact merge SHA; #650 closed.
+Visual-source verifier does not establish historical originals or remote
+Oracle archive. Lead owns [#651](https://github.com/FazuzuDE/CRESUM/issues/651)
+work/issue-651. Two red probes demonstrated false success after silent
+layout truncation and false failure after a late but exact committed write.
+Shared LayoutRepository serializes writes, preserves exact previous raw
+bytes or absence on verified recovery, accepts only exact target readback.
+Mounted Home and Raw Progress keep existing draft/error/retry on failure;
+no layout, schema, locale or workout data changes. Five focused suites
+72/72 on the current rebased candidate; config, TypeScript, scoped lint,
+formatting and version guard passed. Local fresh online Expo check hit an
+HTTP proxy timeout; full exact online PR CI remains mandatory. The initial
+PR CI confirmed online Expo compatibility but flagged two internal storage
+diagnostics not registered in the strict copy inventory. Their exact syntax
+contexts are now classified; existing localized error UI is unchanged. Physical
+storage/theme/accessibility remains separate. #646 provisional WIP
+`8e5f2603c6e5b742cc033dd9c53137d001e7fe53` (71/71) awaits design approval.
+Agent B retains #641; #653 independent native automatic-backup byte
+verification is prepared separately (29/29 focused tests) and follows #651.
+No concurrent numbered PR; exact previous integrated
+CI required before next publication.
+
+## 2026-12-27 — Visual-source archive verification
+
+Base `440799180ec00f6b0ea93b7ae13bdab101e9c0ac` (0.6.49), #649 merged
+with [exact PR CI 13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/52042267743).
+Its [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52043679383)
+passed 13/13; #648 closed. Lead owns [#650](https://github.com/FazuzuDE/CRESUM/issues/650) on
+work/issue-650. Offline verifier checks independent intended inventory,
+exact names, sizes, SHA-256, missing/unexpected, unsafe/duplicate and
+corrupt/truncated members in bounded chunks. Twelve local fixture tests,
+including actual committed equipment-style WebP source 1/1 and temporary
+ZIP 2/2 with its retained manifest. No source extraction, writes, upload,
+new archive format, app/locale/dependency change or new CI job.
+
+Checked-in historical inventory: 91 distinct entries, 150,900,419 bytes,
+all pending-upload. Current available authoring root does not contain
+those original paths; this is not evidence that they were lost. Real
+historical cumulative ZIP and independent intended inventory remain to be
+verified, and Oracle upload stays deferred. Separate #646 WIP
+`8e5f2603c6e5b742cc033dd9c53137d001e7fe53` (71/71, 10,000 synthetic
+records) awaits private design approval. Agent B retains #641. Keep
+one versioned PR, exact previous integrated green before opening the next.
+#651 separately reserved for verified widget preference write/readback and
+recovery, not included in this archive correction.
+
 ## 2026-12-27 — Foreground rest completion feedback
 
 Verified develop `d7a801d1c29b5348400c67e4af332235234c06be` (0.6.47),

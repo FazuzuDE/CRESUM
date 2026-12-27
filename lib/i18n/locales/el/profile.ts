@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Εισαγωγή',
+  'csv.identityVerified': 'Επιβεβαιωμένα διπλότυπα',
+  'csv.identityReady': 'Έτοιμες για εισαγωγή',
+  'csv.identityNeedsReview': 'Χρειάζονται έλεγχο',
+  'csv.identityUnits': 'Μονάδες βάρους',
+  'csv.identityCollision': 'Προπονήσεις με ίδια ώρα έναρξης',
+  'csv.identityHint':
+    'Υπάρχει ήδη προπόνηση στο ιστορικό. Συγκρίνετε τα στοιχεία του αρχείου πριν από την εισαγωγή.',
+  'csv.identityReview': 'Σύγκριση εγγραφών ({{count}})',
+  'csv.identityTitle': 'Σύγκριση προπονήσεων',
+  'csv.identityHistory': 'ΣΤΟ ΙΣΤΟΡΙΚΟ',
+  'csv.identitySaved': 'Αποθηκευμένη',
+  'csv.identityPreserve': 'Η αποθηκευμένη προπόνηση δεν θα αλλάξει.',
+  'csv.identityFile': 'ΑΠΟ ΤΟ ΑΡΧΕΙΟ',
+  'csv.identityChanged': 'Τα δεδομένα άλλαξαν',
+  'csv.identityUncertain':
+    'Δεν μπορεί να διαπιστωθεί με βεβαιότητα αν πρόκειται για χωριστή προπόνηση. Η αποθηκευμένη εγγραφή παραμένει αμετάβλητη.',
+  'csv.identitySkip': 'Παράλειψη',
+  'csv.identitySeparate': 'Προσθήκη χωριστά',
+  'csv.identityFurtherReview': 'Η χωριστή προσθήκη απαιτεί επιπλέον έλεγχο.',
+  'csv.identitySelected': 'Προσθήκη: {{added}} · Παράλειψη: {{skipped}}',
+  'csv.identityChoose': 'Επιλέξτε ενέργεια για κάθε εγγραφή.',
+  'csv.identityBeforeConfirm':
+    'Δεν θα αποθηκευτεί τίποτα πριν επιβεβαιώσετε την εισαγωγή.',
+  'csv.identitySkipped': 'Εγγραφές που παραλείφθηκαν ρητά',
+  'csv.identityStale':
+    'Τα δεδομένα άλλαξαν. Ελέγξτε ξανά τις εγγραφές πριν από την εισαγωγή.',
   'csv.export': 'Εξαγωγή ιστορικού προπονήσεων σε CSV',
   'csv.undoUnavailable':
     'Αυτή η εισαγωγή δεν περιέχει προπονήσεις των οποίων τα αρχικά δεδομένα μπορούν να επαληθευτούν.',
@@ -45,6 +72,12 @@ export default {
   'feedback.shareWithMedia': 'Κοινοποίηση με συνημμένα',
   'feedback.attachmentError':
     'Δεν ήταν δυνατή η προσθήκη των αρχείων. Έλεγξε τα όρια και δοκίμασε ξανά.',
+  'exerciseAction.notes': 'Σημειώσεις',
+  'exerciseAction.weight': 'Βάρος',
+  'exerciseAction.report': 'Αναφορά',
+  'gym.new': 'Νέο γυμναστήριο',
+  'exerciseAction.art': 'Εικόνα',
+  'gym.saved': 'Αποθηκεύτηκε',
   'gym.title': 'Γυμναστήρια',
   'gym.next': 'Γυμναστήριο για την επόμενη προπόνηση',
   'gym.none': 'Χωρίς γυμναστήριο',
@@ -299,6 +332,8 @@ export default {
     'Η ανάκτηση τοπικών δεδομένων δεν ολοκληρώθηκε. Κράτησε ανοιχτή την εφαρμογή και δοκίμασε ξανά την ανάκτηση πριν συνεχίσεις.',
   'error.reset':
     'Δεν ήταν δυνατή η επαναφορά των τοπικών δεδομένων. Δοκίμασε ξανά.',
+  'error.backupProcessingLimit':
+    'Αυτό το αντίγραφο ασφαλείας είναι πολύ μεγάλο για ασφαλή επεξεργασία.',
   'error.backupTooLarge': 'Επίλεξε αντίγραφο ασφαλείας μικρότερο από 20 MiB.',
   'error.backupShare':
     'Η κοινοποίηση αρχείων δεν είναι διαθέσιμη σε αυτή τη συσκευή.',

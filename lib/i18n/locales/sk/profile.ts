@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'Importovať',
+  'csv.identityVerified': 'Potvrdené duplicity',
+  'csv.identityReady': 'Pripravené na import',
+  'csv.identityNeedsReview': 'Vyžadujú kontrolu',
+  'csv.identityUnits': 'Jednotky hmotnosti',
+  'csv.identityCollision': 'Tréningy s rovnakým časom začiatku',
+  'csv.identityHint':
+    'V histórii už je tréning. Pred importom porovnajte údaje zo súboru.',
+  'csv.identityReview': 'Porovnať záznamy ({{count}})',
+  'csv.identityTitle': 'Porovnanie tréningov',
+  'csv.identityHistory': 'V HISTÓRII',
+  'csv.identitySaved': 'Uložené',
+  'csv.identityPreserve': 'Uložený tréning sa nezmení.',
+  'csv.identityFile': 'ZO SÚBORU',
+  'csv.identityChanged': 'Údaje sa zmenili',
+  'csv.identityUncertain':
+    'Nedá sa jednoznačne určiť, či ide o samostatný tréning. Uložený záznam zostane nezmenený.',
+  'csv.identitySkip': 'Preskočiť',
+  'csv.identitySeparate': 'Pridať samostatne',
+  'csv.identityFurtherReview': 'Samostatné pridanie vyžaduje ďalšiu kontrolu.',
+  'csv.identitySelected': 'Pridať: {{added}} · Preskočiť: {{skipped}}',
+  'csv.identityChoose': 'Vyberte akciu pre každý záznam.',
+  'csv.identityBeforeConfirm': 'Nič sa neuloží, kým nepotvrdíte import.',
+  'csv.identitySkipped': 'Výslovne preskočené záznamy',
+  'csv.identityStale':
+    'Údaje sa zmenili. Pred importom znova skontrolujte záznamy.',
   'csv.export': 'Exportovať históriu tréningov do CSV',
   'csv.undoUnavailable':
     'Tento import neobsahuje tréningy, ktorých pôvodné údaje možno overiť.',
@@ -42,6 +68,12 @@ export default {
   'feedback.shareWithMedia': 'Zdieľať s prílohami',
   'feedback.attachmentError':
     'Súbory sa nepodarilo pridať. Skontrolujte limity a skúste to znova.',
+  'exerciseAction.notes': 'Poznámky',
+  'exerciseAction.weight': 'Váha',
+  'exerciseAction.report': 'Nahlásiť',
+  'gym.new': 'Nová posilňovňa',
+  'exerciseAction.art': 'Ilustrácia',
+  'gym.saved': 'Uložené',
   'gym.title': 'Posilňovne',
   'gym.next': 'Posilňovňa pre najbližší tréning',
   'gym.none': 'Bez posilňovne',
@@ -288,6 +320,8 @@ export default {
   'error.localRecovery':
     'Obnovenie lokálnych údajov sa nedokončilo. Nezatvárajte aplikáciu a pred pokračovaním skúste údaje obnoviť znova.',
   'error.reset': 'Lokálne údaje sa nepodarilo vymazať. Skúste to znova.',
+  'error.backupProcessingLimit':
+    'Táto záloha je príliš veľká na bezpečné spracovanie.',
   'error.backupTooLarge': 'Vyberte zálohu menšiu ako 20 MiB.',
   'error.backupShare': 'V tomto zariadení nie je možné zdieľať súbory.',
   'error.backupRead': 'Vybraný súbor sa nepodarilo prečítať.',

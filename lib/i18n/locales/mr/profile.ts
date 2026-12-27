@@ -1,4 +1,29 @@
 export default {
+  'csv.identityImport': 'आयात करा',
+  'csv.identityVerified': 'पुष्टी केलेल्या दुबार नोंदी',
+  'csv.identityReady': 'आयातीसाठी तयार',
+  'csv.identityNeedsReview': 'तपासणी आवश्यक',
+  'csv.identityUnits': 'वजनाची एकके',
+  'csv.identityCollision': 'समान प्रारंभ वेळ असलेले व्यायाम',
+  'csv.identityHint':
+    'इतिहासात आधीच एक व्यायाम सत्र आहे. आयात करण्यापूर्वी फाइलमधील माहितीची तुलना करा.',
+  'csv.identityReview': 'नोंदींची तुलना करा ({{count}})',
+  'csv.identityTitle': 'व्यायाम सत्रांची तुलना',
+  'csv.identityHistory': 'इतिहासात',
+  'csv.identitySaved': 'जतन केले',
+  'csv.identityPreserve': 'जतन केलेले व्यायाम सत्र बदलणार नाही.',
+  'csv.identityFile': 'फाइलमधून',
+  'csv.identityChanged': 'माहिती बदलली आहे',
+  'csv.identityUncertain':
+    'हे स्वतंत्र व्यायाम सत्र आहे की नाही हे निश्चित करता येत नाही. जतन केलेली नोंद बदलणार नाही.',
+  'csv.identitySkip': 'वगळा',
+  'csv.identitySeparate': 'स्वतंत्रपणे जोडा',
+  'csv.identityFurtherReview': 'स्वतंत्रपणे जोडण्यासाठी अतिरिक्त तपासणी आवश्यक आहे.',
+  'csv.identitySelected': 'जोडा: {{added}} · वगळा: {{skipped}}',
+  'csv.identityChoose': 'प्रत्येक नोंदीसाठी कृती निवडा.',
+  'csv.identityBeforeConfirm': 'आयातीची पुष्टी करेपर्यंत काहीही जतन केले जाणार नाही.',
+  'csv.identitySkipped': 'जाणीवपूर्वक वगळलेल्या नोंदी',
+  'csv.identityStale': 'माहिती बदलली आहे. आयातीपूर्वी नोंदी पुन्हा तपासा.',
   'csv.export': 'व्यायामाचा इतिहास CSV म्हणून निर्यात करा',
   'csv.undoUnavailable':
     'या आयातीत मूळ डेटा पडताळता येईल असा कोणताही वर्कआउट नाही.',
@@ -41,6 +66,12 @@ export default {
   'feedback.shareWithMedia': 'संलग्न फाइलसह शेअर करा',
   'feedback.attachmentError':
     'फाइल जोडता आल्या नाहीत. मर्यादा तपासून पुन्हा प्रयत्न करा.',
+  'exerciseAction.notes': 'नोंदी',
+  'exerciseAction.weight': 'वजन',
+  'exerciseAction.report': 'अहवाल',
+  'gym.new': 'नवीन जिम',
+  'exerciseAction.art': 'चित्र',
+  'gym.saved': 'जतन केले',
   'gym.title': 'व्यायामशाळा',
   'gym.next': 'पुढील व्यायामासाठी व्यायामशाळा',
   'gym.none': 'व्यायामशाळा नाही',
@@ -275,6 +306,8 @@ export default {
   'error.localRecovery':
     'स्थानिक डेटा पुनर्प्राप्ती अपूर्ण आहे. अॅप उघडे ठेवा आणि पुढे जाण्यापूर्वी पुनर्प्राप्ती पुन्हा प्रयत्न करा.',
   'error.reset': 'स्थानिक डेटा रीसेट झाला नाही. पुन्हा प्रयत्न करा.',
+  'error.backupProcessingLimit':
+    'हा बॅकअप इतका मोठा आहे की त्यावर सुरक्षितपणे प्रक्रिया करता येत नाही.',
   'error.backupTooLarge': '20 MiB पेक्षा लहान बॅकअप निवडा.',
   'error.backupShare': 'या डिव्हाइसवर फाइल शेअर करणे उपलब्ध नाही.',
   'error.backupRead': 'निवडलेली फाइल वाचता आली नाही.',

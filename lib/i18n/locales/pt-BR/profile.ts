@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Importar',
+  'csv.identityVerified': 'Duplicatas confirmadas',
+  'csv.identityReady': 'Prontos para importar',
+  'csv.identityNeedsReview': 'Precisam de revisão',
+  'csv.identityUnits': 'Unidades de peso',
+  'csv.identityCollision': 'Registros com o mesmo horário',
+  'csv.identityHint':
+    'Já existe um treino no histórico. Compare os dados do arquivo antes de importar.',
+  'csv.identityReview': 'Comparar registros ({{count}})',
+  'csv.identityTitle': 'Comparar treinos',
+  'csv.identityHistory': 'NO HISTÓRICO',
+  'csv.identitySaved': 'Salvo',
+  'csv.identityPreserve': 'O treino salvo não será alterado.',
+  'csv.identityFile': 'DO ARQUIVO',
+  'csv.identityChanged': 'Dados alterados',
+  'csv.identityUncertain':
+    'Não é possível determinar com certeza se este é um treino separado. O registro salvo permanecerá inalterado.',
+  'csv.identitySkip': 'Ignorar',
+  'csv.identitySeparate': 'Adicionar separadamente',
+  'csv.identityFurtherReview':
+    'Adicionar separadamente exige uma verificação adicional.',
+  'csv.identitySelected': 'Adicionar: {{added}} · Ignorar: {{skipped}}',
+  'csv.identityChoose': 'Escolha uma ação para cada registro.',
+  'csv.identityBeforeConfirm':
+    'Nada será salvo até você confirmar a importação.',
+  'csv.identitySkipped': 'Registros ignorados explicitamente',
+  'csv.identityStale':
+    'Os dados mudaram. Revise os registros novamente antes de importar.',
   'csv.export': 'Exportar histórico de treinos em CSV',
   'csv.undoUnavailable':
     'Esta importação não tem treinos cujos dados originais possam ser verificados.',
@@ -43,6 +71,12 @@ export default {
   'feedback.shareWithMedia': 'Compartilhar com anexos',
   'feedback.attachmentError':
     'Não foi possível adicionar os arquivos. Confira os limites e tente novamente.',
+  'exerciseAction.notes': 'Notas',
+  'exerciseAction.weight': 'Peso',
+  'exerciseAction.report': 'Relatar',
+  'gym.new': 'Nova academia',
+  'exerciseAction.art': 'Ilustração',
+  'gym.saved': 'Salvo',
   'gym.title': 'Academias',
   'gym.next': 'Academia do próximo treino',
   'gym.none': 'Sem academia',
@@ -291,6 +325,8 @@ export default {
     'A recuperação de dados locais está incompleta. Mantenha o aplicativo aberto e tente novamente a recuperação antes de continuar.',
   'error.reset':
     'Os dados locais não puderam ser redefinidos. Tente novamente.',
+  'error.backupProcessingLimit':
+    'Este backup é grande demais para ser processado com segurança.',
   'error.backupTooLarge': 'Escolha um backup menor que 20 MiB.',
   'error.backupShare':
     'O compartilhamento de arquivos não está disponível neste dispositivo.',

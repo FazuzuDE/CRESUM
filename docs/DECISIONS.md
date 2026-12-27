@@ -1,5 +1,20 @@
 # CRESUM Decision Log
 
+## 2026-12-27 — CSV identity review (#646)
+
+Owner approved the four comparison states: inline mapping summary, saved and incoming facts, explicit skip/separate choice and safe skip-only for ambiguous changed grouped records. The saved workout is immutable. No inferred near-time matching, no silent overwrite, no storage write before final confirmation. Preserve the selected import subset and exact source IDs where trustworthy. [Boundary and evidence](C24_CSV_IDENTITY_REVIEW.md).
+
+## 2026-12-27 — Local gym presets and exercise actions (#641)
+
+Owner selected header option 1 and requested small labels, a moving
+selection and gym management inside weight settings. Existing free-text
+machine notes cannot represent numeric scales or plate inventory without
+overwriting user text. Add an optional validated weights field on the local
+gym, keyed by exact exercise ID and kg/lb. Reuse verified writes, backup,
+reset and workout snapshots. Legacy data requires no migration. No separate
+gym list, server format change or external service. Completed workouts
+retain only relevant exercise settings. See [handoff](handoff/C26-01.md).
+
 ## C14-01 — receipt fault isolation follow-up
 
 After #640, a deterministic failure showed that embedding the display

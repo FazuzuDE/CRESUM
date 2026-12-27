@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'İçe aktar',
+  'csv.identityVerified': 'Doğrulanmış yinelenen kayıtlar',
+  'csv.identityReady': 'İçe aktarmaya hazır',
+  'csv.identityNeedsReview': 'İnceleme gerekiyor',
+  'csv.identityUnits': 'Ağırlık birimleri',
+  'csv.identityCollision': 'Aynı başlangıç saatine sahip antrenmanlar',
+  'csv.identityHint':
+    'Geçmişte zaten bir antrenman var. İçe aktarmadan önce dosyadaki verileri karşılaştırın.',
+  'csv.identityReview': 'Kayıtları karşılaştır ({{count}})',
+  'csv.identityTitle': 'Antrenmanları karşılaştır',
+  'csv.identityHistory': 'GEÇMİŞTE',
+  'csv.identitySaved': 'Kaydedildi',
+  'csv.identityPreserve': 'Kaydedilen antrenman değişmeyecek.',
+  'csv.identityFile': 'DOSYADAN',
+  'csv.identityChanged': 'Veriler değişti',
+  'csv.identityUncertain':
+    'Bunun ayrı bir antrenman olup olmadığı kesin olarak belirlenemiyor. Kaydedilen kayıt değişmeden kalacak.',
+  'csv.identitySkip': 'Atla',
+  'csv.identitySeparate': 'Ayrı olarak ekle',
+  'csv.identityFurtherReview': 'Ayrı olarak eklemek ek inceleme gerektirir.',
+  'csv.identitySelected': 'Ekle: {{added}} · Atla: {{skipped}}',
+  'csv.identityChoose': 'Her kayıt için bir işlem seçin.',
+  'csv.identityBeforeConfirm':
+    'İçe aktarmayı onaylayana kadar hiçbir şey kaydedilmez.',
+  'csv.identitySkipped': 'Bilinçli olarak atlanan kayıtlar',
+  'csv.identityStale':
+    'Veriler değişti. İçe aktarmadan önce kayıtları yeniden inceleyin.',
   'csv.export': 'Antrenman geçmişini CSV olarak dışa aktar',
   'csv.undoUnavailable':
     'Bu içe aktarmada özgün verileri doğrulanabilen antrenman yok.',
@@ -43,6 +70,12 @@ export default {
   'feedback.shareWithMedia': 'Eklerle paylaş',
   'feedback.attachmentError':
     'Dosyalar eklenemedi. Sınırları kontrol edip tekrar dene.',
+  'exerciseAction.notes': 'Notlar',
+  'exerciseAction.weight': 'Ağırlık',
+  'exerciseAction.report': 'Bildir',
+  'gym.new': 'Yeni spor salonu',
+  'exerciseAction.art': 'Görsel',
+  'gym.saved': 'Kaydedildi',
   'gym.title': 'Spor salonları',
   'gym.next': 'Sonraki antrenman için salon',
   'gym.none': 'Salon yok',
@@ -287,6 +320,8 @@ export default {
   'error.localRecovery':
     'Yerel veri kurtarma eksiktir. Uygulamayı açık tutun ve devam etmeden önce kurtarmayı yeniden deneyin.',
   'error.reset': 'Yerel veriler sıfırlanamadı. Tekrar deneyin.',
+  'error.backupProcessingLimit':
+    'Bu yedek, güvenli şekilde işlenemeyecek kadar büyük.',
   'error.backupTooLarge': "20 MiB'den daha küçük bir yedekleme seçin.",
   'error.backupShare': 'Bu cihazda dosya paylaşımı kullanılamaz.',
   'error.backupRead': 'Seçilen dosya okunamadı.',

@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Iompórtáil',
+  'csv.identityVerified': 'Dúblaigh dheimhnithe',
+  'csv.identityReady': 'Réidh le hiompórtáil',
+  'csv.identityNeedsReview': 'Gá le hathbhreithniú',
+  'csv.identityUnits': 'Aonaid mheáchain',
+  'csv.identityCollision': 'Seisiúin a bhfuil an t-am tosaithe céanna acu',
+  'csv.identityHint':
+    'Tá seisiún sa stair cheana féin. Cuir sonraí an chomhaid i gcomparáid roimh iompórtáil.',
+  'csv.identityReview': 'Cuir taifid i gcomparáid ({{count}})',
+  'csv.identityTitle': 'Cuir seisiúin i gcomparáid',
+  'csv.identityHistory': 'SA STAIR',
+  'csv.identitySaved': 'Sábháilte',
+  'csv.identityPreserve': 'Ní athrófar an seisiún sábháilte.',
+  'csv.identityFile': 'ÓN GCOMHAD',
+  'csv.identityChanged': 'Athraíodh na sonraí',
+  'csv.identityUncertain':
+    'Ní féidir a chinntiú gur seisiún ar leith é seo. Fanfaidh an taifead sábháilte gan athrú.',
+  'csv.identitySkip': 'Scipeáil',
+  'csv.identitySeparate': 'Cuir leis ar leithligh',
+  'csv.identityFurtherReview':
+    'Tá seiceáil bhreise de dhíth chun cur leis ar leithligh.',
+  'csv.identitySelected': 'Cuir leis: {{added}} · Scipeáil: {{skipped}}',
+  'csv.identityChoose': 'Roghnaigh gníomh do gach taifead.',
+  'csv.identityBeforeConfirm':
+    'Ní shábhálfar aon rud go dtí go ndeimhníonn tú an iompórtáil.',
+  'csv.identitySkipped': 'Taifid a scipeáladh d’aon ghnó',
+  'csv.identityStale':
+    'Athraíodh na sonraí. Seiceáil na taifid arís roimh iompórtáil.',
   'csv.export': 'Easpórtáil stair na traenála mar CSV',
   'csv.undoUnavailable':
     'Níl aon seisiún san iompórtáil seo ar féidir a bhunábhar a dheimhniú.',
@@ -45,6 +73,12 @@ export default {
   'feedback.shareWithMedia': 'Comhroinn leis na ceangaltáin',
   'feedback.attachmentError':
     'Níorbh fhéidir na comhaid a chur leis. Seiceáil na teorainneacha agus bain triail eile as.',
+  'exerciseAction.notes': 'Nótaí',
+  'exerciseAction.weight': 'Meáchan',
+  'exerciseAction.report': 'Tuairisc',
+  'gym.new': 'Giomnáisiam nua',
+  'exerciseAction.art': 'Léaráid',
+  'gym.saved': 'Sábháilte',
   'gym.title': 'Ionaid aclaíochta',
   'gym.next': 'Ionad aclaíochta don chéad seisiún eile',
   'gym.none': 'Gan ionad aclaíochta',
@@ -296,6 +330,8 @@ export default {
     'Níor críochnaíodh aisghabháil na sonraí áitiúla. Coinnigh an aip ar oscailt agus bain triail eile as an aisghabháil sula leanann tú ar aghaidh.',
   'error.reset':
     'Níorbh fhéidir na sonraí áitiúla a athshocrú. Bain triail eile as.',
+  'error.backupProcessingLimit':
+    'Tá an cúltaca seo rómhór le próiseáil go sábháilte.',
   'error.backupTooLarge': 'Roghnaigh cúltaca atá níos lú ná 20 MiB.',
   'error.backupShare': 'Ní féidir comhaid a chomhroinnt ar an ngléas seo.',
   'error.backupRead': 'Níorbh fhéidir an comhad roghnaithe a léamh.',

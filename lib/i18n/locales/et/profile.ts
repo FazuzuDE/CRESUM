@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'Impordi',
+  'csv.identityVerified': 'Kinnitatud duplikaadid',
+  'csv.identityReady': 'Importimiseks valmis',
+  'csv.identityNeedsReview': 'Vajavad kontrolli',
+  'csv.identityUnits': 'Kaaluühikud',
+  'csv.identityCollision': 'Sama algusajaga treeningud',
+  'csv.identityHint':
+    'Ajaloos on juba treening. Võrdle faili andmeid enne importimist.',
+  'csv.identityReview': 'Võrdle kirjeid ({{count}})',
+  'csv.identityTitle': 'Treeningute võrdlus',
+  'csv.identityHistory': 'AJALOOS',
+  'csv.identitySaved': 'Salvestatud',
+  'csv.identityPreserve': 'Salvestatud treening ei muutu.',
+  'csv.identityFile': 'FAILIST',
+  'csv.identityChanged': 'Andmed on muutunud',
+  'csv.identityUncertain':
+    'Ei saa kindlalt tuvastada, kas tegu on eraldi treeninguga. Salvestatud kirje jääb muutmata.',
+  'csv.identitySkip': 'Jäta vahele',
+  'csv.identitySeparate': 'Lisa eraldi',
+  'csv.identityFurtherReview': 'Eraldi lisamine vajab täiendavat kontrolli.',
+  'csv.identitySelected': 'Lisa: {{added}} · Jäta vahele: {{skipped}}',
+  'csv.identityChoose': 'Vali iga kirje jaoks toiming.',
+  'csv.identityBeforeConfirm': 'Enne impordi kinnitamist ei salvestata midagi.',
+  'csv.identitySkipped': 'Teadlikult vahele jäetud kirjed',
+  'csv.identityStale':
+    'Andmed on muutunud. Kontrolli kirjeid enne importimist uuesti.',
   'csv.export': 'Ekspordi treeninguajalugu CSV-failina',
   'csv.undoUnavailable':
     'Selles impordis pole treeninguid, mille algset sisu saaks kontrollida.',
@@ -44,6 +70,12 @@ export default {
   'feedback.shareWithMedia': 'Jaga koos manustega',
   'feedback.attachmentError':
     'Faile ei õnnestunud lisada. Kontrolli piiranguid ja proovi uuesti.',
+  'exerciseAction.notes': 'Märkmed',
+  'exerciseAction.weight': 'Raskus',
+  'exerciseAction.report': 'Teata',
+  'gym.new': 'Uus jõusaal',
+  'exerciseAction.art': 'Illustratsioon',
+  'gym.saved': 'Salvestatud',
   'gym.title': 'Jõusaalid',
   'gym.next': 'Jõusaal järgmiseks treeninguks',
   'gym.none': 'Jõusaali pole valitud',
@@ -291,6 +323,8 @@ export default {
   'error.localRecovery':
     'Kohalike andmete taastamine jäi pooleli. Hoia rakendus avatuna ja proovi enne jätkamist uuesti taastada.',
   'error.reset': 'Kohalikke andmeid ei õnnestunud lähtestada. Proovi uuesti.',
+  'error.backupProcessingLimit':
+    'See varukoopia on turvaliseks töötlemiseks liiga suur.',
   'error.backupTooLarge': 'Vali varukoopia, mis on väiksem kui 20 MiB.',
   'error.backupShare': 'Selles seadmes pole failide jagamine saadaval.',
   'error.backupRead': 'Valitud faili ei õnnestunud lugeda.',

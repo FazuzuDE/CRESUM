@@ -202,3 +202,26 @@ future-dated record remains excluded. Verify persisted history identity,
 no extra workout, unchanged existing filters and no UI design or schema
 changes. Local mounted tests establish the app logic, not physical-device
 acceptance.
+
+### C20-02 — Verified Home and Progress layout preferences
+
+On exact 0.6.49 develop, a mounted Home edit exposed a false success: storage
+resolved the write but silently truncated the document, and the editor closed
+as though Done had saved. A second repository probe wrote the exact valid
+target and then threw; the previous implementation incorrectly rejected it.
+
+[Issue #651](https://github.com/FazuzuDE/CRESUM/issues/651) keeps the existing
+Home/Progress preference keys, version-two migration, order, independent
+widgets, theme behavior and existing draft/error/retry design. Serialize
+repository writes, take the exact prior bytes before the write, and accept
+only exact target readback, including when a write reports a late error.
+When a candidate cannot be verified, try to recover the exact prior bytes
+(or absence), verify the recovery and surface the existing failure without
+closing the editor. If storage remains unavailable, do not claim the previous
+copy was restored. Reads after an in-progress write wait for its recovery.
+No workout/restore data, schema, localization or UI layout changes. Five
+focused suites passed 72/72, including mounted Home and Raw Progress
+silent-truncation recovery, direct late-write and absent/legacy/corrupt
+prior-byte probes, failed readback/rollback and queued read/write. Physical
+device/storage interruption, theme and accessibility acceptance remain
+separate.

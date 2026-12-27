@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'Importovat',
+  'csv.identityVerified': 'Potvrzené duplicity',
+  'csv.identityReady': 'Připraveno k importu',
+  'csv.identityNeedsReview': 'Vyžaduje kontrolu',
+  'csv.identityUnits': 'Jednotky hmotnosti',
+  'csv.identityCollision': 'Záznamy se stejným časem',
+  'csv.identityHint':
+    'V historii už je trénink. Před importem porovnejte údaje ze souboru.',
+  'csv.identityReview': 'Porovnat záznamy ({{count}})',
+  'csv.identityTitle': 'Porovnání tréninků',
+  'csv.identityHistory': 'V HISTORII',
+  'csv.identitySaved': 'Uloženo',
+  'csv.identityPreserve': 'Uložený trénink se nezmění.',
+  'csv.identityFile': 'ZE SOUBORU',
+  'csv.identityChanged': 'Údaje se změnily',
+  'csv.identityUncertain':
+    'Nelze jednoznačně určit, zda jde o samostatný trénink. Uložený záznam zůstane beze změny.',
+  'csv.identitySkip': 'Přeskočit',
+  'csv.identitySeparate': 'Přidat samostatně',
+  'csv.identityFurtherReview': 'Samostatné přidání vyžaduje další kontrolu.',
+  'csv.identitySelected': 'Přidat: {{added}} · Přeskočit: {{skipped}}',
+  'csv.identityChoose': 'Zvolte akci pro každý záznam.',
+  'csv.identityBeforeConfirm': 'Nic se neuloží, dokud nepotvrdíte import.',
+  'csv.identitySkipped': 'Výslovně přeskočené záznamy',
+  'csv.identityStale':
+    'Údaje se změnily. Před importem záznamy znovu zkontrolujte.',
   'csv.export': 'Exportovat historii tréninků do CSV',
   'csv.undoUnavailable':
     'Tento import neobsahuje tréninky, jejichž původní data lze ověřit.',
@@ -42,6 +68,12 @@ export default {
   'feedback.shareWithMedia': 'Sdílet s přílohami',
   'feedback.attachmentError':
     'Soubory se nepodařilo přidat. Zkontrolujte limity a zkuste to znovu.',
+  'exerciseAction.notes': 'Poznámky',
+  'exerciseAction.weight': 'Váha',
+  'exerciseAction.report': 'Nahlásit',
+  'gym.new': 'Nová posilovna',
+  'exerciseAction.art': 'Ilustrace',
+  'gym.saved': 'Uloženo',
   'gym.title': 'Posilovny',
   'gym.next': 'Posilovna pro příští trénink',
   'gym.none': 'Bez posilovny',
@@ -286,6 +318,8 @@ export default {
   'error.localRecovery':
     'Obnova dat v zařízení není dokončená. Nechte aplikaci otevřenou a před pokračováním zkuste obnovu znovu.',
   'error.reset': 'Data v zařízení se nepodařilo smazat. Zkuste to znovu.',
+  'error.backupProcessingLimit':
+    'Tato záloha je příliš velká na bezpečné zpracování.',
   'error.backupTooLarge': 'Vyberte zálohu menší než 20 MiB.',
   'error.backupShare': 'Sdílení souborů je na tomto zařízení nedostupné.',
   'error.backupRead': 'Zvolený soubor nelze přečíst.',

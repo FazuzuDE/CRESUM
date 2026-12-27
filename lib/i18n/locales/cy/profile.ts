@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Mewnforio',
+  'csv.identityVerified': "Dyblygiadau wedi'u cadarnhau",
+  'csv.identityReady': "Yn barod i'w mewnforio",
+  'csv.identityNeedsReview': 'Angen adolygu',
+  'csv.identityUnits': 'Unedau pwysau',
+  'csv.identityCollision': "Sesiynau â'r un amser dechrau",
+  'csv.identityHint':
+    "Mae sesiwn yn yr hanes eisoes. Cymharwch ddata'r ffeil cyn mewnforio.",
+  'csv.identityReview': 'Cymharu cofnodion ({{count}})',
+  'csv.identityTitle': 'Cymharu sesiynau',
+  'csv.identityHistory': 'YN YR HANES',
+  'csv.identitySaved': 'Wedi cadw',
+  'csv.identityPreserve': 'Ni fydd y sesiwn a gadwyd yn newid.',
+  'csv.identityFile': "O'R FFEIL",
+  'csv.identityChanged': "Mae'r data wedi newid",
+  'csv.identityUncertain':
+    "Ni ellir penderfynu'n sicr a yw hon yn sesiwn ar wahân. Ni fydd y cofnod a gadwyd yn newid.",
+  'csv.identitySkip': 'Hepgor',
+  'csv.identitySeparate': 'Ychwanegu ar wahân',
+  'csv.identityFurtherReview':
+    'Mae angen gwiriad ychwanegol i ychwanegu ar wahân.',
+  'csv.identitySelected': 'Ychwanegu: {{added}} · Hepgor: {{skipped}}',
+  'csv.identityChoose': 'Dewiswch weithred ar gyfer pob cofnod.',
+  'csv.identityBeforeConfirm':
+    "Ni chaiff dim ei gadw nes i chi gadarnhau'r mewnforio.",
+  'csv.identitySkipped': 'Cofnodion a hepgorwyd yn fwriadol',
+  'csv.identityStale':
+    "Mae'r data wedi newid. Gwiriwch y cofnodion eto cyn mewnforio.",
   'csv.export': 'Allforio hanes ymarfer corff fel CSV',
   'csv.undoUnavailable':
     'Nid oes gan y mewnforio hwn unrhyw weithfeydd y gellir gwirio eu cynnwys gwreiddiol.',
@@ -43,6 +71,12 @@ export default {
   'feedback.shareWithMedia': 'Rhannu gydag atodiadau',
   'feedback.attachmentError':
     "Methu ychwanegu'r ffeiliau. Gwiriwch y terfynau a cheisiwch eto.",
+  'exerciseAction.notes': 'Nodiadau',
+  'exerciseAction.weight': 'Pwysau',
+  'exerciseAction.report': 'Adrodd',
+  'gym.new': 'Campfa newydd',
+  'exerciseAction.art': 'Darlun',
+  'gym.saved': 'Cadwyd',
   'gym.title': 'Campfeydd',
   'gym.next': 'Campfa ar gyfer yr ymarfer nesaf',
   'gym.none': 'Dim campfa',
@@ -286,6 +320,8 @@ export default {
   'error.localRecovery':
     'Mae adfer data lleol yn anghyflawn. Cadwch yr ap ar agor a rhowch gynnig arall arni cyn parhau.',
   'error.reset': 'Nid oedd modd ailosod data lleol. Ceisiwch eto.',
+  'error.backupProcessingLimit':
+    "Mae'r copi wrth gefn hwn yn rhy fawr i'w brosesu'n ddiogel.",
   'error.backupTooLarge': "Dewiswch gopi wrth gefn sy'n llai nag 20 MiB.",
   'error.backupShare': 'Nid yw rhannu ffeiliau ar gael ar y ddyfais hon.',
   'error.backupRead': 'Nid oedd modd darllen y ffeil a ddewiswyd.',

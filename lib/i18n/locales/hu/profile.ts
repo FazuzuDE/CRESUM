@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Importálás',
+  'csv.identityVerified': 'Megerősített duplikátumok',
+  'csv.identityReady': 'Importra kész',
+  'csv.identityNeedsReview': 'Ellenőrzést igényel',
+  'csv.identityUnits': 'Súlymértékegységek',
+  'csv.identityCollision': 'Azonos kezdési idejű edzések',
+  'csv.identityHint':
+    'Az előzményekben már van egy edzés. Importálás előtt hasonlítsd össze a fájl adatait.',
+  'csv.identityReview': 'Bejegyzések összehasonlítása ({{count}})',
+  'csv.identityTitle': 'Edzések összehasonlítása',
+  'csv.identityHistory': 'AZ ELŐZMÉNYEKBEN',
+  'csv.identitySaved': 'Mentve',
+  'csv.identityPreserve': 'A mentett edzés nem változik.',
+  'csv.identityFile': 'A FÁJLBÓL',
+  'csv.identityChanged': 'Az adatok megváltoztak',
+  'csv.identityUncertain':
+    'Nem állapítható meg biztosan, hogy ez külön edzés-e. A mentett bejegyzés változatlan marad.',
+  'csv.identitySkip': 'Kihagyás',
+  'csv.identitySeparate': 'Külön hozzáadás',
+  'csv.identityFurtherReview': 'A külön hozzáadás további ellenőrzést igényel.',
+  'csv.identitySelected': 'Hozzáadás: {{added}} · Kihagyás: {{skipped}}',
+  'csv.identityChoose': 'Válassz műveletet minden bejegyzéshez.',
+  'csv.identityBeforeConfirm':
+    'Az import megerősítéséig semmi nem kerül mentésre.',
+  'csv.identitySkipped': 'Szándékosan kihagyott bejegyzések',
+  'csv.identityStale':
+    'Az adatok megváltoztak. Importálás előtt ellenőrizd újra a bejegyzéseket.',
   'csv.export': 'Edzéselőzmények exportálása CSV-be',
   'csv.undoUnavailable':
     'Ebben az importban nincsenek olyan edzések, amelyek eredeti adatai ellenőrizhetők.',
@@ -43,6 +70,12 @@ export default {
   'feedback.shareWithMedia': 'Megosztás mellékletekkel',
   'feedback.attachmentError':
     'Nem sikerült hozzáadni a fájlokat. Ellenőrizd a korlátokat, és próbáld újra.',
+  'exerciseAction.notes': 'Jegyzet',
+  'exerciseAction.weight': 'Súly',
+  'exerciseAction.report': 'Jelzés',
+  'gym.new': 'Új edzőterem',
+  'exerciseAction.art': 'Ábra',
+  'gym.saved': 'Mentve',
   'gym.title': 'Edzőtermek',
   'gym.next': 'A következő edzés helyszíne',
   'gym.none': 'Nincs kiválasztva edzőterem',
@@ -290,6 +323,8 @@ export default {
     'A helyi adatok helyreállítása nem fejeződött be. Hagyd nyitva az alkalmazást, és a folytatás előtt próbáld újra a helyreállítást.',
   'error.reset':
     'Nem sikerült alaphelyzetbe állítani a helyi adatokat. Próbáld újra.',
+  'error.backupProcessingLimit':
+    'Ez a biztonsági mentés túl nagy a biztonságos feldolgozáshoz.',
   'error.backupTooLarge': 'Válassz 20 MiB-nál kisebb biztonsági mentést.',
   'error.backupShare': 'A fájlmegosztás nem érhető el ezen az eszközön.',
   'error.backupRead': 'Nem sikerült beolvasni a kiválasztott fájlt.',

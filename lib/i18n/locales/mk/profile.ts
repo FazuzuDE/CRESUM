@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Увези',
+  'csv.identityVerified': 'Потврдени дупликати',
+  'csv.identityReady': 'Подготвени за увоз',
+  'csv.identityNeedsReview': 'Потребна е проверка',
+  'csv.identityUnits': 'Единици за тежина',
+  'csv.identityCollision': 'Тренинзи со исто време на почеток',
+  'csv.identityHint':
+    'Во историјата веќе има тренинг. Споредете ги податоците од датотеката пред увоз.',
+  'csv.identityReview': 'Споредете записи ({{count}})',
+  'csv.identityTitle': 'Споредба на тренинзи',
+  'csv.identityHistory': 'ВО ИСТОРИЈАТА',
+  'csv.identitySaved': 'Зачувано',
+  'csv.identityPreserve': 'Зачуваниот тренинг нема да се промени.',
+  'csv.identityFile': 'ОД ДАТОТЕКАТА',
+  'csv.identityChanged': 'Податоците се променети',
+  'csv.identityUncertain':
+    'Не може сигурно да се утврди дали станува збор за посебен тренинг. Зачуваниот запис останува непроменет.',
+  'csv.identitySkip': 'Прескокни',
+  'csv.identitySeparate': 'Додај посебно',
+  'csv.identityFurtherReview': 'Посебното додавање бара дополнителна проверка.',
+  'csv.identitySelected': 'Додај: {{added}} · Прескокни: {{skipped}}',
+  'csv.identityChoose': 'Изберете дејство за секој запис.',
+  'csv.identityBeforeConfirm':
+    'Ништо нема да се зачува пред да го потврдите увозот.',
+  'csv.identitySkipped': 'Намерно прескокнати записи',
+  'csv.identityStale':
+    'Податоците се променети. Повторно проверете ги записите пред увоз.',
   'csv.export': 'Извези ја историјата на тренинзи како CSV',
   'csv.undoUnavailable':
     'Во овој увоз нема тренинзи чија првична содржина може да се потврди.',
@@ -43,6 +70,12 @@ export default {
   'feedback.shareWithMedia': 'Сподели со прилози',
   'feedback.attachmentError':
     'Датотеките не се додадоа. Провери ги ограничувањата и обиди се повторно.',
+  'exerciseAction.notes': 'Белешки',
+  'exerciseAction.weight': 'Тежина',
+  'exerciseAction.report': 'Пријави',
+  'gym.new': 'Нова сала',
+  'exerciseAction.art': 'Илустрација',
+  'gym.saved': 'Зачувано',
   'gym.title': 'Теретани',
   'gym.next': 'Теретана за следниот тренинг',
   'gym.none': 'Без теретана',
@@ -292,6 +325,8 @@ export default {
   'error.localRecovery':
     'Обновувањето на локалните податоци не заврши. Остави ја апликацијата отворена и обиди се повторно со обновувањето пред да продолжиш.',
   'error.reset': 'Локалните податоци не се ресетираа. Обиди се повторно.',
+  'error.backupProcessingLimit':
+    'Оваа резервна копија е преголема за безбедна обработка.',
   'error.backupTooLarge': 'Избери резервна копија помала од 20 MiB.',
   'error.backupShare': 'Споделувањето датотеки не е достапно на овој уред.',
   'error.backupRead': 'Избраната датотека не може да се прочита.',

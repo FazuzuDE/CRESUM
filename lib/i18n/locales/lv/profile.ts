@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Importēt',
+  'csv.identityVerified': 'Apstiprināti dublikāti',
+  'csv.identityReady': 'Gatavi importēšanai',
+  'csv.identityNeedsReview': 'Jāpārbauda',
+  'csv.identityUnits': 'Svara vienības',
+  'csv.identityCollision': 'Treniņi ar vienādu sākuma laiku',
+  'csv.identityHint':
+    'Vēsturē jau ir treniņš. Pirms importēšanas salīdziniet faila datus.',
+  'csv.identityReview': 'Salīdzināt ierakstus ({{count}})',
+  'csv.identityTitle': 'Treniņu salīdzināšana',
+  'csv.identityHistory': 'VĒSTURĒ',
+  'csv.identitySaved': 'Saglabāts',
+  'csv.identityPreserve': 'Saglabātais treniņš netiks mainīts.',
+  'csv.identityFile': 'NO FAILA',
+  'csv.identityChanged': 'Dati ir mainīti',
+  'csv.identityUncertain':
+    'Nav iespējams droši noteikt, vai tas ir atsevišķs treniņš. Saglabātais ieraksts paliks nemainīts.',
+  'csv.identitySkip': 'Izlaist',
+  'csv.identitySeparate': 'Pievienot atsevišķi',
+  'csv.identityFurtherReview':
+    'Atsevišķai pievienošanai nepieciešama papildu pārbaude.',
+  'csv.identitySelected': 'Pievienot: {{added}} · Izlaist: {{skipped}}',
+  'csv.identityChoose': 'Izvēlieties darbību katram ierakstam.',
+  'csv.identityBeforeConfirm':
+    'Nekas netiks saglabāts, kamēr neapstiprināsiet importēšanu.',
+  'csv.identitySkipped': 'Apzināti izlaistie ieraksti',
+  'csv.identityStale':
+    'Dati ir mainīti. Pirms importēšanas vēlreiz pārbaudiet ierakstus.',
   'csv.export': 'Eksportēt treniņu vēsturi CSV formātā',
   'csv.undoUnavailable':
     'Šajā importā nav treniņu, kuru sākotnējos datus var pārbaudīt.',
@@ -43,6 +71,12 @@ export default {
   'feedback.shareWithMedia': 'Kopīgot ar pielikumiem',
   'feedback.attachmentError':
     'Failus neizdevās pievienot. Pārbaudi skaita un izmēra ierobežojumus un mēģini vēlreiz.',
+  'exerciseAction.notes': 'Piezīmes',
+  'exerciseAction.weight': 'Svars',
+  'exerciseAction.report': 'Ziņot',
+  'gym.new': 'Jauna sporta zāle',
+  'exerciseAction.art': 'Ilustrācija',
+  'gym.saved': 'Saglabāts',
   'gym.title': 'Sporta zāles',
   'gym.next': 'Sporta zāle nākamajam treniņam',
   'gym.none': 'Bez sporta zāles',
@@ -288,6 +322,8 @@ export default {
   'error.localRecovery':
     'Vietējo datu atkopšana nav pabeigta. Neaizver lietotni un pirms turpināšanas mēģini atkopt datus vēlreiz.',
   'error.reset': 'Neizdevās atiestatīt vietējos datus. Mēģini vēlreiz.',
+  'error.backupProcessingLimit':
+    'Šī dublējumkopija ir pārāk liela, lai to droši apstrādātu.',
   'error.backupTooLarge': 'Izvēlies dublējumkopiju, kas ir mazāka par 20 MiB.',
   'error.backupShare': 'Šajā ierīcē failu kopīgošana nav pieejama.',
   'error.backupRead': 'Neizdevās nolasīt izvēlēto failu.',
