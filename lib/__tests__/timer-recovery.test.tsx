@@ -1,3 +1,5 @@
+import { useEffect } from 'react';
+import { useRestNotifications } from '../../components/useRestNotifications';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { AppState, type AppStateStatus } from 'react-native';
 import { notificationAsync } from 'expo-haptics';
@@ -57,15 +59,21 @@ it('restores rest after background suspension without replaying an old haptic', 
     for (const listener of listeners) listener(state);
   };
   const session = { ...sample(), restEndsAt: epoch + 30_000 };
-  const screen = () => (
-    <Workout
-      session={session}
-      history={history}
-      update={() => {}}
-      finish={() => {}}
-      busy={false}
-    />
-  );
+  // The committed app-level observer owns feedback, while Workout renders time.
+  const Screen = ({ current }: { current: WorkoutSession }) => {
+    const { onCommitted } = useRestNotifications('en', 'kg');
+    useEffect(() => onCommitted(current), [onCommitted, current]);
+    return (
+      <Workout
+        session={current}
+        history={history}
+        update={() => {}}
+        finish={() => {}}
+        busy={false}
+      />
+    );
+  };
+  const screen = () => <Screen current={{ ...session }} />;
   let view!: ReturnType<typeof create>;
   const remaining = (label: string) =>
     view.root.findAllByProps({ accessibilityLabel: label });

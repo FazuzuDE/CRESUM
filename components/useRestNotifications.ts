@@ -20,6 +20,8 @@ import { setNumberInGroup } from '@/lib/exercise-groups';
 import { readSetNumbers } from '@/lib/workout-set-extensions';
 import { displayWeight, type WeightUnit } from '@/lib/weight-units';
 import { restDisplayUrl } from '@/lib/workout-display-links';
+import { RestExpiryFeedback } from '@/lib/rest-expiry-feedback';
+import { successHaptic } from '@/lib/workout-feedback';
 
 const channel = 'workout-rest';
 const displayPreference = 'cresum.workoutDisplay';
@@ -129,6 +131,9 @@ export function useRestNotifications(locale: AppLocale, unit: WeightUnit) {
   const supported = Platform.OS === 'ios' || Platform.OS === 'android';
   const nativeDisplay = supported && supportsRestDisplay();
   const [canEnable, setCanEnable] = useState(false);
+  const [expiryFeedback] = useState(
+    () => new RestExpiryFeedback(successHaptic),
+  );
   const [display] = useState(() => new RestDisplay(renderRestDisplay));
   const [enabled, setEnabled] = useState<boolean>();
   const [saving, setSaving] = useState(false);
@@ -254,6 +259,19 @@ export function useRestNotifications(locale: AppLocale, unit: WeightUnit) {
   }, [enabled, locale, unit, sync]);
 
   useEffect(() => {
+    expiryFeedback.setForeground(
+      AppState.currentState == null || AppState.currentState === 'active',
+    );
+    const subscription = AppState.addEventListener('change', (next) => {
+      expiryFeedback.setForeground(next === 'active');
+    });
+    return () => {
+      subscription.remove();
+      expiryFeedback.setForeground(false);
+    };
+  }, [expiryFeedback]);
+
+  useEffect(() => {
     if (!supported) return;
     updatePermission();
     const subscription = AppState.addEventListener('change', (next) => {
@@ -267,6 +285,7 @@ export function useRestNotifications(locale: AppLocale, unit: WeightUnit) {
 
   const onCommitted = useCallback(
     (session: WorkoutSession | null) => {
+      expiryFeedback.observe(session);
       const previous = state.current.session;
       state.current.session = session;
       sync(
@@ -276,7 +295,7 @@ export function useRestNotifications(locale: AppLocale, unit: WeightUnit) {
           previous?.restEndsAt !== session?.restEndsAt,
       );
     },
-    [sync],
+    [expiryFeedback, sync],
   );
   return {
     onCommitted,
