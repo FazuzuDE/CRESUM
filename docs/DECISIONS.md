@@ -13,6 +13,15 @@ Preserve Agent B's branch and separate visual acceptance.
 
 Owner approved the source/file chooser: Auto detection (default fast path), Hevy, Strong and CRESUM, concise source-specific instructions, prominent file action above the dock, narrow-screen scroll access without a floating cue covering the button. Preserve the existing #663 inspection/mapping/identity/confirmation/undo routes. Source choice is guidance, not a forced parser; validate actual source and require review for disagreement. Full JSON backup remains separate. No extra service, account or schema. [Hevy export instructions](https://help.hevyapp.com/hc/en-us/articles/43708290987415-Exporting-Your-Data-from-Hevy) and [Strong CSV instructions](https://help.strongapp.io/article/235-export-workout-data) verified 27 December. Private visual approval is retained outside the public repository. Implementation reserved in [#667](C24_GUIDED_TRANSFER.md).
 
+## 2026-12-27 — Active weight ruler and step editing (#669)
+
+Use an isolated full-width weight draft in compact active Raw entry.
+Disable horizontal modal navigation while editing with the ruler to avoid
+competing for the same drag. Reuse the plate step editor and session step
+key. Only the outer viewport scrolls the expanded compact form vertically.
+Keep the existing plan entry layout. Device gesture feel and any proposed
+changes to the main workout layout require separate review.
+
 ## 2026-12-27 — Artwork report target consistency (#664)
 
 Initialize illustration feedback from the successfully loaded inline artwork phase for the exact exercise and character. A requested or separately loaded full-screen phase is not proof of the committed inline display. Preserve the explicitly selected report target while its draft lives. A missing, unloaded or video state uses the explicit phase selection, not an asserted loaded frame. No visual redesign or automatic sharing.
