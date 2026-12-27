@@ -6,7 +6,7 @@ import {
   useLayoutEffect,
   useRef,
 } from 'react';
-import { Animated, View, Pressable, Keyboard } from 'react-native';
+import { Animated, View, Pressable, Keyboard, Platform } from 'react-native';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import {
   DirectionalIcon as Icon,
@@ -42,6 +42,22 @@ export const ExerciseGyms = createContext<GymProfileControls | undefined>(
 export function useNextGym() {
   const value = useContext(ExerciseGyms)?.value;
   return value?.profiles.find((g) => g.id === value.selectedId);
+}
+// React Native can expose HTMLElement without the browser event API.
+export function bindGymTouch(node: unknown, dragging: () => boolean) {
+  if (
+    Platform.OS !== 'web' ||
+    typeof HTMLElement === 'undefined' ||
+    !(node instanceof HTMLElement) ||
+    typeof node.addEventListener !== 'function' ||
+    typeof node.removeEventListener !== 'function'
+  )
+    return;
+  const keepDrag = (event: TouchEvent) => {
+    if (dragging() && event.cancelable) event.preventDefault();
+  };
+  node.addEventListener('touchmove', keepDrag, { passive: false });
+  return () => node.removeEventListener('touchmove', keepDrag);
 }
 type RowProps = {
   gym: GymProfile;
@@ -103,14 +119,7 @@ function GymRow(props: RowProps) {
   // Web decides whether it owns the pan on the first movement. Keep normal
   // scrolling until the long press activates, then let the drag finish.
   useLayoutEffect(() => {
-    const node = row.current;
-    if (typeof HTMLElement === 'undefined' || !(node instanceof HTMLElement))
-      return;
-    const keepDrag = (event: TouchEvent) => {
-      if (dragging.current && event.cancelable) event.preventDefault();
-    };
-    node.addEventListener('touchmove', keepDrag, { passive: false });
-    return () => node.removeEventListener('touchmove', keepDrag);
+    return bindGymTouch(row.current, () => dragging.current);
   }, []);
   useLayoutEffect(() => {
     const target = revealed ? -tray : 0;
