@@ -56,5 +56,20 @@ testing. Do not weaken existing CI or claim native acceptance.
 The four original synthetic reproductions are green in the isolated
 prototype, plus exact-timestamp commit/reimport, reordered rows, legacy
 singleton, one-to-one matching, edited or changed-after-review legacy
-protections. Targeted CSV suites pass 23/23. This is not a full import
-conflict-resolution implementation and is not authorized to merge.
+protections. The initial targeted CSV suites passed 23/23. The follow-up pure-model
+prototype calculates collision IDs in asynchronous file preparation, exposes
+ambiguous legacy-group conflicts in the review result, and accepts only
+complete explicit skip/import-separately choices bound to a transient token
+covering exact old data and actual mapped incoming facts. Skip choices are
+counted separately from proven duplicates. The commit revalidates the
+reviewed old snapshot before allowing selected distinct groups; stable ID
+deduplication and historical records remain protected. Stale history or a
+changed unit/mapping invalidates the review token. It covers edited legacy
+records, identical factual candidates that must not be guessed, explicit
+selection, repeated import, stale commit and skip-all. The production UI
+does not consume these fields yet: it must block unresolved conflicts,
+invalidate review on file changes, show count and compare values, and
+provide localized feedback. Multiple prior matches, changed stable
+source IDs, source-number instability and broader history merge still need
+reviewed handling. This is not a full import conflict-resolution
+implementation and is not authorized to merge.

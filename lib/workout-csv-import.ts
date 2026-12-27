@@ -11,6 +11,7 @@ import { isCardioExerciseId, isCardioTimer } from './cardio-timer';
 import { storedWeight, type WeightUnit } from './weight-units';
 import { readCompletedWorkout } from './workout-repository';
 import {
+  csvFactSignature,
   csvHistoryIndex,
   csvNameKey,
   previewWorkoutCsv,
@@ -88,6 +89,7 @@ type CsvHistoryDraft = {
   sourceKey: string;
   legacySourceKey?: string;
   legacyMatches?: readonly WorkoutSession[];
+  explicitSeparate?: true;
   originalId?: string;
   start: CsvWorkoutStart;
   session: Omit<WorkoutSession, 'id'>;
@@ -96,7 +98,11 @@ type CsvHistoryDraft = {
 export type CsvHistoryEntry = {
   originalId?: string;
   // Transient review receipt; never persisted to workout data.
-  legacyAlias?: { id: string; matched?: { id: string; snapshot: string } };
+  legacyAlias?: {
+    id: string;
+    matched?: { id: string; snapshot: string };
+    explicitSeparate?: true;
+  };
   start: CsvWorkoutStart;
   workout: WorkoutSession;
 };
@@ -124,6 +130,27 @@ function timestamp({ wallTime, offsetMinutes }: CsvWorkoutStart) {
 // Expand exponent notation before using the app's exact decimal kg converter.
 function csvWeight(value: number, unit: WeightUnit): string {
   return (value < 0 ? '-' : '') + storedWeight(expandCsvDecimal(value), unit);
+}
+
+function externalSourceIdentity(source: Source, workout: CsvWorkout) {
+  const identity = [
+    1,
+    source,
+    csvNameKey(workout.title),
+    workout.start.wallTime,
+    workout.start.offsetMinutes,
+  ];
+  return {
+    sourceKey: JSON.stringify([
+      ...identity,
+      ...(workout.externalSameStartGroup
+        ? [workout.externalGroupNumber ?? null]
+        : []),
+    ]),
+    ...(workout.externalSameStartGroup
+      ? { legacySourceKey: JSON.stringify(identity) }
+      : {}),
+  };
 }
 
 function workoutDraft(
@@ -206,23 +233,8 @@ function workoutDraft(
     }
   }
   if (!exercises.length) return { skippedRows, needsUnit };
-  const sourceIdentity = [
-    1,
-    source,
-    csvNameKey(workout.title),
-    workout.start.wallTime,
-    workout.start.offsetMinutes,
-  ];
   const draft: CsvHistoryDraft = {
-    sourceKey: JSON.stringify([
-      ...sourceIdentity,
-      ...(workout.externalSameStartGroup
-        ? [workout.externalGroupNumber ?? null]
-        : []),
-    ]),
-    ...(workout.externalSameStartGroup
-      ? { legacySourceKey: JSON.stringify(sourceIdentity) }
-      : {}),
+    ...externalSourceIdentity(source, workout),
     start: workout.start,
     session: {
       templateId: 'csv-import',
@@ -265,8 +277,41 @@ export async function prepareWorkoutCsvPreview(
   history: readonly WorkoutSession[],
 ): Promise<WorkoutCsvPreview> {
   const preview = previewWorkoutCsv(text, history);
-  if (!preview.workouts[0]?.cresumSession) return preview;
   const index = csvHistoryIndex(history);
+  if (!preview.workouts[0]?.cresumSession) {
+    // Only a file containing explicitly distinct groups at the same exact
+    // timestamp needs this legacy-alias review. Do not hash all 10k ordinary
+    // external workouts or assume a group number is a provider-wide ID.
+    const collisions = preview.workouts.filter(
+      (workout) => workout.externalSameStartGroup,
+    );
+    const aliases = new Map<string, Promise<string>>();
+    for (let i = 0; i < collisions.length; i += 32) {
+      await Promise.all(
+        collisions.slice(i, i + 32).map(async (workout) => {
+          const { sourceKey, legacySourceKey } = externalSourceIdentity(
+            preview.source,
+            workout,
+          );
+          if (!legacySourceKey) return;
+          let alias = aliases.get(legacySourceKey);
+          if (!alias) {
+            alias = csvImportId(legacySourceKey);
+            aliases.set(legacySourceKey, alias);
+          }
+          const [id, legacyId] = await Promise.all([
+            csvImportId(sourceKey),
+            alias,
+          ]);
+          workout.externalImportId = id;
+          workout.externalLegacyId = legacyId;
+          workout.possibleHistoryDuplicate ||=
+            index.hasId(id) || index.hasId(legacyId);
+        }),
+      );
+    }
+    return preview;
+  }
   const seen = new Set<string>();
   for (let i = 0; i < preview.workouts.length; i += 32) {
     const batch = preview.workouts.slice(i, i + 32);
@@ -289,11 +334,28 @@ export async function prepareWorkoutCsvPreview(
   return preview;
 }
 
+export type CsvIdentityConflict = {
+  legacyId: string;
+  reviewToken: string;
+  existing: readonly WorkoutSession[];
+  incoming: readonly {
+    sourceKey: string;
+    groupNumber?: string;
+    session: Omit<WorkoutSession, 'id'>;
+  }[];
+};
+
+export type CsvIdentityResolution = {
+  reviewToken: string;
+  choices: ReadonlyMap<string, 'skip' | 'import'>;
+};
+
 export function csvImportReview(
   preview: WorkoutCsvPreview,
   history: readonly WorkoutSession[],
   overrides: CsvExerciseChoices,
   fallbackUnit?: WeightUnit,
+  identityResolutions: ReadonlyMap<string, CsvIdentityResolution> = new Map(),
 ) {
   const index = csvHistoryIndex(history, preview.source !== 'CRESUM');
   const choices = new Map(overrides);
@@ -301,7 +363,38 @@ export function csvImportReview(
   const entries: CsvHistoryDraft[] = [];
   const legacyMatches = new Map<string, WorkoutSession[]>();
   const historyById = new Map(history.map((entry) => [entry.id, entry]));
+  const aliases = new Set(
+    preview.workouts.flatMap((workout) =>
+      workout.externalLegacyId ? [workout.externalLegacyId] : [],
+    ),
+  );
+  const historyByAlias = new Map<string, WorkoutSession[]>();
+  for (const existing of history) {
+    const id = csvSourceWorkoutId(existing.id) ?? existing.id;
+    if (!aliases.has(id)) continue;
+    const matches = historyByAlias.get(id) ?? [];
+    matches.push(existing);
+    historyByAlias.set(id, matches);
+    index.reserveId(existing.id);
+  }
+  for (const workout of preview.workouts)
+    if (workout.externalImportId && index.hasId(workout.externalImportId))
+      index.reserveId(workout.externalImportId);
+  const pending = new Map<
+    string,
+    {
+      ready: boolean;
+      rows: {
+        draft: CsvHistoryDraft;
+        groupNumber?: string;
+        skippedRows: number;
+      }[];
+    }
+  >();
+  const identityConflicts: CsvIdentityConflict[] = [];
+
   let duplicates = 0;
+  let identitySkipped = 0;
   let skippedRows =
     preview.skippedRows ??
     preview.issues.filter(({ type }) => type === 'invalid').length;
@@ -313,7 +406,8 @@ export function csvImportReview(
         ? index.hasId(nativeId) ||
           (workout.cresumImportId !== undefined &&
             index.hasId(workout.cresumImportId))
-        : false;
+        : workout.externalImportId !== undefined &&
+          index.hasId(workout.externalImportId);
     if (duplicate) {
       duplicates++;
       continue;
@@ -344,10 +438,26 @@ export function csvImportReview(
       choices,
       fallbackUnit,
     );
-    const matchedHistoryId =
-      draft.draft &&
+    const ready =
       !draft.needsUnit &&
-      Array.from(groups.keys()).every((key) => choices.has(key))
+      Array.from(groups.keys()).every((key) => choices.has(key));
+    const alias = workout.externalLegacyId;
+    if (alias && historyByAlias.has(alias)) {
+      const current = pending.get(alias) ?? { ready: true, rows: [] };
+      current.ready &&= ready;
+      if (draft.draft)
+        current.rows.push({
+          draft: draft.draft,
+          groupNumber: workout.externalGroupNumber,
+          skippedRows: draft.skippedRows,
+        });
+      else skippedRows += draft.skippedRows;
+      pending.set(alias, current);
+      needsUnit ||= draft.needsUnit;
+      continue;
+    }
+    const matchedHistoryId =
+      draft.draft && ready
         ? index.takeMatchingFacts(draft.draft.session, draft.draft.start)
         : undefined;
     if (matchedHistoryId !== undefined && draft.draft) {
@@ -367,6 +477,61 @@ export function csvImportReview(
       entries.push(draft.draft);
     }
   }
+  for (const [legacyId, group] of pending) {
+    if (!group.ready || !group.rows.length) continue;
+    const existing = historyByAlias.get(legacyId)!;
+    const fact =
+      existing.length === 1 ? csvFactSignature(existing[0]) : undefined;
+    const matches =
+      fact === undefined
+        ? []
+        : group.rows.filter(
+            ({ draft }) => csvFactSignature(draft.session) === fact,
+          );
+    if (existing.length !== 1 || matches.length !== 1) {
+      const incoming = group.rows.map(({ draft, groupNumber }) => ({
+        sourceKey: draft.sourceKey,
+        groupNumber,
+        session: draft.session,
+      }));
+      // A transient receipt bound to exact old data and the actual mapped
+      // incoming values. Never persist or transfer this token externally.
+      const reviewToken = JSON.stringify([legacyId, existing, incoming]);
+      const resolution = identityResolutions.get(legacyId);
+      const valid =
+        existing.length === 1 &&
+        resolution?.reviewToken === reviewToken &&
+        resolution.choices.size === incoming.length &&
+        incoming.every(({ sourceKey }) => {
+          const choice = resolution.choices.get(sourceKey);
+          return choice === 'skip' || choice === 'import';
+        });
+      if (!valid || !resolution) {
+        identityConflicts.push({ legacyId, reviewToken, existing, incoming });
+        continue;
+      }
+      for (const row of group.rows) {
+        if (resolution.choices.get(row.draft.sourceKey) === 'skip') {
+          identitySkipped++;
+          continue;
+        }
+        row.draft.explicitSeparate = true;
+        if (row.draft.legacySourceKey)
+          legacyMatches.set(row.draft.legacySourceKey, existing);
+        entries.push(row.draft);
+        skippedRows += row.skippedRows;
+      }
+      continue;
+    }
+    duplicates++;
+    for (const row of group.rows) {
+      if (row === matches[0]) continue;
+      if (row.draft.legacySourceKey)
+        legacyMatches.set(row.draft.legacySourceKey, existing);
+      entries.push(row.draft);
+      skippedRows += row.skippedRows;
+    }
+  }
   for (const draft of entries) {
     if (draft.legacySourceKey)
       draft.legacyMatches = legacyMatches.get(draft.legacySourceKey);
@@ -382,6 +547,8 @@ export function csvImportReview(
       (exercise) => exercise.exerciseId === undefined,
     ).length,
     entries,
+    identityConflicts,
+    identitySkipped,
     duplicates,
     skippedRows,
     needsUnit,
@@ -428,6 +595,9 @@ export async function finalizeCsvHistory(
           );
           legacyAlias = {
             id: legacyId,
+            ...(draft.explicitSeparate
+              ? { explicitSeparate: true as const }
+              : {}),
             ...(match
               ? {
                   matched: {

@@ -894,6 +894,7 @@ export class WorkoutStore {
         legacyAlias ? [legacyAlias.id] : [],
       ),
     );
+    const separatelyReviewedIds = new Set<string>();
     if (aliases.size) {
       const bySource = new Map<string, WorkoutSession[]>();
       for (const session of data.history) {
@@ -906,7 +907,11 @@ export class WorkoutStore {
       for (const { workout, legacyAlias } of entries) {
         if (!legacyAlias || existingIndex?.hasId(workout.id)) continue;
         const candidates = bySource.get(legacyAlias.id);
-        if (!candidates?.length) continue;
+        if (!candidates?.length) {
+          if (legacyAlias.matched || legacyAlias.explicitSeparate)
+            throw Error('The previous imported workout changed after review.');
+          continue;
+        }
         const existing = candidates[0];
         if (
           candidates.length !== 1 ||
@@ -919,6 +924,7 @@ export class WorkoutStore {
             'The previous imported workout cannot be identified safely. Review the matching workouts before importing.',
           );
         existingIndex?.reserveId(existing.id);
+        if (legacyAlias.explicitSeparate) separatelyReviewedIds.add(workout.id);
       }
     }
     const retiredIds = new Set(
@@ -932,7 +938,8 @@ export class WorkoutStore {
           (originalId === data.activeWorkout?.id || index.hasId(originalId))) ||
         (originalId === undefined
           ? index.hasId(workout.id) ||
-            existingIndex?.takeMatchingFacts(workout, start)
+            (!separatelyReviewedIds.has(workout.id) &&
+              existingIndex?.takeMatchingFacts(workout, start))
           : index.hasId(workout.id))
       )
         continue;

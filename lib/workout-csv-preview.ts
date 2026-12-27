@@ -51,6 +51,8 @@ export type CsvWorkout = {
   cresumImportId?: string;
   externalGroupNumber?: string;
   externalSameStartGroup?: boolean;
+  externalImportId?: string;
+  externalLegacyId?: string;
   possibleHistoryDuplicate: boolean;
   possibleFileDuplicate: boolean;
 };
@@ -156,7 +158,7 @@ const comparableDecimal = (value: string) => {
     (fraction ? '.' + fraction : '')
   );
 };
-const csvFactSignature = (session: Omit<WorkoutSession, 'id'>) => {
+export const csvFactSignature = (session: Omit<WorkoutSession, 'id'>) => {
   const exercises = session.exercises.map((exercise) => [
     exercise.libraryId,
     exercise.cardio?.elapsedMs ?? null,
