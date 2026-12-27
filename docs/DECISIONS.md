@@ -1,5 +1,9 @@
 # CRESUM Decision Log
 
+## 2026-12-27 — Guided CSV transfer source chooser
+
+Owner approved the source/file chooser: Auto detection (default fast path), Hevy, Strong and CRESUM, concise source-specific instructions, prominent file action above the dock, narrow-screen scroll access without a floating cue covering the button. Preserve the existing #663 inspection/mapping/identity/confirmation/undo routes. Source choice is guidance, not a forced parser; validate actual source and require review for disagreement. Full JSON backup remains separate. No extra service, account or schema. [Hevy export instructions](https://help.hevyapp.com/hc/en-us/articles/43708290987415-Exporting-Your-Data-from-Hevy) and [Strong CSV instructions](https://help.strongapp.io/article/235-export-workout-data) verified 27 December. Private visual approval is retained outside the public repository. Implementation reserved in [#667](C24_GUIDED_TRANSFER.md).
+
 ## 2026-12-27 — Active weight ruler and step editing (#669)
 
 Use an isolated full-width weight draft in compact active Raw entry.
@@ -8,10 +12,6 @@ competing for the same drag. Reuse the plate step editor and session step
 key. Only the outer viewport scrolls the expanded compact form vertically.
 Keep the existing plan entry layout. Device gesture feel and any proposed
 changes to the main workout layout require separate review.
-
-## 2026-12-27 — Guided CSV transfer source chooser
-
-Owner approved the source/file chooser: Auto detection (default fast path), Hevy, Strong and CRESUM, concise source-specific instructions, prominent file action above the dock, narrow-screen scroll access without a floating cue covering the button. Preserve the existing #663 inspection/mapping/identity/confirmation/undo routes. Source choice is guidance, not a forced parser; validate actual source and require review for disagreement. Full JSON backup remains separate. No extra service, account or schema. [Hevy export instructions](https://help.hevyapp.com/hc/en-us/articles/43708290987415-Exporting-Your-Data-from-Hevy) and [Strong CSV instructions](https://help.strongapp.io/article/235-export-workout-data) verified 27 December. Private visual approval is retained outside the public repository. Implementation reserved in [#667](C24_GUIDED_TRANSFER.md).
 
 ## 2026-12-27 — Artwork report target consistency (#664)
 
