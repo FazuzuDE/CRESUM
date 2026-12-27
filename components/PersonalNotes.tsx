@@ -326,7 +326,13 @@ export function NoteEditor({
               </View>
             </View>
           ) : (
-            <View style={s.actions}>
+            <View
+              style={
+                saved?.text.trim() && !draft.text.trim()
+                  ? { gap: spacing.xs }
+                  : s.actions
+              }
+            >
               <AppButton
                 title={t('common.cancel')}
                 secondary
@@ -337,9 +343,14 @@ export function NoteEditor({
                 }}
               />
               <AppButton
-                title={t(
-                  saving ? 'editor.saving' : 'profile.savePersonalization',
-                )}
+                destructive={!!saved?.text.trim() && !draft.text.trim()}
+                title={
+                  saving
+                    ? t('editor.saving')
+                    : saved?.text.trim() && !draft.text.trim()
+                      ? t('templates.delete')
+                      : t('profile.savePersonalization')
+                }
                 disabled={saving}
                 onPress={() => void save()}
               />

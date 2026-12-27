@@ -7,6 +7,7 @@ import { equipmentTaxonomy, type EquipmentId } from './exercise-taxonomy';
 export type GymProfile = {
   id: string;
   name: string;
+  group?: string;
   equipment: EquipmentId[];
   settings: Record<string, string>;
   weights?: Record<string, Partial<Record<WeightUnit, GymWeight>>>;
@@ -34,6 +35,7 @@ export function isGymProfile(value: unknown): value is GymProfile {
     record(value) &&
     textWithin(value.id, 160) &&
     textWithin(value.name, gymNameLimit) &&
+    (value.group === undefined || textWithin(value.group, gymNameLimit)) &&
     Array.isArray(value.equipment) &&
     value.equipment.every(
       (id) => typeof id === 'string' && equipmentIds.has(id),
@@ -193,9 +195,38 @@ export function editGyms(
   } else {
     const id = change.id ?? newId();
     if (change.id && !profiles.some((g) => g.id === id)) return;
-    const gym = { ...change.save, id };
+    const name = change.save.name.trim();
+    const key = (value: string) => value.trim().normalize('NFC').toLowerCase();
+    if (
+      !name ||
+      profiles.some(
+        (g) =>
+          g.id !== id &&
+          key(g.name) === key(name) &&
+          profiles.find((prev) => prev.id === id)?.name !== name,
+      )
+    )
+      return;
+    const requested = change.save.group?.trim();
+    const group = requested
+      ? (profiles.find((g) => g.group && key(g.group) === key(requested))
+          ?.group ?? requested)
+      : undefined;
+    // The form does not own weights. Merge only editable fields by stable ID.
+    const gym = {
+      id,
+      name,
+      ...('group' in change.save ? { group } : {}),
+      equipment: change.save.equipment,
+      settings: change.save.settings,
+    };
     profiles = change.id
-      ? profiles.map((g) => (g.id === id ? { ...g, ...gym } : g))
+      ? profiles.map((g) => {
+          if (g.id !== id) return g;
+          const next = { ...g, ...gym };
+          if (!next.group) delete next.group;
+          return next;
+        })
       : [...profiles, gym];
   }
   const gyms = { profiles, selectedId };

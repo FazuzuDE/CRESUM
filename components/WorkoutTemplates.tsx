@@ -187,6 +187,7 @@ export function WorkoutTemplates({
             ? t('templates.deleteMessage', { name: displayName(deleteTarget) })
             : ''
         }
+        destructive
         confirmLabel={t('templates.deleteConfirm')}
         cancelLabel={t('templates.keep')}
         busy={busy}
@@ -269,6 +270,7 @@ export function WorkoutTemplates({
                     />
                     <AppButton
                       title={t('templates.delete')}
+                      opensConfirmation
                       destructive
                       disabled={busy}
                       onPress={() => {

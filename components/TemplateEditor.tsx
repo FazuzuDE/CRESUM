@@ -348,6 +348,7 @@ export function TemplateEditor({
         visible={confirmCancel}
         title={t('editor.discardTitle')}
         message={t('editor.discardMessage')}
+        destructive
         confirmLabel={t('editor.discard')}
         cancelLabel={t('editor.keep')}
         onConfirm={onCancel}

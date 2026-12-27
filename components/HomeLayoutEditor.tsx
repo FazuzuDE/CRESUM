@@ -402,6 +402,7 @@ export function WidgetEditor<Id extends string>({
                         ? t('home.hidden') + ' · ' + labelFor(current.id)
                         : t('home.hidden')
                   }
+                  destructive={!!detail}
                   onPress={remove}
                 />
               ) : null}
@@ -662,6 +663,7 @@ export function WidgetEditor<Id extends string>({
                     <AppButton
                       secondary
                       disabled={saving}
+                      destructive
                       title={t('templates.delete')}
                       onPress={() => {
                         setDraft({

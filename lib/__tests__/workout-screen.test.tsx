@@ -836,12 +836,18 @@ it('sets up and selects a gym from Profile, then displays its settings in Workou
   await press('Gyms');
   await press('Add gym');
   enter('Gym name', 'Downtown');
+  await press('Equipment');
   await press('Barbell');
   enter('Search exercise library', 'Barbell Bench Press');
   await press('Barbell Bench Press');
   enter('Machine settings', 'Rack 4');
   await press('Save changes');
-  await press('Downtown');
+  await act(async () =>
+    view.root
+      .findAll(isPressable)
+      .find((node: any) => node.props.accessibilityLabel === 'Downtown')
+      .props.onPress(),
+  );
   await act(async () => {
     view.root.findByType(Dock).props.onChange('home');
   });

@@ -212,3 +212,41 @@ it('isolates kg, lb, bar setup and snapshots, including full backup and recovery
     [bench]: { kg: bar },
   });
 });
+
+it('renames one character and assigns, reuses and clears a group without touching presets or active snapshots', async () => {
+  const { store, storage } = await setup();
+  await store.changeGyms({ create: 'North' });
+  const id = store.getSnapshot().data.gyms!.selectedId!;
+  await store.changeGyms({
+    weight: {
+      id,
+      exerciseId: 'machine-shoulder-press',
+      unit: 'kg',
+      value: 2.5,
+    },
+  });
+  store.start(template);
+  await store.waitForPendingWrites();
+  const rename = (name: string, group: string) =>
+    store.changeGyms({ id, save: { ...north, name, group } });
+  expect(await rename('North1', ' City ')).toBe(true);
+  expect(
+    await store.changeGyms({
+      save: { ...north, name: 'South', group: 'city' },
+    }),
+  ).toBe(true);
+  const backup = await parseLocalBackup(await createLocalBackup(storage));
+  const restored = await new WorkoutRepository({
+    ...storage,
+    getItem: async (k) => backup.values[k] ?? null,
+  }).load();
+  expect(restored.gyms?.profiles.map((g) => g.group)).toEqual(['City', 'City']);
+  expect(restored.gyms?.selectedId).toBe(id);
+  expect(restored.activeWorkout?.gym?.name).toBe('North');
+  expect(await rename('South', '')).toBe(false);
+  expect(await rename('North1', '')).toBe(true);
+  const current = store.getSnapshot().data.gyms!.profiles[0];
+  expect(current.group).toBeUndefined();
+  expect(current.weights).toEqual({ 'machine-shoulder-press': { kg: 2.5 } });
+  expect(current.id).toBe(id);
+});

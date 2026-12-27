@@ -343,6 +343,7 @@ export function ProfileSettings({
             {onResetLocalData ? (
               <AppButton
                 title={t('profile.reset')}
+                opensConfirmation
                 destructive
                 presentation="text"
                 disabled={busy}

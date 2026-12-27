@@ -13658,5 +13658,61 @@
     "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
     "kind": "diagnostic",
     "reason": "Typed csv_identity_review AppError; UI renders the localized csv.identityStale via presentAppError, never the diagnostic."
+  },
+  {
+    "file": "components/SlideConfirm.tsx",
+    "line": 87,
+    "text": "activate",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "React Native accessibility activation event."
+  },
+  {
+    "file": "lib/gym-profiles.ts",
+    "line": 199,
+    "text": "NFC",
+    "context": "StringLiteral/CallExpression/PropertyAccessExpression/CallExpression/ArrowFunction",
+    "kind": "internal",
+    "reason": "Canonical Unicode normalization for user-entered gym names."
+  },
+  {
+    "file": "components/AppButton.tsx",
+    "line": 208,
+    "text": "chevron-forward",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Navigation indicator icon."
+  },
+  {
+    "file": "components/AppButton.tsx",
+    "line": 210,
+    "text": "chevron-up",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:name",
+    "kind": "internal",
+    "reason": "Expanded equipment icon."
+  },
+  {
+    "file": "components/AppButton.tsx",
+    "line": 211,
+    "text": "chevron-down",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:name",
+    "kind": "internal",
+    "reason": "Collapsed equipment icon."
+  },
+  {
+    "file": "components/GymProfilePage.tsx",
+    "line": 146,
+    "text": "text",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentation/JsxAttributes",
+    "kind": "internal",
+    "reason": "AppButton text presentation."
+  },
+  {
+    "file": "components/GymProfilePage.tsx",
+    "line": 146,
+    "text": "choice",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentation/JsxAttributes",
+    "kind": "internal",
+    "reason": "AppButton selection presentation."
   }
 ]

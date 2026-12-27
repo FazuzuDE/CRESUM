@@ -1,5 +1,12 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-27 — Profile gyms and input safety (#665)
+
+[Issue #665](https://github.com/FazuzuDE/CRESUM/issues/665) follows #662.
+Fix native gym row mounting. Verify shared keyboard dismissal, Profile
+editing and grouping, persisted identity, reorder and slide confirmation.
+[Handoff and device checks](handoff/GYM-665.md). Owner review pending.
+
 ## 2026-12-27 — C24 CSV identity review (#646)
 
 Owner approved the comparison and explicit skip/separate flow. Candidate preserves existing history, refuses unsafe changed-group additions, resets stale decisions and requires final confirmation. Exact candidate CI and native acceptance remain separate. This does not close general History merge or the wider transfer wizard.

@@ -1,3 +1,4 @@
+import { SlideConfirm } from './SlideConfirm';
 import {
   createContext,
   useContext,
@@ -6,7 +7,7 @@ import {
   useLayoutEffect,
   useRef,
 } from 'react';
-import { Animated, View, Pressable, Keyboard } from 'react-native';
+import { Animated, View, Pressable, Keyboard, Platform } from 'react-native';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import {
   DirectionalIcon as Icon,
@@ -43,6 +44,22 @@ export function useNextGym() {
   const value = useContext(ExerciseGyms)?.value;
   return value?.profiles.find((g) => g.id === value.selectedId);
 }
+// React Native can expose HTMLElement without the browser event API.
+export function bindGymTouch(node: unknown, dragging: () => boolean) {
+  if (
+    Platform.OS !== 'web' ||
+    typeof HTMLElement === 'undefined' ||
+    !(node instanceof HTMLElement) ||
+    typeof node.addEventListener !== 'function' ||
+    typeof node.removeEventListener !== 'function'
+  )
+    return;
+  const keepDrag = (event: TouchEvent) => {
+    if (dragging() && event.cancelable) event.preventDefault();
+  };
+  node.addEventListener('touchmove', keepDrag, { passive: false });
+  return () => node.removeEventListener('touchmove', keepDrag);
+}
 type RowProps = {
   gym: GymProfile;
   index: number;
@@ -51,6 +68,9 @@ type RowProps = {
   disabled: boolean;
   editing: boolean;
   revealed: boolean;
+  editRevealed?: boolean;
+  onEdit?: () => void;
+  onShowEdit?: () => void;
   onHold: () => void;
   onReveal: (open: boolean) => void;
   select: () => void;
@@ -59,7 +79,7 @@ type RowProps = {
 };
 const height = 56;
 const tray = 96;
-function GymRow(props: RowProps) {
+export function GymRow(props: RowProps) {
   const { t } = useLocalization(),
     c = useAppColors(),
     s = useStyles(),
@@ -77,13 +97,21 @@ function GymRow(props: RowProps) {
       },
       current: () => latest,
       start: () => {
-        origin = position = latest.revealed ? -tray : 0;
+        origin = position = latest.revealed
+          ? -tray
+          : latest.editRevealed
+            ? tray
+            : 0;
       },
       move: (dx: number) => {
-        position = Math.min(0, Math.max(-tray, origin + dx));
+        position = Math.min(
+          latest.onEdit ? tray : 0,
+          Math.max(-tray, origin + dx),
+        );
         return position;
       },
       opened: () => position < -tray / 3,
+      showEdit: () => position > tray / 3,
       finish: () => {
         lastGesture = Date.now();
       },
@@ -103,17 +131,10 @@ function GymRow(props: RowProps) {
   // Web decides whether it owns the pan on the first movement. Keep normal
   // scrolling until the long press activates, then let the drag finish.
   useLayoutEffect(() => {
-    const node = row.current;
-    if (typeof HTMLElement === 'undefined' || !(node instanceof HTMLElement))
-      return;
-    const keepDrag = (event: TouchEvent) => {
-      if (dragging.current && event.cancelable) event.preventDefault();
-    };
-    node.addEventListener('touchmove', keepDrag, { passive: false });
-    return () => node.removeEventListener('touchmove', keepDrag);
+    return bindGymTouch(row.current, () => dragging.current);
   }, []);
   useLayoutEffect(() => {
-    const target = revealed ? -tray : 0;
+    const target = revealed ? -tray : props.editRevealed ? tray : 0;
     if (reduced) x.setValue(target);
     else
       Animated.timing(x, {
@@ -121,7 +142,7 @@ function GymRow(props: RowProps) {
         duration: 160,
         useNativeDriver: false,
       }).start();
-  }, [revealed, reduced, x]);
+  }, [revealed, props.editRevealed, reduced, x]);
   const gesture = useMemo(() => {
     const swipe = Gesture.Pan()
       .enabled(!disabled && !editing)
@@ -136,11 +157,23 @@ function GymRow(props: RowProps) {
       .onEnd((_, ok) => {
         motion.finish();
         const shown = ok ? motion.opened() : motion.current().revealed;
+        if (ok ? motion.showEdit() : motion.current().editRevealed) {
+          x.setValue(tray);
+          motion.current().onShowEdit?.();
+          return;
+        }
         x.setValue(shown ? -tray : 0);
         motion.current().onReveal(shown);
       })
       .onFinalize((_, ok) => {
-        if (!ok) x.setValue(motion.current().revealed ? -tray : 0);
+        if (!ok)
+          x.setValue(
+            motion.current().revealed
+              ? -tray
+              : motion.current().editRevealed
+                ? tray
+                : 0,
+          );
       });
     const drag = Gesture.Pan()
       .enabled(!disabled)
@@ -182,6 +215,7 @@ function GymRow(props: RowProps) {
     ...(index < count - 1
       ? [{ label: t('workout.moveDown'), run: () => props.move(index + 1) }]
       : []),
+    ...(props.onEdit ? [{ label: t('gym.edit'), run: props.onEdit }] : []),
     { label: t('gym.remove'), run: props.remove },
   ];
   return (
@@ -197,12 +231,26 @@ function GymRow(props: RowProps) {
       >
         <Text style={s.danger}>{t('templates.delete')}</Text>
       </Pressable>
+      {props.onEdit && (
+        <Pressable
+          accessibilityRole="button"
+          aria-hidden={!props.editRevealed}
+          accessibilityElementsHidden={!props.editRevealed}
+          importantForAccessibility={
+            props.editRevealed ? 'yes' : 'no-hide-descendants'
+          }
+          disabled={!props.editRevealed || disabled}
+          onPress={props.onEdit}
+          style={[s.delete, { right: undefined, left: 0 }]}
+        >
+          <Text style={s.link}>{t('templates.edit')}</Text>
+        </Pressable>
+      )}
       <Animated.View
         style={[
           s.row,
           {
-            marginRight: Animated.multiply(x, -1),
-            transform: [{ translateY: y }],
+            transform: [{ translateX: x }, { translateY: y }],
           },
           held && s.lift,
         ]}
@@ -234,14 +282,24 @@ function GymRow(props: RowProps) {
               }
               onPress={() => {
                 if (motion.justReleased()) return;
-                if (revealed) props.onReveal(false);
+                if (revealed || props.editRevealed) props.onReveal(false);
                 else if (!editing) props.select();
               }}
               style={s.item}
             >
-              <Text numberOfLines={1} style={[s.body, selected && s.highlight]}>
-                {gym.name}
-              </Text>
+              <View style={s.fill}>
+                <Text
+                  numberOfLines={1}
+                  style={[s.body, selected && s.highlight]}
+                >
+                  {gym.name}
+                </Text>
+                {gym.group && (
+                  <Text numberOfLines={1} style={s.hint}>
+                    {gym.group}
+                  </Text>
+                )}
+              </View>
               {editing ? (
                 <Icon
                   name="reorder-three-outline"
@@ -254,6 +312,17 @@ function GymRow(props: RowProps) {
             </Pressable>
           </View>
         </GestureDetector>
+        {props.onEdit && !editing && (
+          <Pressable
+            disabled={disabled}
+            accessibilityRole="button"
+            accessibilityLabel={t('gym.edit') + ' · ' + gym.name}
+            onPress={props.onEdit}
+            style={s.cross}
+          >
+            <Icon name="create-outline" color={c.accentText} size={19} />
+          </Pressable>
+        )}
       </Animated.View>
     </View>
   );
@@ -342,24 +411,19 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
               >
                 {removing.name}
               </Text>
-              <View style={s.line}>
-                <Pressable
-                  style={s.btn}
-                  disabled={disabled}
-                  accessibilityRole="button"
-                  onPress={() => remove(undefined)}
-                >
-                  <Text style={s.link}>{t('common.cancel')}</Text>
-                </Pressable>
-                <Pressable
-                  style={s.btn}
-                  disabled={disabled}
-                  accessibilityRole="button"
-                  onPress={() => void change({ remove: removing.id })}
-                >
-                  <Text style={s.danger}>{t('gym.remove')}</Text>
-                </Pressable>
-              </View>
+              <SlideConfirm
+                title={t('gym.remove')}
+                disabled={disabled}
+                onConfirm={() => void change({ remove: removing.id })}
+              />
+              <Pressable
+                style={s.btn}
+                accessibilityRole="button"
+                disabled={disabled}
+                onPress={() => remove(undefined)}
+              >
+                <Text style={s.link}>{t('common.cancel')}</Text>
+              </Pressable>
             </>
           ) : adding ? (
             <>
@@ -750,8 +814,8 @@ const useStyles = createThemedStyles((c) => ({
     backgroundColor: c.surface,
     overflow: 'hidden',
   },
-  slot: { height },
-  front: { zIndex: 2 },
+  slot: { height, overflow: 'hidden' },
+  front: { zIndex: 2, overflow: 'visible' },
   row: {
     flexDirection: 'row',
     alignItems: 'center',

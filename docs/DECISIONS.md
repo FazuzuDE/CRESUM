@@ -1,5 +1,15 @@
 # CRESUM Decision Log
 
+## 2026-12-27 — Profile gyms and input safety (#665)
+
+Use the existing profile ID and verified write path. The optional group
+label on GymProfile supports filtering and reuse across gyms with no
+separate index or migration. The existing settings map stores exercise
+notes and must not be used for group metadata. Only a weight action may
+replace the stored presets. A native host may pass an HTMLElement check
+without implementing the browser event API. Web-only code also checks
+the platform and listener methods before subscribing.
+
 ## 2026-12-27 — CSV identity review (#646)
 
 Owner approved the four comparison states: inline mapping summary, saved and incoming facts, explicit skip/separate choice and safe skip-only for ambiguous changed grouped records. The saved workout is immutable. No inferred near-time matching, no silent overwrite, no storage write before final confirmation. Preserve the selected import subset and exact source IDs where trustworthy. [Boundary and evidence](C24_CSV_IDENTITY_REVIEW.md).
