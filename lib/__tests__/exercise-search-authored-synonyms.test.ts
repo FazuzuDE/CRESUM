@@ -24,3 +24,26 @@ it.each(Object.keys(localeRegistry) as AppLocale[])(
     }
   },
 );
+
+// The whole-catalog same-locale projection joins the existing four verified
+// locale shards. Full local/non-partitioned Jest still checks every locale.
+const libraryCardId = (id: string) =>
+  id === 'kettlebell-goblet-squat' ? 'goblet-squat' : id;
+const expectedCatalog = [
+  ...new Set(exerciseLibrary.map(({ id }) => libraryCardId(id))),
+].sort();
+it.each(Object.keys(localeRegistry) as AppLocale[])(
+  'projects every %s catalog record to browse and search',
+  (locale) => {
+    expect(
+      searchLocalizedExercises({}, locale)
+        .map(({ id }) => id)
+        .sort(),
+    ).toEqual(expectedCatalog);
+    for (const exercise of exerciseLibrary) {
+      const id = libraryCardId(exercise.id);
+      const alias = searchAliases[locale].exercise[exercise.id][0];
+      expect(ids(alias, locale)).toContain(id);
+    }
+  },
+);
