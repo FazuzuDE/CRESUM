@@ -1,6 +1,21 @@
 # CRESUM Decision Log
 
-## C14-01
+## C14-01 — receipt fault isolation follow-up
+
+After #640, a deterministic failure showed that embedding the display
+timestamp in the mandatory history ledger could expose an invalidated receipt
+after a failed readback or damage reconciliation metadata on a partial write.
+Keep the approved screens and workout semantics. Store the last verified full
+exchange in bounded per-account optional metadata, separate from the core
+ledger. A durable previous-time journal fences the candidate until its bytes
+and the current exchange are verified. Interrupted staging, readback failures,
+and account/rerun invalidations must not claim a new completion. Optional
+metadata faults must not prevent recovery or make a confirmed cloud exchange
+look like a network failure. The old embedded time is not trusted on upgrade;
+the next confirmed exchange repopulates it. No workout or backup format,
+service, authorization, design, localization or database changes.
+
+## C14-01 — original #640 receipt location (superseded above)
 
 The owner approved the compact C14-01 design and per-account persistence.
 A pull cursor can advance before upload. An empty intent list can coexist

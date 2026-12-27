@@ -2,9 +2,11 @@ import { createHash } from 'crypto';
 import { HistoryCoordinator } from '../sync/history-coordinator';
 import {
   canonicalHistoryJson,
+  HistoryLedger,
   HISTORY_LEDGER_KEY,
   HISTORY_PAUSE_KEY,
 } from '../sync/history-ledger';
+import { historyCompletionKeys } from '../sync/history-completion';
 import { encodeHistoryWorkout } from '../sync/history-mapper';
 import { SyncRepository } from '../sync/repository';
 import { SYNC_METADATA_KEY } from '../sync/storage';
@@ -831,9 +833,7 @@ it('preserves the last full receipt on failure and restart, hides it on account 
   release();
   await late;
   expect(next.getSnapshot().ownerId).toBe('B');
-  expect(
-    JSON.parse(x.values.get(HISTORY_LEDGER_KEY)!).accounts[0].lastFullSyncAt,
-  ).toBe(saved);
+  expect(await new HistoryLedger(x.storage).completion('A')).toBe(saved);
 });
 
 it('does not stamp an orphan request even with an empty intent queue', async () => {
@@ -874,8 +874,8 @@ it('rolls back a receipt invalidated during its storage write', async () => {
     await save(k, v);
     if (
       invalidate &&
-      k === HISTORY_LEDGER_KEY &&
-      JSON.parse(v).accounts[0]?.lastFullSyncAt
+      k === historyCompletionKeys('A').receipt &&
+      Number(v) > 0
     ) {
       invalidate = false;
       await x.engine.setAccount(null);
@@ -884,9 +884,7 @@ it('rolls back a receipt invalidated during its storage write', async () => {
   await x.engine.setAccount('A', x.server.api('A'));
   await x.engine.enable();
   expect(invalidate).toBe(false);
-  expect(
-    JSON.parse(x.values.get(HISTORY_LEDGER_KEY)!).accounts[0].lastFullSyncAt,
-  ).toBeUndefined();
+  expect(await new HistoryLedger(x.storage).completion('A')).toBeUndefined();
   expect(x.engine.getSnapshot().lastFullSyncAt).toBeUndefined();
 });
 it('keeps the previous receipt across rejected pulls and only advances after retry', async () => {
@@ -915,9 +913,7 @@ it('keeps the previous receipt across rejected pulls and only advances after ret
     problem = 'auth';
     await x.engine.request();
     expect(x.engine.getSnapshot().lastFullSyncAt).toBeUndefined();
-    expect(
-      JSON.parse(x.values.get(HISTORY_LEDGER_KEY)!).accounts[0].lastFullSyncAt,
-    ).toBe(stamp);
+    expect(await new HistoryLedger(x.storage).completion('A')).toBe(stamp);
     problem = null;
     await x.engine.request(true);
     expect(x.engine.getSnapshot()).toMatchObject({
@@ -925,6 +921,274 @@ it('keeps the previous receipt across rejected pulls and only advances after ret
       lastFullSyncAt: Date.now(),
     });
     expect(x.server.events).toHaveLength(1);
+  } finally {
+    clock.mockRestore();
+  }
+});
+
+it.each(['journal', 'receipt', 'finalize'] as const)(
+  'preserves core and previous receipt when %s write succeeds but readback rejects during invalidation',
+  async (phase) => {
+    const x = await setup();
+    const api = x.server.api('A');
+    const t0 = 1800000000000;
+    const t1 = t0 + 60000;
+    const clock = jest.spyOn(Date, 'now').mockReturnValue(t0);
+    try {
+      await x.engine.setAccount('A', api);
+      await x.engine.enable();
+      const ledgerBefore = await new HistoryLedger(x.storage).read();
+      expect(await new HistoryLedger(x.storage).completion('A')).toBe(t0);
+      clock.mockReturnValue(t1);
+      const key =
+        historyCompletionKeys('A')[phase === 'finalize' ? 'journal' : phase];
+      const write = x.storage.setItem;
+      const read = x.storage.getItem;
+      let failRead = false;
+      let injected = false;
+      x.storage.getItem = async (k) => {
+        if (k === key && failRead) {
+          failRead = false;
+          throw new Error('injected readback fault');
+        }
+        return read(k);
+      };
+      x.storage.setItem = async (k, v) => {
+        await write(k, v);
+        if (
+          k === key &&
+          !injected &&
+          (phase === 'finalize' ? v === 'idle' : true)
+        ) {
+          injected = true;
+          failRead = true;
+          await x.engine.setAccount(null);
+        }
+      };
+      await x.engine.request();
+      expect(injected).toBe(true);
+      expect(x.engine.getSnapshot().lastFullSyncAt).toBeUndefined();
+      const reopened = new HistoryLedger(x.storage);
+      expect(await reopened.completion('A')).toBe(t0);
+      expect(await reopened.read()).toEqual(ledgerBefore);
+      expect(x.store.getSnapshot().data.history).toEqual([w('local')]);
+      expect(x.server.calls).toBe(1);
+      const next = x.create();
+      await next.setAccount('A', {
+        ...api,
+        pull: async () => {
+          throw new Error('offline');
+        },
+      });
+      expect(next.getSnapshot()).toMatchObject({
+        status: 'error',
+        lastFullSyncAt: t0,
+      });
+    } finally {
+      clock.mockRestore();
+    }
+  },
+);
+
+it.each(['journal', 'receipt'] as const)(
+  'isolates a truncated %s write and allows verified completion on retry',
+  async (phase) => {
+    const x = await setup();
+    const api = x.server.api('A');
+    const t0 = 1800000000000;
+    const t1 = t0 + 60000;
+    const clock = jest.spyOn(Date, 'now').mockReturnValue(t0);
+    try {
+      await x.engine.setAccount('A', api);
+      await x.engine.enable();
+      const before = await new HistoryLedger(x.storage).read();
+      const key = historyCompletionKeys('A')[phase];
+      const write = x.storage.setItem;
+      let injected = false;
+      x.storage.setItem = async (k, v) => {
+        if (k === key && !injected) {
+          injected = true;
+          await write(k, v.slice(0, 3));
+        } else await write(k, v);
+      };
+      clock.mockReturnValue(t1);
+      await x.engine.request();
+      expect(injected).toBe(true);
+      expect(x.engine.getSnapshot()).toMatchObject({
+        status: 'synced',
+        lastFullSyncAt: t0,
+      });
+      expect(await new HistoryLedger(x.storage).read()).toEqual(before);
+      expect(await new HistoryLedger(x.storage).completion('A')).toBe(t0);
+      await x.engine.request();
+      expect(x.engine.getSnapshot()).toMatchObject({
+        status: 'synced',
+        lastFullSyncAt: t1,
+      });
+      expect(await new HistoryLedger(x.storage).completion('A')).toBe(t1);
+      expect(x.server.calls).toBe(1);
+    } finally {
+      clock.mockRestore();
+    }
+  },
+);
+
+it('keeps the previous receipt while a new local save forces another full exchange', async () => {
+  const x = await setup();
+  const api = x.server.api('A');
+  const t0 = 1800000000000;
+  const t1 = t0 + 60000;
+  const t2 = t1 + 60000;
+  const clock = jest.spyOn(Date, 'now').mockReturnValue(t0);
+  try {
+    let count = 0;
+    let hold1!: () => void, hold2!: () => void;
+    let started1!: () => void, started2!: () => void;
+    const wait1 = new Promise<void>((r) => {
+      hold1 = r;
+    });
+    const wait2 = new Promise<void>((r) => {
+      hold2 = r;
+    });
+    const ready1 = new Promise<void>((r) => {
+      started1 = r;
+    });
+    const ready2 = new Promise<void>((r) => {
+      started2 = r;
+    });
+    await x.engine.setAccount('A', {
+      ...api,
+      pull: async (...args) => {
+        count++;
+        if (count === 2) {
+          started1();
+          await wait1;
+        }
+        if (count === 3) {
+          started2();
+          await wait2;
+        }
+        return api.pull(...args);
+      },
+    });
+    await x.engine.enable();
+    expect(x.engine.getSnapshot().lastFullSyncAt).toBe(t0);
+    clock.mockReturnValue(t1);
+    const first = x.engine.request();
+    await ready1;
+    const newWorkout = {
+      ...w('csv1-' + 'b'.repeat(64)),
+      startedAt: 60000,
+      finishedAt: 60020,
+    };
+    await x.store.appendCsvHistory([
+      { start: { wallTime: 60000, offsetMinutes: 0 }, workout: newWorkout },
+    ]);
+    x.engine.changed();
+    hold1();
+    await first;
+    await ready2;
+    expect(x.engine.getSnapshot().lastFullSyncAt).toBe(t0);
+    expect(await new HistoryLedger(x.storage).completion('A')).toBe(t0);
+    clock.mockReturnValue(t2);
+    hold2();
+    await x.engine.request();
+    expect(x.engine.getSnapshot()).toMatchObject({
+      status: 'synced',
+      lastFullSyncAt: t2,
+    });
+    expect(x.server.rows.get('A')?.get(newWorkout.id)?.revision).toBe(1);
+    expect(x.store.getSnapshot().data.history).toEqual(
+      expect.arrayContaining([w('local'), newWorkout]),
+    );
+    expect(x.server.calls).toBe(2);
+  } finally {
+    clock.mockRestore();
+  }
+});
+
+it('does not trust legacy embedded timestamps or let corrupt optional bytes block history', async () => {
+  const x = await setup();
+  const api = x.server.api('A');
+  await x.engine.setAccount('A', api);
+  await x.engine.enable();
+  const key = historyCompletionKeys('A');
+  const raw = JSON.parse(x.values.get(HISTORY_LEDGER_KEY)!);
+  raw.accounts[0].lastFullSyncAt = 1800000000000;
+  x.values.set(HISTORY_LEDGER_KEY, JSON.stringify(raw));
+  x.values.set(key.journal, '{"previous":');
+  x.values.set(key.receipt, 'corrupt');
+  x.engine.dispose();
+  const next = x.create();
+  await next.setAccount('A', {
+    ...api,
+    pull: async () => {
+      throw new Error('offline');
+    },
+  });
+  expect(next.getSnapshot()).toMatchObject({
+    status: 'error',
+    kind: 'retryable',
+  });
+  expect(next.getSnapshot().lastFullSyncAt).toBeUndefined();
+  expect(await new HistoryLedger(x.storage).read()).toMatchObject({
+    claims: [{ id: 'local', userId: 'A' }],
+    accounts: [
+      { enabled: true, requests: [], facts: [{ id: 'local', revision: 1 }] },
+    ],
+  });
+  expect(x.store.getSnapshot().data.history).toEqual([w('local')]);
+  await next.setAccount('A', api);
+  expect(next.getSnapshot().status).toBe('synced');
+  expect(next.getSnapshot().lastFullSyncAt).toEqual(expect.any(Number));
+  expect(x.server.calls).toBe(1);
+});
+
+it('does not expose a staged receipt after restart when the journal cannot be rolled back', async () => {
+  const x = await setup();
+  const api = x.server.api('A');
+  const t0 = 1800000000000;
+  const t1 = t0 + 60000;
+  const clock = jest.spyOn(Date, 'now').mockReturnValue(t0);
+  try {
+    await x.engine.setAccount('A', api);
+    await x.engine.enable();
+    const before = await new HistoryLedger(x.storage).read();
+    const keys = historyCompletionKeys('A');
+    const write = x.storage.setItem;
+    const read = x.storage.getItem;
+    let fault = false;
+    x.storage.setItem = async (k, v) => {
+      if (fault && (k === keys.receipt || k === keys.journal))
+        throw new Error('optional writes unavailable');
+      await write(k, v);
+      if (k === keys.receipt && Number(v) === t1) {
+        fault = true;
+        await x.engine.setAccount(null);
+      }
+    };
+    x.storage.getItem = async (k) => {
+      if (fault && k === keys.receipt) throw new Error('readback unavailable');
+      return read(k);
+    };
+    clock.mockReturnValue(t1);
+    await x.engine.request();
+    expect(fault).toBe(true);
+    // Raw candidate is present despite the readback failure, but remains fenced.
+    expect(x.values.get(keys.receipt)).toBe(String(t1));
+    expect(await new HistoryLedger(x.storage).completion('A')).toBe(t0);
+    expect(await new HistoryLedger(x.storage).read()).toEqual(before);
+    fault = false;
+    const reopened = x.create();
+    await reopened.setAccount('A', {
+      ...api,
+      pull: async () => {
+        throw new Error('offline');
+      },
+    });
+    expect(reopened.getSnapshot().lastFullSyncAt).toBe(t0);
+    await reopened.setAccount('B', x.server.api('B'));
+    expect(reopened.getSnapshot().lastFullSyncAt).toBeUndefined();
   } finally {
     clock.mockRestore();
   }

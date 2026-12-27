@@ -1,5 +1,30 @@
 # CRESUM shift status
 
+## 2026-12-27 — C14-01 receipt persistence correction
+
+Lead (Agent A) • [#639](https://github.com/FazuzuDE/CRESUM/issues/639)
+• work/issue-639-receipt-fix • base `f5d590199159d16319e878685d9d3ead216f87ee`.
+[#640](https://github.com/FazuzuDE/CRESUM/pull/640) merged externally; PR CI
+13/13 and [exact develop CI 13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/52025225558).
+[Lead review](https://github.com/FazuzuDE/CRESUM/pull/640#issuecomment-8104492877)
+identified a reproducible optional receipt failure before that merge. Owner
+assigned the corrective patch to Lead. Keep #641 preparation separate and
+wait for the correction's exact post-merge CI before the next versioned PR.
+
+The correction isolates optional receipt writes from mandatory reconciliation
+metadata; the previous-time journal fences candidates across readback errors,
+invalidation and interruption. Core history, claims, request recovery, existing
+screen design and locale strings are unchanged. Legacy embedded time is
+ignored until another confirmed exchange; actual device and live-service
+acceptance remain separate. Focused local coordinator, conflict resolution,
+mounted sync and panel tests passed (76 tests), including staged-write and
+finalization readback faults, truncated metadata, persistent optional-store
+failure and held-pull/new-save rerun. TypeScript, scoped ESLint, Prettier and
+localization contracts passed (4725 candidates, zero unclassified).
+Local online Expo check hit an HTTP proxy timeout; retain the mandatory
+online Expo and full parallel checks on the actual stamped PR head.
+See [sync contract](../CLOUD_SYNC.md).
+
 ## 2026-12-26 — C14-01 history sync status
 
 Draft #640 follow-up • [Jest 3/6](https://github.com/FazuzuDE/CRESUM/actions/runs/52015216330/job/160826710666)
