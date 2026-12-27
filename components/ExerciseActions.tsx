@@ -185,10 +185,19 @@ export function ExerciseActions(props: Panel) {
     </>
   );
 }
-function Report({ exercise, name, phase, changePhase, close }: Panel) {
+function Report({
+  exercise,
+  name,
+  phase: initialPhase,
+  changePhase,
+  close,
+}: Panel) {
   const { t, locale } = useLocalization(),
     s = useStyles(),
-    { model } = useExerciseCharacter();
+    { model: currentModel } = useExerciseCharacter();
+  // Retain the report target with its draft even if a buffered frame loads later.
+  const [model] = useState(currentModel);
+  const [phase, setPhase] = useState(initialPhase);
   const [kind, pick] = useState('art');
   const [section, setSection] = useState<
     'setup' | 'movement' | 'checks' | 'mistakes'
@@ -242,7 +251,10 @@ function Report({ exercise, name, phase, changePhase, close }: Panel) {
             { value: 'FINISH', label: t('technique.finish') },
           ]}
           value={phase}
-          onChange={changePhase}
+          onChange={(value) => {
+            setPhase(value);
+            changePhase(value);
+          }}
         />
       ) : guide ? (
         <View style={s.sections}>
