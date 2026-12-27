@@ -1,5 +1,45 @@
 # CRESUM shift status
 
+## 2026-12-27 — Portability workload and competitive delivery
+
+Verified base `067c42560f6cad3e767eaa7084fc6a1b592062f2`, version 0.6.42;
+[#642 PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52028868809)
+and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52030755993)
+both 13/13. Issue #639 closed. Lead owns #643, the synthetic portability
+load regression and [43-ID delivery index](../COMPETITIVE_DELIVERY_STATUS.md).
+Focused rebased tests 45/45, TypeScript, scoped lint, formatting and i18n
+passed. Heavy full-backup refusal preserves the previous verified archive;
+native performance and capacity remain separate. Agent B retains #641.
+Lead #644 has a separate verified checkpoint `c1e7712ad5b04033f84368fce56462914acf61b8`
+for stale file actions and the actual web CSV identity regression; 29/29 focused tests,
+three web widths, not merged. Revalidate exact base and respective tests before
+publication; one numbered PR at a time, exact post-merge CI before the next.
+
+## 2026-12-27 — C14-01 receipt persistence correction
+
+Lead (Agent A) • [#639](https://github.com/FazuzuDE/CRESUM/issues/639)
+• work/issue-639-receipt-fix • base `f5d590199159d16319e878685d9d3ead216f87ee`.
+[#640](https://github.com/FazuzuDE/CRESUM/pull/640) merged externally; PR CI
+13/13 and [exact develop CI 13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/52025225558).
+[Lead review](https://github.com/FazuzuDE/CRESUM/pull/640#issuecomment-8104492877)
+identified a reproducible optional receipt failure before that merge. Owner
+assigned the corrective patch to Lead. Keep #641 preparation separate and
+wait for the correction's exact post-merge CI before the next versioned PR.
+
+The correction isolates optional receipt writes from mandatory reconciliation
+metadata; the previous-time journal fences candidates across readback errors,
+invalidation and interruption. Core history, claims, request recovery, existing
+screen design and locale strings are unchanged. Legacy embedded time is
+ignored until another confirmed exchange; actual device and live-service
+acceptance remain separate. Focused local coordinator, conflict resolution,
+mounted sync and panel tests passed (76 tests), including staged-write and
+finalization readback faults, truncated metadata, persistent optional-store
+failure and held-pull/new-save rerun. TypeScript, scoped ESLint, Prettier and
+localization contracts passed (4725 candidates, zero unclassified).
+Local online Expo check hit an HTTP proxy timeout; retain the mandatory
+online Expo and full parallel checks on the actual stamped PR head.
+See [sync contract](../CLOUD_SYNC.md).
+
 ## 2026-12-26 — C14-01 history sync status
 
 Draft #640 follow-up • [Jest 3/6](https://github.com/FazuzuDE/CRESUM/actions/runs/52015216330/job/160826710666)
