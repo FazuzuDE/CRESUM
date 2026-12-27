@@ -19,7 +19,7 @@ requirements is not integration of their implementations.
 
 - Keep the single numbered PR queue; verify the exact previous merge SHA,
   existing mandatory CI, and all applicable visual/content/device gates.
-- C14-01 correction is the immediate integration gate ([#642](https://github.com/FazuzuDE/CRESUM/pull/642)).
+- C14-01 correction [#642](https://github.com/FazuzuDE/CRESUM/pull/642) is integrated; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52030755993) passed 13/13.
   Agent A prepares the independent portability regression ([#643](https://github.com/FazuzuDE/CRESUM/issues/643))
   while Agent B owns the exercise actions/feedback design and implementation
   ([#641](https://github.com/FazuzuDE/CRESUM/issues/641)). Recheck the live queue;
@@ -36,13 +36,13 @@ requirements is not integration of their implementations.
 
 | ID     | Verified evidence / remaining acceptance                                                                                                                                                                          |
 | ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| C14-01 | #640 merged. #642 corrects receipt isolation and stale completion; require its exact PR and integrated CI. Live account/native acceptance separate.                                                               |
+| C14-01 | #640 and corrective #642 merged; exact PR and develop CI 13/13. Receipt isolation and stale completion are covered. Live account/native acceptance separate.                                                      |
 | C18-01 | Existing mounted multi-year History/calendar/Progress tests; #643 adds CSV, notes and backup workload/guard evidence. Native performance remains open; heavy full backup capacity gap is documented.              |
 | C18-02 | #615 visual comparison tooling; #622/#632/#638 actual web captures. Comparable device action counts, time, frame rate and accessibility before/after remain open.                                                 |
 | C20-01 | Rest/audio contracts exist; real music, Bluetooth, locked/background iOS and Android audio route and volume acceptance are still open.                                                                            |
 | C20-02 | #603/#604/#624 cover expired auth, offline history, filters, charts and same-minute freshness. Complete the physical library, Live Activity and widget-migration matrix; no global completion claim.              |
 | C22-01 | #610/#611 and V11 tests cover gesture/entry effects; verify actual saved sound, haptic and notification behavior across relaunch, permissions, theme and update on devices.                                       |
-| C24-01 | Current Hevy/Strong/CRESUM import, review, duplicate protection and backup are foundations. Guided transfer UX, mixed/partial outcomes and verified device file flows remain. Reuse #643 fixtures.                |
+| C24-01 | Existing import/review/duplicate protection and backup; #644 checkpoint fixes stale file actions and web CSV identity, not merged. Guided transfer UX and native file acceptance remain. Reuse #643 fixtures.     |
 | C26-01 | #641 reserved for technique/artwork feedback and exercise actions. Verify exact visible variant/phase, optional diagnostics, privacy and approved rendered design. Do not duplicate feedback flow.                |
 | C26-02 | #635 verifies staged backup/CSV bytes and feedback ZIP inventory/content. #643 exercises large archive safe refusal; visual-source archive completeness and heavy native capacity are separate outstanding gates. |
 
