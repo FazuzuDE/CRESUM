@@ -187,6 +187,22 @@ independently writable even with a corrupt ledger. Both are excluded from file
 exports and retained across local reset, preventing known-account history from
 being reassigned and preventing immediate cloud repopulation after reset.
 
+Completion-status metadata (C14-01 follow-up) is isolated from this critical
+ledger. For each account, the two bounded optional keys contain the last
+confirmed epoch-millisecond receipt and a journal holding the previous receipt.
+A verified pending journal exposes only that previous time on restart, even
+if the candidate write persisted before an error. Verify the candidate,
+account/epoch, complete queue and local-history/rerun fences before committing
+the journal. On invalidation or readback failure, leave or restore the
+previous-time fence; a malformed or inaccessible optional receipt is unknown.
+If the optional store is completely unavailable, do not claim a newly verified
+time. The exchange may still be confirmed independently of the display time.
+The 0.6.40 embedded timestamp is deliberately ignored; the next confirmed
+exchange produces a fresh receipt. Older core ledgers remain readable and
+retain claims, facts, requests and resolutions. Like the ledger, this local
+metadata is not included in portable backup/export and is account-scoped.
+Physical device and live-service acceptance are separate from synthetic tests.
+
 Eligible local history is assigned to the enabled account before the first pull,
 so interrupted pulls cannot leave it available for another account to claim.
 Pull/merge occurs before pushing. Add distinct snapshots; replace/remove only

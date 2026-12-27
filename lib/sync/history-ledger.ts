@@ -5,6 +5,10 @@ import {
   type IntentToken,
 } from './model';
 import { serializeSync, writeVerified, type SyncStorage } from './storage';
+import {
+  readHistoryCompletion,
+  saveHistoryCompletion,
+} from './history-completion';
 export const HISTORY_LEDGER_KEY = 'cresum_history_sync_v1';
 export const HISTORY_PAUSE_KEY = 'cresum_history_sync_pause_v1';
 export type HistoryFact = {
@@ -23,7 +27,6 @@ export type PendingHistoryRequest = {
 export type HistoryAccount = {
   userId: string;
   enabled: boolean;
-  lastFullSyncAt?: number;
   facts: HistoryFact[];
   requests: PendingHistoryRequest[];
   resolutions?: HistoryResolutionIntent[];
@@ -80,13 +83,10 @@ function parse(raw: string): HistoryLedgerDocument {
       !Array.isArray(a.requests)
     )
       throw new SyncMetadataError();
-    // Older ledgers have no timestamp. A damaged optional display value
-    // must not prevent recovery of a workout or an in-flight mutation.
-    if (
-      !positiveInteger(a.lastFullSyncAt) ||
-      a.lastFullSyncAt > 8640000000000000
-    )
-      delete a.lastFullSyncAt;
+    // 0.6.40 embedded an unverified display receipt in this critical ledger.
+    // Never recover it as proof of a full exchange. Leave claims, requests,
+    // facts and resolutions intact; the next ordinary core write drops it.
+    delete a.lastFullSyncAt;
     users.add(a.userId);
     const facts = new Set<string>(),
       requests = new Set<string>();
@@ -185,33 +185,26 @@ export class HistoryLedger {
       await writeVerified(this.storage, HISTORY_LEDGER_KEY, raw);
     });
   }
+  completion(userId: string): Promise<number | undefined> {
+    return serializeSync(this.storage, () =>
+      readHistoryCompletion(this.storage, userId),
+    );
+  }
   recordCompletion(userId: string, allowed: () => boolean) {
     return serializeSync(this.storage, async () => {
       const doc = await this.load();
-      const account = historyAccount(doc, userId);
+      const account = doc.accounts.find((a) => a.userId === userId);
       if (
         !allowed() ||
-        !account.enabled ||
+        !account?.enabled ||
         account.requests.length ||
         account.resolutions?.length ||
         account.facts.some((f) => f.conflict)
       )
-        return;
-      const previous = JSON.stringify(doc);
-      const stamp = Date.now();
-      account.lastFullSyncAt = stamp;
-      await writeVerified(
-        this.storage,
-        HISTORY_LEDGER_KEY,
-        JSON.stringify(doc),
-      );
-      // Hold the same storage lock until we know the cycle is still valid.
-      // No new account or reset write can be overwritten by this rollback.
-      if (!allowed()) {
-        await writeVerified(this.storage, HISTORY_LEDGER_KEY, previous);
-        return;
-      }
-      return stamp;
+        return { complete: false as const };
+      // The display receipt has no authority over the reconciliation ledger.
+      // Keep the storage lock across staging, validation and rollback.
+      return saveHistoryCompletion(this.storage, userId, allowed);
     });
   }
   paused(): Promise<boolean> {
