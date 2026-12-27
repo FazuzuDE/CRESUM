@@ -1,5 +1,27 @@
 # CRESUM shift status
 
+## 2026-12-27 — Foreground rest completion feedback
+
+Verified develop `d7a801d1c29b5348400c67e4af332235234c06be` (0.6.47),
+[#647 exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52037655678)
+and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52039736915)
+both 13/13. Issue #644 closed. Lead owns [#648](https://github.com/FazuzuDE/CRESUM/issues/648)
+on work/issue-648. Mounted App red test reproduced no rest haptic after
+leaving Workout for Home. The application-level committed rest observer
+now owns the same foreground haptic once per observed deadline; deadline
+changes, background, resumed/expired rests and unmounts are fenced.
+No UI, storage, locale, permission or audio policy changes. Actual native
+haptic, music, Bluetooth and background acceptance remain separate. Six
+focused suites passed 34/34 including mounted App navigation and timer
+recovery; TypeScript, scoped lint, formatting and version guard passed.
+Local online Expo check hit an HTTP proxy timeout; full online CI is mandatory.
+
+Separate #646 WIP `f38456fb204edbcb7accf755ecc3060cbb424453` (35/35 focused,
+10,000 synthetic grouped records and unchanged repeat zero additions).
+Private proposed conflict-review UI still awaits owner approval; no
+production UI or new locale labels. Agent B retains #641. Keep one
+versioned PR and exact integrated CI before the next.
+
 ## 2026-12-27 — C24-01 transfer safety
 
 Verified base `290af6db3c01d98d63ed17f72fcec31c547682f9` (0.6.45),
