@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'Podijeli s privicima',
   'feedback.attachmentError':
     'Datoteke nisu dodane. Provjeri ograničenja i pokušaj ponovno.',
+  'exerciseAction.notes': 'Bilješke',
+  'exerciseAction.weight': 'Težina',
+  'exerciseAction.report': 'Prijavi',
+  'gym.new': 'Nova teretana',
+  'exerciseAction.art': 'Ilustracija',
+  'gym.saved': 'Spremljeno',
   'gym.title': 'Teretane',
   'gym.next': 'Teretana za sljedeći trening',
   'gym.none': 'Bez teretane',

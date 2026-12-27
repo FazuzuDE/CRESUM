@@ -6,6 +6,7 @@ import Animated, {
   useAnimatedStyle,
   useSharedValue,
   withTiming,
+  withSequence,
 } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';
 import { radius } from '@/lib/theme';
@@ -19,6 +20,7 @@ export function SlidingSelection({
   color,
   opacity = 1,
   disabled = false,
+  liquid = false,
   children,
 }: {
   count: number;
@@ -27,6 +29,7 @@ export function SlidingSelection({
   color: string;
   opacity?: number;
   disabled?: boolean;
+  liquid?: boolean;
   children: ReactNode;
 }) {
   const reduced = useReducedMotionPreference();
@@ -40,18 +43,40 @@ export function SlidingSelection({
   const selectedCell = useSharedValue(selected);
 
   useLayoutEffect(() => {
+    const previous = selectedCell.get();
     selectedCell.set(selected);
-    if (!dragging.get()) {
-      position.set(
-        reduced ? selected : withTiming(selected, { duration: 210 }),
+    if (
+      liquid &&
+      !reduced &&
+      !dragging.get() &&
+      previous !== selected &&
+      selected >= 0
+    ) {
+      lifted.set(
+        withSequence(
+          withTiming(1, { duration: 95 }),
+          withTiming(0, { duration: 160 }),
+        ),
       );
     }
-  }, [dragging, position, reduced, selected, selectedCell]);
+    if (!dragging.get()) {
+      position.set(
+        reduced || selected < 0 || previous < 0
+          ? selected
+          : withTiming(selected, { duration: 210 }),
+      );
+    }
+  }, [dragging, position, reduced, selected, selectedCell, liquid, lifted]);
 
   const highlight = useAnimatedStyle(() => ({
     transform: [
       { translateX: position.get() * cell },
-      { scale: 1 + lifted.get() * 0.1 },
+      ...(liquid
+        ? [
+            { scaleX: 1 + lifted.get() * 0.2 },
+            { scaleY: 1 + lifted.get() * 0.045 },
+          ]
+        : [{ scale: 1 + lifted.get() * 0.1 }]),
     ],
     opacity: opacity + (1 - opacity) * lifted.get(),
   }));

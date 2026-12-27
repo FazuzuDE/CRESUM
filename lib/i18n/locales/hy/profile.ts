@@ -44,6 +44,12 @@ export default {
   'feedback.shareWithMedia': 'Կիսվել կցորդներով',
   'feedback.attachmentError':
     'Չհաջողվեց ավելացնել ֆայլերը։ Ստուգեք սահմանաչափերը և կրկին փորձեք։',
+  'exerciseAction.notes': 'Նշումներ',
+  'exerciseAction.weight': 'Քաշ',
+  'exerciseAction.report': 'Հայտնել',
+  'gym.new': 'Նոր մարզասրահ',
+  'exerciseAction.art': 'Նկար',
+  'gym.saved': 'Պահպանված է',
   'gym.title': 'Մարզասրահներ',
   'gym.next': 'Հաջորդ մարզման մարզասրահը',
   'gym.none': 'Առանց մարզասրահի',

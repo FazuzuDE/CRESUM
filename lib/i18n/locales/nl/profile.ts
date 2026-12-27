@@ -45,6 +45,12 @@ export default {
   'feedback.shareWithMedia': 'Delen met bijlagen',
   'feedback.attachmentError':
     'De bestanden konden niet worden toegevoegd. Controleer de limieten en probeer het opnieuw.',
+  'exerciseAction.notes': 'Notities',
+  'exerciseAction.weight': 'Gewicht',
+  'exerciseAction.report': 'Melden',
+  'gym.new': 'Nieuwe sportschool',
+  'exerciseAction.art': 'Afbeelding',
+  'gym.saved': 'Opgeslagen',
   'gym.title': 'Sportscholen',
   'gym.next': 'Sportschool voor de volgende training',
   'gym.none': 'Geen sportschool',

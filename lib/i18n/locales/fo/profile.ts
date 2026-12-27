@@ -43,6 +43,12 @@ export default {
   'feedback.shareWithMedia': 'Deil við viðfestum fílum',
   'feedback.attachmentError':
     'Kundi ikki leggja fílur aftrat. Kanna mørkini og royn aftur.',
+  'exerciseAction.notes': 'Notur',
+  'exerciseAction.weight': 'Vekt',
+  'exerciseAction.report': 'Boða frá',
+  'gym.new': 'Nýggj venjingarmiðstøð',
+  'exerciseAction.art': 'Mynd',
+  'gym.saved': 'Goymt',
   'gym.title': 'Venjingarmiðstøðir',
   'gym.next': 'Venjingarmiðstøð til næsta venjingartíma',
   'gym.none': 'Ongin venjingarmiðstøð',

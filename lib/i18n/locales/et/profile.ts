@@ -44,6 +44,12 @@ export default {
   'feedback.shareWithMedia': 'Jaga koos manustega',
   'feedback.attachmentError':
     'Faile ei õnnestunud lisada. Kontrolli piiranguid ja proovi uuesti.',
+  'exerciseAction.notes': 'Märkmed',
+  'exerciseAction.weight': 'Raskus',
+  'exerciseAction.report': 'Teata',
+  'gym.new': 'Uus jõusaal',
+  'exerciseAction.art': 'Illustratsioon',
+  'gym.saved': 'Salvestatud',
   'gym.title': 'Jõusaalid',
   'gym.next': 'Jõusaal järgmiseks treeninguks',
   'gym.none': 'Jõusaali pole valitud',

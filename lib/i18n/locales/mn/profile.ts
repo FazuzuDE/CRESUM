@@ -43,6 +43,12 @@ export default {
   'feedback.shareWithMedia': 'Хавсралттай хуваалцах',
   'feedback.attachmentError':
     'Файлуудыг нэмж чадсангүй. Хязгаарыг шалгаад дахин оролдоно уу.',
+  'exerciseAction.notes': 'Тэмдэглэл',
+  'exerciseAction.weight': 'Жин',
+  'exerciseAction.report': 'Мэдэгдэх',
+  'gym.new': 'Шинэ заал',
+  'exerciseAction.art': 'Зураг',
+  'gym.saved': 'Хадгалсан',
   'gym.title': 'Фитнес заалууд',
   'gym.next': 'Дараагийн бэлтгэл хийх заал',
   'gym.none': 'Заал сонгоогүй',

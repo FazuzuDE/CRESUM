@@ -45,6 +45,12 @@ export default {
   'feedback.shareWithMedia': 'Bendrinti su priedais',
   'feedback.attachmentError':
     'Nepavyko pridėti failų. Patikrinkite, ar neviršyti apribojimai, ir bandykite dar kartą.',
+  'exerciseAction.notes': 'Pastabos',
+  'exerciseAction.weight': 'Svoris',
+  'exerciseAction.report': 'Pranešti',
+  'gym.new': 'Nauja sporto salė',
+  'exerciseAction.art': 'Iliustracija',
+  'gym.saved': 'Išsaugota',
   'gym.title': 'Sporto salės',
   'gym.next': 'Kitos treniruotės sporto salė',
   'gym.none': 'Be sporto salės',

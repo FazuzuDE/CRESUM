@@ -44,6 +44,12 @@ export default {
   'feedback.shareWithMedia': 'Mit Anhängen teilen',
   'feedback.attachmentError':
     'Die Dateien konnten nicht hinzugefügt werden. Prüfe die Limits und versuche es erneut.',
+  'exerciseAction.notes': 'Notizen',
+  'exerciseAction.weight': 'Gewicht',
+  'exerciseAction.report': 'Melden',
+  'gym.new': 'Neues Studio',
+  'exerciseAction.art': 'Abbildung',
+  'gym.saved': 'Gespeichert',
   'gym.title': 'Fitnessstudios',
   'gym.next': 'Studio für das nächste Training',
   'gym.none': 'Kein Studio',

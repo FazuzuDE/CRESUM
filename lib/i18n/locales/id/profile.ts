@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'Bagikan dengan lampiran',
   'feedback.attachmentError':
     'File tidak dapat ditambahkan. Periksa batasnya, lalu coba lagi.',
+  'exerciseAction.notes': 'Catatan',
+  'exerciseAction.weight': 'Beban',
+  'exerciseAction.report': 'Laporkan',
+  'gym.new': 'Gym baru',
+  'exerciseAction.art': 'Ilustrasi',
+  'gym.saved': 'Tersimpan',
   'gym.title': 'Gym',
   'gym.next': 'Gym untuk latihan berikutnya',
   'gym.none': 'Tanpa gym',

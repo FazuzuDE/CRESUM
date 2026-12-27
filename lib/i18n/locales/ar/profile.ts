@@ -41,6 +41,12 @@ export default {
   'feedback.shareWithMedia': 'المشاركة مع المرفقات',
   'feedback.attachmentError':
     'تعذّرت إضافة الملفات. تحقّق من الحدود وحاول مرة أخرى.',
+  'exerciseAction.notes': 'ملاحظات',
+  'exerciseAction.weight': 'الوزن',
+  'exerciseAction.report': 'إبلاغ',
+  'gym.new': 'صالة جديدة',
+  'exerciseAction.art': 'رسم توضيحي',
+  'gym.saved': 'تم الحفظ',
   'gym.title': 'الصالات الرياضية',
   'gym.next': 'الصالة للتمرين القادم',
   'gym.none': 'بدون صالة',

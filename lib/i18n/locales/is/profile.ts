@@ -43,6 +43,12 @@ export default {
   'feedback.shareWithMedia': 'Deila með viðhengjum',
   'feedback.attachmentError':
     'Ekki tókst að bæta skránum við. Athugaðu takmörkin og reyndu aftur.',
+  'exerciseAction.notes': 'Glósur',
+  'exerciseAction.weight': 'Þyngd',
+  'exerciseAction.report': 'Tilkynna',
+  'gym.new': 'Ný líkamsræktarstöð',
+  'exerciseAction.art': 'Mynd',
+  'gym.saved': 'Vistað',
   'gym.title': 'Líkamsræktarstöðvar',
   'gym.next': 'Líkamsræktarstöð fyrir næstu æfingu',
   'gym.none': 'Engin líkamsræktarstöð',

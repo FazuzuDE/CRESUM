@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'Condividi con allegati',
   'feedback.attachmentError':
     'Impossibile aggiungere i file. Controlla i limiti e riprova.',
+  'exerciseAction.notes': 'Note',
+  'exerciseAction.weight': 'Peso',
+  'exerciseAction.report': 'Segnala',
+  'gym.new': 'Nuova palestra',
+  'exerciseAction.art': 'Illustrazione',
+  'gym.saved': 'Salvato',
   'gym.title': 'Palestre',
   'gym.next': 'Palestra per il prossimo allenamento',
   'gym.none': 'Nessuna palestra',

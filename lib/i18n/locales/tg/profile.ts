@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'Мубодила бо замимаҳо',
   'feedback.attachmentError':
     'Файлҳо илова нашуданд. Маҳдудиятҳоро санҷед ва дубора кӯшиш кунед.',
+  'exerciseAction.notes': 'Қайдҳо',
+  'exerciseAction.weight': 'Вазн',
+  'exerciseAction.report': 'Хабар',
+  'gym.new': 'Толори нав',
+  'exerciseAction.art': 'Расм',
+  'gym.saved': 'Сабт шуд',
   'gym.title': 'Толорҳои варзишӣ',
   'gym.next': 'Толор барои тамрини навбатӣ',
   'gym.none': 'Бе толор',

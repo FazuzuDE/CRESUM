@@ -41,6 +41,12 @@ export default {
   'feedback.shareWithMedia': 'שיתוף עם קבצים מצורפים',
   'feedback.attachmentError':
     'לא ניתן להוסיף את הקבצים. כדאי לבדוק את המגבלות ולנסות שוב.',
+  'exerciseAction.notes': 'הערות',
+  'exerciseAction.weight': 'משקל',
+  'exerciseAction.report': 'דיווח',
+  'gym.new': 'חדר כושר חדש',
+  'exerciseAction.art': 'איור',
+  'gym.saved': 'נשמר',
   'gym.title': 'חדרי כושר',
   'gym.next': 'חדר כושר לאימון הבא',
   'gym.none': 'ללא חדר כושר',

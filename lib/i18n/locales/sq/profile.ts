@@ -43,6 +43,12 @@ export default {
   'feedback.shareWithMedia': 'Ndaj me bashkëngjitjet',
   'feedback.attachmentError':
     'Skedarët nuk u shtuan. Kontrollo kufijtë dhe provo përsëri.',
+  'exerciseAction.notes': 'Shënime',
+  'exerciseAction.weight': 'Pesha',
+  'exerciseAction.report': 'Raporto',
+  'gym.new': 'Palestër e re',
+  'exerciseAction.art': 'Ilustrim',
+  'gym.saved': 'U ruajt',
   'gym.title': 'Palestrat',
   'gym.next': 'Palestra për stërvitjen e radhës',
   'gym.none': 'Pa palestër',

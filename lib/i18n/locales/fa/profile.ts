@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'اشتراک با پیوست‌ها',
   'feedback.attachmentError':
     'افزودن فایل‌ها ممکن نشد. محدودیت‌ها را بررسی کنید و دوباره تلاش کنید.',
+  'exerciseAction.notes': 'یادداشت',
+  'exerciseAction.weight': 'وزن',
+  'exerciseAction.report': 'گزارش',
+  'gym.new': 'باشگاه جدید',
+  'exerciseAction.art': 'تصویر',
+  'gym.saved': 'ذخیره شد',
   'gym.title': 'باشگاه‌ها',
   'gym.next': 'باشگاه برای تمرین بعدی',
   'gym.none': 'بدون باشگاه',

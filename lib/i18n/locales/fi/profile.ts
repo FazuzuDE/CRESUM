@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'Jaa liitteineen',
   'feedback.attachmentError':
     'Tiedostojen lisääminen epäonnistui. Tarkista rajat ja yritä uudelleen.',
+  'exerciseAction.notes': 'Muistio',
+  'exerciseAction.weight': 'Paino',
+  'exerciseAction.report': 'Ilmoita',
+  'gym.new': 'Uusi kuntosali',
+  'exerciseAction.art': 'Kuva',
+  'gym.saved': 'Tallennettu',
   'gym.title': 'Kuntosalit',
   'gym.next': 'Seuraavan treenin kuntosali',
   'gym.none': 'Ei kuntosalia',

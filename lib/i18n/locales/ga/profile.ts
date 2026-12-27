@@ -45,6 +45,12 @@ export default {
   'feedback.shareWithMedia': 'Comhroinn leis na ceangaltáin',
   'feedback.attachmentError':
     'Níorbh fhéidir na comhaid a chur leis. Seiceáil na teorainneacha agus bain triail eile as.',
+  'exerciseAction.notes': 'Nótaí',
+  'exerciseAction.weight': 'Meáchan',
+  'exerciseAction.report': 'Tuairisc',
+  'gym.new': 'Giomnáisiam nua',
+  'exerciseAction.art': 'Léaráid',
+  'gym.saved': 'Sábháilte',
   'gym.title': 'Ionaid aclaíochta',
   'gym.next': 'Ionad aclaíochta don chéad seisiún eile',
   'gym.none': 'Gan ionad aclaíochta',

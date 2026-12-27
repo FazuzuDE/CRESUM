@@ -44,6 +44,12 @@ export default {
   'feedback.shareWithMedia': '添付ファイルと共有',
   'feedback.attachmentError':
     'ファイルを追加できませんでした。上限を確認して、もう一度お試しください。',
+  'exerciseAction.notes': 'メモ',
+  'exerciseAction.weight': '重量',
+  'exerciseAction.report': '報告',
+  'gym.new': '新しいジム',
+  'exerciseAction.art': 'イラスト',
+  'gym.saved': '保存済み',
   'gym.title': 'ジム',
   'gym.next': '次回のワークアウトで使うジム',
   'gym.none': 'ジムなし',

@@ -113,3 +113,102 @@ it('preserves device gym context when cloud history replaces a workout', async (
   ).toBe(true);
   expect(store.getSnapshot().data.history[0].gym).toEqual(completed.gym);
 });
+
+it('creates an empty shared gym, keeps explicit scales by variant and unit, and reorders by stable id', async () => {
+  const { store, storage } = await setup();
+  const gyms = () => store.getSnapshot().data.gyms!;
+  await store.changeGyms({ create: ' North ' });
+  const first = gyms().profiles[0];
+  expect(first.name).toBe('North');
+  expect(first.weights).toBeUndefined();
+  expect(gyms().selectedId).toBe(first.id);
+  expect(await store.changeGyms({ create: 'North' })).toBe(false);
+  const action = {
+    weight: {
+      id: first.id,
+      exerciseId: 'machine-shoulder-press',
+      unit: 'kg' as const,
+      value: [500, 750, 1250],
+    },
+  };
+  storage.setItem.mockRejectedValueOnce(new Error('offline storage failure'));
+  expect(await store.changeGyms(action)).toBe(false);
+  expect(gyms().profiles[0].weights).toBeUndefined();
+  expect(await store.changeGyms(action)).toBe(true);
+  expect(
+    await store.changeGyms({ weight: { ...action.weight, value: [500, 500] } }),
+  ).toBe(false);
+  await store.changeGyms({ id: first.id, save: north });
+  await store.changeGyms({ create: 'South' });
+  const other = gyms().profiles[1];
+  expect(other.weights).toBeUndefined();
+  await store.changeGyms({ move: other.id, to: 0 });
+  await store.load();
+  expect(gyms().profiles.map((g) => g.id)).toEqual([other.id, first.id]);
+  expect(gyms().selectedId).toBe(other.id);
+  expect(gyms().profiles[1].weights).toEqual({
+    'machine-shoulder-press': { kg: [500, 750, 1250] },
+  });
+  expect(await store.changeGyms({ remove: first.id })).toBe(true);
+  expect(await store.changeGyms(action)).toBe(false);
+  expect(gyms().profiles[0].weights).toBeUndefined();
+});
+
+it('isolates kg, lb, bar setup and snapshots, including full backup and recovery', async () => {
+  const { store, storage } = await setup();
+  await store.changeGyms({ create: 'Studio' });
+  const id = store.getSnapshot().data.gyms!.selectedId!;
+  const bar = {
+    bar: '20',
+    pairs: ['1', '2', '1', '1', '0', '0', '0', '0', '0', '0'],
+  };
+  expect(
+    await store.changeGyms({
+      weight: { id, exerciseId: bench, unit: 'kg', value: bar },
+    }),
+  ).toBe(true);
+  expect(
+    await store.changeGyms({
+      weight: { id, exerciseId: bench, unit: 'lb', value: bar },
+    }),
+  ).toBe(false);
+  const exerciseId = 'machine-shoulder-press';
+  expect(
+    await store.changeGyms({
+      weight: { id, exerciseId, unit: 'kg', value: 2.5 },
+    }),
+  ).toBe(true);
+  expect(
+    await store.changeGyms({
+      weight: { id, exerciseId, unit: 'lb', value: 10 },
+    }),
+  ).toBe(true);
+  store.start(template);
+  await store.waitForPendingWrites();
+  expect(
+    await store.changeGyms({
+      weight: { id, exerciseId, unit: 'kg', value: 5 },
+    }),
+  ).toBe(true);
+  const backup = await parseLocalBackup(await createLocalBackup(storage));
+  const recovered = await new WorkoutRepository({
+    ...storage,
+    getItem: async (key) => backup.values[key] ?? null,
+  }).load();
+  expect(recovered.gyms?.profiles[0].weights).toEqual({
+    [bench]: { kg: bar },
+    [exerciseId]: { kg: 5, lb: 10 },
+  });
+  expect(recovered.activeWorkout?.gym?.weights?.[exerciseId]).toEqual({
+    kg: 2.5,
+    lb: 10,
+  });
+  store.updateWorkout(
+    (active) =>
+      toggleSet(updateSet(active, 0, 0, { weight: '50', reps: '10' }), 0, 0)
+        .session,
+  );
+  expect((await store.finish())?.gym?.weights).toEqual({
+    [bench]: { kg: bar },
+  });
+});

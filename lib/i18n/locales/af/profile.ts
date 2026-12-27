@@ -44,6 +44,12 @@ export default {
   'feedback.shareWithMedia': 'Deel met aanhegsels',
   'feedback.attachmentError':
     'Kon nie die lêers byvoeg nie. Kontroleer die perke en probeer weer.',
+  'exerciseAction.notes': 'Notas',
+  'exerciseAction.weight': 'Gewig',
+  'exerciseAction.report': 'Meld',
+  'gym.new': 'Nuwe gimnasium',
+  'exerciseAction.art': 'Illustrasie',
+  'gym.saved': 'Gestoor',
   'gym.title': 'Gimnasiums',
   'gym.next': 'Gimnasium vir die volgende oefensessie',
   'gym.none': 'Geen gimnasium nie',

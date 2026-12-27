@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'Partager avec les pièces jointes',
   'feedback.attachmentError':
     'Impossible d’ajouter les fichiers. Vérifiez les limites et réessayez.',
+  'exerciseAction.notes': 'Notes',
+  'exerciseAction.weight': 'Poids',
+  'exerciseAction.report': 'Signaler',
+  'gym.new': 'Nouvelle salle',
+  'exerciseAction.art': 'Illustration',
+  'gym.saved': 'Enregistré',
   'gym.title': 'Salles de sport',
   'gym.next': 'Salle pour la prochaine séance',
   'gym.none': 'Aucune salle',

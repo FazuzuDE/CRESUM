@@ -45,6 +45,12 @@ export default {
   'feedback.shareWithMedia': 'Κοινοποίηση με συνημμένα',
   'feedback.attachmentError':
     'Δεν ήταν δυνατή η προσθήκη των αρχείων. Έλεγξε τα όρια και δοκίμασε ξανά.',
+  'exerciseAction.notes': 'Σημειώσεις',
+  'exerciseAction.weight': 'Βάρος',
+  'exerciseAction.report': 'Αναφορά',
+  'gym.new': 'Νέο γυμναστήριο',
+  'exerciseAction.art': 'Εικόνα',
+  'gym.saved': 'Αποθηκεύτηκε',
   'gym.title': 'Γυμναστήρια',
   'gym.next': 'Γυμναστήριο για την επόμενη προπόνηση',
   'gym.none': 'Χωρίς γυμναστήριο',

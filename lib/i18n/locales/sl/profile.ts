@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'Deli s prilogami',
   'feedback.attachmentError':
     'Datotek ni bilo mogoče dodati. Preveri omejitve in poskusi znova.',
+  'exerciseAction.notes': 'Opombe',
+  'exerciseAction.weight': 'Teža',
+  'exerciseAction.report': 'Prijavi',
+  'gym.new': 'Nov fitnes',
+  'exerciseAction.art': 'Ilustracija',
+  'gym.saved': 'Shranjeno',
   'gym.title': 'Fitnesi',
   'gym.next': 'Fitnes za naslednji trening',
   'gym.none': 'Brez fitnesa',

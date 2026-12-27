@@ -43,6 +43,12 @@ export default {
   'feedback.shareWithMedia': 'Compartir con anexos',
   'feedback.attachmentError':
     'Non se puideron engadir os ficheiros. Comproba os límites e téntao de novo.',
+  'exerciseAction.notes': 'Notas',
+  'exerciseAction.weight': 'Peso',
+  'exerciseAction.report': 'Avisar',
+  'gym.new': 'Novo ximnasio',
+  'exerciseAction.art': 'Ilustración',
+  'gym.saved': 'Gardado',
   'gym.title': 'Ximnasios',
   'gym.next': 'Ximnasio para o seguinte adestramento',
   'gym.none': 'Sen ximnasio',

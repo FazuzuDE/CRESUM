@@ -45,6 +45,12 @@ export default {
   'feedback.shareWithMedia': 'Comparteix amb els fitxers adjunts',
   'feedback.attachmentError':
     'No s’han pogut afegir els fitxers. Comprova els límits i torna-ho a provar.',
+  'exerciseAction.notes': 'Apunts',
+  'exerciseAction.weight': 'Pes',
+  'exerciseAction.report': 'Avisa',
+  'gym.new': 'Gimnàs nou',
+  'exerciseAction.art': 'Il·lustració',
+  'gym.saved': 'Desat',
   'gym.title': 'Gimnasos',
   'gym.next': 'Gimnàs del proper entrenament',
   'gym.none': 'Sense gimnàs',

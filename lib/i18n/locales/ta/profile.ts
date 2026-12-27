@@ -43,6 +43,12 @@ export default {
   'feedback.shareWithMedia': 'இணைப்புகளுடன் பகிர்',
   'feedback.attachmentError':
     'கோப்புகளைச் சேர்க்க முடியவில்லை. வரம்புகளைச் சரிபார்த்து மீண்டும் முயலவும்.',
+  'exerciseAction.notes': 'குறிப்பு',
+  'exerciseAction.weight': 'எடை',
+  'exerciseAction.report': 'புகார்',
+  'gym.new': 'புதிய உடற்பயிற்சிக் கூடம்',
+  'exerciseAction.art': 'விளக்கப்படம்',
+  'gym.saved': 'சேமித்தது',
   'gym.title': 'உடற்பயிற்சிக் கூடங்கள்',
   'gym.next': 'அடுத்த பயிற்சிக்கான கூடம்',
   'gym.none': 'கூடம் இல்லை',

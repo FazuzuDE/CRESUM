@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'Zdieľať s prílohami',
   'feedback.attachmentError':
     'Súbory sa nepodarilo pridať. Skontrolujte limity a skúste to znova.',
+  'exerciseAction.notes': 'Poznámky',
+  'exerciseAction.weight': 'Váha',
+  'exerciseAction.report': 'Nahlásiť',
+  'gym.new': 'Nová posilňovňa',
+  'exerciseAction.art': 'Ilustrácia',
+  'gym.saved': 'Uložené',
   'gym.title': 'Posilňovne',
   'gym.next': 'Posilňovňa pre najbližší tréning',
   'gym.none': 'Bez posilňovne',

@@ -44,6 +44,12 @@ export default {
   'feedback.shareWithMedia': 'Ibahagi kasama ang mga kalakip',
   'feedback.attachmentError':
     'Hindi naidagdag ang mga file. Suriin ang mga limitasyon at subukan muli.',
+  'exerciseAction.notes': 'Tala',
+  'exerciseAction.weight': 'Bigat',
+  'exerciseAction.report': 'Iulat',
+  'gym.new': 'Bagong gym',
+  'exerciseAction.art': 'Larawan',
+  'gym.saved': 'Na-save',
   'gym.title': 'Mga gym',
   'gym.next': 'Gym para sa susunod na workout',
   'gym.none': 'Walang gym',

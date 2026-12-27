@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'منسلکات کے ساتھ شیئر کریں',
   'feedback.attachmentError':
     'فائلیں شامل نہیں ہو سکیں۔ حد چیک کر کے دوبارہ کوشش کریں۔',
+  'exerciseAction.notes': 'نوٹس',
+  'exerciseAction.weight': 'وزن',
+  'exerciseAction.report': 'رپورٹ',
+  'gym.new': 'نیا جم',
+  'exerciseAction.art': 'تصویر',
+  'gym.saved': 'محفوظ ہو گیا',
   'gym.title': 'جم',
   'gym.next': 'اگلی ورزش کے لیے جم',
   'gym.none': 'کوئی جم نہیں',

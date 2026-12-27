@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'Dela med bilagor',
   'feedback.attachmentError':
     'Det gick inte att lägga till filerna. Kontrollera gränserna och försök igen.',
+  'exerciseAction.notes': 'Anteckn.',
+  'exerciseAction.weight': 'Vikt',
+  'exerciseAction.report': 'Anmäl',
+  'gym.new': 'Nytt gym',
+  'exerciseAction.art': 'Illustration',
+  'gym.saved': 'Sparat',
   'gym.title': 'Gym',
   'gym.next': 'Gym för nästa träningspass',
   'gym.none': 'Inget gym',

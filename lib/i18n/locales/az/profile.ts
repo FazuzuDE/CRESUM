@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'Qoşmalarla paylaş',
   'feedback.attachmentError':
     'Faylları əlavə etmək mümkün olmadı. Hədləri yoxla və yenidən cəhd et.',
+  'exerciseAction.notes': 'Qeydlər',
+  'exerciseAction.weight': 'Çəki',
+  'exerciseAction.report': 'Bildir',
+  'gym.new': 'Yeni zal',
+  'exerciseAction.art': 'Şəkil',
+  'gym.saved': 'Saxlanıldı',
   'gym.title': 'İdman zalları',
   'gym.next': 'Növbəti məşq üçün zal',
   'gym.none': 'Zal seçilməyib',

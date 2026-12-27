@@ -43,6 +43,12 @@ export default {
   'feedback.shareWithMedia': 'له ضمیمو سره شریک کړئ',
   'feedback.attachmentError':
     'فایلونه ورزیات نه شول. ټاکلي حدونه وګورئ او بیا هڅه وکړئ.',
+  'exerciseAction.notes': 'یادښتونه',
+  'exerciseAction.weight': 'وزن',
+  'exerciseAction.report': 'راپور',
+  'gym.new': 'نوی جم',
+  'exerciseAction.art': 'انځور',
+  'gym.saved': 'خوندي شو',
   'gym.title': 'ورزشي تالارونه',
   'gym.next': 'د راتلونکې روزنې تالار',
   'gym.none': 'بې تالاره',

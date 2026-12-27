@@ -6,11 +6,15 @@ import { AppPicker } from '../../components/AppPicker';
 import { LocalizedText } from '../../components/LayoutDirection';
 import { AppButton } from '../../components/AppButton';
 import { Workout } from '../../components/Workout';
+import { AppThemeProvider } from '../../components/AppThemeProvider';
 import { isPressable } from './pressable';
 import { startWorkout, toggleSet } from '../workout-engine';
 import { defaultTemplates, exerciseLibrary } from '../workout-catalog';
 const { act, create } = jest.requireActual('react-test-renderer');
-jest.mock('expo', () => ({ requireOptionalNativeModule: () => null }));
+jest.mock('expo', () => ({
+  ...jest.requireActual('expo'),
+  requireOptionalNativeModule: () => null,
+}));
 jest.mock('../workout-snapshot-id', () => ({
   createWorkoutSnapshotId: () => jest.requireActual('node:crypto').randomUUID(),
 }));
@@ -1054,3 +1058,89 @@ it('reveals the direct ruler on demand without replacing exact uneven plate leve
     dimensions.mockRestore();
   }
 });
+
+it.each(['original', 'bca', 'raw'] as const)(
+  'applies the active gym increment in the actual set editor in %s without changing historical or other-variant weights',
+  async (design) => {
+    const exerciseId = 'machine-shoulder-press';
+    const otherId = 'seated-cable-row';
+    const firstGym = {
+      id: 'a',
+      name: 'Gym A',
+      equipment: [],
+      settings: {},
+      weights: { [exerciseId]: { kg: 2.5, lb: 12.5 } },
+    };
+    const nextGym = {
+      id: 'b',
+      name: 'Gym B',
+      equipment: [],
+      settings: {},
+      weights: { [exerciseId]: { kg: 7.5, lb: 15 } },
+    };
+    const storage = {
+      getItem: async (key: string) =>
+        key === 'cresum.homeDesign.v1' ? design : null,
+      setItem: async () => {},
+    };
+    const check = async (
+      gym: typeof firstGym,
+      variant: string,
+      expected: string,
+    ) => {
+      const seed = startWorkout(
+        { id: 'lead-review', name: 'Synthetic review', exerciseIds: [variant] },
+        exerciseLibrary,
+        1000,
+      );
+      seed.gym = gym;
+      Object.assign(seed.exercises[0].sets[0], {
+        weight: '60',
+        reps: '8',
+        entered: true,
+      });
+      const before = JSON.stringify(seed);
+      function Harness() {
+        const [session, update] = useState(seed);
+        return (
+          <AppThemeProvider storage={storage}>
+            <Workout
+              session={session}
+              history={[]}
+              update={update}
+              finish={() => {}}
+              busy={false}
+              onWeightStepChange={() => {}}
+            />
+          </AppThemeProvider>
+        );
+      }
+      let v: any;
+      await act(async () => {
+        v = create(<Harness />);
+      });
+      try {
+        act(() => button(v, 'Edit set 1 weight')!.props.onPress());
+        const sheet = v.root.findByType(SetEntrySheet);
+        const plus = sheet
+          .findAll(isPressable)
+          .find(
+            (node: any) => node.props.accessibilityLabel === 'Increase weight',
+          );
+        expect(plus).toBeDefined();
+        act(() => plus!.props.onPress());
+        expect(save(v).props.disabled).toBe(false);
+        act(() => save(v).props.onPress());
+        expect(
+          v.root.findByType(Workout).props.session.exercises[0].sets[0].weight,
+        ).toBe(expected);
+        expect(JSON.stringify(seed)).toBe(before);
+      } finally {
+        act(() => v.unmount());
+      }
+    };
+    await check(firstGym, exerciseId, '62.5');
+    await check(nextGym, exerciseId, '67.5');
+    await check(firstGym, otherId, '65');
+  },
+);
