@@ -347,9 +347,9 @@ it('retains a journal and blocks recovery when rollback fails, then permits retr
 });
 
 it('rejects oversized files and invalid sidecar documents', async () => {
-  await expect(parseLocalBackup(' '.repeat(10_000_001))).rejects.toThrow(
-    'valid CRESUM',
-  );
+  await expect(parseLocalBackup(' '.repeat(10_000_001))).rejects.toMatchObject({
+    code: 'backup_processing_limit',
+  });
   const good = JSON.parse(await createLocalBackup(storage(), now));
   for (const [name, value] of Object.entries({
     program: { version: 99 },

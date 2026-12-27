@@ -289,6 +289,8 @@ export default {
   'error.localRecovery':
     'Gjenopprettingen av lokale data er ikke fullført. Hold appen åpen og prøv å gjenopprette på nytt før du fortsetter.',
   'error.reset': 'Kunne ikke tilbakestille lokale data. Prøv igjen.',
+  'error.backupProcessingLimit':
+    'Denne sikkerhetskopien er for stor til å behandles trygt.',
   'error.backupTooLarge': 'Velg en sikkerhetskopi som er mindre enn 20 MiB.',
   'error.backupShare': 'Fildeling er utilgjengelig på denne enheten.',
   'error.backupRead': 'Kunne ikke lese den valgte fila.',

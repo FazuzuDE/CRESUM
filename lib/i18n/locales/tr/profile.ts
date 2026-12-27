@@ -287,6 +287,8 @@ export default {
   'error.localRecovery':
     'Yerel veri kurtarma eksiktir. Uygulamayı açık tutun ve devam etmeden önce kurtarmayı yeniden deneyin.',
   'error.reset': 'Yerel veriler sıfırlanamadı. Tekrar deneyin.',
+  'error.backupProcessingLimit':
+    'Bu yedek, güvenli şekilde işlenemeyecek kadar büyük.',
   'error.backupTooLarge': "20 MiB'den daha küçük bir yedekleme seçin.",
   'error.backupShare': 'Bu cihazda dosya paylaşımı kullanılamaz.',
   'error.backupRead': 'Seçilen dosya okunamadı.',

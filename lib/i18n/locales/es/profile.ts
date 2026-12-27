@@ -297,6 +297,8 @@ export default {
     'Recuperación de datos local está incompleta. Mantenga la aplicación abierta y vuelva a intentar la recuperación antes de continuar.',
   'error.reset':
     'No se pudieron restablecer los datos locales. Inténtalo de nuevo.',
+  'error.backupProcessingLimit':
+    'Esta copia de seguridad es demasiado grande para procesarla de forma segura.',
   'error.backupTooLarge': 'Elija una copia de seguridad menor de 20 MiB.',
   'error.backupShare':
     'Compartir archivos no está disponible en este dispositivo.',

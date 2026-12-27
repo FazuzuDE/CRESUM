@@ -38,6 +38,7 @@ export type AppErrorCode =
   | 'deletion_pending'
   | 'backup_invalid'
   | 'backup_too_large'
+  | 'backup_processing_limit'
   | 'backup_share'
   | 'backup_read'
   | 'backup_restore'

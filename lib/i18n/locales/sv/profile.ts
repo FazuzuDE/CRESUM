@@ -290,6 +290,8 @@ export default {
   'error.localRecovery':
     'Lokala data har inte återställts helt. Låt appen vara öppen och försök återställa igen innan du fortsätter.',
   'error.reset': 'Lokala data kan inte återställas. Försök igen.',
+  'error.backupProcessingLimit':
+    'Den här säkerhetskopian är för stor för att kunna bearbetas säkert.',
   'error.backupTooLarge': 'Välj en säkerhetskopia som är mindre än 20 MiB.',
   'error.backupShare': 'Fildelning är inte tillgänglig på den här enheten.',
   'error.backupRead': 'Den valda filen kunde inte läsas.',

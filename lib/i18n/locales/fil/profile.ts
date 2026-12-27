@@ -292,6 +292,8 @@ export default {
   'error.localRecovery':
     'Hindi pa tapos ang pag-recover ng datos sa device. Huwag isara ang app at subukang mag-recover muli bago magpatuloy.',
   'error.reset': 'Hindi na-reset ang datos sa device. Subukan muli.',
+  'error.backupProcessingLimit':
+    'Masyadong malaki ang backup na ito para ligtas na maproseso.',
   'error.backupTooLarge': 'Pumili ng backup na mas maliit sa 20 MiB.',
   'error.backupShare':
     'Hindi available ang pagbabahagi ng file sa device na ito.',

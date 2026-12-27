@@ -282,6 +282,8 @@ export default {
   'error.localRecovery':
     'Chưa khôi phục xong dữ liệu cục bộ. Giữ ứng dụng mở và thử khôi phục lại trước khi tiếp tục.',
   'error.reset': 'Không đặt lại được dữ liệu cục bộ. Vui lòng thử lại.',
+  'error.backupProcessingLimit':
+    'Bản sao lưu này quá lớn để xử lý một cách an toàn.',
   'error.backupTooLarge': 'Chọn bản sao lưu nhỏ hơn 20 MiB.',
   'error.backupShare': 'Thiết bị này không hỗ trợ chia sẻ tệp.',
   'error.backupRead': 'Không đọc được tệp đã chọn.',

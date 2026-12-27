@@ -13218,5 +13218,13 @@
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:stamp",
     "kind": "internal",
     "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "lib/local-backup.ts",
+    "line": 119,
+    "text": "Backup exceeds the safe processing limit.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Typed AppError backup_processing_limit is presented by presentAppError with the localized error.backupProcessingLimit catalog key; raw diagnostic is not rendered."
   }
 ]

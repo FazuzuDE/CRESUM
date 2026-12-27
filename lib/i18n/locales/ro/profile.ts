@@ -295,6 +295,8 @@ export default {
   'error.localRecovery':
     'Recuperarea datelor locale nu s-a încheiat. Lasă aplicația deschisă și reîncearcă recuperarea înainte de a continua.',
   'error.reset': 'Datele locale nu au putut fi resetate. Încearcă din nou.',
+  'error.backupProcessingLimit':
+    'Această copie de rezervă este prea mare pentru a fi procesată în siguranță.',
   'error.backupTooLarge': 'Alege o copie de rezervă mai mică de 20 MiB.',
   'error.backupShare':
     'Distribuirea fișierelor nu este disponibilă pe acest dispozitiv.',

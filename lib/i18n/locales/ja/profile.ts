@@ -293,6 +293,8 @@ export default {
     'ローカルデータの復旧が完了していません。アプリを開いたまま、先に復旧を再試行してください。',
   'error.reset':
     'ローカルデータをリセットできませんでした。再試行してください。',
+  'error.backupProcessingLimit':
+    'このバックアップは安全に処理できるサイズを超えています。',
   'error.backupTooLarge': '20 MiB未満のバックアップを選んでください。',
   'error.backupShare': 'このデバイスではファイル共有を利用できません。',
   'error.backupRead': '選択したファイルを読み込めませんでした。',

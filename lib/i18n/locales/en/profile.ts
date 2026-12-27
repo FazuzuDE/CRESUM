@@ -284,6 +284,7 @@ export default {
   'error.localRecovery':
     'Local data recovery is incomplete. Keep the app open and retry recovery before continuing.',
   'error.reset': 'Local data could not be reset. Try again.',
+  'error.backupProcessingLimit': 'This backup is too large to process safely.',
   'error.backupTooLarge': 'Choose a backup smaller than 20 MiB.',
   'error.backupShare': 'File sharing is unavailable on this device.',
   'error.backupRead': 'The selected file could not be read.',

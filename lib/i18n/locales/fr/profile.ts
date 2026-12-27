@@ -291,6 +291,8 @@ export default {
   'error.localRecovery':
     'La récupération des données locales est incomplète. Gardez l’application ouverte et réessayez la récupération avant de continuer.',
   'error.reset': 'Impossible de réinitialiser les données locales. Réessayez.',
+  'error.backupProcessingLimit':
+    'Cette sauvegarde est trop volumineuse pour être traitée en toute sécurité.',
   'error.backupTooLarge': 'Choisissez une sauvegarde de moins de 20 Mio.',
   'error.backupShare':
     'Le partage de fichiers est indisponible sur cet appareil.',

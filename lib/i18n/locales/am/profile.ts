@@ -269,6 +269,7 @@ export default {
   'error.localRecovery':
     'የመሣሪያውን መረጃ መልሶ ማግኘቱ አልተጠናቀቀም። ከመቀጠልህ በፊት መተግበሪያውን ክፍት አድርገህ እንደገና ሞክር።',
   'error.reset': 'የመሣሪያውን መረጃ መሰረዝ አልተቻለም። እንደገና ሞክር።',
+  'error.backupProcessingLimit': 'ይህ የመጠባበቂያ ቅጂ በደህና ለማስኬድ በጣም ትልቅ ነው።',
   'error.backupTooLarge': 'ከ20 MiB ያነሰ የመጠባበቂያ ቅጂ ምረጥ።',
   'error.backupShare': 'በዚህ መሣሪያ ላይ ፋይል ማጋራት አይቻልም።',
   'error.backupRead': 'የተመረጠውን ፋይል ማንበብ አልተቻለም።',

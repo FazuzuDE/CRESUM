@@ -300,6 +300,8 @@ export default {
     'D’Erëmhierstellung vun de lokalen Donnéeën ass nach net ofgeschloss. Loosst d’App op a probéiert d’Erëmhierstellung nach eng Kéier, éier Dir virufuert.',
   'error.reset':
     'Lokal Donnéeë konnten net zeréckgesat ginn. Probéiert et nach eng Kéier.',
+  'error.backupProcessingLimit':
+    'Dës Sécherheetskopie ass ze grouss, fir se sécher ze verschaffen.',
   'error.backupTooLarge':
     'Wielt eng Sécherheetskopie, déi méi kleng ass wéi 20 MiB.',
   'error.backupShare': 'Op dësem Apparat kënne keng Fichiere gedeelt ginn.',

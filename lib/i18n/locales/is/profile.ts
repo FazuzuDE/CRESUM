@@ -287,6 +287,8 @@ export default {
   'error.localRecovery':
     'Endurheimt gagna á tækinu er ólokið. Hafðu forritið opið og reyndu aftur að endurheimta gögnin áður en þú heldur áfram.',
   'error.reset': 'Ekki tókst að núllstilla gögn á tækinu. Reyndu aftur.',
+  'error.backupProcessingLimit':
+    'Þetta öryggisafrit er of stórt til að hægt sé að vinna úr því á öruggan hátt.',
   'error.backupTooLarge': 'Veldu öryggisafrit sem er minna en 20 MiB.',
   'error.backupShare': 'Skráadeiling er ekki í boði á þessu tæki.',
   'error.backupRead': 'Ekki tókst að lesa valda skrá.',

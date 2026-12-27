@@ -292,6 +292,8 @@ export default {
   'error.localRecovery':
     'Rikuperimi i të dhënave lokale nuk përfundoi. Mbaje aplikacionin hapur dhe provo sërish rikuperimin para se të vazhdosh.',
   'error.reset': 'Të dhënat lokale nuk u pastruan. Provo përsëri.',
+  'error.backupProcessingLimit':
+    "Kjo kopje rezervë është tepër e madhe për t'u përpunuar në mënyrë të sigurt.",
   'error.backupTooLarge': 'Zgjidh një kopje rezervë më të vogël se 20 MiB.',
   'error.backupShare': 'Shpërndarja e skedarëve nuk ofrohet në këtë pajisje.',
   'error.backupRead': 'Skedari i zgjedhur nuk u lexua.',

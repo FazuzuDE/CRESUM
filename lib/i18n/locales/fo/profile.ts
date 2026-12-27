@@ -285,6 +285,8 @@ export default {
   'error.localRecovery':
     'Endurskapan av lokalum dátum er óliðug. Halt appini opnari og royn endurskapan aftur, áðrenn tú heldur fram.',
   'error.reset': 'Lokalar dátur kundu ikki nullstillast. Royn aftur.',
+  'error.backupProcessingLimit':
+    'Hetta trygdaravritið er ov stórt til at viðgera trygt.',
   'error.backupTooLarge': 'Vel trygdaravrit minni enn 20 MiB.',
   'error.backupShare': 'Fíludeiling er ikki tøk á hesum tólinum.',
   'error.backupRead': 'Valda fílan kundi ikki lesast.',
