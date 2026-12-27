@@ -1,5 +1,19 @@
 # CRESUM shift status
 
+## 2026-12-27 — Guided source/file transfer
+
+[#666](https://github.com/FazuzuDE/CRESUM/pull/666) merged at
+`f1946478ad856f1582b47eac24f12d4c7557da03` (0.6.66), exact PR CI
+[52103411398](https://github.com/FazuzuDE/CRESUM/actions/runs/52103411398)
+13/13. Exact develop CI [52105241555](https://github.com/FazuzuDE/CRESUM/actions/runs/52105241555)
+passed all 13 mandatory jobs; #664 closed. 24/24 exact focused
+tests and actual Web buffered/unbuffered source comparisons verified; native
+acceptance stays separate. Lead owns [#667](https://github.com/FazuzuDE/CRESUM/issues/667)
+on work/issue-667, owner-approved first stage of the existing guided CSV
+transfer, [scope and verification](../C24_GUIDED_TRANSFER.md). Separate Agent
+B issue #665 is not part of this diff. Keep exact visual and CI gates; do not
+infer a store release or physical acceptance.
+
 ## 2026-12-27 — Buffered illustration report target
 
 [#663](https://github.com/FazuzuDE/CRESUM/pull/663) merged at `2b2501bfe86612c252306ef1b640627976504bab`; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52101606607) passed 13/13. Exact PR CI [52099996013](https://github.com/FazuzuDE/CRESUM/actions/runs/52099996013) passed 13/13, 99 focused exact local tests and 48/48 actual Web captures matched; native/file picker device QA remains separate. #646 closed. Lead owns [#664](https://github.com/FazuzuDE/CRESUM/issues/664), reproduced incorrect report phase on actual merged #662 before fixing; rebased on #663, four focused suites 24/24, typecheck, lint and localization 4780/0. Keep one numbered PR, exact candidate visual and full CI. No external feedback or store release claimed.

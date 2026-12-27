@@ -20,6 +20,10 @@ import { LocalizedText as Text } from './LayoutDirection';
 import { useLocalization } from './LocalizationProvider';
 import { CsvUndoAction, type CsvUndoControls } from './CsvUndoAction';
 import {
+  CsvTransferSourceChooser,
+  type CsvTransferSource,
+} from './CsvTransferSourceChooser';
+import {
   WorkoutCsvImportReview,
   type CommitCsvHistory,
 } from './WorkoutCsvImportReview';
@@ -44,10 +48,10 @@ export function WorkoutCsvPreviewPage({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
-  const [file, setFile] = useState<{
-    name: string;
-    preview: WorkoutCsvPreview;
-  }>();
+  const [sourceChoice, setSourceChoice] = useState<CsvTransferSource>('auto');
+  type SelectedFile = { name: string; preview: WorkoutCsvPreview };
+  const [file, setFile] = useState<SelectedFile>();
+  const verifiedFile = useRef<SelectedFile | undefined>(undefined);
   const [error, setError] = useState<WorkoutCsvError['code']>();
   const [loading, setLoading] = useState(false);
   const [showIssues, setShowIssues] = useState(false);
@@ -62,16 +66,20 @@ export function WorkoutCsvPreviewPage({
     try {
       const result = await pickWorkoutCsv();
       if (result) {
-        setFile({
+        const next = {
           name: result.name,
           preview: await prepareWorkoutCsvPreview(result.text, history),
-        });
+        };
+        verifiedFile.current = next;
+        setFile(next);
         setShowIssues(false);
         setSelected(undefined);
+        setReviewOpen(false);
       }
     } catch (problem) {
       // A replacement that cannot be read/validated is not the previous
       // selected file. Cancellation above is the only way to keep its preview.
+      verifiedFile.current = undefined;
       setFile(undefined);
       setSelected(undefined);
       setShowIssues(false);
@@ -83,6 +91,14 @@ export function WorkoutCsvPreviewPage({
     }
   };
   const preview = file?.preview;
+  const sourceMismatch =
+    preview && sourceChoice !== 'auto' && sourceChoice !== preview.source;
+  const chooseSource = (source: CsvTransferSource) => {
+    if (picking.current || verifiedFile.current) return;
+    setSourceChoice(source);
+    setReviewOpen(false);
+    setError(undefined);
+  };
   const duplicates = useMemo(
     () =>
       preview?.workouts.filter(
@@ -122,7 +138,7 @@ export function WorkoutCsvPreviewPage({
         ? t('csv.limit')
         : t('error.backupRead');
 
-  if (preview && reviewOpen && onImport)
+  if (preview && !sourceMismatch && reviewOpen && onImport)
     return (
       <WorkoutCsvImportReview
         preview={preview}
@@ -140,6 +156,7 @@ export function WorkoutCsvPreviewPage({
         selected ? String(selected.line) : showIssues ? 'issues' : 'workouts'
       }
       dockAware
+      hideScrollReturn={!file}
       data={entries}
       keyExtractor={(item) =>
         String(
@@ -173,7 +190,7 @@ export function WorkoutCsvPreviewPage({
       ListHeaderComponent={
         <View style={s.section}>
           <Text style={s.title} accessibilityRole="header">
-            {selected?.title ?? t('csv.preview')}
+            {selected?.title ?? t(file ? 'csv.preview' : 'csv.transferTitle')}
           </Text>
           {selected ? (
             <GlassCard style={s.section}>
@@ -184,28 +201,58 @@ export function WorkoutCsvPreviewPage({
             </GlassCard>
           ) : (
             <>
-              <Text style={s.copy}>{t('csv.readOnly')}</Text>
+              {file ? <Text style={s.copy}>{t('csv.readOnly')}</Text> : null}
               <CsvUndoAction undo={undo} disabled={loading || disabled} />
-              <AppButton
-                title={
-                  loading
-                    ? t('backup.checkingFile')
-                    : file
-                      ? t('backup.chooseAnother')
-                      : t('csv.choose')
-                }
-                onPress={() => void choose()}
-                disabled={loading}
-              />
-              {error ? (
-                <Text accessibilityRole="alert" style={s.error}>
-                  {errorLabel}
-                </Text>
-              ) : null}
+              {!file ? (
+                <CsvTransferSourceChooser
+                  source={sourceChoice}
+                  onSource={chooseSource}
+                  onChoose={() => void choose()}
+                  loading={loading}
+                  error={error ? errorLabel : undefined}
+                />
+              ) : (
+                <>
+                  <AppButton
+                    title={
+                      loading
+                        ? t('backup.checkingFile')
+                        : t('backup.chooseAnother')
+                    }
+                    onPress={() => void choose()}
+                    disabled={loading}
+                  />
+                </>
+              )}
               {file ? (
                 <GlassCard style={s.section}>
                   <Text style={s.body}>{file.name}</Text>
                   <Text style={s.copy}>{file.preview.source}</Text>
+                  {sourceMismatch ? (
+                    <View style={s.section}>
+                      <Text accessibilityRole="alert" style={s.copy}>
+                        {t('csv.transferMismatch', {
+                          expected: sourceChoice,
+                          actual: file.preview.source,
+                        })}
+                      </Text>
+                      <AppButton
+                        title={t('csv.transferUseDetected', {
+                          source: file.preview.source,
+                        })}
+                        disabled={loading}
+                        onPress={() => {
+                          if (
+                            !picking.current &&
+                            verifiedFile.current === file
+                          ) {
+                            setReviewOpen(false);
+                            setSourceChoice(file.preview.source);
+                          }
+                        }}
+                      />
+                    </View>
+                  ) : null}
                   <Text style={s.body}>
                     {t('backup.total')} ·{' '}
                     {formatNumber(locale, file.preview.workouts.length)}
@@ -226,7 +273,9 @@ export function WorkoutCsvPreviewPage({
                       disabled={loading}
                     />
                   ) : null}
-                  {onImport && file.preview.workouts.length ? (
+                  {onImport &&
+                  !sourceMismatch &&
+                  file.preview.workouts.length ? (
                     <AppButton
                       title={t(
                         preview?.source === 'CRESUM'
@@ -234,7 +283,12 @@ export function WorkoutCsvPreviewPage({
                           : 'csv.match',
                       )}
                       onPress={() => {
-                        if (!picking.current && !disabled) setReviewOpen(true);
+                        if (
+                          !picking.current &&
+                          !disabled &&
+                          verifiedFile.current === file
+                        )
+                          setReviewOpen(true);
                       }}
                       disabled={loading || disabled}
                     />

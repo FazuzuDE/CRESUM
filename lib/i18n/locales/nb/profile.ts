@@ -1,4 +1,20 @@
 export default {
+  'csv.transferTitle': 'Overfør treningsøkter',
+  'csv.transferStep': 'Trinn {{step}} av {{total}} · Kilde og fil',
+  'csv.transferPrompt': 'Velg hvor historikken kommer fra.',
+  'csv.transferAuto': 'Automatisk gjenkjenning',
+  'csv.transferAutoHint': 'Hvis du allerede har filen',
+  'csv.transferChoose': 'Velg CSV',
+  'csv.transferHelp': 'Slik får du filen fra {{source}}',
+  'csv.transferSave': 'Eksporter treningsøktene og lagre CSV-filen.',
+  'csv.transferBackupHint':
+    'En fullstendig JSON-sikkerhetskopi gjenopprettes separat.',
+  'csv.transferMismatch':
+    '{{expected}} valgt, {{actual}} gjenkjent. Kontroller formatet før du fortsetter.',
+  'csv.transferUseDetected': 'Bruk {{source}}',
+  'csv.transferHevyPath': 'Profil → Innstillinger → Eksport og import av data',
+  'csv.transferStrongPath': 'Innstillinger → Eksporter data (iOS / Android)',
+  'csv.transferWorkoutHistory': 'Treningshistorikk',
   'csv.identityImport': 'Importer',
   'csv.identityVerified': 'Bekreftede duplikater',
   'csv.identityReady': 'Klare til import',

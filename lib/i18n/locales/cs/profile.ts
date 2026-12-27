@@ -1,4 +1,20 @@
 export default {
+  'csv.transferTitle': 'Přenos tréninků',
+  'csv.transferStep': 'Krok {{step}} z {{total}} · Zdroj a soubor',
+  'csv.transferPrompt': 'Vyberte, odkud přenášíte historii.',
+  'csv.transferAuto': 'Automatické rozpoznání',
+  'csv.transferAutoHint': 'Pokud již máte soubor',
+  'csv.transferChoose': 'Vybrat CSV',
+  'csv.transferHelp': 'Jak získat soubor z {{source}}',
+  'csv.transferSave': 'Exportujte tréninky a uložte CSV.',
+  'csv.transferBackupHint': 'Úplná záloha JSON se obnovuje samostatně.',
+  'csv.transferMismatch':
+    'Vybráno {{expected}}, rozpoznáno {{actual}}. Před pokračováním zkontrolujte formát.',
+  'csv.transferUseDetected': 'Použít {{source}}',
+  'csv.transferHevyPath': 'Profil → Nastavení → Export a import dat',
+  'csv.transferStrongPath':
+    'Nastavení → Export dat Strong (iOS) / Export dat (Android)',
+  'csv.transferWorkoutHistory': 'Historie tréninků',
   'csv.identityImport': 'Importovat',
   'csv.identityVerified': 'Potvrzené duplicity',
   'csv.identityReady': 'Připraveno k importu',

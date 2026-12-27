@@ -1,4 +1,20 @@
 export default {
+  'csv.transferTitle': 'Edzések átvitele',
+  'csv.transferStep': '{{step}}. lépés / {{total}} · Forrás és fájl',
+  'csv.transferPrompt': 'Válaszd ki az előzmények forrását.',
+  'csv.transferAuto': 'Automatikus felismerés',
+  'csv.transferAutoHint': 'Ha már megvan a fájl',
+  'csv.transferChoose': 'CSV kiválasztása',
+  'csv.transferHelp': 'A fájl beszerzése innen: {{source}}',
+  'csv.transferSave': 'Exportáld az edzéseket, és mentsd a CSV-t.',
+  'csv.transferBackupHint': 'A teljes JSON-mentés külön állítható vissza.',
+  'csv.transferMismatch':
+    'Kiválasztva: {{expected}}, felismert formátum: {{actual}}. Folytatás előtt ellenőrizd a formátumot.',
+  'csv.transferUseDetected': 'Használd ezt: {{source}}',
+  'csv.transferHevyPath':
+    'Profil → Beállítások → Adatok exportálása és importálása',
+  'csv.transferStrongPath': 'Beállítások → Adatok exportálása (iOS / Android)',
+  'csv.transferWorkoutHistory': 'Edzési előzmények',
   'csv.identityImport': 'Importálás',
   'csv.identityVerified': 'Megerősített duplikátumok',
   'csv.identityReady': 'Importra kész',

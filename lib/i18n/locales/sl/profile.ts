@@ -1,4 +1,20 @@
 export default {
+  'csv.transferTitle': 'Prenos vadb',
+  'csv.transferStep': 'Korak {{step}} od {{total}} · Vir in datoteka',
+  'csv.transferPrompt': 'Izberite vir svoje zgodovine.',
+  'csv.transferAuto': 'Samodejno zaznavanje',
+  'csv.transferAutoHint': 'Če datoteko že imate',
+  'csv.transferChoose': 'Izberi CSV',
+  'csv.transferHelp': 'Kako pridobiti datoteko iz {{source}}',
+  'csv.transferSave': 'Izvozite vadbe in shranite CSV.',
+  'csv.transferBackupHint': 'Celotna varnostna kopija JSON se obnovi ločeno.',
+  'csv.transferMismatch':
+    'Izbrano {{expected}}, zaznano {{actual}}. Pred nadaljevanjem preverite obliko.',
+  'csv.transferUseDetected': 'Uporabi {{source}}',
+  'csv.transferHevyPath': 'Profil → Nastavitve → Izvoz in uvoz podatkov',
+  'csv.transferStrongPath':
+    'Nastavitve → Izvoz podatkov Strong (iOS) / Izvoz podatkov (Android)',
+  'csv.transferWorkoutHistory': 'Zgodovina vadb',
   'csv.identityImport': 'Uvozi',
   'csv.identityVerified': 'Potrjeni dvojniki',
   'csv.identityReady': 'Pripravljeno za uvoz',

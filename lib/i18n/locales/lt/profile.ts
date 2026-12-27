@@ -1,4 +1,20 @@
 export default {
+  'csv.transferTitle': 'Treniruočių perkėlimas',
+  'csv.transferStep': '{{step}} žingsnis iš {{total}} · Šaltinis ir failas',
+  'csv.transferPrompt': 'Pasirinkite savo istorijos šaltinį.',
+  'csv.transferAuto': 'Automatinis atpažinimas',
+  'csv.transferAutoHint': 'Jei failą jau turite',
+  'csv.transferChoose': 'Pasirinkti CSV',
+  'csv.transferHelp': 'Kaip gauti failą iš {{source}}',
+  'csv.transferSave': 'Eksportuokite treniruotes ir išsaugokite CSV.',
+  'csv.transferBackupHint': 'Visa JSON atsarginė kopija atkuriama atskirai.',
+  'csv.transferMismatch':
+    'Pasirinkta {{expected}}, atpažinta {{actual}}. Prieš tęsdami patikrinkite formatą.',
+  'csv.transferUseDetected': 'Naudoti {{source}}',
+  'csv.transferHevyPath':
+    'Profilis → Nustatymai → Duomenų eksportas ir importas',
+  'csv.transferStrongPath': 'Nustatymai → Duomenų eksportas (iOS / Android)',
+  'csv.transferWorkoutHistory': 'Treniruočių istorija',
   'csv.identityImport': 'Importuoti',
   'csv.identityVerified': 'Patvirtinti dublikatai',
   'csv.identityReady': 'Paruošta importuoti',

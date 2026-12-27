@@ -1,4 +1,20 @@
 export default {
+  'csv.transferTitle': 'ワークアウトを移行',
+  'csv.transferStep': 'ステップ {{step}} / {{total}} · ソースとファイル',
+  'csv.transferPrompt': 'トレーニング履歴の移行元を選んでください。',
+  'csv.transferAuto': '自動検出',
+  'csv.transferAutoHint': 'ファイルをすでにお持ちの場合',
+  'csv.transferChoose': 'CSVを選択',
+  'csv.transferHelp': '{{source}} からファイルを取得する方法',
+  'csv.transferSave': 'ワークアウトをエクスポートしてCSVを保存します。',
+  'csv.transferBackupHint': '完全なJSONバックアップは別途復元します。',
+  'csv.transferMismatch':
+    '{{expected}} が選択されましたが、{{actual}} が検出されました。続行前に形式を確認してください。',
+  'csv.transferUseDetected': '{{source}} を使用',
+  'csv.transferHevyPath':
+    'プロフィール → 設定 → データのエクスポートとインポート',
+  'csv.transferStrongPath': '設定 → データをエクスポート（iOS / Android）',
+  'csv.transferWorkoutHistory': 'ワークアウト履歴',
   'csv.identityImport': 'インポート',
   'csv.identityVerified': '確認済みの重複',
   'csv.identityReady': 'インポート可能',

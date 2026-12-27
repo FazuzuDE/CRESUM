@@ -1,4 +1,22 @@
 export default {
+  'csv.transferTitle': 'Մարզումների տեղափոխում',
+  'csv.transferStep': 'Քայլ {{step}} / {{total}} · Աղբյուր և ֆայլ',
+  'csv.transferPrompt': 'Ընտրեք ձեր մարզումների պատմության աղբյուրը։',
+  'csv.transferAuto': 'Ավտոմատ ճանաչում',
+  'csv.transferAutoHint': 'Եթե ֆայլն արդեն ունեք',
+  'csv.transferChoose': 'Ընտրել CSV',
+  'csv.transferHelp': 'Ինչպես ստանալ ֆայլը {{source}}-ից',
+  'csv.transferSave': 'Արտահանեք մարզումները և պահեք CSV ֆայլը։',
+  'csv.transferBackupHint':
+    'Ամբողջական JSON պահուստային պատճենը վերականգնվում է առանձին։',
+  'csv.transferMismatch':
+    'Ընտրվել է {{expected}}, հայտնաբերվել է {{actual}}։ Շարունակելուց առաջ ստուգեք ձևաչափը։',
+  'csv.transferUseDetected': 'Օգտագործել {{source}}',
+  'csv.transferHevyPath':
+    'Պրոֆիլ → Կարգավորումներ → Տվյալների արտահանում և ներմուծում',
+  'csv.transferStrongPath':
+    'Կարգավորումներ → Տվյալների արտահանում (iOS / Android)',
+  'csv.transferWorkoutHistory': 'Մարզումների պատմություն',
   'csv.identityImport': 'Ներմուծել',
   'csv.identityVerified': 'Հաստատված կրկնօրինակներ',
   'csv.identityReady': 'Պատրաստ է ներմուծման',

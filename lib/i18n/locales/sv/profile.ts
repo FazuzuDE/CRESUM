@@ -1,4 +1,21 @@
 export default {
+  'csv.transferTitle': 'Överför träningspass',
+  'csv.transferStep': 'Steg {{step}} av {{total}} · Källa och fil',
+  'csv.transferPrompt': 'Välj varifrån din historik ska överföras.',
+  'csv.transferAuto': 'Automatisk identifiering',
+  'csv.transferAutoHint': 'Om du redan har filen',
+  'csv.transferChoose': 'Välj CSV',
+  'csv.transferHelp': 'Så hämtar du filen från {{source}}',
+  'csv.transferSave': 'Exportera träningspassen och spara CSV-filen.',
+  'csv.transferBackupHint':
+    'En fullständig JSON-säkerhetskopia återställs separat.',
+  'csv.transferMismatch':
+    '{{expected}} valt, {{actual}} identifierat. Kontrollera formatet innan du fortsätter.',
+  'csv.transferUseDetected': 'Använd {{source}}',
+  'csv.transferHevyPath':
+    'Profil → Inställningar → Exportera och importera data',
+  'csv.transferStrongPath': 'Inställningar → Exportera data (iOS / Android)',
+  'csv.transferWorkoutHistory': 'Träningshistorik',
   'csv.identityImport': 'Importera',
   'csv.identityVerified': 'Bekräftade dubbletter',
   'csv.identityReady': 'Klara att importera',

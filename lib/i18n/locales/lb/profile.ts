@@ -1,4 +1,22 @@
 export default {
+  'csv.transferTitle': 'Trainingen iwwerdroen',
+  'csv.transferStep': 'Schrëtt {{step}} vun {{total}} · Quell a Fichier',
+  'csv.transferPrompt': "Wielt d'Quell vun Ärer Trainingsgeschicht.",
+  'csv.transferAuto': 'Automatesch Erkennung',
+  'csv.transferAutoHint': 'Wann Dir de Fichier schonn hutt',
+  'csv.transferChoose': 'CSV wielen',
+  'csv.transferHelp': 'Wéi kritt Dir de Fichier aus {{source}}',
+  'csv.transferSave': "Exportéiert d'Trainingen a späichert d'CSV-Datei.",
+  'csv.transferBackupHint':
+    'E komplette JSON-Backup gëtt separat restauréiert.',
+  'csv.transferMismatch':
+    "{{expected}} gewielt, {{actual}} erkannt. Kontrolléiert d'Format virum Weidermaachen.",
+  'csv.transferUseDetected': '{{source}} benotzen',
+  'csv.transferHevyPath':
+    'Profil → Astellungen → Donnéeën exportéieren an importéieren',
+  'csv.transferStrongPath':
+    'Astellungen → Donnéeën exportéieren (iOS / Android)',
+  'csv.transferWorkoutHistory': 'Trainingsgeschicht',
   'csv.identityImport': 'Importéieren',
   'csv.identityVerified': 'Bestätegt Duplikater',
   'csv.identityReady': 'Prett fir den Import',

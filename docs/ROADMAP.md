@@ -1,8 +1,15 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-27 — C24 guided transfer source chooser (#667)
+
+Owner-approved first stage: Auto, Hevy, Strong and CRESUM source guidance,
+actual parser remains authoritative, explicit mismatch acknowledgement before
+mapping, existing review/confirmation/undo preserved. See [source chooser scope](C24_GUIDED_TRANSFER.md).
+Wider transfer and physical device acceptance remain separate.
+
 ## 2026-12-27 — C26-01 buffered image feedback correction (#664)
 
-A reproduced report target error can label a buffered START frame as requested FINISH. Correct the initial loaded inline phase and retain explicit report selection with its draft. No redesign or external delivery. Exact PR and device acceptance remain separate.
+A reproduced report target error can label a buffered START frame as requested FINISH. Correct the initial loaded inline phase and retain explicit report selection with its draft. No redesign or external delivery. [#666](https://github.com/FazuzuDE/CRESUM/pull/666) merged at `f1946478ad856f1582b47eac24f12d4c7557da03` after exact PR CI 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52105241555) passed 13/13. Device acceptance remains separate.
 
 ## 2026-12-27 — C24 CSV identity review (#646)
 
