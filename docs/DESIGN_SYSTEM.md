@@ -42,7 +42,9 @@ Tap repetitions to expand only its wheel in the 356 pt panel with 116 pt
 cards. Restore idle cards after repetition selection or settling, and on
 return from the keypad or options. Use one vertical scroll area for the
 expanded compact editor with fixed actions. Expose weight step from both
-the large ruler and expanded options. In a cycle with multiple steps, place
+the large ruler and expanded options. In expanded workout entry, put the
+step directly under the weight, before plate selection and the calculator.
+In a cycle with multiple steps, place
 a 44 pt removal action next to each step, independent of ruler selection.
 The tap itself never changes either value. Preserve the already-approved
 plan route and keep Save locked until motion settles. Show the previous-set copy,

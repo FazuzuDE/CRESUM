@@ -114,7 +114,8 @@ Enter 35 on the keypad, return to the idle value, then tap it to reveal the
 full-width ruler alone. Drag in both directions and check 37.5, 30 and
 37.5 kg. Save into the draft and decrement to 35. Check backdrop, cross
 and downward dismissal separately after moving. Each must preserve 35.
-Change step from expanded options to 5 kg. Confirm a single increment
+Before any scrolling, check the top and bottom of the weight step button
+are both reachable at all three sizes. Change the step to 5 kg. Confirm a single increment
 now yields 40, then decrement back to 35.
 Change repetitions with +/- and tap the repetition value to reveal only
 its wheel in the 356 pt panel. Select the next repetition and verify the

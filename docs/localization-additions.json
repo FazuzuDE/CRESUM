@@ -12660,7 +12660,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1655,
+    "line": 1667,
     "text": "tabular-nums",
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:rawValue",
     "kind": "internal",
@@ -12700,7 +12700,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 672,
+    "line": 671,
     "text": "padding",
     "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
@@ -12708,7 +12708,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 672,
+    "line": 671,
     "text": "height",
     "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
@@ -12716,7 +12716,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1224,
+    "line": 1235,
     "text": "keypad",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
     "kind": "internal",
@@ -12724,7 +12724,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1224,
+    "line": 1235,
     "text": "wheel",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
     "kind": "internal",
@@ -12732,7 +12732,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1298,
+    "line": 1309,
     "text": "raw-plan-entry-panel",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -12788,7 +12788,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 821,
+    "line": 871,
     "text": "raw-plan-weight-card",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -12796,7 +12796,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 866,
+    "line": 916,
     "text": "raw-plan-reps-card",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -12804,7 +12804,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1229,
+    "line": 1240,
     "text": "#c6c7c1",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:color/JsxAttributes",
     "kind": "internal",
@@ -12836,7 +12836,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1307,
+    "line": 1318,
     "text": "top",
     "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
     "kind": "internal",
@@ -12844,7 +12844,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1307,
+    "line": 1318,
     "text": "left",
     "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
     "kind": "internal",
@@ -12852,7 +12852,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1307,
+    "line": 1318,
     "text": "right",
     "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
     "kind": "internal",
@@ -12860,7 +12860,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 432,
+    "line": 431,
     "text": "raw-direct-weight-value",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -12868,7 +12868,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 432,
+    "line": 431,
     "text": "raw-direct-reps-value",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -13756,7 +13756,7 @@
   },
   {
     "file": "components/ActiveWeightPicker.tsx",
-    "line": 103,
+    "line": 107,
     "text": "entry.increaseWeight",
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
     "kind": "internal",
@@ -13764,7 +13764,7 @@
   },
   {
     "file": "components/ActiveWeightPicker.tsx",
-    "line": 103,
+    "line": 107,
     "text": "entry.decreaseWeight",
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
     "kind": "internal",
@@ -13772,7 +13772,7 @@
   },
   {
     "file": "components/ActiveWeightPicker.tsx",
-    "line": 114,
+    "line": 118,
     "text": "add",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
@@ -13780,7 +13780,7 @@
   },
   {
     "file": "components/ActiveWeightPicker.tsx",
-    "line": 114,
+    "line": 118,
     "text": "remove",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
@@ -13788,7 +13788,7 @@
   },
   {
     "file": "components/ActiveWeightPicker.tsx",
-    "line": 177,
+    "line": 181,
     "text": "tabular-nums",
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:value",
     "kind": "internal",

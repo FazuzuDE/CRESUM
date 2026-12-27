@@ -1,4 +1,4 @@
-import { useLayoutEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Pressable, View } from 'react-native';
 import {
   adjacentLevel,
@@ -86,15 +86,14 @@ export function ActiveWeightPicker({
     [rows, locale],
   );
   const position = rows.indexOf(value);
-  useLayoutEffect(() => {
-    if (
-      !moving &&
-      typeof step === 'number' &&
-      value !== origin &&
-      (position < 5 || position >= rows.length - 5)
-    )
-      setOrigin(value);
-  }, [moving, step, value, origin, position, rows.length]);
+  // Recenter only after settling at an edge, including accessibility nudges.
+  if (
+    !moving &&
+    typeof step === 'number' &&
+    value !== origin &&
+    (position < 5 || position >= rows.length - 5)
+  )
+    setOrigin(value);
   const disabled = moving || busy;
   function nudge(sign: number) {
     const next =

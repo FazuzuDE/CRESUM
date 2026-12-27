@@ -248,9 +248,8 @@ export function SetEntrySheet({
     height >= 600 &&
     (!!planHost || width >= 320);
   const directEntry = compactEntry && !planHost;
-  useLayoutEffect(() => {
-    if (!directEntry && directRulerOpen) setWeightDraft(undefined);
-  }, [directEntry, directRulerOpen]);
+  // Rotation or text scaling can switch to the expanded fallback mid-drag.
+  if (!directEntry && directRulerOpen) setWeightDraft(undefined);
   const reduceTransparency = useReducedTransparency(directEntry);
   const scrollEntry = compactEntry
     ? detailsOpen && (directEntry || height < 700)
@@ -734,6 +733,57 @@ export function SetEntrySheet({
       </View>
     </GestureDetector>
   ) : null;
+  // The step belongs directly under the weight in expanded workout entry.
+  // Keep the existing plate and calculator order on the plan and other routes.
+  const plateTools = (
+    <>
+      {onScale && libraryId !== 'bodyweight-step-up' ? (
+        compactEntry ? (
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={t('stack.pick')}
+            style={[s.planPlateLink, cards && s.cardPlateLink]}
+            disabled={locked}
+            onPress={() => {
+              Keyboard.dismiss();
+              setWeightDraft(undefined);
+              setDirectRepsOpen(false);
+              setStackOpen(true);
+            }}
+          >
+            <EntrySymbol name="stack" color={colors.primary} />
+            <Text
+              style={[s.link, s.planPlateName, cards && typography.subheadline]}
+            >
+              {t('stack.pick')}
+            </Text>
+            <Icon name="chevron-forward" color={colors.primary} size={22} />
+          </Pressable>
+        ) : (
+          <AppButton
+            secondary
+            title={t('stack.pick')}
+            disabled={locked}
+            onPress={() => {
+              Keyboard.dismiss();
+              setStackOpen(true);
+            }}
+          />
+        )
+      ) : null}
+      {showDetails && showCalculator ? (
+        <AppButton
+          title={t('plates.title')}
+          secondary
+          disabled={locked}
+          onPress={() => {
+            Keyboard.dismiss();
+            setCalculatorOpen(true);
+          }}
+        />
+      ) : null}
+    </>
+  );
   const panelChildren = (
     <>
       {!compactEntry || showDetails ? (
@@ -947,55 +997,7 @@ export function SetEntrySheet({
         contentContainerStyle={[s.footerContent, rawRuler && s.rawHeader]}
         keyboardShouldPersistTaps="handled"
       >
-        {onScale && libraryId !== 'bodyweight-step-up' ? (
-          compactEntry ? (
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel={t('stack.pick')}
-              style={[s.planPlateLink, cards && s.cardPlateLink]}
-              disabled={locked}
-              onPress={() => {
-                Keyboard.dismiss();
-                setWeightDraft(undefined);
-                setDirectRepsOpen(false);
-                setStackOpen(true);
-              }}
-            >
-              <EntrySymbol name="stack" color={colors.primary} />
-              <Text
-                style={[
-                  s.link,
-                  s.planPlateName,
-                  cards && typography.subheadline,
-                ]}
-              >
-                {t('stack.pick')}
-              </Text>
-              <Icon name="chevron-forward" color={colors.primary} size={22} />
-            </Pressable>
-          ) : (
-            <AppButton
-              secondary
-              title={t('stack.pick')}
-              disabled={locked}
-              onPress={() => {
-                Keyboard.dismiss();
-                setStackOpen(true);
-              }}
-            />
-          )
-        ) : null}
-        {showDetails && showCalculator ? (
-          <AppButton
-            title={t('plates.title')}
-            secondary
-            disabled={locked}
-            onPress={() => {
-              Keyboard.dismiss();
-              setCalculatorOpen(true);
-            }}
-          />
-        ) : null}
+        {!directEntry ? plateTools : null}
         {showDetails && (!rawRuler || mode === 'wheel') ? (
           <View style={s.adjusters}>
             {keys.map((k) =>
@@ -1084,6 +1086,7 @@ export function SetEntrySheet({
             )}
           </View>
         ) : null}
+        {directEntry ? plateTools : null}
         {showDetails && repetitions ? (
           <View style={s.extendedFields}>
             {drops.map((segment, index) => {

@@ -1444,12 +1444,25 @@ async function main() {
             .getByRole('button', { name: catalog[key], exact: true })
             .waitFor({ timeout: 4000 });
         }
-        await panel
-          .getByRole('button', {
-            name: catalog['stack.weightStep'],
-            exact: true,
-          })
-          .click();
+        const stepAction = panel.getByRole('button', {
+          name: catalog['stack.weightStep'],
+          exact: true,
+        });
+        const target = await stepAction.boundingBox();
+        assert.ok(target && target.width >= 44 && target.height >= 44);
+        assert.ok(
+          await stepAction.evaluate((button) => {
+            const rect = button.getBoundingClientRect();
+            return [rect.top + 1, rect.bottom - 1].every((y) =>
+              button.contains(
+                document.elementFromPoint(rect.x + rect.width / 2, y),
+              ),
+            );
+          }),
+          'The entire step action must be reachable before scrolling on ' +
+            width,
+        );
+        await stepAction.click();
         await checkPopup(plates, 'active-step.png');
         await plates
           .getByRole('button', {
