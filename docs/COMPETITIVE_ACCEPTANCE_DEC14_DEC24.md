@@ -42,6 +42,14 @@ mounted failure and corrective checkpoint; compare actual rendered states
 before integration. Device file picker cancellation, permissions, native
 share and the full source-selection wizard still need acceptance.
 
+Actual exported Expo Web review also reproduced a runtime crash when the
+CSV mapper first recognized a workout ID. The web-specific snapshot module
+did not export the CSV identity recognizer supplied by the native module;
+the regular native Jest/Expo build checks had not exercised this runtime
+path. Both platform modules now re-export the same unchanged recognizer;
+explicit platform-export parity and actual web mapping/commit are required.
+No change to the ID format, secure UUID generation or persisted history.
+
 ### C14-01 — Transparent synchronization status
 
 Extend existing [Account & Sync](PRODUCT.md#account--sync), history

@@ -25,3 +25,19 @@ it('propagates secure random-source failure instead of using weak randomness', (
     spy.mockRestore();
   }
 });
+
+it('exports the same CSV snapshot identity recognizer on native and web', () => {
+  const native = jest.requireActual('../workout-snapshot-id');
+  const web = jest.requireActual('../workout-snapshot-id.web');
+  const base = 'csv1-' + 'a'.repeat(64);
+  for (const [id, expected] of [
+    [base, base],
+    [base + '-2', base],
+    ['csv1-' + 'B'.repeat(64), undefined],
+    ['legacy-id', undefined],
+    [base + '-x', undefined],
+  ] as const) {
+    expect(native.csvSourceWorkoutId(id)).toBe(expected);
+    expect(web.csvSourceWorkoutId(id)).toBe(expected);
+  }
+});
