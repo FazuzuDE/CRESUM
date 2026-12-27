@@ -5,15 +5,19 @@
 Base `dca9ac124cf3b7756b1ea6dcb175313c3994afdc` (0.6.58),
 [#658 exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52058261443)
 13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52059985480)
-pending. Actual stamped Web proof for #658 16/16 repeat-identical; native
+passed 13/13 on the exact merge SHA; #655 closed. Actual stamped Web proof for #658 16/16 repeat-identical; native
 capacity and interactions remain separate. Lead owns [#656](https://github.com/FazuzuDE/CRESUM/issues/656),
 work/issue-656. Redistribute exactly the same full catalog/first-synonym
 same-locale assertions into four existing exhaustive authored-search jobs.
 Keep four structural catalog tests in ordinary Jest, require both exact
 assertion titles for every selected locale, reject missing, duplicate,
 skipped or unexpected results. The four local trials covered all 75 locale
-variants; actual final verifier shards 1–3 passed 38/38 each and equivalent
-initial shard 4 passed 36/36. No production code, runner, timeouts, test
+variants; final verifier shards 1–3 passed 38/38 each, and exact rebased
+shard 4 passed 36/36. All 150 expected titles accounted for; ordinary
+structural/contract suites 10/10; TypeScript, scoped lint, format and version
+guard passed. Local online dependency check is unavailable due to execution
+network policy; fresh exact GitHub online Expo check remains mandatory.
+No production code, runner, timeouts, test
 coverage or mandatory CI jobs removed. Measure exact GitHub postmerge
 elapsed time and critical path; no speedup claimed yet. #646 awaits owner
 visual approval; #641 B separate. Wait exact integrated all13 before
