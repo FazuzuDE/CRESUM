@@ -1,0 +1,104 @@
+# CRESUM competitive delivery index — 2026-12-27
+
+This is a dated implementation/acceptance checkpoint for the 43 approved
+checklist IDs from the December 14, 18, 20, 22, 24 and 26 reports. Some IDs
+describe the same feature or add acceptance criteria to an older Roadmap
+item; they are not 43 independent features or PRs. The owning specifications
+remain the source of truth. This index does not replace the rest of the
+Roadmap, generate new approvals, or claim a store release.
+
+Acceptance sources:
+[14/24 December](COMPETITIVE_ACCEPTANCE_DEC14_DEC24.md),
+[18 December](COMPETITIVE_ACCEPTANCE_DEC18.md),
+[20/22 December](COMPETITIVE_ACCEPTANCE_DEC22.md),
+[26 December](COMPETITIVE_ACCEPTANCE_DEC26.md).
+The approval packages are integrated in #628 and #630; integration of the
+requirements is not integration of their implementations.
+
+## Delivery sequence
+
+- Keep the single numbered PR queue; verify the exact previous merge SHA,
+  existing mandatory CI, and all applicable visual/content/device gates.
+- C14-01 correction is the immediate integration gate ([#642](https://github.com/FazuzuDE/CRESUM/pull/642)).
+  Agent A prepares the independent portability regression ([#643](https://github.com/FazuzuDE/CRESUM/issues/643))
+  while Agent B owns the exercise actions/feedback design and implementation
+  ([#641](https://github.com/FazuzuDE/CRESUM/issues/641)). Recheck the live queue;
+  no concurrent versioned work. Neither issue is proof of implementation.
+- Then finish P0 portability/quality and the physical regression matrix.
+  C24-01 guided transfer and C22-02 program update need their applicable
+  design approval before UI implementation. P1 follow-ups use existing
+  program, library, equipment and widget systems.
+- P2 private photo and integrations, then supported native/wearable work;
+  P3 feasibility only. Paid plans, external transfer/deployment and store
+  release remain separately controlled. Keep other approved Roadmap work.
+
+## P0 — Quality and portability
+
+| ID     | Verified evidence / remaining acceptance                                                                                                                                                                          |
+| ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| C14-01 | #640 merged. #642 corrects receipt isolation and stale completion; require its exact PR and integrated CI. Live account/native acceptance separate.                                                               |
+| C18-01 | Existing mounted multi-year History/calendar/Progress tests; #643 adds CSV, notes and backup workload/guard evidence. Native performance remains open; heavy full backup capacity gap is documented.              |
+| C18-02 | #615 visual comparison tooling; #622/#632/#638 actual web captures. Comparable device action counts, time, frame rate and accessibility before/after remain open.                                                 |
+| C20-01 | Rest/audio contracts exist; real music, Bluetooth, locked/background iOS and Android audio route and volume acceptance are still open.                                                                            |
+| C20-02 | #603/#604/#624 cover expired auth, offline history, filters, charts and same-minute freshness. Complete the physical library, Live Activity and widget-migration matrix; no global completion claim.              |
+| C22-01 | #610/#611 and V11 tests cover gesture/entry effects; verify actual saved sound, haptic and notification behavior across relaunch, permissions, theme and update on devices.                                       |
+| C24-01 | Current Hevy/Strong/CRESUM import, review, duplicate protection and backup are foundations. Guided transfer UX, mixed/partial outcomes and verified device file flows remain. Reuse #643 fixtures.                |
+| C26-01 | #641 reserved for technique/artwork feedback and exercise actions. Verify exact visible variant/phase, optional diagnostics, privacy and approved rendered design. Do not duplicate feedback flow.                |
+| C26-02 | #635 verifies staged backup/CSV bytes and feedback ZIP inventory/content. #643 exercises large archive safe refusal; visual-source archive completeness and heavy native capacity are separate outstanding gates. |
+
+## P1 — Planning, precise logging and UI
+
+| ID     | Verified evidence / remaining acceptance                                                                                                                                                                             |
+| ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| C18-03 | Program archive exists (#497); pause/vacation/resume is distinct. Review future schedule, missed-session semantics, identity and return UX.                                                                          |
+| C18-04 | Existing exercise catalog workflow; review Mobility & Stretching additions one by one, stable IDs, measurement semantics, techniques, imagery and all locales.                                                       |
+| C18-05 | Existing Progress and muscle analytics support factual inputs; design and verify balance from comparable recorded coverage. Shared workstream with C26-05.                                                           |
+| C18-06 | Existing onboarding and session completion indicators; optional first-28-day support remains a product/UX slice, never punitive or compulsory.                                                                       |
+| C20-03 | #580/#582/#583/#622/#638 cover Raw V11 precision/editor mechanics. Compare shared parsing/drafts/validation across Workout, Focus, Program and Library; physical interaction tests remain.                           |
+| C20-04 | #607 selects previous actual result rather than skipped exercise. Explicit prescribed range vs actual and progression explanation remain; shared with C22-04.                                                        |
+| C22-02 | Approved three choices, actual workout always recorded. Review visual choice and stable-identity values-only/full program projection before implementation; atomic tests and omitted-exercise preservation required. |
+| C22-03 | #605 verifies bilateral load and CSV; #613 one bilateral repetition widget. Explicit per-hand/combined load basis and compatible comparisons remain; preserve legacy scalar history.                                 |
+| C22-04 | Existing progression requirements and exact weight editor provide foundation. Verify fatigue/RIR/failed-set recommendations and equipment step limits; never silently change records.                                |
+| C22-05 | #606 verified independent formatted exercise/program notes and safe explicit links; no automatic playback/network fetch. Retain regression coverage; native link behavior remains separate.                          |
+| C24-02 | Existing CSV duplicate protection only, not a general History merge. Review candidate identity, explicit differences, reversible atomic merge, sync and undo before editing history.                                 |
+| C24-03 | Existing program equipment compatibility and exercise alternatives. Review temporary environment without changing the saved program, excluded equipment or prior records.                                            |
+| C24-04 | Existing global units and V11 equipment scales; optional per-gym/exercise unit preference and preservation of entered unit/loading semantics remain; coordinate with #641.                                           |
+| C24-05 | Raw V11 irregular ranges/plate chains/manual off-grid steps foundation (#578/#583/#638). Review exact adjustable dumbbells and verified transmission ratios; no guessed coefficients.                                |
+| C24-06 | Coordinate with #641 feedback work; catalog-gap request/moderation/delivery/retention needs reviewed contract. Never send private history automatically.                                                             |
+| C14-02 | Existing plan view; compact matrix layout/fields and accessibility require owner-approved mockup.                                                                                                                    |
+| C14-03 | Existing editing/protection (#495). Define eligible batch fields and review/undo, with completed sets and unrelated history protected.                                                                               |
+| C14-04 | Existing modular widget editing (#533/#547/#569). Agree exact extra options and visuals; preserve fixed grid, themes, independent instances and accessibility.                                                       |
+| C26-03 | Existing templates and grouping; reusable ordered partial blocks are distinct from full templates and equipment templates. Review insertion/edit instance semantics.                                                 |
+| C26-04 | Existing temporary alternatives; reversible temporary/persistent planning exclusions, availability and expiry remain.                                                                                                |
+| C26-05 | Combine with C18-05; explain goal alignment/diversity without rewriting programs or guessing unsupported activity.                                                                                                   |
+
+## P2 — Integrations, privacy and commercial boundaries
+
+| ID     | Verified evidence / remaining acceptance                                                                                                                           |
+| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| C18-07 | Only after private diary and privacy/device acceptance C22-06; local selectable photo widget, independent removal, separate visual acceptance.                     |
+| C20-05 | #608 readiness assessment only; actual HealthKit/Health Connect adapters and source/permission/retry status not established.                                       |
+| C20-06 | #608 documents local Health Connect rather than legacy Google Fit; separate cloud Google Health assessment, no cloud integration implied.                          |
+| C20-07 | #608/#609 backup fixture and v6 library settings; #635 verified staged files. Native fallback/restore/migration drill and beta enrollment/release remain distinct. |
+| C22-06 | Private photo diary contract; group/view/deletion behavior and privacy/device acceptance remain, no external share/upload.                                         |
+| C24-07 | Existing CSV and backup fidelity checks (#605/#609/#635); actual supported-provider fields/provenance/limitations and retry contracts remain.                      |
+| C14-05 | Existing mixed activity/cardio foundation; HYROX-style station/interval and measurement model/templates need reviewed content and UX. No affiliation claim.        |
+| C14-06 | Wearable readiness research; phone-independent capture requires Core, device, ownership, queue and reconnect acceptance, not Apple/Google store deployment.        |
+| C26-06 | Approved additive commercial principles only; no pricing, trial, billing or paywall implementation from this approval.                                             |
+
+## P3 — Discovery
+
+| ID     | Verified evidence / remaining acceptance                                                                                                               |
+| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| C18-08 | Read-only MCP feasibility with explicit consent and minimal scopes; shared with C26-07. Research, not public server deployment.                        |
+| C22-07 | #608 initial Garmin readiness; confirm practical strength-workout exchange and limitations before a dedicated client.                                  |
+| C14-07 | Photo import feasibility only: local OCR, ambiguous/unsupported data, editable confirmation/privacy, no automatic uploads.                             |
+| C26-07 | Combine with C18-08 for open API/ecosystem use cases, consent, revocation, security and maintenance decision. No public API or paid provider approval. |
+
+## Evidence discipline
+
+Use exact commit and CI receipts in the issue/PR and owning specification.
+A checked-in regression, approved design, rendered web capture, physical
+device result and a published store version are separate kinds of evidence.
+Update the index during feature PRs and handoffs, not by opening versioned
+no-op PRs. Do not treat any historical status as live; check actual GitHub.

@@ -1,5 +1,12 @@
 # CRESUM — Development Roadmap
 
+## Competitive delivery checkpoint — 2026-12-27
+
+See the [delivery index](COMPETITIVE_DELIVERY_STATUS.md) for all 43 accepted
+December checklist IDs, shared workstreams, evidence, remaining gates and
+sequence. The index distinguishes partial implementation from accepted
+device behavior and release; it does not duplicate or replace requirements.
+
 ## 2026-12-26 — C14-01 history sync status
 
 P0 [C14-01](COMPETITIVE_ACCEPTANCE_DEC14_DEC24.md#c14-01--transparent-synchronization-status)
