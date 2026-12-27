@@ -13220,6 +13220,22 @@
     "reason": "History sync status, icon, theme or date formatting token."
   },
   {
+    "file": "lib/widget-layout.ts",
+    "line": 218,
+    "text": "Widget layout write and previous copy could not be verified.",
+    "context": "StringLiteral/CallExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal layout storage recovery diagnostic. useHomeLayout catches it and displays the existing localized home.saveError; raw exception text is never rendered."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 221,
+    "text": "Widget layout write could not be verified.",
+    "context": "StringLiteral/CallExpression/BinaryExpression/ThrowStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal layout storage recovery diagnostic. useHomeLayout catches it and displays the existing localized home.saveError; raw exception text is never rendered."
+  },
+  {
     "file": "lib/local-backup.ts",
     "line": 119,
     "text": "Backup exceeds the safe processing limit.",

@@ -417,3 +417,35 @@ it('edits Raw Home from the live menu, with reversible changes and independent P
   expect(await AsyncStorage.getItem(PROGRESS_LAYOUT_KEY)).toBe('untouched');
   await act(async () => v.unmount());
 });
+
+it('keeps the previous saved layout and the draft when the storage silently truncates a save', async () => {
+  const prior = JSON.stringify(defaultHomeLayout());
+  await AsyncStorage.setItem(HOME_LAYOUT_KEY, prior);
+  const view = await render();
+  try {
+    await open(view);
+    await hideSummary(view);
+    const original = jest.mocked(AsyncStorage.setItem).getMockImplementation()!;
+    jest
+      .spyOn(AsyncStorage, 'setItem')
+      .mockImplementationOnce(async (key, value) => {
+        await original(key, value.slice(0, -5));
+      });
+    await act(async () => button(view, 'Done').props.onPress());
+    expect(button(view, 'Done')).toBeDefined();
+    expect(ids(view)).toContain('summary');
+    expect(JSON.stringify(view.toJSON())).toContain(
+      'Could not save Home layout',
+    );
+    expect(await AsyncStorage.getItem(HOME_LAYOUT_KEY)).toBe(prior);
+    await act(async () => button(view, 'Done').props.onPress());
+    expect(ids(view)).not.toContain('summary');
+    expect(
+      JSON.parse((await AsyncStorage.getItem(HOME_LAYOUT_KEY))!).widgets.find(
+        (w: { id: string }) => w.id === 'summary',
+      ).visible,
+    ).toBe(false);
+  } finally {
+    await act(async () => view.unmount());
+  }
+});

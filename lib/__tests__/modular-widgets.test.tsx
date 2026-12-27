@@ -373,9 +373,20 @@ it('stages Raw Progress gallery choices until Done, preserving Home and recovery
   await click('Add · Barbell Bench Press');
   expect(get('move-metric-1')).toBeDefined();
   expect(await AsyncStorage.getItem(PROGRESS_LAYOUT_KEY)).toBeNull();
-  jest.spyOn(AsyncStorage, 'setItem').mockRejectedValueOnce(new Error('disk'));
+  const originalWrite = jest
+    .mocked(AsyncStorage.setItem)
+    .getMockImplementation()!;
+  const write = jest.spyOn(AsyncStorage, 'setItem');
+  write.mockRejectedValueOnce(new Error('disk'));
   await press('progress-done');
   expect(get('move-metric-1')).toBeDefined();
+  write.mockImplementationOnce(async (key, value) => {
+    await originalWrite(key, value.slice(0, -5));
+  });
+  await press('progress-done');
+  expect(get('move-metric-1')).toBeDefined();
+  expect(await AsyncStorage.getItem(PROGRESS_LAYOUT_KEY)).toBeNull();
+  expect(await AsyncStorage.getItem(HOME_LAYOUT_KEY)).toBe(legacy);
   await press('progress-done');
   const saved = JSON.parse((await AsyncStorage.getItem(PROGRESS_LAYOUT_KEY))!);
   expect(saved.widgets).toHaveLength(PROGRESS_WIDGET_LAYOUT.length + 1);
