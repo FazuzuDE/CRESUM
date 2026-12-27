@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Stillingar fyri sett',
+  'gym.previous': 'Seinast',
+  'gym.ordinal': 'Eftir settnummari',
+  'gym.last': 'Seinasta sett',
+  'gym.free': 'Frítt',
+  'gym.plan': 'Ætlan',
+  'gym.warmup': 'Upphitingarsett',
   'setPlan.title': 'Settætlan',
   'setPlan.choose': 'Vel útgerð',
   'setPlan.add': 'Legg útgerð aftrat',

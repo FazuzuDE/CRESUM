@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Astellunge fir Sätz',
+  'gym.previous': 'Déi leschte Kéier',
+  'gym.ordinal': 'No Saznummer',
+  'gym.last': 'Leschte Saz',
+  'gym.free': 'Fräi',
+  'gym.plan': 'Plang',
+  'gym.warmup': 'Opwiermsaz',
   'setPlan.title': 'Sazplang',
   'setPlan.choose': 'Apparat auswielen',
   'setPlan.add': 'Apparat dobäisetzen',

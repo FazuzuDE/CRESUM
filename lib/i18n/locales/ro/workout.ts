@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Setări pentru serii',
+  'gym.previous': 'Data trecută',
+  'gym.ordinal': 'După numărul seriei',
+  'gym.last': 'Ultima serie',
+  'gym.free': 'Liber',
+  'gym.plan': 'Plan de serii',
+  'gym.warmup': 'Serie de încălzire',
   'setPlan.title': 'Plan de serii',
   'setPlan.choose': 'Alege aparatul',
   'setPlan.add': 'Adaugă aparat',

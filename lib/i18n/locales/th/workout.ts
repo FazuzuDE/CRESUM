@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'การตั้งค่าเซต',
+  'gym.previous': 'ครั้งก่อน',
+  'gym.ordinal': 'ตามหมายเลขเซต',
+  'gym.last': 'เซตสุดท้าย',
+  'gym.free': 'อิสระ',
+  'gym.plan': 'แผน',
+  'gym.warmup': 'เซตวอร์มอัป',
   'setPlan.title': 'แผนเซ็ต',
   'setPlan.choose': 'เลือกอุปกรณ์',
   'setPlan.add': 'เพิ่มอุปกรณ์',

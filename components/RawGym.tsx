@@ -1,0 +1,728 @@
+import { useRef, type ComponentRef } from 'react';
+import { Pressable, View, useWindowDimensions } from 'react-native';
+import { findExercise } from '@/lib/exercise-library';
+import { equipmentLabel } from '@/lib/exercise-taxonomy';
+import {
+  catalogLabel,
+  workoutExerciseLabel,
+  workoutMuscleLabel,
+} from '@/lib/i18n/catalog';
+import { formatEntryNumber, formatNumber } from '@/lib/i18n/format';
+import { adjacentLevel, type WeightStep } from '@/lib/plate-chain';
+import { changePlan, commitPlan } from '@/lib/raw-set-plan';
+import {
+  adjustEntry,
+  entryIsValid,
+  saveSetEntry,
+  type SetValues,
+} from '@/lib/set-entry';
+import { displayWeight, storedWeight } from '@/lib/weight-units';
+import { duration } from '@/lib/workout-time';
+import {
+  isSetComplete,
+  type WorkoutSession,
+  type SetType,
+} from '@/lib/workout-model';
+import { PlanArtwork } from './MetricWidget';
+import { RawSetRestControls } from './RawSetRestControls';
+import { useRawFace } from './RawPerformance';
+import { useLocalization } from './LocalizationProvider';
+import { useWeightUnits } from './WeightUnitsProvider';
+import {
+  DirectionalIcon as Icon,
+  LocalizedText as Text,
+} from './LayoutDirection';
+import { createThemedStyles, useAppColors } from './AppThemeProvider';
+import { AppButton } from './AppButton';
+
+export function GymHeader({
+  session,
+  elapsed,
+  overview,
+  exercises,
+  focus,
+}: {
+  session: WorkoutSession;
+  elapsed: string;
+  overview: () => void;
+  exercises: () => void;
+  focus?: () => void;
+}) {
+  const s = useStyles(),
+    c = useAppColors(),
+    { t } = useLocalization();
+  return (
+    <View style={s.header}>
+      <View style={s.row}>
+        <Pressable
+          style={[s.row, s.fill]}
+          accessibilityRole="button"
+          accessibilityLabel={t('setPlan.choose')}
+          onPress={exercises}
+        >
+          <Icon name="list" color={c.textPrimary} size={22} />
+          <Text numberOfLines={1} style={[s.name, s.fill]}>
+            {session.name}
+          </Text>
+        </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t('raw.focus')}
+          disabled={!focus}
+          style={s.row}
+          onPress={focus}
+        >
+          <Icon name="time-outline" size={18} color={c.primary} />
+          <Text style={s.name}>{elapsed}</Text>
+        </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t('history.details')}
+          style={s.hit}
+          onPress={overview}
+        >
+          <Icon name="ellipsis-horizontal" size={22} color={c.textPrimary} />
+        </Pressable>
+      </View>
+      <View style={{ flexDirection: 'row', gap: 4 }}>
+        {session.exercises.map((e, i) => (
+          <View
+            key={e.id}
+            style={[
+              s.line,
+              {
+                backgroundColor:
+                  i === session.currentExerciseIndex ||
+                  e.sets.some(isSetComplete)
+                    ? c.primary
+                    : c.separator,
+              },
+            ]}
+          />
+        ))}
+      </View>
+    </View>
+  );
+}
+
+export function GymFooter({
+  title,
+  accessibilityLabel,
+  rest,
+  skip,
+  extend,
+  disabled,
+  save,
+}: {
+  title: string;
+  accessibilityLabel: string;
+  rest: number;
+  skip: () => void;
+  extend: () => void;
+  disabled: boolean;
+  save: () => void;
+}) {
+  const s = useStyles(),
+    c = useAppColors(),
+    face = useRawFace(true),
+    { t } = useLocalization();
+  return rest > 0 ? (
+    <View style={[s.row, s.rest]}>
+      <Icon name="time-outline" color={c.textPrimary} size={21} />
+      <Text
+        accessibilityLabel={t('workout.remaining', { count: rest })}
+        style={[s.number, face, { color: c.primary }]}
+      >
+        {duration(rest * 1000)}
+      </Text>
+      <Pressable
+        accessibilityRole="button"
+        style={[s.hit, s.fill]}
+        onPress={extend}
+      >
+        <Text style={s.link}>{t('workout.plus15')}</Text>
+      </Pressable>
+      <View style={{ flexShrink: 1 }}>
+        <AppButton
+          title={t('workout.skipRest')}
+          presentation="text"
+          onPress={skip}
+        />
+      </View>
+    </View>
+  ) : (
+    <AppButton
+      title={title}
+      confirmMark
+      accessibilityLabel={accessibilityLabel}
+      disabled={disabled}
+      onPress={save}
+    />
+  );
+}
+
+function stepSummary(step: WeightStep) {
+  if (typeof step === 'number') return [step];
+  const deltas = step.slice(1).map((value, i) => (value - step[i]) / 100);
+  for (let n = 1; n <= Math.min(deltas.length, 3); n++)
+    if (deltas.every((v, i) => v === deltas[i % n])) return deltas.slice(0, n);
+  return [];
+}
+
+type Props = {
+  reveal: (card: ComponentRef<typeof View>) => void;
+  session: WorkoutSession;
+  active: number;
+  value: SetValues;
+  previous?: SetValues;
+  step: WeightStep;
+  preference?: number;
+  busy: boolean;
+  update: (change: (session: WorkoutSession) => WorkoutSession) => void;
+  select: (id: string) => void;
+  edit: (field?: 'weight' | 'reps') => void;
+  plan: () => void;
+  settings: () => void;
+  technique?: () => void;
+};
+export function RawGym({
+  reveal,
+  session,
+  active,
+  value,
+  previous,
+  step,
+  preference,
+  busy,
+  update,
+  select,
+  edit,
+  plan,
+  settings,
+  technique,
+}: Props) {
+  const i = session.currentExerciseIndex,
+    e = session.exercises[i],
+    row = e.sets[active];
+  const s = useStyles(),
+    c = useAppColors(),
+    face = useRawFace(true),
+    { t, locale } = useLocalization(),
+    { label, unit, entry } = useWeightUnits();
+  const { width, fontScale } = useWindowDimensions();
+  const equipment = findExercise(e.libraryId)?.equipment[0];
+  const done = e.sets.filter(isSetComplete).length;
+  const summary = stepSummary(step);
+  function write(values: SetValues) {
+    if (busy || !row) return;
+    update((current) =>
+      saveSetEntry(current, session.id, e.id, row.id, values, 'always'),
+    );
+  }
+  function add(type: SetType) {
+    const after = changePlan(session, { kind: 'add', type });
+    if (!after || busy) return;
+    update((current) => commitPlan(current, session.id, e, after));
+    const created = after.sets.find(
+      (set) => !e.sets.some((old) => old.id === set.id),
+    );
+    if (created) select(created.id);
+  }
+  function card(field: 'weight' | 'reps') {
+    const weight = field === 'weight',
+      color = weight ? c.primary : c.textPrimary;
+    const current = weight ? displayWeight(value.weight, unit) : value.reps;
+    const name = weight
+      ? t('raw.weight').replace(label.toUpperCase(), label)
+      : t('entry.phReps');
+    function nudge(sign: number) {
+      const next =
+        weight && typeof step !== 'number'
+          ? adjacentLevel(step, current || '0', sign)
+          : adjustEntry(
+              current || (weight ? '0' : '1'),
+              sign,
+              weight && typeof step === 'number' ? step : 1,
+              weight ? 0 : 1,
+            );
+      const changed = {
+        ...value,
+        [field]: weight ? storedWeight(next, unit) : next,
+      };
+      const disabled =
+        busy || next === current || !entryIsValid(changed, e.libraryId);
+      return (
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t(
+            weight
+              ? sign > 0
+                ? 'entry.increaseWeight'
+                : 'entry.decreaseWeight'
+              : sign > 0
+                ? 'entry.increaseReps'
+                : 'entry.decreaseReps',
+          )}
+          disabled={disabled}
+          style={s.hit}
+          onPress={() => write(changed)}
+        >
+          <Icon
+            name={sign > 0 ? 'add' : 'remove'}
+            color={disabled ? c.textSecondary : color}
+            size={20}
+          />
+        </Pressable>
+      );
+    }
+    return (
+      <View style={[s.card, weight && s.load]}>
+        <Pressable
+          style={[s.row, { justifyContent: 'center' }]}
+          accessibilityRole="button"
+          accessibilityLabel={name}
+          onPress={() => edit(field)}
+          disabled={busy}
+        >
+          <Icon
+            name={weight ? 'scale-outline' : 'repeat'}
+            color={color}
+            size={17}
+          />
+          <Text style={[s.link, { color, flexShrink: 1 }]}>{name}</Text>
+        </Pressable>
+        <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+          {nudge(-1)}
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={
+              weight ? t('entry.exactWeight') : t('entry.exactReps')
+            }
+            accessibilityValue={{ text: current }}
+            disabled={busy}
+            style={[s.fill, { minHeight: 44 }]}
+            onPress={() => edit(field)}
+          >
+            <Text
+              testID="raw-set-value"
+              numberOfLines={1}
+              adjustsFontSizeToFit
+              style={[s.big, face, { color }]}
+            >
+              {formatEntryNumber(locale, current)}
+            </Text>
+          </Pressable>
+          {nudge(1)}
+        </View>
+      </View>
+    );
+  }
+  const activeRef = useRef<ComponentRef<typeof View>>(null);
+  const lastRevealed = useRef<string | undefined>(undefined);
+  let warm = 0,
+    work = 0;
+  return (
+    <View testID="gym-live">
+      <Pressable
+        style={[s.row, s.hero]}
+        accessibilityRole="button"
+        disabled={!technique}
+        onPress={technique}
+      >
+        <View style={s.fill}>
+          <Text style={s.small}>
+            {t('raw.exercise').toLocaleUpperCase()}{' '}
+            {formatNumber(locale, i + 1)} /{' '}
+            {formatNumber(locale, session.exercises.length)}
+          </Text>
+          <Text
+            style={[
+              s.title,
+              face,
+              width < 375 && { fontSize: 24, lineHeight: 33 },
+            ]}
+          >
+            {workoutExerciseLabel(locale, e)}
+          </Text>
+          <Text style={s.muted}>
+            {e.libraryId === 'machine-shoulder-press'
+              ? t('muscle.group.shoulders')
+              : workoutMuscleLabel(locale, e.muscle)}
+            {equipment
+              ? ' · ' +
+                catalogLabel(
+                  locale,
+                  'equipment',
+                  equipment,
+                  equipmentLabel(equipment),
+                )
+              : ''}
+          </Text>
+        </View>
+        <PlanArtwork exercise={e.libraryId} size={width < 360 ? 72 : 88} />
+      </Pressable>
+      <View style={[s.row, { minHeight: 52 }]}>
+        <Icon name="list" size={22} color={c.primary} />
+        <Text style={[s.heading, face, s.fill]}>
+          {t('equipment.configureSets')} {formatNumber(locale, done)} / 
+          {formatNumber(locale, e.sets.length)}
+        </Text>
+        <Pressable
+          style={s.row}
+          accessibilityRole="button"
+          accessibilityLabel={t('setPlan.title')}
+          onPress={plan}
+        >
+          <Icon name="pencil-outline" size={19} color={c.primary} />
+          <Text style={s.link}>{t('gym.plan')}</Text>
+        </Pressable>
+      </View>
+      <View style={{ gap: 6 }}>
+        {e.sets.map((set, index) => {
+          const isWarm = set.type === 'warmup',
+            n = formatNumber(locale, isWarm ? ++warm : ++work),
+            title = t(isWarm ? 'setPlan.warm' : 'workout.setWorking'),
+            complete = isSetComplete(set);
+          const textColor = complete ? c.textSecondary : c.textPrimary;
+          if (index === active)
+            return (
+              <View
+                key={set.id}
+                style={s.active}
+                testID="gym-active"
+                collapsable={false}
+                ref={activeRef}
+                onLayout={() => {
+                  if (lastRevealed.current === set.id) return;
+                  lastRevealed.current = set.id;
+                  requestAnimationFrame(() => {
+                    if (activeRef.current && lastRevealed.current === set.id)
+                      reveal(activeRef.current);
+                  });
+                }}
+              >
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel={t('entry.title', { index: index + 1 })}
+                  style={s.row}
+                  onPress={() => edit()}
+                  disabled={busy}
+                >
+                  <View style={s.tag}>
+                    <Text style={[s.tagNumber, face]}>{n}</Text>
+                  </View>
+                  {isWarm ? (
+                    <Icon name="flame-outline" size={18} color={c.primary} />
+                  ) : null}
+                  <Text style={[s.name, s.fill, { color: c.primary }]}>
+                    {title}
+                  </Text>
+                  <Icon name="options-outline" size={21} color={c.primary} />
+                </Pressable>
+                <View
+                  style={{
+                    flexDirection: fontScale > 1.3 ? 'column' : 'row',
+                    gap: 8,
+                  }}
+                >
+                  {card('weight')}
+                  {card('reps')}
+                </View>
+                <Pressable
+                  accessibilityRole="button"
+                  disabled={!previous || busy}
+                  testID="gym-copy"
+                  onPress={() => {
+                    if (previous)
+                      write({ weight: previous.weight, reps: previous.reps });
+                  }}
+                  style={s.row}
+                >
+                  <Text style={[s.muted, s.fill]}>{t('gym.previous')}</Text>
+                  {previous ? (
+                    <>
+                      <Text style={s.link}>
+                        {t('entry.singleSummary', {
+                          weight: entry(previous.weight),
+                          reps: formatEntryNumber(locale, previous.reps),
+                        })}
+                      </Text>
+                      <Icon name="copy-outline" size={17} color={c.primary} />
+                    </>
+                  ) : (
+                    <Text style={s.muted}>{t('volume.noData')}</Text>
+                  )}
+                </Pressable>
+              </View>
+            );
+          return (
+            <Pressable
+              key={set.id}
+              style={[s.row, s.compact]}
+              disabled={busy || complete}
+              accessibilityRole="button"
+              accessibilityState={{
+                checked: complete,
+                disabled: busy || complete,
+              }}
+              onPress={() => select(set.id)}
+            >
+              <View
+                style={[s.label, isWarm && { backgroundColor: c.primaryTint }]}
+              >
+                {!isWarm ? (
+                  <View pointerEvents="none" style={s.hatch}>
+                    {Array.from({ length: 10 }, (_, k) => (
+                      <View key={k} style={s.slash} />
+                    ))}
+                  </View>
+                ) : (
+                  <Icon name="flame-outline" size={18} color={c.primary} />
+                )}
+                <Text
+                  style={[
+                    s.ordinal,
+                    face,
+                    { color: isWarm ? c.primary : textColor },
+                  ]}
+                >
+                  {n}
+                </Text>
+                <Text
+                  style={[
+                    s.link,
+                    {
+                      fontSize: 14,
+                      flexShrink: 1,
+                      color: isWarm ? c.primary : textColor,
+                    },
+                  ]}
+                >
+                  {title}
+                </Text>
+              </View>
+              <Text
+                numberOfLines={1}
+                adjustsFontSizeToFit
+                style={[s.number, face, { color: textColor, flex: 1.55 }]}
+              >
+                {set.weight ? entry(set.weight) : '—'}
+              </Text>
+              <Text style={s.muted}>×</Text>
+              <Text
+                numberOfLines={1}
+                adjustsFontSizeToFit
+                style={[s.number, face, { color: textColor, flex: 0.8 }]}
+              >
+                {set.reps ? formatEntryNumber(locale, set.reps) : '—'}
+              </Text>
+              <View
+                style={[s.check, complete && { backgroundColor: c.primary }]}
+              >
+                <Icon
+                  name={complete ? 'checkmark' : 'chevron-forward'}
+                  size={18}
+                  color={complete ? c.background : c.textPrimary}
+                />
+              </View>
+              <View style={s.cut} />
+            </Pressable>
+          );
+        })}
+      </View>
+      <View style={[s.row, s.tools]}>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t('stack.weightStep')}
+          disabled={busy}
+          onPress={settings}
+          style={[s.row, s.fill]}
+        >
+          <Icon name="layers-outline" size={18} color={c.primary} />
+          <Text style={[s.muted, s.fill, { color: c.textPrimary }]}>
+            {t('stack.step')}{' '}
+            <Text style={{ fontWeight: '700' }}>
+              {summary.length
+                ? summary.map((x) => formatNumber(locale, x)).join(' / ') +
+                  ' ' +
+                  label
+                : t('stack.sequence')}
+            </Text>
+          </Text>
+        </Pressable>
+        <View style={s.divider} />
+        <RawSetRestControls
+          session={session}
+          busy={busy}
+          update={update}
+          preference={preference}
+          compactType={row?.type ?? 'working'}
+        />
+      </View>
+      <View style={s.row}>
+        {(['warmup', 'working'] as const).map((type) => (
+          <Pressable
+            key={type}
+            style={[s.row, s.fill, { justifyContent: 'center', gap: 3 }]}
+            disabled={busy}
+            accessibilityRole="button"
+            onPress={() => add(type)}
+          >
+            <Icon name="add" size={18} color={c.primary} />
+            <Text
+              style={[
+                s.link,
+                { textAlign: 'center', flexShrink: 1, fontSize: 14 },
+              ]}
+            >
+              {t(type === 'warmup' ? 'gym.warmup' : 'setPlan.work')}
+            </Text>
+          </Pressable>
+        ))}
+      </View>
+    </View>
+  );
+}
+
+const useStyles = createThemedStyles((c) => ({
+  fill: { flex: 1, minWidth: 0 },
+  header: {
+    paddingHorizontal: 16,
+    paddingBottom: 4,
+    backgroundColor: c.background,
+    width: '100%',
+    maxWidth: 600,
+    alignSelf: 'center',
+  },
+  row: { flexDirection: 'row', alignItems: 'center', minHeight: 44, gap: 7 },
+  line: { height: 3, flex: 1, borderRadius: 3 },
+  hero: { borderBottomWidth: 1, borderColor: c.separator, paddingVertical: 8 },
+  hit: {
+    minWidth: 44,
+    minHeight: 44,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  name: { fontSize: 16, fontWeight: '700', color: c.textPrimary },
+  title: {
+    fontSize: 29,
+    lineHeight: 39,
+    fontWeight: '700',
+    color: c.textPrimary,
+  },
+  heading: {
+    fontSize: 24,
+    lineHeight: 34,
+    color: c.textPrimary,
+    fontWeight: '700',
+  },
+  muted: { fontSize: 14, color: c.textSecondary },
+  small: {
+    fontSize: 11,
+    fontWeight: '700',
+    color: c.primary,
+    letterSpacing: 0.7,
+  },
+  link: { fontSize: 15, fontWeight: '700', color: c.primary },
+  compact: {
+    overflow: 'hidden',
+    minHeight: 48,
+    borderRadius: 8,
+    borderStartWidth: 4,
+    borderColor: c.primary,
+    paddingEnd: 10,
+    backgroundColor: c.surface,
+  },
+  label: {
+    flexDirection: 'row',
+    alignSelf: 'stretch',
+    alignItems: 'center',
+    gap: 5,
+    paddingHorizontal: 7,
+    width: '43%',
+    backgroundColor: c.surfaceSubtle,
+    overflow: 'hidden',
+  },
+  hatch: {
+    position: 'absolute',
+    end: 0,
+    top: 0,
+    bottom: 0,
+    flexDirection: 'row',
+    gap: 7,
+    opacity: 0.08,
+  },
+  slash: {
+    width: 3,
+    backgroundColor: c.textSecondary,
+    transform: [{ skewX: '-25deg' }],
+  },
+  cut: {
+    position: 'absolute',
+    bottom: -10,
+    end: -18,
+    backgroundColor: c.background,
+    width: 20,
+    height: 20,
+    transform: [{ rotate: '45deg' }],
+  },
+  check: {
+    width: 24,
+    height: 24,
+    borderRadius: 12,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  number: {
+    fontSize: 22,
+    fontWeight: '700',
+    color: c.textPrimary,
+    textAlign: 'center',
+  },
+  ordinal: {
+    fontSize: 21,
+    fontWeight: '700',
+    transform: [{ skewX: '-10deg' }],
+  },
+  active: {
+    borderRadius: 14,
+    borderWidth: 1,
+    borderColor: c.primary + '73',
+    paddingHorizontal: 10,
+    backgroundColor: c.primary + '0E',
+  },
+  tag: {
+    backgroundColor: c.primary,
+    borderRadius: 4,
+    paddingHorizontal: 8,
+    transform: [{ skewX: '-9deg' }],
+  },
+  tagNumber: { color: c.background, fontWeight: '700', fontSize: 18 },
+  card: {
+    flexGrow: 1,
+    flexBasis: 0,
+    minHeight: 94,
+    borderWidth: 1,
+    borderRadius: 13,
+    borderColor: c.separator,
+    backgroundColor: c.background + 'B0',
+  },
+  load: { borderColor: c.primary, backgroundColor: c.primaryTint },
+  big: { fontSize: 31, lineHeight: 44, fontWeight: '700', textAlign: 'center' },
+  tools: {
+    borderTopWidth: 1,
+    borderBottomWidth: 1,
+    borderColor: c.separator,
+    marginTop: 8,
+    minHeight: 48,
+  },
+  divider: { height: 22, width: 1, backgroundColor: c.separator },
+  rest: {
+    borderWidth: 1,
+    borderColor: c.primary + '40',
+    backgroundColor: c.primary + '15',
+    borderRadius: 13,
+    paddingHorizontal: 10,
+    minHeight: 52,
+  },
+}));

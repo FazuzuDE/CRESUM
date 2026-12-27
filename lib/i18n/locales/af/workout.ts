@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Stelinstellings',
+  'gym.previous': 'Laas keer',
+  'gym.ordinal': 'Volgens stelnommer',
+  'gym.last': 'Laaste stel',
+  'gym.free': 'Vry',
+  'gym.plan': 'Stelplan',
+  'gym.warmup': 'Opwarmstel',
   'setPlan.title': 'Stelplan',
   'setPlan.choose': 'Kies toerusting',
   'setPlan.add': 'Voeg toerusting by',

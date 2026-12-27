@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'セット設定',
+  'gym.previous': '前回',
+  'gym.ordinal': 'セット番号別',
+  'gym.last': '最終セット',
+  'gym.free': '自由',
+  'gym.plan': 'プラン',
+  'gym.warmup': 'ウォームアップセット',
   'setPlan.title': 'セット計画',
   'setPlan.choose': '器具を選択',
   'setPlan.add': '器具を追加',

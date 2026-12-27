@@ -1200,3 +1200,45 @@ it('keeps the active set draft across step editing and discards a ruler drag on 
     dim.mockRestore();
   }
 });
+
+it('opens directly on the gym ruler and preserves off-grid weights across both modes', () => {
+  const dimensions = jest
+    .spyOn(jest.requireActual('react-native'), 'useWindowDimensions')
+    .mockReturnValue({ width: 320, height: 640, scale: 1, fontScale: 1 });
+  const onSave = jest.fn(),
+    onCancel = jest.fn();
+  const v = render({
+    set: { id: 's', weight: '14', reps: '8' },
+    onScale: jest.fn(),
+    weightStep: [900, 1400, 1800, 2300],
+    initialField: 'weight',
+    onSave,
+    onCancel,
+  });
+  const ruler = () => v.root.findByType(WeightRuler).props;
+  const mode = (testID: string) =>
+    act(() =>
+      v.root
+        .findAll(isPressable)
+        .find((item: any) => item.props.testID === testID)
+        .props.onPress(),
+    );
+  try {
+    expect(ruler().values).toEqual(['9', '14', '18', '23']);
+    mode('free-load');
+    act(() => button(v, 'Increase weight').props.onPress());
+    expect(ruler().accessibilityValue.text).toBe('14.05');
+    mode('configured-load');
+    expect(ruler().values).toEqual(['9', '14', '14.05', '18', '23']);
+    expect(ruler().accessibilityValue.text).toBe('14.05');
+    act(() => button(v, 'Increase weight').props.onPress());
+    expect(ruler().accessibilityValue.text).toBe('18');
+    expect(onSave).not.toHaveBeenCalled();
+    act(() => save(v).props.onPress());
+    expect(onSave).toHaveBeenCalledWith({ weight: '18', reps: '8' });
+    expect(onCancel).not.toHaveBeenCalled();
+  } finally {
+    act(() => v.unmount());
+    dimensions.mockRestore();
+  }
+});

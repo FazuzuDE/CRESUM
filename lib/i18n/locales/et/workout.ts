@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Seeriate sätted',
+  'gym.previous': 'Eelmine kord',
+  'gym.ordinal': 'Seeria numbri järgi',
+  'gym.last': 'Viimane seeria',
+  'gym.free': 'Vaba',
+  'gym.plan': 'Kava',
+  'gym.warmup': 'Soojendusseeria',
   'setPlan.title': 'Seeriate plaan',
   'setPlan.choose': 'Vali seade',
   'setPlan.add': 'Lisa seade',

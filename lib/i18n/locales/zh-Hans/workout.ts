@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': '组设置',
+  'gym.previous': '上次',
+  'gym.ordinal': '按组号',
+  'gym.last': '最后一组',
+  'gym.free': '自由',
+  'gym.plan': '计划',
+  'gym.warmup': '热身组',
   'setPlan.title': '组数计划',
   'setPlan.choose': '选择器械',
   'setPlan.add': '添加器械',

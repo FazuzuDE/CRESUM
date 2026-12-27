@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Set sozlamalari',
+  'gym.previous': 'O‘tgan safar',
+  'gym.ordinal': 'Set raqami bo‘yicha',
+  'gym.last': 'Oxirgi set',
+  'gym.free': 'Erkin',
+  'gym.plan': 'Reja',
+  'gym.warmup': 'Qizish seti',
   'setPlan.title': 'Setlar rejasi',
   'setPlan.choose': 'Trenajyorni tanlash',
   'setPlan.add': 'Trenajyor qoʻshish',

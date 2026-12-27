@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Танзимоти сетҳо',
+  'gym.previous': 'Дафъаи гузашта',
+  'gym.ordinal': 'Аз рӯи рақами сет',
+  'gym.last': 'Сети охирин',
+  'gym.free': 'Озод',
+  'gym.plan': 'Нақша',
+  'gym.warmup': 'Сети гармкунӣ',
   'setPlan.title': 'Нақшаи сетҳо',
   'setPlan.choose': 'Интихоби таҷҳизот',
   'setPlan.add': 'Илова кардани таҷҳизот',

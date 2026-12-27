@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Gosodiadau setiau',
+  'gym.previous': 'Y tro diwethaf',
+  'gym.ordinal': 'Yn ôl rhif y set',
+  'gym.last': 'Y set olaf',
+  'gym.free': 'Rhydd',
+  'gym.plan': 'Cynllun',
+  'gym.warmup': 'Set gynhesu',
   'setPlan.title': 'Gosod cynllun',
   'setPlan.choose': 'Dewiswch offer',
   'setPlan.add': 'Ychwanegu offer',

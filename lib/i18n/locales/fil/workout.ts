@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Mga setting ng set',
+  'gym.previous': 'Noong nakaraan',
+  'gym.ordinal': 'Ayon sa numero ng set',
+  'gym.last': 'Huling set',
+  'gym.free': 'Malaya',
+  'gym.plan': 'Plano',
+  'gym.warmup': 'Set ng pag-init',
   'setPlan.title': 'Plano ng mga set',
   'setPlan.choose': 'Pumili ng kagamitan',
   'setPlan.add': 'Magdagdag ng kagamitan',

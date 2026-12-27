@@ -13793,5 +13793,261 @@
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:value",
     "kind": "internal",
     "reason": "Fixed-width numerals for the Raw weight value."
+  },
+  {
+    "file": "components/ActiveWeightPicker.tsx",
+    "line": 133,
+    "text": "free-load",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/ActiveWeightPicker.tsx",
+    "line": 133,
+    "text": "configured-load",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/ActiveWeightPicker.tsx",
+    "line": 154,
+    "text": "gym.free",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/ActiveWeightPicker.tsx",
+    "line": 154,
+    "text": "stack.weightStep",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 32,
+    "text": "last",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ExpressionStatement/IfStatement",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 32,
+    "text": "ordinal",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ExpressionStatement/IfStatement",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 100,
+    "text": "entry.singleSummary",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 101,
+    "text": "entry.bilateralSummary",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 109,
+    "text": "gym.ordinal",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 109,
+    "text": "gym.last",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 143,
+    "text": "ordinal",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 143,
+    "text": "last",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 259,
+    "text": "entry.increaseWeight",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 260,
+    "text": "entry.decreaseWeight",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 262,
+    "text": "entry.increaseReps",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 263,
+    "text": "entry.decreaseReps",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 270,
+    "text": "add",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 270,
+    "text": "remove",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 287,
+    "text": "scale-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 287,
+    "text": "repeat",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 371,
+    "text": "setPlan.warm",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 371,
+    "text": "workout.setWorking",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 397,
+    "text": "column",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:flexDirection/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 397,
+    "text": "row",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:flexDirection/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 496,
+    "text": "checkmark",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 496,
+    "text": "chevron-forward",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 536,
+    "text": "warmup",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 536,
+    "text": "working",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 551,
+    "text": "gym.warmup",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 551,
+    "text": "setPlan.work",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 681,
+    "text": "B0",
+    "context": "StringLiteral/BinaryExpression/PropertyAssignment:backgroundColor/ObjectLiteralExpression/PropertyAssignment:card",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "lib/gym-history.ts",
+    "line": 4,
+    "text": "cresum.gymHistory.v1",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
   }
 ]

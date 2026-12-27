@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Axustes das series',
+  'gym.previous': 'Última vez',
+  'gym.ordinal': 'Por número de serie',
+  'gym.last': 'Última serie',
+  'gym.free': 'Libre',
+  'gym.plan': 'Plan de series',
+  'gym.warmup': 'Serie de quecemento',
   'setPlan.title': 'Plan de series',
   'setPlan.choose': 'Escoller equipamento',
   'setPlan.add': 'Engadir equipamento',

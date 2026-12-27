@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'ការកំណត់សិត',
+  'gym.previous': 'លើកមុន',
+  'gym.ordinal': 'តាមលេខសិត',
+  'gym.last': 'សិតចុងក្រោយ',
+  'gym.free': 'សេរី',
+  'gym.plan': 'ផែនការ',
+  'gym.warmup': 'សិតកម្ដៅសាច់ដុំ',
   'setPlan.title': 'ផែនការសិត',
   'setPlan.choose': 'ជ្រើសរើសឧបករណ៍',
   'setPlan.add': 'បន្ថែមឧបករណ៍',

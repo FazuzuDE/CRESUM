@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Serieen ezarpenak',
+  'gym.previous': 'Azken aldian',
+  'gym.ordinal': 'Serie-zenbakiaren arabera',
+  'gym.last': 'Azken seriea',
+  'gym.free': 'Libre',
+  'gym.plan': 'Plana',
+  'gym.warmup': 'Beroketa-seriea',
   'setPlan.title': 'Serieen plana',
   'setPlan.choose': 'Aukeratu makina',
   'setPlan.add': 'Gehitu makina',

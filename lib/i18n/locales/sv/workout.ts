@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Setinställningar',
+  'gym.previous': 'Förra gången',
+  'gym.ordinal': 'Efter setnummer',
+  'gym.last': 'Sista setet',
+  'gym.free': 'Fritt',
+  'gym.plan': 'Setplan',
+  'gym.warmup': 'Uppvärmningsset',
   'setPlan.title': 'Setplan',
   'setPlan.choose': 'Välj utrustning',
   'setPlan.add': 'Lägg till utrustning',

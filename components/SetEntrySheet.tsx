@@ -100,6 +100,7 @@ const AnimatedKeyboardAvoidingView =
 export function SetEntrySheet({
   set,
   setNumber,
+  initialField,
   weightStep,
   onStep,
   onScale,
@@ -119,6 +120,7 @@ export function SetEntrySheet({
 }: {
   set: WorkoutSet;
   setNumber: number;
+  initialField?: 'weight' | 'reps';
   weightStep?: WeightStep;
   onStep?: (value: WeightStep) => void;
   onScale?: (levels: readonly number[]) => void;
@@ -231,10 +233,12 @@ export function SetEntrySheet({
   const rawRuler =
     !!onScale && repetitions && libraryId !== 'bodyweight-step-up';
   const [rulerActive, setRulerActive] = useState(false);
-  const [weightDraft, setWeightDraft] = useState<string>();
+  const [weightDraft, setWeightDraft] = useState<string | undefined>(() =>
+    initialField === 'weight' ? draft.weight || '0' : undefined,
+  );
   const [editingStep, setEditingStep] = useState(false);
   const directRulerOpen = weightDraft !== undefined;
-  const [directRepsOpen, setDirectRepsOpen] = useState(false);
+  const [directRepsOpen, setDirectRepsOpen] = useState(initialField === 'reps');
   const locked = busy || wheelActive || rulerActive;
   const { width, height, fontScale } = useWindowDimensions();
   // Two 44pt controls need the full row at narrow widths. Move only the
@@ -504,7 +508,9 @@ export function SetEntrySheet({
     setQuickTargets(undefined);
   };
   const closePage = directRulerOpen
-    ? () => setWeightDraft(undefined)
+    ? initialField === 'weight'
+      ? onCancel
+      : () => setWeightDraft(undefined)
     : quickTargets
       ? closeQuick
       : calculatorOpen
@@ -1359,6 +1365,16 @@ export function SetEntrySheet({
                 busy={busy}
                 onStep={onStep ? openStep : undefined}
                 onCommit={(value) => {
+                  if (initialField === 'weight') {
+                    const result = canonical(
+                      { ...draft, weight: value },
+                      sourceWeight,
+                    );
+                    if (entryIsValid(result, libraryId)) {
+                      onSave(result);
+                      return;
+                    }
+                  }
                   retainWheelValues({ weight: value });
                   change('weight', value);
                   setError(false);

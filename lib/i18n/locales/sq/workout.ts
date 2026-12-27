@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Cilësimet e serive',
+  'gym.previous': 'Herën e kaluar',
+  'gym.ordinal': 'Sipas numrit të serisë',
+  'gym.last': 'Seria e fundit',
+  'gym.free': 'Lirshëm',
+  'gym.plan': 'Plani',
+  'gym.warmup': 'Seri nxehjeje',
   'setPlan.title': 'Plani i serive',
   'setPlan.choose': 'Zgjidh pajisjen',
   'setPlan.add': 'Shto pajisje',

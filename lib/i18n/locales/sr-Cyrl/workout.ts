@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Подешавања серија',
+  'gym.previous': 'Прошли пут',
+  'gym.ordinal': 'По броју серије',
+  'gym.last': 'Последња серија',
+  'gym.free': 'Слободно',
+  'gym.plan': 'План',
+  'gym.warmup': 'Серија загревања',
   'setPlan.title': 'План серија',
   'setPlan.choose': 'Изабери справу',
   'setPlan.add': 'Додај справу',

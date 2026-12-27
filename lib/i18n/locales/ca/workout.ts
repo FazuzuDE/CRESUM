@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Configuració de les sèries',
+  'gym.previous': 'Última vegada',
+  'gym.ordinal': 'Per número de sèrie',
+  'gym.last': 'Última sèrie',
+  'gym.free': 'Lliure',
+  'gym.plan': 'Pla',
+  'gym.warmup': 'Sèrie d’escalfament',
   'setPlan.title': 'Pla de sèries',
   'setPlan.choose': 'Tria la màquina',
   'setPlan.add': 'Afegeix una màquina',

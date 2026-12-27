@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Nastavení sérií',
+  'gym.previous': 'Minule',
+  'gym.ordinal': 'Podle čísla série',
+  'gym.last': 'Poslední série',
+  'gym.free': 'Volně',
+  'gym.plan': 'Plán',
+  'gym.warmup': 'Zahřívací série',
   'setPlan.title': 'Plán sérií',
   'setPlan.choose': 'Vybrat stroj',
   'setPlan.add': 'Přidat stroj',

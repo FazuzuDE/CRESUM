@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'सेट सेटिंग्ज',
+  'gym.previous': 'मागील वेळी',
+  'gym.ordinal': 'सेट क्रमांकानुसार',
+  'gym.last': 'शेवटचा सेट',
+  'gym.free': 'मुक्त',
+  'gym.plan': 'योजना',
+  'gym.warmup': 'वॉर्म-अप सेट',
   'setPlan.title': 'सेटचे नियोजन',
   'setPlan.choose': 'उपकरण निवडा',
   'setPlan.add': 'उपकरण जोडा',

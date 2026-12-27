@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'செட் அமைப்புகள்',
+  'gym.previous': 'கடந்த முறை',
+  'gym.ordinal': 'செட் எண் படி',
+  'gym.last': 'கடைசி செட்',
+  'gym.free': 'சுதந்திரம்',
+  'gym.plan': 'திட்டம்',
+  'gym.warmup': 'வார்ம்அப் செட்',
   'setPlan.title': 'செட் திட்டம்',
   'setPlan.choose': 'கருவியைத் தேர்ந்தெடு',
   'setPlan.add': 'கருவியைச் சேர்',

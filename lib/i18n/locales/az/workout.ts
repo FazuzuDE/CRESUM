@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Set parametrləri',
+  'gym.previous': 'Keçən dəfə',
+  'gym.ordinal': 'Set nömrəsinə görə',
+  'gym.last': 'Son set',
+  'gym.free': 'Sərbəst',
+  'gym.plan': 'Set planı',
+  'gym.warmup': 'İsinmə seti',
   'setPlan.title': 'Set planı',
   'setPlan.choose': 'Trenajor seç',
   'setPlan.add': 'Trenajor əlavə et',

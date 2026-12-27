@@ -1,3 +1,4 @@
+import { gymHistoryKey } from './gym-history';
 import { CHAIN_KEY, waitForChainWrites } from './plate-chain';
 import {
   LIBRARY_FAVORITES_KEY,
@@ -18,6 +19,7 @@ import { LANGUAGE_PREFERENCE_KEY } from './i18n/preference-store';
 // Remove the canonical workout document last. If interrupted earlier, it still
 // protects the existing workouts from legacy re-import or first-run gating.
 export const LOCAL_DATA_KEYS = [
+  gymHistoryKey,
   CHAIN_KEY,
   LIBRARY_FAVORITES_KEY,
   BODY_WEIGHT_KEY,

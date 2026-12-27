@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Sorozatbeállítások',
+  'gym.previous': 'Legutóbb',
+  'gym.ordinal': 'Sorszám szerint',
+  'gym.last': 'Utolsó sorozat',
+  'gym.free': 'Szabad',
+  'gym.plan': 'Terv',
+  'gym.warmup': 'Bemelegítő sorozat',
   'setPlan.title': 'Sorozatterv',
   'setPlan.choose': 'Gép kiválasztása',
   'setPlan.add': 'Gép hozzáadása',

@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'سیٹ کی ترتیبات',
+  'gym.previous': 'پچھلی بار',
+  'gym.ordinal': 'سیٹ نمبر کے مطابق',
+  'gym.last': 'آخری سیٹ',
+  'gym.free': 'آزاد',
+  'gym.plan': 'منصوبہ',
+  'gym.warmup': 'وارم اپ سیٹ',
   'setPlan.title': 'سیٹ کا منصوبہ',
   'setPlan.choose': 'مشین منتخب کریں',
   'setPlan.add': 'مشین شامل کریں',

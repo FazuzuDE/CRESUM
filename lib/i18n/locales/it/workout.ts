@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Impostazioni serie',
+  'gym.previous': 'Ultima volta',
+  'gym.ordinal': 'Per numero di serie',
+  'gym.last': 'Ultima serie',
+  'gym.free': 'Libero',
+  'gym.plan': 'Piano',
+  'gym.warmup': 'Serie di riscaldamento',
   'setPlan.title': 'Piano delle serie',
   'setPlan.choose': 'Scegli attrezzo',
   'setPlan.add': 'Aggiungi attrezzo',

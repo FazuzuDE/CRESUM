@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Sætindstillinger',
+  'gym.previous': 'Sidste gang',
+  'gym.ordinal': 'Efter sætnummer',
+  'gym.last': 'Sidste sæt',
+  'gym.free': 'Frit',
+  'gym.plan': 'Sætplan',
+  'gym.warmup': 'Opvarmningssæt',
   'setPlan.title': 'Sætplan',
   'setPlan.choose': 'Vælg udstyr',
   'setPlan.add': 'Tilføj udstyr',

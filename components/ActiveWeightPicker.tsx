@@ -55,7 +55,7 @@ export function StepAction({
 // Keep pointer updates local. Only the explicit commit touches the outer draft.
 export function ActiveWeightPicker({
   initial,
-  step,
+  step: configured,
   busy,
   onCommit,
   onStep,
@@ -71,6 +71,8 @@ export function ActiveWeightPicker({
     s = useStyles(),
     colors = useAppColors(),
     face = useRawFace(true);
+  const [free, setFree] = useState(false);
+  const step = free ? 0.05 : configured;
   const [moving, setMoving] = useState(false);
   const [value, setValue] = useState(initial);
   const [origin, setOrigin] = useState(initial);
@@ -124,6 +126,36 @@ export function ActiveWeightPicker({
   }
   return (
     <>
+      <View style={s.switcher}>
+        {[false, true].map((value) => (
+          <Pressable
+            key={String(value)}
+            testID={value ? 'free-load' : 'configured-load'}
+            accessibilityRole="radio"
+            accessibilityState={{ checked: free === value }}
+            disabled={disabled}
+            onPress={() => {
+              setOrigin((current) => rows[position] ?? current);
+              setFree(value);
+            }}
+            style={[
+              s.tab,
+              free === value && { backgroundColor: colors.surfaceSubtle },
+            ]}
+          >
+            <Text
+              style={[
+                s.caption,
+                {
+                  color: free === value ? colors.primary : colors.textSecondary,
+                },
+              ]}
+            >
+              {t(value ? 'gym.free' : 'stack.weightStep')}
+            </Text>
+          </Pressable>
+        ))}
+      </View>
       <View style={s.row}>
         {nudge(-1)}
         <Text style={[s.value, face]} numberOfLines={1} adjustsFontSizeToFit>
@@ -132,6 +164,7 @@ export function ActiveWeightPicker({
         {nudge(1)}
       </View>
       <WeightRuler
+        key={String(free)}
         minimum={0}
         maximum={rows.length - 1}
         position={position}
@@ -149,7 +182,7 @@ export function ActiveWeightPicker({
       <View style={s.bottom}>
         <StepAction
           step={step}
-          onPress={onStep ? () => onStep(value) : undefined}
+          onPress={!free && onStep ? () => onStep(value) : undefined}
           disabled={disabled}
         />
         <AppButton
@@ -166,6 +199,20 @@ export function ActiveWeightPicker({
   );
 }
 const useStyles = createThemedStyles((c) => ({
+  switcher: {
+    flexDirection: 'row',
+    padding: 4,
+    borderRadius: 14,
+    backgroundColor: c.background,
+    marginHorizontal: spacing.md,
+  },
+  tab: {
+    flex: 1,
+    minHeight: 44,
+    borderRadius: 11,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
   row: {
     flexDirection: 'row',
     alignItems: 'center',

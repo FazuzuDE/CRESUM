@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Satzeinstellungen',
+  'gym.previous': 'Letztes Mal',
+  'gym.ordinal': 'Nach Satznummer',
+  'gym.last': 'Letzter Satz',
+  'gym.free': 'Frei',
+  'gym.plan': 'Plan',
+  'gym.warmup': 'Aufwärmsatz',
   'setPlan.title': 'Satzplan',
   'setPlan.choose': 'Gerät auswählen',
   'setPlan.add': 'Gerät hinzufügen',

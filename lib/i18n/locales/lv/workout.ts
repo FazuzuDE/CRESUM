@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Piegājienu iestatījumi',
+  'gym.previous': 'Iepriekšējā reizē',
+  'gym.ordinal': 'Pēc piegājiena numura',
+  'gym.last': 'Pēdējais piegājiens',
+  'gym.free': 'Brīvi',
+  'gym.plan': 'Plāns',
+  'gym.warmup': 'Iesildīšanās piegājiens',
   'setPlan.title': 'Piegājienu plāns',
   'setPlan.choose': 'Izvēlēties trenažieri',
   'setPlan.add': 'Pievienot trenažieri',

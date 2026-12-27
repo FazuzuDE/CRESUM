@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Сет параметрлері',
+  'gym.previous': 'Өткен жолы',
+  'gym.ordinal': 'Сет нөмірі бойынша',
+  'gym.last': 'Соңғы сет',
+  'gym.free': 'Еркін',
+  'gym.plan': 'Жоспар',
+  'gym.warmup': 'Қыздыру сеті',
   'setPlan.title': 'Тәсілдер жоспары',
   'setPlan.choose': 'Жаттығу құрылғысын таңдау',
   'setPlan.add': 'Құрылғы қосу',
