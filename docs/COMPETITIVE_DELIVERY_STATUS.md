@@ -36,7 +36,7 @@ requirements is not integration of their implementations.
   merged, [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52059985480)
   passed 13/13, #655 closed. CI search redistribution [#659](https://github.com/FazuzuDE/CRESUM/pull/659)
   merged with exact PR 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52063686956)
-  pending at this checkpoint. Lead owns #660 exact decimal CRESUM CSV fidelity,
+  passed 13/13, #656 closed. Lead owns #660 exact decimal CRESUM CSV fidelity,
   and #646 separate identity review awaiting approved design.
   Agent B owns exercise actions/feedback [#641](https://github.com/FazuzuDE/CRESUM/issues/641).
   Recheck the live queue; no concurrent versioned work. A checkpoint is not integration.
