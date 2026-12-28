@@ -1048,14 +1048,44 @@ async function main() {
           'Keep both filters on the same row: ' +
             JSON.stringify({ left, right }),
         );
+        // The modal's safe-area inset may settle after the initial row
+        // geometry measurement when Reduce Motion disables its slide. Test
+        // the actual scroll offset, at a nonzero position, not screen Y.
+        const libraryOffset = () =>
+          equipment.evaluate(async (button) => {
+            let scroll = button.parentElement;
+            while (
+              scroll &&
+              !(
+                ['auto', 'scroll'].includes(
+                  getComputedStyle(scroll).overflowY,
+                ) && scroll.scrollHeight > scroll.clientHeight
+              )
+            )
+              scroll = scroll.parentElement;
+            if (!scroll) throw Error('Library scroll container missing');
+            let previous = -1;
+            let stable = 0;
+            for (let frame = 0; frame < 60; frame++) {
+              await new Promise((resolve) => requestAnimationFrame(resolve));
+              const offset = scroll.scrollTop;
+              stable = offset === previous && offset > 0 ? stable + 1 : 0;
+              if (stable >= 3) return offset;
+              previous = offset;
+            }
+            throw Error('Nonzero library scroll offset did not settle');
+          });
+        await equipment.hover();
+        await page.mouse.wheel(0, 75);
+        const beforeFilter = await libraryOffset();
         await equipment.click();
         await checkPopup(dialog, 'equipment-filter.png');
         await byName(catalog['common.cancel']).click();
         await equipment.waitFor();
         assert.equal(
-          (await equipment.boundingBox())?.y,
-          right.y,
-          'Opening and closing the picker must preserve the library scroll position',
+          await libraryOffset(),
+          beforeFilter,
+          'Opening and closing the picker must preserve the actual library scroll offset',
         );
         // Keep History's fixture separate from the preceding approved plan
         // captures; use a synthetic copy only after those checks finish.

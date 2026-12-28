@@ -85,3 +85,12 @@ passes with the rim-only correction; 65 focused tests passed. A synthetic
 Web pixel check now detects loss of the circular affordance at each width.
 Final exact-head Web captures and representative Light/Lime Tempo selection
 checks remain required before integration. Native acceptance remains separate.
+
+The long Web capture on Chromium 158 also exposed an assertion timing issue:
+with reduced motion, the library modal's 53-point safe-area inset settled
+after the first row measurement. Instrumentation showed the actual filter
+button Y and its scroll ancestor's offset unchanged through open, cancel,
+and settle. Compare a real nonzero scroll offset before and after the
+dialog rather than two absolute Y coordinates taken at different layout
+stages. Keep the existing horizontal layout, hit target and all other
+visual assertions. No library runtime change is needed for this correction.
