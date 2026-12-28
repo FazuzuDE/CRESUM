@@ -181,6 +181,10 @@ export default {
   'workout.finish': 'Baigti treniruotę',
   'workout.discard': 'Atsisakyti treniruotės',
   'workout.finishTitle': 'Baigti treniruotę?',
+  'workout.reviewSets': 'Užregistruotos serijos {{ratio}}',
+  'workout.reviewComplete': 'Baigta',
+  'workout.reviewPending': 'Nebaigta',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Išsaugoti baigtą treniruotę istorijoje ir pažangos skiltyje?',
   'workout.finishPartial':

@@ -174,6 +174,10 @@ export default {
   'workout.finish': 'Amaitu entrenamendua',
   'workout.discard': 'Baztertu entrenamendua',
   'workout.finishTitle': 'Amaitu entrenamendua?',
+  'workout.reviewSets': 'Erregistratutako serieak {{ratio}}',
+  'workout.reviewComplete': 'Amaituta',
+  'workout.reviewPending': 'Amaitu gabe',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Gorde osatutako entrenamendua Historian eta Aurrerapenean?',
   'workout.finishPartial':

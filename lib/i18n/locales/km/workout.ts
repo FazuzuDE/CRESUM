@@ -166,6 +166,10 @@ export default {
   'workout.finish': 'បញ្ចប់វគ្គហាត់',
   'workout.discard': 'បោះបង់វគ្គហាត់',
   'workout.finishTitle': 'បញ្ចប់វគ្គហាត់?',
+  'workout.reviewSets': 'សិតដែលបានកត់ត្រា {{ratio}}',
+  'workout.reviewComplete': 'បានបញ្ចប់',
+  'workout.reviewPending': 'មិនទាន់បញ្ចប់',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'រក្សាទុកវគ្គហាត់ដែលបានបញ្ចប់ក្នុង «ប្រវត្តិ» និង «វឌ្ឍនភាព»?',
   'workout.finishPartial':
     'សិតខ្លះមិនទាន់បញ្ចប់ទេ។ វឌ្ឍនភាពរបស់អ្នករាប់តែសិតដែលបានបញ្ចប់ប៉ុណ្ណោះ។',

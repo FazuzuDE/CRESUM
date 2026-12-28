@@ -171,6 +171,10 @@ export default {
   'workout.finish': 'Lõpeta treening',
   'workout.discard': 'Loobu treeningust',
   'workout.finishTitle': 'Kas lõpetada treening?',
+  'workout.reviewSets': 'Salvestatud seeriad {{ratio}}',
+  'workout.reviewComplete': 'Tehtud',
+  'workout.reviewPending': 'Pooleli',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Kas salvestada lõpetatud treening ajalukku ja edusammudesse?',
   'workout.finishPartial':

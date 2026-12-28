@@ -176,10 +176,14 @@ export default {
   'workout.finish': 'Завершить тренировку',
   'workout.discard': 'Удалить тренировку',
   'workout.finishTitle': 'Завершить тренировку?',
+  'workout.reviewSets': 'Записано {{ratio}} подходов',
+  'workout.reviewComplete': 'Выполнено',
+  'workout.reviewPending': 'Не завершено',
+  'workout.reviewCount': '{{done, number}} из {{total, number}}',
   'workout.finishFull':
     'Сохранить завершённую тренировку в истории и прогрессе?',
   'workout.finishPartial':
-    'Некоторые подходы не завершены. В прогрессе учитываются только завершённые подходы.',
+    'В прогрессе учитываются только завершённые подходы.',
   'workout.keepTraining': 'Продолжить тренировку',
   'workout.discardTitle': 'Удалить тренировку?',
   'workout.discardMessage':

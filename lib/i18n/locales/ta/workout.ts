@@ -171,6 +171,10 @@ export default {
   'workout.finish': 'பயிற்சியை முடி',
   'workout.discard': 'பயிற்சியைக் கைவிடு',
   'workout.finishTitle': 'பயிற்சியை முடிக்கவா?',
+  'workout.reviewSets': 'பதிவு செய்த செட்கள் {{ratio}}',
+  'workout.reviewComplete': 'முடிந்தவை',
+  'workout.reviewPending': 'முடியாதவை',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'முடித்த பயிற்சியை வரலாற்றிலும் முன்னேற்றத்திலும் சேமிக்கவா?',
   'workout.finishPartial':
     'சில செட்கள் முடியவில்லை. முடித்த செட்கள் மட்டுமே முன்னேற்றத்தில் கணக்கிடப்படும்.',

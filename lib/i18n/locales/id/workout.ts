@@ -169,6 +169,10 @@ export default {
   'workout.finish': 'Selesaikan sesi latihan',
   'workout.discard': 'Buang sesi latihan',
   'workout.finishTitle': 'Selesaikan sesi latihan?',
+  'workout.reviewSets': 'Set tercatat {{ratio}}',
+  'workout.reviewComplete': 'Selesai',
+  'workout.reviewPending': 'Belum selesai',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Simpan sesi latihan yang sudah selesai ke Riwayat dan Kemajuan?',
   'workout.finishPartial':

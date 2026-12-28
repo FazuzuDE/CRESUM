@@ -174,6 +174,10 @@ export default {
   'workout.finish': 'Dokončit trénink',
   'workout.discard': 'Zahodit trénink',
   'workout.finishTitle': 'Dokončit trénink?',
+  'workout.reviewSets': 'Zapsané série {{ratio}}',
+  'workout.reviewComplete': 'Dokončeno',
+  'workout.reviewPending': 'Nedokončeno',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Uložit dokončený trénink do historie a přehledu pokroku?',
   'workout.finishPartial':

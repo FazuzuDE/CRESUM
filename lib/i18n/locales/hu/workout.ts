@@ -175,6 +175,10 @@ export default {
   'workout.finish': 'Edzés befejezése',
   'workout.discard': 'Edzés elvetése',
   'workout.finishTitle': 'Befejezed az edzést?',
+  'workout.reviewSets': 'Rögzített sorozatok {{ratio}}',
+  'workout.reviewComplete': 'Kész',
+  'workout.reviewPending': 'Befejezetlen',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Mented a befejezett edzést az edzésnaplóba és a fejlődési adatokhoz?',
   'workout.finishPartial':

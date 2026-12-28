@@ -1,5 +1,13 @@
 # CRESUM shift status
 
+## 2026-12-28 — C28-02 and C28-06
+
+C28-02 [#685](https://github.com/FazuzuDE/CRESUM/pull/685) merged at `bbfb846e5d950a554b5363e1a9d809871ac1e6af` (0.6.85), [develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52344512561) passed 13/13.
+
+C28-06 #686 in progress on `work/issue-686` from that base. Agent B owns
+the approved Grid, verification and publication. Device acceptance and
+store release remain separate.
+
 ## 2026-12-28 — Raw V11 · shared UI templates and glass feedback #679
 
 Owner approved the local 0.6.72 review. Integrate on `work/issue-679`

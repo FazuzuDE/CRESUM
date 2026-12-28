@@ -168,6 +168,10 @@ export default {
   'workout.finish': 'कसरत सक्नुहोस्',
   'workout.discard': 'कसरत हटाउनुहोस्',
   'workout.finishTitle': 'कसरत सक्ने हो?',
+  'workout.reviewSets': 'रेकर्ड गरिएका सेटहरू {{ratio}}',
+  'workout.reviewComplete': 'पूरा',
+  'workout.reviewPending': 'अधुरो',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'पूरा गरेको कसरत इतिहास र प्रगति पृष्ठमा सुरक्षित गर्ने हो?',
   'workout.finishPartial':
     'केही सेट अधुरा छन्। पूरा भएका सेट मात्र तपाईंको प्रगतिमा गनिन्छन्।',

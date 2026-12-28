@@ -172,6 +172,10 @@ export default {
   'workout.finish': 'Enda venjingartíma',
   'workout.discard': 'Henda venjingartíma burtur',
   'workout.finishTitle': 'Enda venjingartíman?',
+  'workout.reviewSets': 'Skrásett sett {{ratio}}',
+  'workout.reviewComplete': 'Liðugt',
+  'workout.reviewPending': 'Óliðugt',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'Goym lidna venjingartíman í søgu og framgongd?',
   'workout.finishPartial':
     'Nøkur sett eru óliðug. Bert liðug sett telja við í framgongdini.',

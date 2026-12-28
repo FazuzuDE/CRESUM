@@ -175,6 +175,10 @@ export default {
   'workout.finish': 'ვარჯიშის დასრულება',
   'workout.discard': 'ვარჯიშის გაუქმება',
   'workout.finishTitle': 'დასრულდეს ვარჯიში?',
+  'workout.reviewSets': 'ჩაწერილი სეტები {{ratio}}',
+  'workout.reviewComplete': 'დასრულებული',
+  'workout.reviewPending': 'დაუსრულებელი',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'შეინახოს დასრულებული ვარჯიში ისტორიასა და პროგრესში?',
   'workout.finishPartial':
     'ზოგი სეტი დაუსრულებელია. პროგრესში მხოლოდ შესრულებული სეტები ითვლება.',

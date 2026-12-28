@@ -171,6 +171,10 @@ export default {
   'workout.finish': 'Анҷоми тамрин',
   'workout.discard': 'Ҳазфи тамрин',
   'workout.finishTitle': 'Тамрин анҷом дода шавад?',
+  'workout.reviewSets': 'Равишҳои сабтшуда {{ratio}}',
+  'workout.reviewComplete': 'Анҷомёфта',
+  'workout.reviewPending': 'Нотамом',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'Тамрини анҷомёфта дар Таърих ва Пешрафт сабт шавад?',
   'workout.finishPartial':
     'Баъзе сетҳо нотамоманд. Барои пешрафт танҳо сетҳои иҷрошуда ҳисоб мешаванд.',

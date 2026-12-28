@@ -1,3 +1,4 @@
+import { FinishReview } from '@/components/FinishReview';
 import { GymSettings, useGymHistory } from '@/components/GymSettings';
 import { ExerciseGyms } from '@/components/ExerciseGym';
 import type { WeightStep } from '@/lib/plate-chain';
@@ -879,7 +880,9 @@ function AppContent({
   const backupInProgress = useRef(false);
   const [summary, setSummary] = useState<Session | null>(null);
   const recap = summary ? workoutRecap(summary, data.history) : null;
-  const [confirmFinish, setConfirmFinish] = useState(false);
+  const [finishId, setFinishId] = useState<string | null>(null);
+  const confirmFinish =
+    finishId !== null && finishId === data.activeWorkout?.id;
   const [discardSessionId, setDiscardSessionId] = useState<string | null>(null);
   const [confirmReset, setConfirmReset] = useState(false);
   const [resetBusy, setResetBusy] = useState(false);
@@ -1366,11 +1369,11 @@ function AppContent({
     : undefined;
 
   const finish = async () => {
-    if (!data.activeWorkout || busy) return;
-    const completed = await store.finish();
+    if (!confirmFinish || busy) return;
+    const completed = await store.finish(finishId);
     if (!completed) return;
     successHaptic();
-    setConfirmFinish(false);
+    setFinishId(null);
     setSummary(completed);
     setProgressSection('overview');
     setTab('progress');
@@ -1609,7 +1612,7 @@ function AppContent({
       setEditingPersonalization(false);
       setSummary(null);
       setDiscardSessionId(null);
-      setConfirmFinish(false);
+      setFinishId(null);
       setProgressVisited(false);
       setProgressSection('overview');
       setTab('home');
@@ -1974,6 +1977,11 @@ function AppContent({
       ) : null}
       <Confirmation
         visible={confirmFinish}
+        review={
+          confirmFinish && data.activeWorkout ? (
+            <FinishReview key={finishId} session={data.activeWorkout} />
+          ) : undefined
+        }
         transparency={notificationGlass.value}
         title={t('workout.finishTitle')}
         message={
@@ -1996,7 +2004,7 @@ function AppContent({
         onConfirm={() => {
           void finish();
         }}
-        onCancel={() => setConfirmFinish(false)}
+        onCancel={() => setFinishId(null)}
       />
       <Confirmation
         visible={
@@ -2348,11 +2356,11 @@ function AppContent({
                   }
                   finish={() => {
                     setDiscardSessionId(null);
-                    setConfirmFinish(true);
+                    setFinishId(data.activeWorkout?.id ?? null);
                   }}
                   discard={() => {
                     if (!data.activeWorkout || busy) return;
-                    setConfirmFinish(false);
+                    setFinishId(null);
                     setDiscardSessionId(data.activeWorkout.id);
                   }}
                   busy={busy}

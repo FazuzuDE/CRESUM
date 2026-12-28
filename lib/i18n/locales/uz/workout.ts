@@ -173,6 +173,10 @@ export default {
   'workout.finish': 'Mashgʻulotni yakunlash',
   'workout.discard': 'Mashgʻulotni bekor qilish',
   'workout.finishTitle': 'Mashgʻulot yakunlansinmi?',
+  'workout.reviewSets': 'Qayd etilgan setlar {{ratio}}',
+  'workout.reviewComplete': 'Tugallangan',
+  'workout.reviewPending': 'Tugallanmagan',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Yakunlangan mashgʻulot Tarix va Natijalar boʻlimlarida saqlansinmi?',
   'workout.finishPartial':

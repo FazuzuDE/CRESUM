@@ -173,6 +173,10 @@ export default {
   'workout.finish': 'Жаттығуды аяқтау',
   'workout.discard': 'Жаттығуды сақтамай жою',
   'workout.finishTitle': 'Жаттығу аяқталсын ба?',
+  'workout.reviewSets': 'Жазылған тәсілдер {{ratio}}',
+  'workout.reviewComplete': 'Аяқталған',
+  'workout.reviewPending': 'Аяқталмаған',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Аяқталған жаттығу тарихта сақталып, прогреске қосылсын ба?',
   'workout.finishPartial':

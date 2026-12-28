@@ -174,6 +174,10 @@ export default {
   'workout.finish': 'Ավարտել մարզումը',
   'workout.discard': 'Հրաժարվել մարզումից',
   'workout.finishTitle': 'Ավարտե՞լ մարզումը։',
+  'workout.reviewSets': 'Գրանցված մոտեցումներ {{ratio}}',
+  'workout.reviewComplete': 'Ավարտված',
+  'workout.reviewPending': 'Անավարտ',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Պահպանե՞լ ավարտված մարզումը պատմության և առաջընթացի բաժիններում։',
   'workout.finishPartial':

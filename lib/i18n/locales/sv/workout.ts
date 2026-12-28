@@ -169,6 +169,10 @@ export default {
   'workout.finish': 'Avsluta passet',
   'workout.discard': 'Kasta träningspasset',
   'workout.finishTitle': 'Avsluta passet?',
+  'workout.reviewSets': 'Registrerade set {{ratio}}',
+  'workout.reviewComplete': 'Slutförda',
+  'workout.reviewPending': 'Ofullständiga',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'Spara det slutförda passet i Historik och Framsteg?',
   'workout.finishPartial':
     'En del set är inte slutförda. Bara slutförda set räknas i dina framsteg.',

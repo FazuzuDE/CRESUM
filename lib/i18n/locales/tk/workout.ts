@@ -172,6 +172,10 @@ export default {
   'workout.finish': 'Türgenleşigi tamamla',
   'workout.discard': 'Türgenleşigi ýatyr',
   'workout.finishTitle': 'Türgenleşigi tamamlamalymy?',
+  'workout.reviewSets': 'Ýazylan setler {{ratio}}',
+  'workout.reviewComplete': 'Tamamlanan',
+  'workout.reviewPending': 'Tamamlanmadyk',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Tamamlanan türgenleşigi Taryhda we Ösüşde ýatda saklamalymy?',
   'workout.finishPartial':

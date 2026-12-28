@@ -170,6 +170,10 @@ export default {
   'workout.finish': 'روزنه پای ته ورسوئ',
   'workout.discard': 'روزنه لغوه کړئ',
   'workout.finishTitle': 'روزنه پای ته ورسوئ؟',
+  'workout.reviewSets': 'ثبت شوي سېټونه {{ratio}}',
+  'workout.reviewComplete': 'بشپړ شوي',
+  'workout.reviewPending': 'نابشپړ',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'بشپړه شوې روزنه په تاریخچه او پرمختګ کې خوندي کړئ؟',
   'workout.finishPartial':
     'ځینې دورې نابشپړې دي. په پرمختګ کې یوازې بشپړې شوې دورې شمېرل کېږي.',

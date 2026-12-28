@@ -172,6 +172,10 @@ export default {
   'workout.finish': 'סיום האימון',
   'workout.discard': 'מחיקת האימון',
   'workout.finishTitle': 'לסיים את האימון?',
+  'workout.reviewSets': 'סטים שנרשמו {{ratio}}',
+  'workout.reviewComplete': 'הושלמו',
+  'workout.reviewPending': 'לא הושלמו',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'לשמור את האימון בהיסטוריה ובהתקדמות?',
   'workout.finishPartial':
     'חלק מהסטים לא הושלמו. רק סטים שהושלמו ייכללו בהתקדמות.',

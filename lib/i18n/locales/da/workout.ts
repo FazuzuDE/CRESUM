@@ -171,6 +171,10 @@ export default {
   'workout.finish': 'Afslut træningen',
   'workout.discard': 'Kassér træning',
   'workout.finishTitle': 'Er du færdig med træningen?',
+  'workout.reviewSets': 'Registrerede sæt {{ratio}}',
+  'workout.reviewComplete': 'Fuldført',
+  'workout.reviewPending': 'Ufuldstændig',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Gem den afsluttede træning i historikken og under fremskridt?',
   'workout.finishPartial':

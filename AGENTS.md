@@ -19,7 +19,7 @@ verify callers. Avoid screen-local copies. Document a necessary exception.
 Before product/feature work, read `docs/PRODUCT.md` and `docs/ROADMAP.md`.
 These documents are the source of truth.
 
-For work across agents or accounts, follow [the Multi-Agent Development Protocol V1](docs/MULTI_AGENT_PROTOCOL.md): reserve the task, preserve checkpoints, coordinate overlapping scope, and leave merge to the owner or the owner-authorized primary coordinator under the protocol.
+For work across agents or accounts, follow [the Multi-Agent Development Protocol V1](docs/MULTI_AGENT_PROTOCOL.md): reserve the task, preserve checkpoints, coordinate overlapping scope, and keep publication with the implementer. The author owns the branch, draft PR, actual PR version, fixes, merge into `develop` and exact post-merge CI. Lead intervenes only for a blocker the author cannot resolve. Keep one queue, visual comparison, conflict checks and 13/13 on both exact commits.
 
 ## Before every task
 

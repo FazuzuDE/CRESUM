@@ -166,6 +166,10 @@ export default {
   'workout.finish': 'ワークアウトを終了',
   'workout.discard': 'ワークアウトを破棄',
   'workout.finishTitle': 'ワークアウトを終了しますか？',
+  'workout.reviewSets': '記録済みセット {{ratio}}',
+  'workout.reviewComplete': '完了',
+  'workout.reviewPending': '未完了',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': '完了したワークアウトを履歴と進捗に保存しますか？',
   'workout.finishPartial':
     '未完了のセットがあります。進捗に反映されるのは完了したセットだけです。',

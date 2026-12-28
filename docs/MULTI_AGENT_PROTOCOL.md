@@ -98,15 +98,14 @@ editing. Revalidate complete translation and search coverage against the live
 registry before publication. Shared registry, generated catalog, common UI and
 storage changes must not overwrite the other agent's work.
 
-The owner's primary account coordinates the publication queue and reviews the
-work. At most **one active PR introducing a new application version** may target
+The implementer owns publication through post-merge verification. At most **one active PR introducing a new application version** may target
 `develop` at any time, including a newly opened draft PR and documentation-only
 changes. A second agent may continue local preparation, but must not open a
 second active versioned PR or assume its publication turn is free.
 
 Before opening the next PR:
 
-1. Consult the current queue, the primary account's coordination, the actual
+1. Consult the current queue, the actual
    `develop` HEAD, open PRs, and the shared shift log when available.
 2. Verify that the previous active numbered PR is merged and that the required
    CI checks for its **exact merge commit on develop** completed successfully.
@@ -122,28 +121,19 @@ Before opening the next PR:
    handoff; never predict it (Issues share numbering). Do not alter versions
    before opening the assigned PR.
 
-For localization and other assigned tasks, Agent B prepares the scoped changes,
-performs the required quick checks, and hands the exact checkpoint and its
-verification status to the primary coordinator. If the owner explicitly
-assigns Agent B publication and the queue is clear, Agent B may open the scoped
-versioned draft PR and hand off its link and exact head SHA. Otherwise the
-coordinator owns publication. After handoff, Agent B stops editing the shared
-candidate unless the coordinator requests a specific correction. The coordinator
-reviews scope and exact head, monitors CI, corrects scoped defects on the same
-branch, repeats every mandatory check, and merges only after all applicable
-acceptance gates pass. Do not edit unpublished Agent B work or make concurrent
-branch updates. If the head changes unexpectedly, reconcile ownership and the
-actual head before continuing; never overwrite another agent's work or bypass
-required checks.
+As approved on 2026-12-28, the implementer owns the branch, draft PR,
+version stamp, corrections and merge into `develop`. No routine transfer or
+scheduled Lead review is required. Lead intervenes only when the author
+cannot resolve a blocker. Reconcile unexpected head changes before editing.
+Do not overwrite another author's work or force-push.
 
-Before marking ready or merging, verify current base/head, prescribed checks
-and queue coordination again. As approved by the owner on 2026-12-23, the
-primary coordinator may merge agreed CRESUM changes into `develop` without
-asking for individual confirmation when the exact current PR head passes every
-mandatory check, there are no conflicts, and all applicable content/design
-approvals and acceptance gates have been satisfied. This does not grant the
-secondary agent independent merge authority or permit store releases, scope
-changes, bypassing CI or concurrent publication.
+Before marking ready or merging, recheck the queue, base, current head and
+conflicts. Compare the rendered candidate against approved visual references
+for UI work and satisfy all applicable acceptance gates. Require all 13
+checks on the exact PR head. Any correction restarts verification. Merge
+without additional confirmation only within the assigned scope. This does
+not authorize store releases, parallel publication or bypassing checks.
+Require 13/13 on the exact develop merge commit before freeing the queue.
 After a merge, verify the exact merge SHA, generated version and successful
 post-merge CI before opening the next versioned PR. Distinguish pending CI,
 device acceptance and store release.

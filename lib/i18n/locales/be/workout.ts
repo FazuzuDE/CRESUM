@@ -178,6 +178,10 @@ export default {
   'workout.finish': 'Завяршыць трэніроўку',
   'workout.discard': 'Выдаліць трэніроўку',
   'workout.finishTitle': 'Завяршыць трэніроўку?',
+  'workout.reviewSets': 'Запісана падыходаў {{ratio}}',
+  'workout.reviewComplete': 'Выканана',
+  'workout.reviewPending': 'Не завершана',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Захаваць завершаную трэніроўку ў гісторыі і ўлічыць яе ў прагрэсе?',
   'workout.finishPartial':

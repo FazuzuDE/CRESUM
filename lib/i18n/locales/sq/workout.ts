@@ -175,6 +175,10 @@ export default {
   'workout.finish': 'Përfundo stërvitjen',
   'workout.discard': 'Hidh poshtë stërvitjen',
   'workout.finishTitle': 'Ta përfundosh stërvitjen?',
+  'workout.reviewSets': 'Seritë e regjistruara {{ratio}}',
+  'workout.reviewComplete': 'Përfunduar',
+  'workout.reviewPending': 'Të papërfunduara',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Ta ruash stërvitjen e përfunduar te Historiku dhe Progresi?',
   'workout.finishPartial':

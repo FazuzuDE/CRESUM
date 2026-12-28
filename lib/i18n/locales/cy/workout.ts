@@ -183,6 +183,10 @@ export default {
   'workout.finish': 'Gorffen ymarfer corff',
   'workout.discard': 'Cael gwared ar ymarfer corff',
   'workout.finishTitle': 'Gorffen ymarfer corff?',
+  'workout.reviewSets': 'Setiau wedi’u cofnodi {{ratio}}',
+  'workout.reviewComplete': 'Wedi cwblhau',
+  'workout.reviewPending': 'Heb orffen',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': "Cadw'ch ymarfer corff gorffenedig i Hanes a Chynnydd?",
   'workout.finishPartial':
     "Mae rhai setiau yn anghyflawn. Dim ond setiau wedi'u cwblhau sy'n cyfrif tuag at eich cynnydd.",

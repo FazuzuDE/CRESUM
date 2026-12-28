@@ -169,6 +169,10 @@ export default {
   'workout.finish': 'Finish workout',
   'workout.discard': 'Discard workout',
   'workout.finishTitle': 'Finish workout?',
+  'workout.reviewSets': 'Sets recorded {{ratio}}',
+  'workout.reviewComplete': 'Completed',
+  'workout.reviewPending': 'Incomplete',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'Save your completed workout to History and Progress?',
   'workout.finishPartial':
     'Some sets are incomplete. Only completed sets count toward your progress.',

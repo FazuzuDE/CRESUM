@@ -173,6 +173,10 @@ export default {
   'workout.finish': 'Päätä treeni',
   'workout.discard': 'Hylkää treeni',
   'workout.finishTitle': 'Päätetäänkö treeni?',
+  'workout.reviewSets': 'Kirjatut sarjat {{ratio}}',
+  'workout.reviewComplete': 'Valmiit',
+  'workout.reviewPending': 'Kesken',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Tallennetaanko valmis treeni historiaan ja kehitysnäkymään?',
   'workout.finishPartial':

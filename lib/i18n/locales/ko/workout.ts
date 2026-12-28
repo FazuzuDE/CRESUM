@@ -168,6 +168,10 @@ export default {
   'workout.finish': '운동 완료',
   'workout.discard': '운동 버리기',
   'workout.finishTitle': '운동을 완료할까요?',
+  'workout.reviewSets': '기록한 세트 {{ratio}}',
+  'workout.reviewComplete': '완료',
+  'workout.reviewPending': '미완료',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': '완료한 운동을 기록과 진행 상황에 저장할까요?',
   'workout.finishPartial':
     '완료하지 않은 세트가 있습니다. 완료한 세트만 진행 상황에 반영됩니다.',

@@ -164,6 +164,10 @@ export default {
   'workout.finish': 'လေ့ကျင့်မှု အဆုံးသတ်ရန်',
   'workout.discard': 'လေ့ကျင့်မှု ပယ်ဖျက်ရန်',
   'workout.finishTitle': 'လေ့ကျင့်မှု အဆုံးသတ်မလား။',
+  'workout.reviewSets': 'မှတ်တမ်းတင်ထားသော အကျော့များ {{ratio}}',
+  'workout.reviewComplete': 'ပြီးဆုံး',
+  'workout.reviewPending': 'မပြီးသေး',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'ပြီးစီးသော လေ့ကျင့်မှုကို မှတ်တမ်းနှင့် တိုးတက်မှု ကဏ္ဍများတွင် သိမ်းမလား။',
   'workout.finishPartial':
     'အတွဲအချို့ မပြီးသေးပါ။ ပြီးစီးသော အတွဲများကိုသာ တိုးတက်မှုအတွက် တွက်ပါမည်။',

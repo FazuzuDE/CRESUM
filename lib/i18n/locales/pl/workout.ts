@@ -178,6 +178,10 @@ export default {
   'workout.finish': 'Zakończ trening',
   'workout.discard': 'Wyrzucić trening',
   'workout.finishTitle': 'Skończyć trening?',
+  'workout.reviewSets': 'Zapisane serie {{ratio}}',
+  'workout.reviewComplete': 'Ukończone',
+  'workout.reviewPending': 'Nieukończone',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'Zapisać ukończony trening w Historii i Postępach?',
   'workout.finishPartial':
     'Nie wszystkie serie zostały ukończone. Tylko ukończone serie liczą się do postępów.',

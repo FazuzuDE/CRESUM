@@ -178,6 +178,10 @@ export default {
   'workout.finish': 'Acaba l’entrenament',
   'workout.discard': 'Descarta l’entrenament',
   'workout.finishTitle': 'Vols acabar l’entrenament?',
+  'workout.reviewSets': 'Sèries registrades {{ratio}}',
+  'workout.reviewComplete': 'Completats',
+  'workout.reviewPending': 'Incomplets',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Vols desar l’entrenament completat a l’historial i al progrés?',
   'workout.finishPartial':
