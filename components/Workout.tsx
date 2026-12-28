@@ -1,3 +1,4 @@
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { GymHeader, GymFooter, RawGym } from './RawGym';
 import { gymHistorySet, type GymHistoryMode } from '@/lib/gym-history';
 import { SlideConfirm } from './SlideConfirm';
@@ -616,7 +617,6 @@ export function Workout({
     if (gym)
       return {
         ...values,
-        weight: values.weight || '0',
         reps: values.reps || '8',
       };
     return values;
@@ -2347,23 +2347,24 @@ export function Workout({
           }}
         />
       ) : null}
+      {gym ? (
+        <SafeAreaView edges={['top']}>
+          <GymHeader
+            session={session}
+            elapsed={elapsed}
+            overview={() => setShowOverview(true)}
+            exercises={() =>
+              setPlanPanel({ sessionId: session.id, machines: true })
+            }
+            focus={onFocusModeChange ? toggleFocus : undefined}
+          />
+        </SafeAreaView>
+      ) : null}
       <AppScrollView
         branded
         dockAware
         hideScrollReturn={gym}
-        fixedHeader={
-          gym ? (
-            <GymHeader
-              session={session}
-              elapsed={elapsed}
-              overview={() => setShowOverview(true)}
-              exercises={() =>
-                setPlanPanel({ sessionId: session.id, machines: true })
-              }
-              focus={onFocusModeChange ? toggleFocus : undefined}
-            />
-          ) : undefined
-        }
+        safeAreaEdges={gym ? [] : undefined}
         workoutFooter={
           gym && (nextSet >= 0 || rest > 0) ? (
             <GymFooter

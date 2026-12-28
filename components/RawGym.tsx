@@ -311,7 +311,7 @@ export function RawGym({
               adjustsFontSizeToFit
               style={[s.big, face, { color }]}
             >
-              {formatEntryNumber(locale, current)}
+              {current ? formatEntryNumber(locale, current) : '—'}
             </Text>
           </Pressable>
           {nudge(1)}
