@@ -606,10 +606,10 @@ async function main() {
           });
           assert.deepEqual(style, [fill, border, '14px']);
           assert.ok(box && box.y === height - 264 && box.height === 116);
-          const title = await card
-            .getByText(label, { exact: true })
-            .boundingBox();
-          const icon = await card.locator('svg').boundingBox();
+          // The picker can render its own SVG outside the caption.
+          const caption = card.getByText(label, { exact: true });
+          const title = await caption.boundingBox();
+          const icon = await caption.locator('..').locator('svg').boundingBox();
           assert.ok(
             title &&
               icon &&

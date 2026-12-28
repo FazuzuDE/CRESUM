@@ -61,3 +61,13 @@ establish device acceptance.
   synonym run produced no final report in the previous session.
 - Expo Web and both Hermes exports succeeded. No device build or physical
   performance measurements. No remote CI run for this unpublished change.
+
+## Integration · [#680](https://github.com/FazuzuDE/CRESUM/pull/680)
+
+The workout card caption and the picker highlight both contain SVGs.
+Measure only the icon next to the caption. Keep the existing geometry,
+repeat-capture, interaction and visibility checks on all three viewports.
+Focused integration checks passed (264 tests in 32 suites). The reverse
+patch applied to an isolated index at 4ce6d80 and restored #677 application
+sources, retaining the shared template rules and the PR version metadata.
+See [#679](https://github.com/FazuzuDE/CRESUM/issues/679) for live results.
