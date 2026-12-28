@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Ajustes das séries',
+  'gym.previous': 'Última vez',
+  'gym.ordinal': 'Por número da série',
+  'gym.last': 'Última série',
+  'gym.free': 'Livre',
+  'gym.plan': 'Plano',
+  'gym.warmup': 'Série de aquecimento',
   'setPlan.title': 'Plano de séries',
   'setPlan.choose': 'Escolher aparelho',
   'setPlan.add': 'Adicionar aparelho',

@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Réglages des séries',
+  'gym.previous': 'Dernière séance',
+  'gym.ordinal': 'Par numéro de série',
+  'gym.last': 'Dernière série',
+  'gym.free': 'Libre',
+  'gym.plan': 'Plan',
+  'gym.warmup': 'Série d’échauffement',
   'setPlan.title': 'Plan des séries',
   'setPlan.choose': 'Choisir une machine',
   'setPlan.add': 'Ajouter une machine',

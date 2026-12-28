@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Set settings',
+  'gym.previous': 'Last time',
+  'gym.ordinal': 'By set number',
+  'gym.last': 'Last set',
+  'gym.free': 'Free',
+  'gym.plan': 'Plan',
+  'gym.warmup': 'Warm-up set',
   'setPlan.title': 'Set plan',
   'setPlan.choose': 'Choose equipment',
   'setPlan.add': 'Add equipment',

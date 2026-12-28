@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Set ayarları',
+  'gym.previous': 'Geçen sefer',
+  'gym.ordinal': 'Set numarasına göre',
+  'gym.last': 'Son set',
+  'gym.free': 'Serbest',
+  'gym.plan': 'Plan',
+  'gym.warmup': 'Isınma seti',
   'setPlan.title': 'Set planı',
   'setPlan.choose': 'Makine seç',
   'setPlan.add': 'Makine ekle',

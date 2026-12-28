@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Socruithe tacair',
+  'gym.previous': 'An uair dheireanach',
+  'gym.ordinal': 'De réir uimhir an tacair',
+  'gym.last': 'An tacar deireanach',
+  'gym.free': 'Saor',
+  'gym.plan': 'Plean',
+  'gym.warmup': 'Tacar téimh',
   'setPlan.title': 'Plean na sraitheanna',
   'setPlan.choose': 'Roghnaigh trealamh',
   'setPlan.add': 'Cuir trealamh leis',

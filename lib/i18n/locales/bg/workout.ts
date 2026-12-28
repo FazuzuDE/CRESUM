@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Настройки на сериите',
+  'gym.previous': 'Миналия път',
+  'gym.ordinal': 'По номер на серията',
+  'gym.last': 'Последна серия',
+  'gym.free': 'Свободно',
+  'gym.plan': 'План',
+  'gym.warmup': 'Загряваща серия',
   'setPlan.title': 'План на сериите',
   'setPlan.choose': 'Избор на уред',
   'setPlan.add': 'Добавяне на уред',

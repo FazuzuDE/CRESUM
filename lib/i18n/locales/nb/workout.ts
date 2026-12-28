@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Settinnstillinger',
+  'gym.previous': 'Forrige gang',
+  'gym.ordinal': 'Etter settnummer',
+  'gym.last': 'Siste sett',
+  'gym.free': 'Fritt',
+  'gym.plan': 'Settplan',
+  'gym.warmup': 'Oppvarmingssett',
   'setPlan.title': 'Settplan',
   'setPlan.choose': 'Velg utstyr',
   'setPlan.add': 'Legg til utstyr',

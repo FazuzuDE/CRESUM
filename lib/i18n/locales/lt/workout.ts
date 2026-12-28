@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Serijų nuostatos',
+  'gym.previous': 'Praėjusį kartą',
+  'gym.ordinal': 'Pagal serijos numerį',
+  'gym.last': 'Paskutinė serija',
+  'gym.free': 'Laisvai',
+  'gym.plan': 'Planas',
+  'gym.warmup': 'Apšilimo serija',
   'setPlan.title': 'Serijų planas',
   'setPlan.choose': 'Pasirinkti treniruoklį',
   'setPlan.add': 'Pridėti treniruoklį',

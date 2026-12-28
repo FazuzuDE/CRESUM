@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'إعدادات المجموعات',
+  'gym.previous': 'المرة الماضية',
+  'gym.ordinal': 'حسب رقم المجموعة',
+  'gym.last': 'المجموعة الأخيرة',
+  'gym.free': 'حر',
+  'gym.plan': 'الخطة',
+  'gym.warmup': 'مجموعة إحماء',
   'setPlan.title': 'خطة المجموعات',
   'setPlan.choose': 'اختيار الجهاز',
   'setPlan.add': 'إضافة جهاز',

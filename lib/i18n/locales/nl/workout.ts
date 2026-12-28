@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Setinstellingen',
+  'gym.previous': 'Vorige keer',
+  'gym.ordinal': 'Op setnummer',
+  'gym.last': 'Laatste set',
+  'gym.free': 'Vrij',
+  'gym.plan': 'Setschema',
+  'gym.warmup': 'Opwarmset',
   'setPlan.title': 'Setplanning',
   'setPlan.choose': 'Apparaat kiezen',
   'setPlan.add': 'Apparaat toevoegen',

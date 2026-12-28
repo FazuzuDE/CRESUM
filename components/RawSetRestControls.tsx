@@ -37,11 +37,13 @@ export function RawSetRestControls({
   busy,
   update,
   preference,
+  compactType,
 }: {
   session: WorkoutSession;
   busy: boolean;
   update: (transform: (current: WorkoutSession) => WorkoutSession) => void;
   preference?: number;
+  compactType?: SetType;
 }) {
   const { t, locale } = useLocalization();
   const s = useStyles();
@@ -63,6 +65,50 @@ export function RawSetRestControls({
   const display = (value: number) => formatEntryNumber(locale, String(value));
   const row = (type: SetType) => {
     const original = session.setTypeRestSeconds?.[type];
+    const open = () =>
+      setDraft({
+        type,
+        original,
+        manual: false,
+        options: restOptions(
+          original ?? restSecondsForExercise(session, exercise, preference),
+        ),
+        value: original === undefined ? '' : display(original),
+      });
+    if (compactType)
+      return (
+        <Pressable
+          style={{
+            flex: 1,
+            minHeight: 44,
+            flexDirection: 'row',
+            gap: 6,
+            alignItems: 'center',
+            justifyContent: 'flex-end',
+          }}
+          accessibilityRole="button"
+          disabled={busy}
+          onPress={open}
+          accessibilityLabel={labels[type]}
+        >
+          <DirectionalIcon
+            name="time-outline"
+            size={18}
+            color={colors.primary}
+          />
+          <Text
+            style={{ color: colors.textPrimary, fontSize: 14, flexShrink: 1 }}
+          >
+            {t('workout.hiitRest')}{' '}
+            <Text style={{ fontWeight: '700' }}>
+              {duration(
+                (original ??
+                  restSecondsForExercise(session, exercise, preference)) * 1000,
+              )}
+            </Text>
+          </Text>
+        </Pressable>
+      );
     return (
       <AppButton
         title={labels[type]}
@@ -70,17 +116,7 @@ export function RawSetRestControls({
         icon="timer-outline"
         value={original === undefined ? '—' : formatNumber(locale, original)}
         disabled={busy}
-        onPress={() =>
-          setDraft({
-            type,
-            original,
-            manual: false,
-            options: restOptions(
-              original ?? restSecondsForExercise(session, exercise, preference),
-            ),
-            value: original === undefined ? '' : display(original),
-          })
-        }
+        onPress={open}
       />
     );
   };
@@ -138,10 +174,10 @@ export function RawSetRestControls({
   );
   return (
     <>
-      {exercise.sets.some((set) => set.type === 'warmup')
+      {!compactType && exercise.sets.some((set) => set.type === 'warmup')
         ? row('warmup')
         : null}
-      {row('working')}
+      {row(compactType ?? 'working')}
       {draft ? (
         <GlassDialog onClose={close} avoidKeyboard>
           {draft.manual ? (

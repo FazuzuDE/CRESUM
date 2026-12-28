@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Настройки подходов',
+  'gym.previous': 'В прошлый раз',
+  'gym.ordinal': 'По номеру подхода',
+  'gym.last': 'Последний подход',
+  'gym.free': 'Свободно',
+  'gym.plan': 'План',
+  'gym.warmup': 'Разминочный подход',
   'setPlan.title': 'План подходов',
   'setPlan.choose': 'Выбор тренажёра',
   'setPlan.add': 'Добавить тренажёр',

@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'সেট সেটিংস',
+  'gym.previous': 'গতবার',
+  'gym.ordinal': 'সেট নম্বর অনুযায়ী',
+  'gym.last': 'শেষ সেট',
+  'gym.free': 'মুক্ত',
+  'gym.plan': 'পরিকল্পনা',
+  'gym.warmup': 'ওয়ার্ম-আপ সেট',
   'setPlan.title': 'সেট পরিকল্পনা',
   'setPlan.choose': 'সরঞ্জাম বাছুন',
   'setPlan.add': 'সরঞ্জাম যোগ করুন',

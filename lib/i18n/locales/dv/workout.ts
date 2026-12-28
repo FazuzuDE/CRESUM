@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'ސެޓް ސެޓިންގްސް',
+  'gym.previous': 'ކުރީ ފަހަރު',
+  'gym.ordinal': 'ސެޓް ނަންބަރުން',
+  'gym.last': 'ފަހު ސެޓް',
+  'gym.free': 'މިނިވަން',
+  'gym.plan': 'ރޭވުން',
+  'gym.warmup': 'ހޫނުކުރާ ސެޓް',
   'setPlan.title': 'ޕްލޭން ކަނޑައެޅުން',
   'setPlan.choose': 'އިކުއިޕްމަންޓް ހޮވާށެވެ',
   'setPlan.add': 'ސާމާނު އިތުރުކުރުން',

@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'सेट सेटिंग',
+  'gym.previous': 'पिछली बार',
+  'gym.ordinal': 'सेट नंबर के अनुसार',
+  'gym.last': 'आखिरी सेट',
+  'gym.free': 'स्वतंत्र',
+  'gym.plan': 'योजना',
+  'gym.warmup': 'वॉर्म-अप सेट',
   'setPlan.title': 'सेट योजना',
   'setPlan.choose': 'मशीन चुनें',
   'setPlan.add': 'मशीन जोड़ें',

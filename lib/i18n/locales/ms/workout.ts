@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Tetapan set',
+  'gym.previous': 'Kali terakhir',
+  'gym.ordinal': 'Mengikut nombor set',
+  'gym.last': 'Set terakhir',
+  'gym.free': 'Bebas',
+  'gym.plan': 'Pelan',
+  'gym.warmup': 'Set pemanasan',
   'setPlan.title': 'Pelan set',
   'setPlan.choose': 'Pilih peralatan',
   'setPlan.add': 'Tambah peralatan',

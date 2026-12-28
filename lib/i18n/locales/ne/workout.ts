@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'सेट सेटिङहरू',
+  'gym.previous': 'अघिल्लो पटक',
+  'gym.ordinal': 'सेट नम्बरअनुसार',
+  'gym.last': 'अन्तिम सेट',
+  'gym.free': 'स्वतन्त्र',
+  'gym.plan': 'योजना',
+  'gym.warmup': 'वार्मअप सेट',
   'setPlan.title': 'सेट योजना',
   'setPlan.choose': 'उपकरण छान्नुहोस्',
   'setPlan.add': 'उपकरण थप्नुहोस्',

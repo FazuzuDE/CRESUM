@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Stillingar setta',
+  'gym.previous': 'Síðast',
+  'gym.ordinal': 'Eftir númeri setts',
+  'gym.last': 'Síðasta sett',
+  'gym.free': 'Frjálst',
+  'gym.plan': 'Áætlun',
+  'gym.warmup': 'Upphitunarsett',
   'setPlan.title': 'Settaáætlun',
   'setPlan.choose': 'Velja tæki',
   'setPlan.add': 'Bæta við tæki',

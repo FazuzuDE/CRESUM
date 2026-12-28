@@ -1,3 +1,4 @@
+import { GymSettings, useGymHistory } from '@/components/GymSettings';
 import { ExerciseGyms } from '@/components/ExerciseGym';
 import type { WeightStep } from '@/lib/plate-chain';
 import { clearWorkoutPhotos } from '@/components/WorkoutCover';
@@ -741,6 +742,8 @@ function AppContent({
   const [dockSpace, setDockSpace] = useState(78);
   const { homeDesign } = useAppTheme();
   // View preferences belong to the live session, never to its recorded data.
+  const gymHistory = useGymHistory();
+  const [gymSet, selectGymSet] = useState<string>();
   const [focusSession, setFocusSession] = useState<string>();
   const [increments, setIncrements] = useState<{
     sessionId: string;
@@ -1571,10 +1574,13 @@ function AppContent({
         await onboardingWrites.current;
         await store.waitForPendingWrites();
         await waitForCardioWrites();
+        await gymHistory.flush();
         await hiddenWrites.current;
         await bodyWeightRepository.waitForPendingWrites();
         await personalNotesRepository.waitForPendingWrites();
       });
+      gymHistory.reset();
+      selectGymSet(undefined);
       store.resetAfterLocalDataRemoval();
       try {
         clearWorkoutPhotos();
@@ -1726,6 +1732,16 @@ function AppContent({
                 }}
                 onEditorChange={setSharingEditing}
                 onCreate={(draft) => store.createTemplate(draft)}
+                settingsRow={
+                  !sharingToken && managePlans ? (
+                    <GymSettings
+                      settings={gymHistory}
+                      history={data.history}
+                      session={data.activeWorkout}
+                      selected={gymSet}
+                    />
+                  ) : null
+                }
                 onManage={
                   !sharingToken && managePlans
                     ? () => {
@@ -2205,6 +2221,9 @@ function AppContent({
                 {...scenes}
               >
                 <Workout
+                  gymMode={gymHistory.mode}
+                  selectedGymSet={gymSet}
+                  selectGymSet={selectGymSet}
                   focusMode={focusedWorkout}
                   onFocusModeChange={(enabled) =>
                     setFocusSession(enabled ? activeSessionId : undefined)

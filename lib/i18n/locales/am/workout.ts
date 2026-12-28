@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'የሴት ቅንብሮች',
+  'gym.previous': 'ያለፈው ጊዜ',
+  'gym.ordinal': 'በሴት ቁጥር',
+  'gym.last': 'የመጨረሻው ሴት',
+  'gym.free': 'ነፃ',
+  'gym.plan': 'ዕቅድ',
+  'gym.warmup': 'የማሟሟቂያ ሴት',
   'setPlan.title': 'የዙሮች ዕቅድ',
   'setPlan.choose': 'መሣሪያ ይምረጡ',
   'setPlan.add': 'መሣሪያ ያክሉ',

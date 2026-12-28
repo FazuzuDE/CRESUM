@@ -15,6 +15,15 @@ actual parser remains authoritative, explicit mismatch acknowledgement before
 mapping, existing review/confirmation/undo preserved. See [source chooser scope](C24_GUIDED_TRANSFER.md).
 Wider transfer and physical device acceptance remain separate.
 
+## 2026-12-27 — Raw live gym and set comparison (#673)
+
+Approved live Raw set controls and Profile comparison preference are staged
+on work/issue-673; #669 was integrated as #674 (0.6.74). Agent A reapplies
+only the #673 delta and preserves the exact physical 50 g step. Owner accepted the
+[Raw Gym web screen](handoff/VISUAL_GALLERY.md) on 2026-12-28. Pending gates
+include release order, stamped candidate comparison, full CI and device review.
+Keep specialized, timed, bilateral and grouped flows on their dedicated UI.
+
 ## 2026-12-27 — C26-01 buffered image feedback correction (#664)
 
 A reproduced report target error can label a buffered START frame as requested FINISH. Correct the initial loaded inline phase and retain explicit report selection with its draft. No redesign or external delivery. [#666](https://github.com/FazuzuDE/CRESUM/pull/666) merged at `f1946478ad856f1582b47eac24f12d4c7557da03` after exact PR CI 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52105241555) passed 13/13. Device acceptance remains separate.

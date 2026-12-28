@@ -324,56 +324,49 @@
     "text": "common.cancel",
     "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
     "kind": "internal",
-    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized.",
-    "line": 790
+    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized."
   },
   {
     "file": "components/Workout.tsx",
     "text": "library.saveAndRemove",
     "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
     "kind": "internal",
-    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized.",
-    "line": 791
+    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized."
   },
   {
     "file": "components/Workout.tsx",
     "text": "library.discardAndRemove",
     "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
     "kind": "internal",
-    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized.",
-    "line": 792
+    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized."
   },
   {
     "file": "components/Workout.tsx",
     "text": "library.added",
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:label",
     "kind": "internal",
-    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized.",
-    "line": 2419
+    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized."
   },
   {
     "file": "components/Workout.tsx",
     "text": "library.add",
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:label",
     "kind": "internal",
-    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized.",
-    "line": 2419
+    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized."
   },
   {
     "file": "components/Workout.tsx",
     "text": "library.removeName",
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
     "kind": "internal",
-    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized.",
-    "line": 2421
+    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized."
   },
   {
     "file": "components/Workout.tsx",
     "text": "library.addName",
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
     "kind": "internal",
-    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized.",
-    "line": 2421
+    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized."
   },
   {
     "file": "lib/workout-engine.ts",
@@ -7532,7 +7525,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 569,
+    "line": 461,
     "text": "previous-set",
     "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
@@ -7540,7 +7533,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 569,
+    "line": 461,
     "text": "history",
     "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
@@ -7548,7 +7541,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 596,
+    "line": 488,
     "text": "`${t('entry.title', { index: nextSet + 1 })} · ${repeatReviewSource}`",
     "context": "TemplateExpression/VariableDeclaration/VariableDeclarationList/FirstStatement/Block",
     "kind": "internal",
@@ -11236,7 +11229,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 1951,
+    "line": 1382,
     "text": "raw-set-value",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -11260,7 +11253,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 2517,
+    "line": 1459,
     "text": "entry.decreaseWeight",
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
     "kind": "internal",
@@ -11268,7 +11261,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 2518,
+    "line": 1460,
     "text": "entry.increaseWeight",
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
     "kind": "internal",
@@ -11276,7 +11269,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 2520,
+    "line": 1462,
     "text": "entry.decreaseReps",
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
     "kind": "internal",
@@ -11284,7 +11277,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 2521,
+    "line": 1463,
     "text": "entry.increaseReps",
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
     "kind": "internal",
@@ -11292,7 +11285,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 2561,
+    "line": 1523,
     "text": "remove",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
@@ -11300,7 +11293,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 2561,
+    "line": 1523,
     "text": "add",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
@@ -11556,7 +11549,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 908,
+    "line": 866,
     "text": "text",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentation/JsxAttributes",
     "kind": "internal",
@@ -11564,7 +11557,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 908,
+    "line": 866,
     "text": "settings",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentation/JsxAttributes",
     "kind": "internal",
@@ -11604,7 +11597,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 2022,
+    "line": 1781,
     "text": "weight",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:field/JsxAttributes",
     "reason": "Field identifier for the inline set stepper.",
@@ -11612,7 +11605,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 2023,
+    "line": 1782,
     "text": "reps",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:field/JsxAttributes",
     "reason": "Field identifier for the inline set stepper.",
@@ -11620,7 +11613,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 2147,
+    "line": 1888,
     "text": "chevron-down",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "reason": "Directional icon identifier for the previous result disclosure.",
@@ -11628,7 +11621,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 2148,
+    "line": 1889,
     "text": "chevron-forward",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "reason": "Directional icon identifier for the previous result disclosure.",
@@ -12364,7 +12357,7 @@
   },
   {
     "file": "components/WeightRuler.tsx",
-    "line": 262,
+    "line": 254,
     "text": "increment",
     "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
     "kind": "internal",
@@ -12372,7 +12365,7 @@
   },
   {
     "file": "components/WeightRuler.tsx",
-    "line": 262,
+    "line": 254,
     "text": "decrement",
     "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
     "kind": "internal",
@@ -12380,7 +12373,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 113,
+    "line": 144,
     "text": "entry.increaseWeight",
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
     "kind": "internal",
@@ -12388,7 +12381,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 113,
+    "line": 144,
     "text": "entry.decreaseWeight",
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
     "kind": "internal",
@@ -12404,7 +12397,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 966,
+    "line": 431,
     "text": "stack.marks",
     "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
     "kind": "internal",
@@ -12412,7 +12405,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 966,
+    "line": 431,
     "text": "stack.deltas",
     "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
     "kind": "internal",
@@ -12420,7 +12413,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 1573,
+    "line": 640,
     "text": "tabular-nums",
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:large",
     "kind": "internal",
@@ -12524,7 +12517,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 808,
+    "line": 759,
     "text": "pick",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ExpressionStatement/Block",
     "kind": "internal",
@@ -12532,7 +12525,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 808,
+    "line": 759,
     "text": "edit",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ExpressionStatement/Block",
     "kind": "internal",
@@ -12540,7 +12533,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 989,
+    "line": 863,
     "text": "stack.pick",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/ConditionalExpression",
     "kind": "internal",
@@ -12548,7 +12541,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 989,
+    "line": 863,
     "text": "stack.templates",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/ConditionalExpression",
     "kind": "internal",
@@ -12556,7 +12549,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 1168,
+    "line": 954,
     "text": "checkmark-circle",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
@@ -12564,7 +12557,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 1168,
+    "line": 954,
     "text": "layers-outline",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
@@ -12604,7 +12597,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 1033,
+    "line": 1029,
     "text": "guide",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:key/JsxAttributes",
     "kind": "internal",
@@ -12612,7 +12605,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 1033,
+    "line": 1029,
     "text": "uniform",
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:key",
     "kind": "internal",
@@ -12620,7 +12613,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 1048,
+    "line": 1044,
     "text": "even",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:value/JsxAttributes",
     "kind": "internal",
@@ -12628,7 +12621,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 1048,
+    "line": 1044,
     "text": "uneven",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:value/JsxAttributes",
     "kind": "internal",
@@ -12660,7 +12653,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1667,
+    "line": 1339,
     "text": "tabular-nums",
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:rawValue",
     "kind": "internal",
@@ -12700,7 +12693,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 671,
+    "line": 530,
     "text": "padding",
     "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
@@ -12708,7 +12701,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 671,
+    "line": 530,
     "text": "height",
     "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
@@ -12716,7 +12709,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1235,
+    "line": 1031,
     "text": "keypad",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
     "kind": "internal",
@@ -12724,7 +12717,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1235,
+    "line": 1031,
     "text": "wheel",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
     "kind": "internal",
@@ -12732,7 +12725,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1309,
+    "line": 1099,
     "text": "raw-plan-entry-panel",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -12788,7 +12781,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 871,
+    "line": 669,
     "text": "raw-plan-weight-card",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -12796,7 +12789,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 916,
+    "line": 708,
     "text": "raw-plan-reps-card",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -12804,7 +12797,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1240,
+    "line": 1036,
     "text": "#c6c7c1",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:color/JsxAttributes",
     "kind": "internal",
@@ -12836,7 +12829,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1318,
+    "line": 1119,
     "text": "top",
     "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
     "kind": "internal",
@@ -12844,7 +12837,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1318,
+    "line": 1119,
     "text": "left",
     "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
     "kind": "internal",
@@ -12852,7 +12845,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1318,
+    "line": 1119,
     "text": "right",
     "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
     "kind": "internal",
@@ -12860,7 +12853,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 431,
+    "line": 424,
     "text": "raw-direct-weight-value",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -12868,7 +12861,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 431,
+    "line": 424,
     "text": "raw-direct-reps-value",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -13993,5 +13986,261 @@
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:value",
     "kind": "internal",
     "reason": "Fixed-width numerals for the Raw weight value."
+  },
+  {
+    "file": "components/ActiveWeightPicker.tsx",
+    "line": 133,
+    "text": "free-load",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/ActiveWeightPicker.tsx",
+    "line": 133,
+    "text": "configured-load",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/ActiveWeightPicker.tsx",
+    "line": 154,
+    "text": "gym.free",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/ActiveWeightPicker.tsx",
+    "line": 154,
+    "text": "stack.weightStep",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 32,
+    "text": "last",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ExpressionStatement/IfStatement",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 32,
+    "text": "ordinal",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ExpressionStatement/IfStatement",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 100,
+    "text": "entry.singleSummary",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 101,
+    "text": "entry.bilateralSummary",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 109,
+    "text": "gym.ordinal",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 109,
+    "text": "gym.last",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 143,
+    "text": "ordinal",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/GymSettings.tsx",
+    "line": 143,
+    "text": "last",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 259,
+    "text": "entry.increaseWeight",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 260,
+    "text": "entry.decreaseWeight",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 262,
+    "text": "entry.increaseReps",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 263,
+    "text": "entry.decreaseReps",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 270,
+    "text": "add",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 270,
+    "text": "remove",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 287,
+    "text": "scale-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 287,
+    "text": "repeat",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 371,
+    "text": "setPlan.warm",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 371,
+    "text": "workout.setWorking",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 397,
+    "text": "column",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:flexDirection/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 397,
+    "text": "row",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:flexDirection/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 496,
+    "text": "checkmark",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 496,
+    "text": "chevron-forward",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 536,
+    "text": "warmup",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 536,
+    "text": "working",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 551,
+    "text": "gym.warmup",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 551,
+    "text": "setPlan.work",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 681,
+    "text": "B0",
+    "context": "StringLiteral/BinaryExpression/PropertyAssignment:backgroundColor/ObjectLiteralExpression/PropertyAssignment:card",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "lib/gym-history.ts",
+    "line": 4,
+    "text": "cresum.gymHistory.v1",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
   }
 ]

@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'د سیټونو امستنې',
+  'gym.previous': 'تېر ځل',
+  'gym.ordinal': 'د سیټ د شمېرې له مخې',
+  'gym.last': 'وروستی سیټ',
+  'gym.free': 'ازاد',
+  'gym.plan': 'پلان',
+  'gym.warmup': 'د ګرمولو سیټ',
   'setPlan.title': 'د دورو پلان',
   'setPlan.choose': 'وسایل وټاکئ',
   'setPlan.add': 'وسایل ورزیات کړئ',

@@ -1,3 +1,6 @@
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { GymHeader, GymFooter, RawGym } from './RawGym';
+import { gymHistorySet, type GymHistoryMode } from '@/lib/gym-history';
 import { SlideConfirm } from './SlideConfirm';
 import { gymStep, gymPlates, gymSetting } from '@/lib/gym-profiles';
 import { PlanLauncher, type StartPrepared } from './PreWorkoutPlan';
@@ -144,6 +147,9 @@ import { spacing } from '@/lib/theme';
 
 export { successHaptic } from '@/lib/workout-feedback';
 export function Workout({
+  gymMode = 'ordinal',
+  selectedGymSet,
+  selectGymSet,
   focusMode = false,
   onFocusModeChange,
   weightSteps,
@@ -176,6 +182,9 @@ export function Workout({
 }: {
   focusMode?: boolean;
   onFocusModeChange?: (enabled: boolean) => void;
+  gymMode?: GymHistoryMode;
+  selectedGymSet?: string;
+  selectGymSet?: (id: string) => void;
   weightSteps?: Record<string, WeightStep>;
   onStartPrepared?: StartPrepared;
   onWeightStepChange?: (key: string, step: WeightStep) => void;
@@ -302,6 +311,7 @@ export function Workout({
   const [inputError, setInputError] = useState<unknown>(null);
   const [repeatProposal, setRepeatProposal] = useState<SetRepeatProposal>();
   const [editing, setEditing] = useState<{
+    field?: 'weight' | 'reps';
     sessionId: string;
     exerciseId: string;
     setId: string;
@@ -317,6 +327,7 @@ export function Workout({
   } | null>(null);
   const {
     attachRef,
+    reveal,
     dragging,
     onScroll,
     onLayout,
@@ -528,7 +539,34 @@ export function Workout({
   const total = totalSetCount(session);
   const displayedVolume = mass(volume(session));
   const previous = priorExercise?.sets.filter(isSetComplete);
-  const nextSet = exercise?.sets.findIndex((set) => !isSetComplete(set)) ?? -1;
+  const gym =
+    raw &&
+    !focus &&
+    !showOverview &&
+    !!exercise &&
+    !exercise.exerciseGroup &&
+    !exercise.cardio &&
+    !timedActivities &&
+    !!selectGymSet &&
+    !!onWeightStepChange &&
+    exercise.libraryId !== 'bodyweight-step-up' &&
+    (findExercise(exercise.libraryId)?.measurement ?? 'repetitions') ===
+      'repetitions' &&
+    !exercise.sets.some(
+      (row) =>
+        row.otherSideReps !== undefined ||
+        row.dropSegments ||
+        row.performedToFailure,
+    );
+  const chosen = gym
+    ? exercise.sets.findIndex(
+        (row) => row.id === selectedGymSet && !isSetComplete(row),
+      )
+    : -1;
+  const nextSet =
+    chosen >= 0
+      ? chosen
+      : (exercise?.sets.findIndex((set) => !isSetComplete(set)) ?? -1);
   const minimal =
     focus &&
     !timedActivities &&
@@ -537,6 +575,8 @@ export function Workout({
     !exercise.cardio &&
     !exercise.exerciseGroup;
   const priorSet = (i: number) => {
+    if (raw && exercise)
+      return gymHistorySet(exercise.sets, i, priorExercise?.sets, gymMode);
     const set = priorExercise?.sets[i];
     return set && isSetComplete(set) ? set : undefined;
   };
@@ -568,12 +608,19 @@ export function Workout({
       : undefined;
   const repeat = currentRepeat ?? historical;
   const repeatSource = currentRepeat ? 'previous-set' : 'history';
-  const setValues = (i: number) =>
-    suggestSetValues(
+  const setValues = (i: number) => {
+    const values = suggestSetValues(
       exercise,
       exercise.sets[i],
       i === nextSet ? historical : undefined,
     );
+    if (gym)
+      return {
+        ...values,
+        reps: values.reps || '8',
+      };
+    return values;
+  };
   const repeatSummary = (values: SetValues) =>
     values.otherSideReps === undefined
       ? t('entry.singleSummary', {
@@ -1042,6 +1089,7 @@ export function Workout({
   const entrySheet =
     entryOpen && editing && editedSet && editedExercise ? (
       <SetEntrySheet
+        initialField={editing.field}
         planHost={inPlan ? entryBack : undefined}
         planWarmNumber={
           editedExercise.sets
@@ -1163,7 +1211,7 @@ export function Workout({
         onCancel={() => setEditing(null)}
         onSave={(values, type, extensions) => {
           if (busy || pendingSet) return;
-          if (inPlan) {
+          if (inPlan || editing.field) {
             update((current) =>
               saveSetEntry(
                 current,
@@ -1172,7 +1220,9 @@ export function Workout({
                 editing.setId,
                 values,
                 'always',
-                { ...extensions, type },
+                editing.field && type === undefined && !extensions
+                  ? undefined
+                  : { ...extensions, type },
               ),
             );
             setEditing(null);
@@ -1216,72 +1266,9 @@ export function Workout({
         }}
       />
     ) : null;
-  return (
-    <KeyboardAvoidingView
-      style={s.flex}
-      behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
-    >
-      <Confirmation
-        visible={removeIndex !== null}
-        title={t('workout.removeTitle')}
-        message={t('workout.removeMessage')}
-        destructive
-        confirmLabel={t('workout.removeConfirm')}
-        cancelLabel={t('workout.keepSet')}
-        onCancel={() => setRemoveIndex(null)}
-        onConfirm={() => {
-          if (removeIndex !== null)
-            update((current) => {
-              const child = current.exercises.findIndex(
-                (e) => e.id === removeIndex.exerciseId,
-              );
-              const row =
-                current.exercises[child]?.sets.findIndex(
-                  (s) => s.id === removeIndex.setId,
-                ) ?? -1;
-              return child >= 0 && row >= 0
-                ? removeSet(current, child, row)
-                : current;
-            });
-          setRemoveIndex(null);
-        }}
-      />
-      {repeatReview ? (
-        <Confirmation
-          visible
-          title={t('entry.repeat', {
-            summary: repeatSummary(repeatReview.values),
-          })}
-          message={repeatReviewMessage}
-          confirmLabel={t('entry.apply')}
-          cancelLabel={t('common.cancel')}
-          busy={busy || !!pendingSet}
-          onCancel={() => setRepeatProposal(undefined)}
-          onConfirm={() => {
-            if (busy || pendingSet) return;
-            update((current) => confirmSetRepeat(current, repeatReview));
-            setRepeatProposal(undefined);
-          }}
-        />
-      ) : null}
-      <AppScrollView
-        branded
-        dockAware
-        workoutFooter={saveAction}
-        focusMode={focus}
-        ref={attachRef}
-        scrollEnabled={!dragging}
-        onScroll={onScroll}
-        scrollEventThrottle={16}
-        onLayout={onLayout}
-        onContentSizeChange={onContentSizeChange}
-        keyboardShouldPersistTaps="handled"
-        contentContainerStyle={[
-          s.content,
-          raw && { gap: spacing.sm },
-          focus && s.focusContent,
-        ]}
-      >
+  const renderStandard = () => {
+    return (
+      <>
         {raw && exercise ? (
           <View style={[s.rawTop, spacious && s.focusTop]}>
             <Pressable
@@ -2308,6 +2295,180 @@ export function Workout({
               />
             ) : null}
           </>
+        )}
+      </>
+    );
+  };
+  return (
+    <KeyboardAvoidingView
+      style={s.flex}
+      behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+    >
+      <Confirmation
+        visible={removeIndex !== null}
+        title={t('workout.removeTitle')}
+        message={t('workout.removeMessage')}
+        destructive
+        confirmLabel={t('workout.removeConfirm')}
+        cancelLabel={t('workout.keepSet')}
+        onCancel={() => setRemoveIndex(null)}
+        onConfirm={() => {
+          if (removeIndex !== null)
+            update((current) => {
+              const child = current.exercises.findIndex(
+                (e) => e.id === removeIndex.exerciseId,
+              );
+              const row =
+                current.exercises[child]?.sets.findIndex(
+                  (s) => s.id === removeIndex.setId,
+                ) ?? -1;
+              return child >= 0 && row >= 0
+                ? removeSet(current, child, row)
+                : current;
+            });
+          setRemoveIndex(null);
+        }}
+      />
+      {repeatReview ? (
+        <Confirmation
+          visible
+          title={t('entry.repeat', {
+            summary: repeatSummary(repeatReview.values),
+          })}
+          message={repeatReviewMessage}
+          confirmLabel={t('entry.apply')}
+          cancelLabel={t('common.cancel')}
+          busy={busy || !!pendingSet}
+          onCancel={() => setRepeatProposal(undefined)}
+          onConfirm={() => {
+            if (busy || pendingSet) return;
+            update((current) => confirmSetRepeat(current, repeatReview));
+            setRepeatProposal(undefined);
+          }}
+        />
+      ) : null}
+      {gym ? (
+        <SafeAreaView edges={['top']}>
+          <GymHeader
+            session={session}
+            elapsed={elapsed}
+            overview={() => setShowOverview(true)}
+            exercises={() =>
+              setPlanPanel({ sessionId: session.id, machines: true })
+            }
+            focus={onFocusModeChange ? toggleFocus : undefined}
+          />
+        </SafeAreaView>
+      ) : null}
+      <AppScrollView
+        branded
+        dockAware
+        hideScrollReturn={gym}
+        safeAreaEdges={gym ? [] : undefined}
+        workoutFooter={
+          gym && (nextSet >= 0 || rest > 0) ? (
+            <GymFooter
+              title={t('entry.saveSet')}
+              accessibilityLabel={t('workout.completeNamed', {
+                index: nextSet + 1,
+              })}
+              rest={rest}
+              skip={() => update(skipRest)}
+              extend={() => update((current) => extendRest(current, 15))}
+              disabled={
+                dragging ||
+                busy ||
+                !!pendingSet ||
+                nextSet < 0 ||
+                !entryIsValid(setValues(nextSet), exercise.libraryId)
+              }
+              save={() => {
+                if (nextSet >= 0) toggle(nextSet, index, setValues(nextSet));
+              }}
+            />
+          ) : (
+            saveAction
+          )
+        }
+        focusMode={focus}
+        ref={attachRef}
+        scrollEnabled={!dragging}
+        onScroll={onScroll}
+        scrollEventThrottle={16}
+        onLayout={onLayout}
+        onContentSizeChange={onContentSizeChange}
+        keyboardShouldPersistTaps="handled"
+        contentContainerStyle={[
+          s.content,
+          raw && { gap: spacing.sm },
+          gym && { paddingTop: height <= 740 ? 0 : spacing.xs },
+          focus && s.focusContent,
+        ]}
+      >
+        {gym ? (
+          <>
+            {inputError ? (
+              <Text accessibilityRole="alert" style={s.error}>
+                {presentAppError(t, inputError, 'error.workoutOperation')}
+              </Text>
+            ) : null}
+            <RawGym
+              reveal={reveal}
+              session={session}
+              active={nextSet}
+              value={
+                nextSet >= 0 ? setValues(nextSet) : { weight: '', reps: '' }
+              }
+              previous={historical}
+              step={step}
+              preference={exerciseRestPreference(
+                exerciseRestSeconds,
+                exercise.libraryId,
+              )}
+              busy={busy || !!pendingSet}
+              update={update}
+              select={selectGymSet}
+              edit={(field) =>
+                setEditing({
+                  field,
+                  sessionId: session.id,
+                  exerciseId: exercise.id,
+                  setId: exercise.sets[nextSet].id,
+                })
+              }
+              plan={() =>
+                setPlanPanel({ sessionId: session.id, machines: false })
+              }
+              settings={() => openStack(stackId)}
+              technique={
+                findExercise(exercise.libraryId)
+                  ? () => setTechnique(findExercise(exercise.libraryId) ?? null)
+                  : undefined
+              }
+            />
+            {nextSet < 0 ? (
+              nextStation < session.exercises.length ? (
+                <AppButton
+                  title={t('workout.nextExercise')}
+                  disabled={busy}
+                  onPress={() =>
+                    update((current) =>
+                      setCurrentExercise(current, nextStation),
+                    )
+                  }
+                />
+              ) : (
+                <AppButton
+                  title={t('workout.finish')}
+                  disabled={busy || !hasWorkoutResults(session, now)}
+                  onPress={finish}
+                />
+              )
+            ) : null}
+            {rest > 0 && nextSet >= 0 ? saveAction : null}
+          </>
+        ) : (
+          renderStandard()
         )}
       </AppScrollView>
       {inPlan &&

@@ -1,5 +1,34 @@
 # CRESUM shift status
 
+## 2026-12-28 — Raw Gym V11 in the live workout
+
+Agent B / [#673](https://github.com/FazuzuDE/CRESUM/issues/673) · work/issue-673.
+[#672](https://github.com/FazuzuDE/CRESUM/pull/672) merged at
+`46d5e22768377293accdcf189a662abeef2220b4` (0.6.72),
+[13/13 on develop](https://github.com/FazuzuDE/CRESUM/actions/runs/52170507274).
+Integrated that base with the #669 picker checkpoint
+`b3982b92d0dbe93544bbc2824f5f3f49c7169a5e`, retaining slide confirmations.
+Implementation `239e895cadc0600778638e3658434913b191af15` covers the live
+strength list, free weight mode and Profile → My workouts comparison setting.
+The header now reserves space immediately. Empty loads stay distinct from zero.
+
+Local check:static passed. Rechecked types, file lint/format and 16 focused
+suites (253 tests). Expo Web Raw/RU passed at 398×918, 374×700 and 320×640.
+The original handoff reported 21/24 identical paired PNGs; first 320×640
+opening differed in thumbnail/blur raster, the repeat matched.
+See [visual review](../VISUAL_REGRESSION.md). Private captures available to owner.
+Owner accepted the 398×918 Raw/RU web view at 81fc45f on 2026-12-28.
+No native sign-off. #669 was subsequently merged as [#674](https://github.com/FazuzuDE/CRESUM/pull/674) (0.6.74),
+exact develop `8fa922b93780f9c4507cd28e4fe46c13aece7cb9`, tree
+`433c41434aff29618aa72f3cad402d2bacc4ddf5` identical to approved head
+`4a1e2c24564da888c7d9884bb049e61677779892`. Exact PR CI
+[52243193016](https://github.com/FazuzuDE/CRESUM/actions/runs/52243193016)
+13/13; exact post-merge [52247999811](https://github.com/FazuzuDE/CRESUM/actions/runs/52247999811) 13/13; #669 closed.
+Agent A reapplies only the #673 delta, retaining the #674 Back guards.
+Free weight now retains an exact 50 g physical step in either unit.
+Stamp only the actual PR after #674 exact integrated CI, run full parallel
+checks and repeat exact visual review. No store/native release claimed.
+
 ## 2026-12-27 — Agent B · Profile gyms #665
 
 [#672](https://github.com/FazuzuDE/CRESUM/pull/672) merged as 0.6.72 at

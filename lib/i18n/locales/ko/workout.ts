@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': '세트 설정',
+  'gym.previous': '지난번',
+  'gym.ordinal': '세트 번호별',
+  'gym.last': '마지막 세트',
+  'gym.free': '자유',
+  'gym.plan': '계획',
+  'gym.warmup': '워밍업 세트',
   'setPlan.title': '세트 계획',
   'setPlan.choose': '기구 선택',
   'setPlan.add': '기구 추가',

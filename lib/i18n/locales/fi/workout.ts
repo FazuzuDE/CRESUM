@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Sarja-asetukset',
+  'gym.previous': 'Viime kerralla',
+  'gym.ordinal': 'Sarjan numeron mukaan',
+  'gym.last': 'Viimeinen sarja',
+  'gym.free': 'Vapaa',
+  'gym.plan': 'Suunnitelma',
+  'gym.warmup': 'Lämmittelysarja',
   'setPlan.title': 'Sarjasuunnitelma',
   'setPlan.choose': 'Valitse laite',
   'setPlan.add': 'Lisää laite',

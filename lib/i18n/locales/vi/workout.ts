@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Cài đặt hiệp',
+  'gym.previous': 'Lần trước',
+  'gym.ordinal': 'Theo số thứ tự hiệp',
+  'gym.last': 'Hiệp cuối',
+  'gym.free': 'Tự do',
+  'gym.plan': 'Kế hoạch',
+  'gym.warmup': 'Hiệp khởi động',
   'setPlan.title': 'Kế hoạch hiệp',
   'setPlan.choose': 'Chọn thiết bị',
   'setPlan.add': 'Thêm thiết bị',

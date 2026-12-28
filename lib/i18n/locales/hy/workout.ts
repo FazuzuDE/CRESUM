@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Մոտեցումների կարգավորումներ',
+  'gym.previous': 'Նախորդ անգամ',
+  'gym.ordinal': 'Ըստ մոտեցման համարի',
+  'gym.last': 'Վերջին մոտեցում',
+  'gym.free': 'Ազատ',
+  'gym.plan': 'Պլան',
+  'gym.warmup': 'Տաքացման մոտեցում',
   'setPlan.title': 'Մոտեցումների պլան',
   'setPlan.choose': 'Ընտրել մարզասարք',
   'setPlan.add': 'Ավելացնել մարզասարք',

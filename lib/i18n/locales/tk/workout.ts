@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Set sazlamalary',
+  'gym.previous': 'Geçen gezek',
+  'gym.ordinal': 'Set belgisi boýunça',
+  'gym.last': 'Soňky set',
+  'gym.free': 'Erkin',
+  'gym.plan': 'Meýilnama',
+  'gym.warmup': 'Gyzdyryş seti',
   'setPlan.title': 'Toplum meýilnamasy',
   'setPlan.choose': 'Enjam saýla',
   'setPlan.add': 'Enjam goş',

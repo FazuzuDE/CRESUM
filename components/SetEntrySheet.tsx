@@ -1,4 +1,8 @@
-import { ActiveWeightPicker, StepAction } from './ActiveWeightPicker';
+import {
+  ActiveWeightPicker,
+  StepAction,
+  type ActiveWeightDraft,
+} from './ActiveWeightPicker';
 import { popupInset } from './popupLayout';
 import { PlateChainSheet } from './PlateChainSheet';
 import {
@@ -100,6 +104,7 @@ const AnimatedKeyboardAvoidingView =
 export function SetEntrySheet({
   set,
   setNumber,
+  initialField,
   weightStep,
   onStep,
   onScale,
@@ -119,6 +124,7 @@ export function SetEntrySheet({
 }: {
   set: WorkoutSet;
   setNumber: number;
+  initialField?: 'weight' | 'reps';
   weightStep?: WeightStep;
   onStep?: (value: WeightStep) => void;
   onScale?: (levels: readonly number[]) => void;
@@ -231,10 +237,15 @@ export function SetEntrySheet({
   const rawRuler =
     !!onScale && repetitions && libraryId !== 'bodyweight-step-up';
   const [rulerActive, setRulerActive] = useState(false);
-  const [weightDraft, setWeightDraft] = useState<string>();
+  const [weightDraft, setWeightDraft] = useState<ActiveWeightDraft | undefined>(
+    () =>
+      initialField === 'weight'
+        ? { display: draft.weight || '0', kilograms: values.weight || '0' }
+        : undefined,
+  );
   const [editingStep, setEditingStep] = useState(false);
   const directRulerOpen = weightDraft !== undefined;
-  const [directRepsOpen, setDirectRepsOpen] = useState(false);
+  const [directRepsOpen, setDirectRepsOpen] = useState(initialField === 'reps');
   const locked = busy || wheelActive || rulerActive;
   const { width, height, fontScale } = useWindowDimensions();
   // Two 44pt controls need the full row at narrow widths. Move only the
@@ -437,7 +448,15 @@ export function SetEntrySheet({
                   disabled={locked}
                   style={s.idleWeightValue}
                   onPress={() => {
-                    if (weight) setWeightDraft(columns[0][selected[0]] || '0');
+                    if (weight) {
+                      const display = columns[0][selected[0]] || '0';
+                      setWeightDraft({
+                        display,
+                        kilograms:
+                          canonical({ ...draft, weight: display }, sourceWeight)
+                            .weight || '0',
+                      });
+                    }
                     setDirectRepsOpen(!weight);
                   }}
                 >
@@ -504,7 +523,9 @@ export function SetEntrySheet({
     setQuickTargets(undefined);
   };
   const closePage = directRulerOpen
-    ? () => setWeightDraft(undefined)
+    ? initialField === 'weight'
+      ? onCancel
+      : () => setWeightDraft(undefined)
     : quickTargets
       ? closeQuick
       : calculatorOpen
@@ -578,7 +599,7 @@ export function SetEntrySheet({
       if (dragging.get()) restoreDrag();
     },
   });
-  const openStep = (value?: string) => {
+  const openStep = (value?: ActiveWeightDraft) => {
     if (locked) return;
     if (value !== undefined) setWeightDraft(value);
     setEditingStep(true);
@@ -602,10 +623,7 @@ export function SetEntrySheet({
         embeddedBack={planHost ? stackBack : undefined}
         fixed={{
           step: typeof step === 'number' ? step : entryStep(libraryId, unit),
-          weight:
-            weightDraft === undefined
-              ? values.weight
-              : storedWeight(weightDraft, unit),
+          weight: weightDraft?.kilograms ?? values.weight,
           apply: applyStep,
         }}
         initial={typeof step === 'number' ? undefined : step}
@@ -1358,9 +1376,20 @@ export function SetEntrySheet({
                 step={step}
                 busy={busy}
                 onStep={onStep ? openStep : undefined}
-                onCommit={(value) => {
-                  retainWheelValues({ weight: value });
-                  change('weight', value);
+                onCommit={({ display, kilograms }) => {
+                  if (initialField === 'weight') {
+                    const result = normalizedEntry({
+                      ...draft,
+                      weight: kilograms,
+                    });
+                    if (entryIsValid(result, libraryId)) {
+                      onSave(result);
+                      return;
+                    }
+                  }
+                  retainWheelValues({ weight: display });
+                  setSourceWeight(kilograms);
+                  change('weight', display);
                   setError(false);
                   setWeightDraft(undefined);
                 }}

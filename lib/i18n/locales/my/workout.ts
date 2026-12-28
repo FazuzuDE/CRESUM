@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'အကျော့ ဆက်တင်များ',
+  'gym.previous': 'ယခင်အကြိမ်',
+  'gym.ordinal': 'အကျော့နံပါတ်အလိုက်',
+  'gym.last': 'နောက်ဆုံးအကျော့',
+  'gym.free': 'စိတ်ကြိုက်',
+  'gym.plan': 'အစီအစဉ်',
+  'gym.warmup': 'သွေးပူအကျော့',
   'setPlan.title': 'အတွဲအစီအစဉ်',
   'setPlan.choose': 'စက်ရွေးရန်',
   'setPlan.add': 'စက်ထည့်ရန်',

@@ -1,5 +1,6 @@
 import { PlateChainSheet } from '../../components/PlateChainSheet';
 import { WeightRuler } from '../../components/WeightRuler';
+import { WeightUnitsProvider } from '../../components/WeightUnitsProvider';
 import { useState } from 'react';
 import { Modal, StyleSheet, Switch, TextInput } from 'react-native';
 import { SetEntrySheet } from '../../components/SetEntrySheet';
@@ -1269,6 +1270,147 @@ it.each([
       expect(onSave).not.toHaveBeenCalled();
     } finally {
       act(() => v.unmount());
+      dim.mockRestore();
+    }
+  },
+);
+
+it('opens directly on the gym ruler and preserves off-grid weights across both modes', () => {
+  const dimensions = jest
+    .spyOn(jest.requireActual('react-native'), 'useWindowDimensions')
+    .mockReturnValue({ width: 320, height: 640, scale: 1, fontScale: 1 });
+  const onSave = jest.fn(),
+    onCancel = jest.fn();
+  const v = render({
+    set: { id: 's', weight: '14', reps: '8' },
+    onScale: jest.fn(),
+    weightStep: [900, 1400, 1800, 2300],
+    initialField: 'weight',
+    onSave,
+    onCancel,
+  });
+  const ruler = () => v.root.findByType(WeightRuler).props;
+  const mode = (testID: string) =>
+    act(() =>
+      v.root
+        .findAll(isPressable)
+        .find((item: any) => item.props.testID === testID)
+        .props.onPress(),
+    );
+  try {
+    expect(ruler().values).toEqual(['9', '14', '18', '23']);
+    mode('free-load');
+    act(() => button(v, 'Increase weight').props.onPress());
+    expect(ruler().accessibilityValue.text).toBe('14.05');
+    mode('configured-load');
+    expect(ruler().values).toEqual(['9', '14', '14.05', '18', '23']);
+    expect(ruler().accessibilityValue.text).toBe('14.05');
+    act(() => button(v, 'Increase weight').props.onPress());
+    expect(ruler().accessibilityValue.text).toBe('18');
+    expect(onSave).not.toHaveBeenCalled();
+    act(() => save(v).props.onPress());
+    expect(onSave).toHaveBeenCalledWith({ weight: '18', reps: '8' });
+    expect(onCancel).not.toHaveBeenCalled();
+  } finally {
+    act(() => v.unmount());
+    dimensions.mockRestore();
+  }
+});
+
+it.each([true, false])(
+  'uses an exact physical 50 g step in pounds and saves it without conversion drift (direct=%s)',
+  (direct) => {
+    const dim = jest
+      .spyOn(jest.requireActual('react-native'), 'useWindowDimensions')
+      .mockReturnValue({ width: 398, height: 918, scale: 1, fontScale: 1 });
+    const onCancel = jest.fn(),
+      onSave = jest.fn(),
+      onStep = jest.fn();
+    let v: any;
+    function open(weight: string) {
+      act(() => {
+        v = create(
+          <WeightUnitsProvider unit="lb">
+            <SetEntrySheet
+              set={{ id: 's', weight, reps: '8' }}
+              setNumber={1}
+              libraryId="barbell-bench-press"
+              weightStep={5}
+              onScale={jest.fn()}
+              onStep={onStep}
+              initialField={direct ? 'weight' : undefined}
+              onSave={onSave}
+              onCancel={onCancel}
+            />
+          </WeightUnitsProvider>,
+        );
+      });
+      if (!direct) act(() => button(v, 'Ruler').props.onPress());
+    }
+    const ruler = () => v.root.findByType(WeightRuler).props;
+    const mode = (testID: string) =>
+      act(() =>
+        v.root
+          .findAll(isPressable)
+          .find((item: any) => item.props.testID === testID)
+          .props.onPress(),
+      );
+    const close = () => act(() => v.unmount());
+    try {
+      open('20.41165665');
+      expect(ruler().accessibilityValue.text).toBe('45');
+      mode('free-load');
+      expect(
+        v.root
+          .findAllByType(LocalizedText)
+          .some((node: any) => node.props.children === 'Step · 0.05 kg'),
+      ).toBe(true);
+      act(() => button(v, 'Increase weight').props.onPress());
+      expect(ruler().accessibilityValue.text).toBe('45.11');
+      mode('configured-load');
+      expect(ruler().accessibilityValue.text).toBe('45.11');
+      act(() => button(v, 'Weight step').props.onPress());
+      expect(v.root.findByType(PlateChainSheet).props.fixed.weight).toBe(
+        '20.46165665',
+      );
+      act(() => v.root.findByType(PlateChainSheet).props.onClose());
+      expect(ruler().accessibilityValue.text).toBe('45.11');
+      act(() => save(v).props.onPress());
+      if (!direct) {
+        expect(onSave).not.toHaveBeenCalled();
+        expect(button(v, 'Ruler').props.accessibilityValue.text).toBe('45.11');
+        act(() => save(v).props.onPress());
+      }
+      expect(onSave).toHaveBeenLastCalledWith({
+        weight: '20.46165665',
+        reps: '8',
+      });
+      close();
+      open('20.46165665');
+      expect(ruler().accessibilityValue.text).toBe('45.11');
+      mode('free-load');
+      act(() => ruler().onActive(true));
+      act(() => ruler().onSet(ruler().position - 1));
+      expect(ruler().accessibilityValue.text).toBe('45');
+      mode('configured-load');
+      expect(ruler().accessibilityValue.text).toBe('45');
+      expect(
+        v.root
+          .findAll(isPressable)
+          .find((item: any) => item.props.testID === 'free-load').props
+          .accessibilityState.checked,
+      ).toBe(true);
+      act(() => ruler().onActive(false));
+      act(() => save(v).props.onPress());
+      if (!direct) act(() => save(v).props.onPress());
+      expect(onSave).toHaveBeenLastCalledWith({
+        weight: '20.41165665',
+        reps: '8',
+      });
+      expect(onCancel).not.toHaveBeenCalled();
+      expect(onStep).not.toHaveBeenCalled();
+    } finally {
+      if (v) close();
       dim.mockRestore();
     }
   },

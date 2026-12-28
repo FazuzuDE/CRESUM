@@ -45,6 +45,7 @@ export function SharingHub({
   initialToken,
   onUpdate,
   onCreate,
+  settingsRow,
   onManage,
   onEditorChange,
 }: {
@@ -60,6 +61,7 @@ export function SharingHub({
   initialTemplate?: WorkoutTemplate;
   initialToken?: string;
   onCreate?: (draft: TemplateDraft) => Promise<TemplateMutationResult>;
+  settingsRow?: React.ReactNode;
   onManage?: () => void;
   onEditorChange?: (editing: boolean) => void;
   onUpdate?: (
@@ -413,7 +415,10 @@ export function SharingHub({
         <PlanLibrary client={client} onSelect={(id) => void open(id, true)} />
       ) : (
         <>
-          <Text style={s.title}>{t('sharing.title')}</Text>
+          <Text style={s.title}>
+            {settingsRow ? t('profile.myWorkouts') : t('sharing.title')}
+          </Text>
+          {settingsRow}
           {onCreate ? (
             <AppButton
               title={t('templates.create')}

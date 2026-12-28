@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'הגדרות סטים',
+  'gym.previous': 'בפעם הקודמת',
+  'gym.ordinal': 'לפי מספר הסט',
+  'gym.last': 'הסט האחרון',
+  'gym.free': 'חופשי',
+  'gym.plan': 'תוכנית',
+  'gym.warmup': 'סט חימום',
   'setPlan.title': 'תוכנית הסטים',
   'setPlan.choose': 'בחירת מכשיר',
   'setPlan.add': 'הוספת מכשיר',

@@ -2,6 +2,7 @@ import { HOME_DESIGN_KEY } from '../../components/useHomeDesign';
 import { exerciseLibrary } from '../workout-catalog';
 import { PlateStack } from '../../components/PlateStack';
 import { PlateChainSheet } from '../../components/PlateChainSheet';
+import { GymHeader, GymFooter, RawGym } from '../../components/RawGym';
 import { RawSetPlan } from '../../components/RawSetPlan';
 import { WorkoutListRow } from '../../components/WorkoutListRow';
 import { SetEntrySheet } from '../../components/SetEntrySheet';
@@ -1179,6 +1180,14 @@ it('plans before starting, picks a saved plate, and restores targets without log
     ).toEqual([1400, 1900, 2300]);
     const verify = () => {
       const active = workout().session as WorkoutSession;
+      // Reserve header space before the first scroll measurement.
+      const screen = view.root.findByType(Workout);
+      expect(screen.findByType(GymHeader)).toBeDefined();
+      const list = screen
+        .findAllByType(AppScrollView)
+        .find((node: any) => node.findAllByType(RawGym).length);
+      expect(list.props.fixedHeader).toBeUndefined();
+      expect(list.props.safeAreaEdges).toEqual([]);
       expect(active.restEndsAt).toBeUndefined();
       expect(active.exercises[0].sets).toHaveLength(4);
       expect(active.exercises[0].sets[1]).toMatchObject({
@@ -1331,3 +1340,48 @@ it('shows a real saved right-side improvement when returning to Progress in the 
     await AsyncStorage.clear();
   }
 }, 15_000);
+
+it('keeps an unentered load distinct from an explicit zero in the live gym', async () => {
+  await AsyncStorage.clear();
+  await completeOnboardingForTest();
+  await AsyncStorage.setItem(HOME_DESIGN_KEY, 'raw');
+  const state = JSON.parse(
+    JSON.stringify(
+      require('../../scripts/visual-web-fixture.json').syntheticState,
+    ),
+  );
+  const exercise = state.activeWorkout.exercises[0];
+  exercise.sets = [
+    { id: 'live-1', weight: '60', reps: '6', completedAt: Date.now() - 60000 },
+    { id: 'live-2', weight: '', reps: '6' },
+  ];
+  state.activeWorkout.startedAt = Date.now() - 120000;
+  await AsyncStorage.setItem(STATE_KEY, JSON.stringify(state));
+  let view: ReturnType<typeof create>;
+  await act(async () => {
+    view = create(
+      <AppThemeProvider storage={AsyncStorage}>
+        <App />
+      </AppThemeProvider>,
+    );
+  });
+  try {
+    await act(async () => view.root.findByType(Dock).props.onChange('workout'));
+    const active = () => view.root.findByType(RawGym);
+    expect(active().props.value.weight).toBe('');
+    expect(
+      active().findAllByProps({ testID: 'raw-set-value' })[0].props.children,
+    ).toBe('—');
+    expect(view.root.findByType(GymFooter).props.disabled).toBe(true);
+    await act(async () =>
+      active()
+        .findAll(isPressable)
+        .find((b: any) => b.props.accessibilityLabel === 'Decrease weight')
+        .props.onPress(),
+    );
+    expect(active().props.value.weight).toBe('0');
+    expect(view.root.findByType(GymFooter).props.disabled).toBe(false);
+  } finally {
+    await act(async () => view.unmount());
+  }
+});

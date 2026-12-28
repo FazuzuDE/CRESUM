@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Сетийн тохиргоо',
+  'gym.previous': 'Өмнөх удаа',
+  'gym.ordinal': 'Сетийн дугаараар',
+  'gym.last': 'Сүүлийн сет',
+  'gym.free': 'Чөлөөтэй',
+  'gym.plan': 'Төлөвлөгөө',
+  'gym.warmup': 'Халаалтын сет',
   'setPlan.title': 'Сетийн төлөвлөгөө',
   'setPlan.choose': 'Төхөөрөмж сонгох',
   'setPlan.add': 'Төхөөрөмж нэмэх',

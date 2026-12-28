@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Ρυθμίσεις σετ',
+  'gym.previous': 'Τελευταία φορά',
+  'gym.ordinal': 'Με αριθμό σετ',
+  'gym.last': 'Τελευταίο σετ',
+  'gym.free': 'Ελεύθερα',
+  'gym.plan': 'Πλάνο',
+  'gym.warmup': 'Σετ προθέρμανσης',
   'setPlan.title': 'Πλάνο σετ',
   'setPlan.choose': 'Επιλογή οργάνου',
   'setPlan.add': 'Προσθήκη οργάνου',

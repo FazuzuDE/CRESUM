@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'సెట్ సెట్టింగ్‌లు',
+  'gym.previous': 'గతసారి',
+  'gym.ordinal': 'సెట్ సంఖ్య ప్రకారం',
+  'gym.last': 'చివరి సెట్',
+  'gym.free': 'స్వేచ్ఛగా',
+  'gym.plan': 'ప్రణాళిక',
+  'gym.warmup': 'వార్మప్ సెట్',
   'setPlan.title': 'సెట్ల ప్రణాళిక',
   'setPlan.choose': 'పరికరాన్ని ఎంచుకోండి',
   'setPlan.add': 'పరికరాన్ని జోడించండి',

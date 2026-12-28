@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'ການຕັ້ງຄ່າເຊັດ',
+  'gym.previous': 'ຄັ້ງກ່ອນ',
+  'gym.ordinal': 'ຕາມໝາຍເລກເຊັດ',
+  'gym.last': 'ເຊັດສຸດທ້າຍ',
+  'gym.free': 'ອິດສະຫຼະ',
+  'gym.plan': 'ແຜນ',
+  'gym.warmup': 'ເຊັດອົບອຸ່ນຮ່າງກາຍ',
   'setPlan.title': 'ແຜນຊຸດຝຶກ',
   'setPlan.choose': 'ເລືອກອຸປະກອນ',
   'setPlan.add': 'ເພີ່ມອຸປະກອນ',

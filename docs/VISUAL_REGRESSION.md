@@ -23,6 +23,33 @@ iOS/Android behavior. No accepted rendered baseline exists at the initial
 tooling checkpoint. All real-screen acceptance remains pending until evidence
 is captured and reviewed.
 
+## 2026-12-27 — Raw live gym and set comparison (#673)
+
+Exercise the real Expo Web build with Raw, ru-RU, UTC, the fixed fixture clock,
+DPR 1 and reduced motion at 398×918, 374×700 and 320×640. Use three completed
+sets (warm-up 36, work 36 and 41 kg), then 41 kg × 8. Give the same exercise
+previous working sets of 20, 29, 36 and 30 kg × 8. Check the active card,
+41 → 41.05 in free mode, draft copy, both profile choices after reload,
+two-way dragging, all dismissals, both add actions and rest controls.
+Compare two independent openings at each size. The header must reserve
+space before the first scroll measurement. With an empty weight and six
+reps, check for a dash and a disabled save action. Tap the active set
+heading to open the full editor, cancel and verify the blank is preserved.
+Reopen and save 35 kg × 6 via the keyboard. Tapping the weight itself
+opens the ruler.
+
+Compare against the [approved concept](handoff/VISUAL_GALLERY.md). The web
+fixture has a single progress segment, a longer catalog title and the app's
+shared dock. On 320×640 the exercise heading can scroll above the viewport
+to expose the editable set. The owner accepted the 398×918 live workout
+view on 2026-12-28 at 81fc45f. Compare the stamped PR build again with that
+reference. Native edge gestures and device motion need separate review.
+
+Check free weight with a 45 lb synthetic load: plus displays 45.11 lb and
+stores exactly 20.46165665 kg. Switch to configured and back, cancel a nested
+step edit, save and reopen; one reverse free division restores 20.41165665 kg.
+Verify that disabled mode, nudge and Save actions do not act during motion.
+
 ## Required visual review before merge
 
 For every PR that changes the UI, review actual rendered candidate screens

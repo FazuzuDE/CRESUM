@@ -19,6 +19,26 @@ Explicitly saving a step from the editor changes the active exercise step
 in the current unit independently of set completion. Uneven cycles retain
 at least one step.
 
+## 2026-12-27 — Raw live gym and set comparison (#673)
+
+For a regular repetition-based strength exercise in Raw, expand the selected
+unfinished set in the live list. Keep the weight, reps, prior result and explicit
+save action together. An empty weight shows a dash and blocks logging until
+a weight is entered. An explicit zero is valid for unloaded sets.
+Copying a prior result only prepares the draft. The plan
+editor and advanced exercise controls remain available during a workout.
+
+Profile → My workouts → Set settings selects how Raw compares the previous
+session. Match the same ordinal within warm-up or working sets by default.
+Skipped positions still count. Alternatively, use the last completed compatible
+set of that kind. For 20, 29, 36 and 30 kg the third working set shows 36 or
+30 kg respectively. Show a labeled example when there is no matching history.
+
+The free weight step is 50 g physically, independent of display units.
+A 45 lb load remains exactly 20.41165665 kg internally; one free step saves
+20.46165665 kg (45.11 lb displayed). Configured equipment steps stay in their
+chosen unit. Toggling or canceling does not round or modify the original.
+
 ## 2026-12-27 — Exercise actions and shared gyms (#641)
 
 The exercise header opens personal notes, equipment weight settings and

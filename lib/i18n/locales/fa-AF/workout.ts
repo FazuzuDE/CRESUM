@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'تنظیمات ست‌ها',
+  'gym.previous': 'بار گذشته',
+  'gym.ordinal': 'نظر به شمارۀ ست',
+  'gym.last': 'آخرین ست',
+  'gym.free': 'آزاد',
+  'gym.plan': 'پلان',
+  'gym.warmup': 'ست گرم‌کردن',
   'setPlan.title': 'پلان ست‌ها',
   'setPlan.choose': 'انتخاب دستگاه',
   'setPlan.add': 'افزودن دستگاه',

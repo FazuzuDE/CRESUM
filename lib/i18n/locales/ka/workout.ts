@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'სეტების პარამეტრები',
+  'gym.previous': 'წინა ჯერზე',
+  'gym.ordinal': 'სეტის ნომრით',
+  'gym.last': 'ბოლო სეტი',
+  'gym.free': 'თავისუფალი',
+  'gym.plan': 'გეგმა',
+  'gym.warmup': 'გასახურებელი სეტი',
   'setPlan.title': 'სეტების გეგმა',
   'setPlan.choose': 'ტრენაჟორის არჩევა',
   'setPlan.add': 'ტრენაჟორის დამატება',

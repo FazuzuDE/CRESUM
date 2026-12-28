@@ -1,4 +1,11 @@
 export default {
+  'gym.settings': 'Налады падыходаў',
+  'gym.previous': 'Мінулым разам',
+  'gym.ordinal': 'Па нумары падыходу',
+  'gym.last': 'Апошні падыход',
+  'gym.free': 'Вольна',
+  'gym.plan': 'План',
+  'gym.warmup': 'Размінкавы падыход',
   'setPlan.title': 'План падыходаў',
   'setPlan.choose': 'Выбар трэнажора',
   'setPlan.add': 'Дадаць трэнажор',

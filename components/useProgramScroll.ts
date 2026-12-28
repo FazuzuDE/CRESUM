@@ -106,6 +106,32 @@ export function useProgramScroll() {
   );
   return {
     attachRef,
+    // Move only enough to reveal the new editor; scrolling elsewhere remains free.
+    reveal(
+      card: Pick<
+        import('react').ComponentRef<typeof ScrollView>,
+        'measureInWindow'
+      >,
+    ) {
+      const scroll = ref.current;
+      if (!scroll || !card?.measureInWindow) return;
+      scroll.measureInWindow?.((_x, top, _width, height) => {
+        if (!height || scroll !== ref.current || active.current) return;
+        card.measureInWindow((_left, y, _w, h) => {
+          if (!h || scroll !== ref.current || active.current) return;
+          const relative = y - top;
+          const delta =
+            relative < 0 || h > height
+              ? relative
+              : Math.max(0, relative + h - height + 8);
+          if (delta)
+            scroll.scrollTo({
+              y: Math.max(0, metrics.current.offset + delta),
+              animated: false,
+            });
+        });
+      });
+    },
     scrollToStart: () => ref.current?.scrollTo?.({ y: 0, animated: false }),
     control,
     dragging,

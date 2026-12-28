@@ -998,7 +998,10 @@ async function main() {
         assert.deepEqual(rows, ['01:15', '01:30', '01:45']);
         await checkPopup(dialog, 'rest.png');
         await byName(catalog['common.cancel']).click();
-        await byName(catalog['setPlan.choose']).click();
+        await page
+          .getByTestId('raw-plan-header')
+          .getByRole('button', { name: catalog['setPlan.choose'], exact: true })
+          .click();
         await byName(catalog['setPlan.add']).click();
         const equipment = page
           .getByRole('button', { name: /^Фильтр оборудования/ })
@@ -1224,7 +1227,13 @@ async function main() {
         const activeValues = page.getByTestId('raw-set-value');
         await activeValues.first().waitFor();
         await page.evaluate(() => document.fonts.ready);
-        await activeValues.first().click();
+        // Values now open their picker directly. The row heading opens
+        // the complete editor in its idle state.
+        const openLiveSet = page
+          .getByTestId('gym-active')
+          .getByRole('button', { name: 'Подход 2', exact: true });
+        assert.deepEqual(await activeValues.allInnerTexts(), ['—', '6']);
+        await openLiveSet.click();
         await panel.waitFor({ timeout: 5000 });
         await page.waitForFunction(() =>
           document
@@ -1504,7 +1513,7 @@ async function main() {
         await close.click();
         await panel.waitFor({ state: 'hidden' });
         assert.equal(await activeValues.first().innerText(), '—');
-        await activeValues.last().click();
+        await openLiveSet.click();
         await keyboardMode.click();
         for (const digit of '35') await byName(digit).click();
         await save.click();
