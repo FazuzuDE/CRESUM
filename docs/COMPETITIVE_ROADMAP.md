@@ -1,5 +1,9 @@
 # Competitive development specification — approved 2026-11-26
 
+## Follow-up — approved 2026-12-28
+
+The [C28 acceptance checklist](COMPETITIVE_ACCEPTANCE_DEC28.md) refines the existing upgrade durability, Library alternatives, progression, program planning, Progress, Core finish, cardio and calendar workstreams. Preserve existing behavior and implementation gates. It does not duplicate systems or establish new features as delivered.
+
 ## Follow-up — approved 2026-12-22
 
 The [December 20 and 22 acceptance checklist](COMPETITIVE_ACCEPTANCE_DEC22.md)

@@ -1,9 +1,9 @@
-# CRESUM competitive delivery index — 2026-12-27
+# CRESUM competitive delivery index — 2026-12-28
 
-This is a dated implementation/acceptance checkpoint for the 43 approved
-checklist IDs from the December 14, 18, 20, 22, 24 and 26 reports. Some IDs
+This is a dated implementation/acceptance checkpoint for the 51 approved
+checklist IDs from the December 14, 18, 20, 22, 24, 26 and 28 reports. Some IDs
 describe the same feature or add acceptance criteria to an older Roadmap
-item; they are not 43 independent features or PRs. The owning specifications
+item; they are not 51 independent features or PRs. The owning specifications
 remain the source of truth. This index does not replace the rest of the
 Roadmap, generate new approvals, or claim a store release.
 
@@ -11,9 +11,9 @@ Acceptance sources:
 [14/24 December](COMPETITIVE_ACCEPTANCE_DEC14_DEC24.md),
 [18 December](COMPETITIVE_ACCEPTANCE_DEC18.md),
 [20/22 December](COMPETITIVE_ACCEPTANCE_DEC22.md),
-[26 December](COMPETITIVE_ACCEPTANCE_DEC26.md).
-The approval packages are integrated in #628 and #630; integration of the
-requirements is not integration of their implementations.
+[26 December](COMPETITIVE_ACCEPTANCE_DEC26.md),
+[28 December](COMPETITIVE_ACCEPTANCE_DEC28.md).
+The earlier approval packages were integrated in #628 and #630. The eight December 28 criteria are registered in #676; integration of requirements is not integration of their implementations.
 
 ## Delivery sequence
 
@@ -40,6 +40,7 @@ requirements is not integration of their implementations.
   integrated with [13/13 checks](https://github.com/FazuzuDE/CRESUM/actions/runs/52067148272).
   [#662](https://github.com/FazuzuDE/CRESUM/pull/662) merged at `e30ad75f74bc48745d09d3ac158e45d6d4757e7c`; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52097428082) passed 13/13.
   [#663](https://github.com/FazuzuDE/CRESUM/pull/663) merged at `2b2501bfe86612c252306ef1b640627976504bab`; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52101606607) passed 13/13. The owner-approved CSV identity comparison preserves existing history; broader transfer wizard and device acceptance remain separate. [#666](https://github.com/FazuzuDE/CRESUM/pull/666) merged at `f1946478ad856f1582b47eac24f12d4c7557da03`, exact PR and [develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52105241555) 13/13. Lead owns #667, approved guided source/file chooser.
+  [#675](https://github.com/FazuzuDE/CRESUM/pull/675) integrated the owner-approved Raw Gym V11 scope #673 at `4a6dbdfca4cd42ef941ce7d6028695a88381821e`; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52252664124) passed 13/13. Native acceptance remains separate.
   Recheck the live queue; no concurrent versioned work. A checkpoint is not integration.
 - Then finish P0 portability/quality and the physical regression matrix.
   C24-01 guided source/file chooser design is now owner-approved on 27 December;
@@ -62,6 +63,7 @@ requirements is not integration of their implementations.
 | C24-01 | Existing import/review/backup; #647 merged stale file actions and web CSV identity (34 tests, three web widths, PR/develop 13/13). #663 integrated owner-approved comparison and explicit skip/separate flow; PR/develop 13/13 and actual Web 48/48 matched. No saved-history rewrite. Owner-approved source/file chooser [#667](C24_GUIDED_TRANSFER.md) addresses detection, mismatch and guidance; wider transfer and native acceptance separate. |
 | C26-01 | [#662](handoff/C26-01.md) integrated inline actions, shared gyms, per-exercise/unit presets and exact exercise feedback via existing share flow. Owner visual acceptance and exact PR/develop 13/13 passed. #666 merged the buffered artwork target correction after exact PR CI 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52105241555) 13/13. Native gestures and share acceptance remain.                         |
 | C26-02 | #635 verifies staged backup/CSV and feedback ZIP; #645 merged large-archive safe-refusal. #652 merged offline visual-source ZIP verifier; #657 merged bounded native automatic-archive UTF-8 verification, #658 distinct processing-limit presentation, exact integrated controls 13/13. Actual source completeness and physical native capacity remain separate.                                                                                   |
+| C28-01 | Extend existing Upgrade durability and C18-01/C20-02/C22-01; frozen supported-version fixtures and recovery tests preserve exact state; installed-build iOS/Android acceptance pending.                                                                                                                                                                                                                                                             |
 
 ## P1 — Planning, precise logging and UI
 
@@ -88,6 +90,11 @@ requirements is not integration of their implementations.
 | C26-03 | Existing templates and grouping; reusable ordered partial blocks are distinct from full templates and equipment templates. Review insertion/edit instance semantics.                                                              |
 | C26-04 | Existing temporary alternatives; reversible temporary/persistent planning exclusions, availability and expiry remain.                                                                                                             |
 | C26-05 | Combine with C18-05; explain goal alignment/diversity without rewriting programs or guessing unsupported activity.                                                                                                                |
+| C28-02 | Extend Library discovery and C24-03/C26-04 alternatives. Group by verified movement/muscle/equipment; no silent replacement or invented equivalence. Implementation and UX pending.                                               |
+| C28-03 | Extend P1.1/C22-04 progression for user-authored plans; opt-in, explain and override from actual comparable records and increments. Implementation pending.                                                                       |
+| C28-04 | Extend planning/C24-03/C26-03: unresolved movement slot resolved by explicit Library choice; planned intent distinct from performed identity. Persistence and UI acceptance pending.                                              |
+| C28-05 | Extend Progress/C22-03/C18-05; research comparable strength metrics with explicit load basis and unknown values. Metric and UI research pending.                                                                                  |
+| C28-06 | Extend Core Finish: review incomplete sets, preserve valid actual results, draft and single history completion. Implementation and UI acceptance pending.                                                                         |
 
 ## P2 — Integrations, privacy and commercial boundaries
 
@@ -102,6 +109,8 @@ requirements is not integration of their implementations.
 | C14-05 | Existing mixed activity/cardio foundation; HYROX-style station/interval and measurement model/templates need reviewed content and UX. No affiliation claim.                                                                       |
 | C14-06 | Wearable readiness research; phone-independent capture requires Core, device, ownership, queue and reconnect acceptance, not Apple/Google store deployment.                                                                       |
 | C26-06 | Approved additive commercial principles only; no pricing, trial, billing or paywall implementation from this approval.                                                                                                            |
+| C28-07 | Existing cardio duration foundation; comparable fixed-distance measured best time, pace and optional effort with documented provenance. No GPS authorization. Implementation pending.                                             |
+| C28-08 | Extend calendar/report/widget grouping with first-day preference, locale default and timezone/DST consistency. Preserve historical timestamps; implementation pending.                                                            |
 
 ## P3 — Discovery
 
