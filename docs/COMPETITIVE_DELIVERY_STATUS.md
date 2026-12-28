@@ -17,6 +17,8 @@ The earlier approval packages were integrated in #628 and #630. The eight Decemb
 
 ## Delivery sequence
 
+C28-06 Grid merged in [#687](https://github.com/FazuzuDE/CRESUM/pull/687) at `883de5d1` (0.6.87). [Develop checks](https://github.com/FazuzuDE/CRESUM/actions/runs/52396132178) passed 13/13. Native acceptance remains open.
+
 - C28-02 [#685](https://github.com/FazuzuDE/CRESUM/pull/685) merged at `bbfb846e5d950a554b5363e1a9d809871ac1e6af` (0.6.85), [develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52344512561) passed 13/13.
 
 - Keep the single numbered PR queue; verify the exact previous merge SHA,
@@ -93,10 +95,10 @@ The earlier approval packages were integrated in #628 and #630. The eight Decemb
 | C26-04 | Existing temporary alternatives; reversible temporary/persistent planning exclusions, availability and expiry remain.                                                                                                             |
 | C26-05 | Combine with C18-05; explain goal alignment/diversity without rewriting programs or guessing unsupported activity.                                                                                                                |
 | C28-02 | Extend Library discovery and C24-03/C26-04 alternatives. Group by verified movement/muscle/equipment; no silent replacement or invented equivalence. Integrated #685, device acceptance pending.                                  |
-| C28-03 | Extend P1.1/C22-04 progression for user-authored plans; opt-in, explain and override from actual comparable records and increments. Implementation pending.                                                                       |
+| C28-03 | P1.1/C22-04 authored plans. #688 selects comparable working sets and current increments. Opt-in storage, thresholds, explanations and overrides remain pending.                                                                   |
 | C28-04 | Extend planning/C24-03/C26-03: unresolved movement slot resolved by explicit Library choice; planned intent distinct from performed identity. Persistence and UI acceptance pending.                                              |
 | C28-05 | Extend Progress/C22-03/C18-05; research comparable strength metrics with explicit load basis and unknown values. Metric and UI research pending.                                                                                  |
-| C28-06 | Extend Core Finish: review incomplete sets, preserve valid actual results, draft and single history completion. Grid #686 in progress, acceptance pending.                                                                        |
+| C28-06 | Extend Core Finish: review incomplete sets, preserve valid actual results, draft and single history completion. Grid #687 merged, native acceptance pending.                                                                      |
 
 ## P2 — Integrations, privacy and commercial boundaries
 

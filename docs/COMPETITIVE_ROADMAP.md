@@ -474,6 +474,8 @@ notification boundary and device checklist.
 
 ### P1.1 RIR/RPE and double progression
 
+C28-03 first increment (#688). `authoredProgressionEvidence` requires an explicitly enabled template ID and compares barbell or dumbbell work in the same gym for one exact exercise. The latest comparable session supplies actual loads in kg, repetitions by side and failure flags. Missing results stay empty. A tied session time, repeated exercise or changed working set count prevents a comparison. Session effort stays separate from set reserve. The current gym supplies the increment or available levels in the selected unit when configured. Plan preferences, decision thresholds and the offer, explanation and override UI remain pending. No workout values change.
+
 The [calibration draft in PR #17](https://github.com/FazuzuDE/CRESUM/pull/17)
 derives a starting load from an actual saved completed set for supported
 external-load exercises. It remains separate from the shipped workout model
