@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'स्मार्ट प्रगती',
+  'gym.try': '{{load}} वापरून पहा',
+  'gym.why': '{{load}} का?',
+  'gym.reason': 'सर्व मुख्य सेटमध्ये तुम्ही {{range}} पुनरावृत्तींची वरची मर्यादा गाठली.',
+  'gym.keep': '{{load}} ठेवा',
+  'gym.changed': 'वजन बदलले',
+  'gym.apply': 'या सेटला लागू करा',
   'gym.settings': 'सेट सेटिंग्ज',
   'gym.reopen': 'सेट पुन्हा उघडा',
   'gym.previous': 'मागील वेळी',

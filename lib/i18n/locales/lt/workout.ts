@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Išmanus krūvio didinimas',
+  'gym.try': 'Išbandyti {{load}}',
+  'gym.why': 'Kodėl {{load}}?',
+  'gym.reason':
+    'Visose darbinėse serijose pasiekta viršutinė {{range}} kartojimų riba.',
+  'gym.keep': 'Palikti {{load}}',
+  'gym.changed': 'Svoris pakeistas',
+  'gym.apply': 'Taikyti šiai serijai',
   'gym.settings': 'Serijų nuostatos',
   'gym.reopen': 'Vėl atverti seriją',
   'gym.previous': 'Praėjusį kartą',

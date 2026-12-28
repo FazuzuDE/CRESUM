@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'ސްމާޓް ކުރިއެރުން',
+  'gym.try': '{{load}} އަތްލާބަލާ',
+  'gym.why': '{{load}} ކީއްވެ؟',
+  'gym.reason': 'ހުރިހާ މައި ސެޓެއްގައި {{range}} ފަހަރުގެ މަތީ ހައްދަށް ވާސިލުވެއްޖެ.',
+  'gym.keep': '{{load}} ބަހައްޓާ',
+  'gym.changed': 'ބުރަދަން ބަދަލުވެއްޖެ',
+  'gym.apply': 'މި ސެޓަށް ބޭނުންކުރޭ',
   'gym.settings': 'ސެޓް ސެޓިންގްސް',
   'gym.reopen': 'ސެޓް އަލުން ހުޅުވާ',
   'gym.previous': 'ކުރީ ފަހަރު',

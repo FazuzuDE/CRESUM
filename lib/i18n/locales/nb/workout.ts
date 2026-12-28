@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Smart progresjon',
+  'gym.try': 'Prøv {{load}}',
+  'gym.why': 'Hvorfor {{load}}?',
+  'gym.reason':
+    'Alle arbeidssett nådde øvre grense for {{range}} repetisjoner.',
+  'gym.keep': 'Behold {{load}}',
+  'gym.changed': 'Vekt endret',
+  'gym.apply': 'Bruk på dette settet',
   'gym.settings': 'Settinnstillinger',
   'gym.reopen': 'Åpne settet igjen',
   'gym.previous': 'Forrige gang',

@@ -1739,6 +1739,10 @@ function AppContent({
                   !sharingToken && managePlans ? (
                     <GymSettings
                       settings={gymHistory}
+                      templates={visibleTemplates.filter(
+                        (plan) =>
+                          !assignmentsByTemplate.has(plan.id) && !plan.origin,
+                      )}
                       history={data.history}
                       session={data.activeWorkout}
                       selected={gymSet}
@@ -2230,6 +2234,7 @@ function AppContent({
               >
                 <Workout
                   gymMode={gymHistory.mode}
+                  progressionPlans={gymHistory.plans}
                   selectedGymSet={gymSet}
                   selectGymSet={selectGymSet}
                   focusMode={focusedWorkout}

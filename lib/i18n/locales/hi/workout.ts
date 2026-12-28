@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'स्मार्ट प्रगति',
+  'gym.try': '{{load}} आज़माएँ',
+  'gym.why': '{{load}} क्यों?',
+  'gym.reason': 'सभी वर्किंग सेट में आपने {{range}} दोहराव की ऊपरी सीमा पूरी की।',
+  'gym.keep': '{{load}} रखें',
+  'gym.changed': 'वज़न बदला गया',
+  'gym.apply': 'इस सेट पर लागू करें',
   'gym.settings': 'सेट सेटिंग',
   'gym.reopen': 'सेट फिर से खोलें',
   'gym.previous': 'पिछली बार',

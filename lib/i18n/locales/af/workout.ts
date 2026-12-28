@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Slim vordering',
+  'gym.try': 'Probeer {{load}}',
+  'gym.why': 'Waarom {{load}}?',
+  'gym.reason':
+    'Alle werkstelle het die boonste grens van {{range}} herhalings bereik.',
+  'gym.keep': 'Behou {{load}}',
+  'gym.changed': 'Gewig verander',
+  'gym.apply': 'Pas toe op hierdie stel',
   'gym.settings': 'Stelinstellings',
   'gym.reopen': 'Heropen stel',
   'gym.previous': 'Laas keer',

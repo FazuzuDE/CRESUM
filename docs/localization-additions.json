@@ -14978,5 +14978,61 @@
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
     "reason": "Finish review theme color or Ionicons glyph identifier."
+  },
+  {
+    "file": "components/GymProgression.tsx",
+    "line": 146,
+    "text": "none",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:animationType/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation or safe area edge."
+  },
+  {
+    "file": "components/GymProgression.tsx",
+    "line": 146,
+    "text": "slide",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:animationType/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation or safe area edge."
+  },
+  {
+    "file": "components/GymProgression.tsx",
+    "line": 157,
+    "text": "bottom",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:edges/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation or safe area edge."
+  },
+  {
+    "file": "components/GymProgression.tsx",
+    "line": 157,
+    "text": "left",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:edges/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation or safe area edge."
+  },
+  {
+    "file": "components/GymProgression.tsx",
+    "line": 157,
+    "text": "right",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:edges/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation or safe area edge."
+  },
+  {
+    "file": "lib/gym-history.ts",
+    "line": 48,
+    "text": "last",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:mode/ObjectLiteralExpression/ReturnStatement",
+    "kind": "internal",
+    "reason": "Stored gym history mode identifier."
+  },
+  {
+    "file": "lib/gym-history.ts",
+    "line": 48,
+    "text": "ordinal",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:mode/ObjectLiteralExpression/ReturnStatement",
+    "kind": "internal",
+    "reason": "Stored gym history mode identifier."
   }
 ]

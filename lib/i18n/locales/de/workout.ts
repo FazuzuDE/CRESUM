@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Intelligente Progression',
+  'gym.try': '{{load}} ausprobieren',
+  'gym.why': 'Warum {{load}}?',
+  'gym.reason':
+    'Alle Arbeitssätze erreichten das obere Ende des Bereichs von {{range}} Wiederholungen.',
+  'gym.keep': '{{load}} beibehalten',
+  'gym.changed': 'Gewicht geändert',
+  'gym.apply': 'Auf diesen Satz anwenden',
   'gym.settings': 'Satzeinstellungen',
   'gym.reopen': 'Satz wieder öffnen',
   'gym.previous': 'Letztes Mal',

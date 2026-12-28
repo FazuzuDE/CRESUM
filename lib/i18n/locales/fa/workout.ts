@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'پیشرفت هوشمند',
+  'gym.try': '{{load}} را امتحان کن',
+  'gym.why': 'چرا {{load}}؟',
+  'gym.reason': 'در همه ست‌های اصلی به سقف بازهٔ {{range}} تکرار رسیدی.',
+  'gym.keep': 'حفظ {{load}}',
+  'gym.changed': 'وزن تغییر کرد',
+  'gym.apply': 'اعمال برای این ست',
   'gym.settings': 'تنظیمات ست‌ها',
   'gym.reopen': 'باز کردن دوبارهٔ ست',
   'gym.previous': 'دفعهٔ قبل',

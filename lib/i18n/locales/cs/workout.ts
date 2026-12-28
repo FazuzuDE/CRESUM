@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Chytrá progrese',
+  'gym.try': 'Zkusit {{load}}',
+  'gym.why': 'Proč {{load}}?',
+  'gym.reason':
+    'Ve všech pracovních sériích bylo dosaženo horní hranice {{range}} opakování.',
+  'gym.keep': 'Ponechat {{load}}',
+  'gym.changed': 'Zátěž změněna',
+  'gym.apply': 'Použít pro tuto sérii',
   'gym.settings': 'Nastavení sérií',
   'gym.reopen': 'Znovu otevřít sérii',
   'gym.previous': 'Minule',

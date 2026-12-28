@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'स्मार्ट प्रगति',
+  'gym.try': '{{load}} प्रयास गर्नुहोस्',
+  'gym.why': 'किन {{load}}?',
+  'gym.reason': 'सबै मुख्य सेटमा तपाईं {{range}} पुनरावृत्तिको माथिल्लो सीमामा पुग्नुभयो।',
+  'gym.keep': '{{load}} राख्नुहोस्',
+  'gym.changed': 'तौल परिवर्तन भयो',
+  'gym.apply': 'यो सेटमा लागू गर्नुहोस्',
   'gym.settings': 'सेट सेटिङहरू',
   'gym.reopen': 'सेट फेरि खोल्नुहोस्',
   'gym.previous': 'अघिल्लो पटक',

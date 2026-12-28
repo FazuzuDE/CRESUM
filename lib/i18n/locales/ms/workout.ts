@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'Peningkatan pintar',
+  'gym.try': 'Cuba {{load}}',
+  'gym.why': 'Mengapa {{load}}?',
+  'gym.reason': 'Semua set kerja mencapai had atas julat {{range}} ulangan.',
+  'gym.keep': 'Kekalkan {{load}}',
+  'gym.changed': 'Berat diubah',
+  'gym.apply': 'Gunakan pada set ini',
   'gym.settings': 'Tetapan set',
   'gym.reopen': 'Buka semula set',
   'gym.previous': 'Kali terakhir',

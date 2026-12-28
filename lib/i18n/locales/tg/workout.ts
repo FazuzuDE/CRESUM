@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Пешрафти ҳушманд',
+  'gym.try': '{{load}} санҷед',
+  'gym.why': 'Чаро {{load}}?',
+  'gym.reason':
+    'Дар ҳамаи сетҳои корӣ ба ҳадди болоии фосилаи {{range}} такрор расидед.',
+  'gym.keep': '{{load}} нигоҳ доред',
+  'gym.changed': 'Вазн тағйир ёфт',
+  'gym.apply': 'Ба ин сет татбиқ кунед',
   'gym.settings': 'Танзимоти сетҳо',
   'gym.reopen': 'Сетро аз нав кушодан',
   'gym.previous': 'Дафъаи гузашта',

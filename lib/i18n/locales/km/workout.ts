@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'ការបង្កើនទម្ងន់ឆ្លាតវៃ',
+  'gym.try': 'សាកល្បង {{load}}',
+  'gym.why': 'ហេតុអ្វី {{load}}?',
+  'gym.reason': 'គ្រប់សិតសំខាន់បានដល់កម្រិតខ្ពស់បំផុតនៃចន្លោះ {{range}} ដង។',
+  'gym.keep': 'រក្សា {{load}}',
+  'gym.changed': 'បានប្តូរទម្ងន់',
+  'gym.apply': 'ប្រើសម្រាប់សិតនេះ',
   'gym.settings': 'ការកំណត់សិត',
   'gym.reopen': 'បើកសិតឡើងវិញ',
   'gym.previous': 'លើកមុន',

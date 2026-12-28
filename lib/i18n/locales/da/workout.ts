@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Smart vægtøgning',
+  'gym.try': 'Prøv {{load}}',
+  'gym.why': 'Hvorfor {{load}}?',
+  'gym.reason':
+    'Alle arbejdssæt nåede den øvre grænse for {{range}} gentagelser.',
+  'gym.keep': 'Behold {{load}}',
+  'gym.changed': 'Vægt ændret',
+  'gym.apply': 'Brug til dette sæt',
   'gym.settings': 'Sætindstillinger',
   'gym.reopen': 'Genåbn sæt',
   'gym.previous': 'Sidste gang',

@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Älykäs eteneminen',
+  'gym.try': 'Kokeile {{load}}',
+  'gym.why': 'Miksi {{load}}?',
+  'gym.reason':
+    'Kaikissa työsarjoissa saavutettiin toistovälin {{range}} yläraja.',
+  'gym.keep': 'Pidä {{load}}',
+  'gym.changed': 'Paino muutettu',
+  'gym.apply': 'Käytä tässä sarjassa',
   'gym.settings': 'Sarja-asetukset',
   'gym.reopen': 'Avaa sarja uudelleen',
   'gym.previous': 'Viime kerralla',

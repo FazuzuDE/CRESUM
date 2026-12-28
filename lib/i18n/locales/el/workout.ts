@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Έξυπνη πρόοδος',
+  'gym.try': 'Δοκίμασε {{load}}',
+  'gym.why': 'Γιατί {{load}};',
+  'gym.reason':
+    'Σε όλα τα σετ εργασίας έφτασες το άνω όριο των {{range}} επαναλήψεων.',
+  'gym.keep': 'Διατήρηση {{load}}',
+  'gym.changed': 'Το βάρος άλλαξε',
+  'gym.apply': 'Εφαρμογή σε αυτό το σετ',
   'gym.settings': 'Ρυθμίσεις σετ',
   'gym.reopen': 'Άνοιγμα του σετ ξανά',
   'gym.previous': 'Τελευταία φορά',

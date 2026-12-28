@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Cynnydd clyfar',
+  'gym.try': 'Rhowch gynnig ar {{load}}',
+  'gym.why': 'Pam {{load}}?',
+  'gym.reason':
+    'Cyrhaeddodd pob set waith derfyn uchaf yr ystod o {{range}} ailadroddiad.',
+  'gym.keep': 'Cadw {{load}}',
+  'gym.changed': 'Pwysau wedi newid',
+  'gym.apply': 'Defnyddio ar gyfer y set hon',
   'gym.settings': 'Gosodiadau setiau',
   'gym.reopen': 'Ailagor y set',
   'gym.previous': 'Y tro diwethaf',

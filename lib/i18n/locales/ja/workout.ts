@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'スマートな負荷調整',
+  'gym.try': '{{load}}を試す',
+  'gym.why': 'なぜ{{load}}？',
+  'gym.reason':
+    'すべてのメインセットで目標回数（{{range}}回）の上限に達しました。',
+  'gym.keep': '{{load}}を維持',
+  'gym.changed': '重量を変更しました',
+  'gym.apply': 'このセットに適用',
   'gym.settings': 'セット設定',
   'gym.reopen': 'セットを未完了に戻す',
   'gym.previous': '前回',

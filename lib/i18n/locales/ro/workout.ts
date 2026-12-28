@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Progresie inteligentă',
+  'gym.try': 'Încearcă {{load}}',
+  'gym.why': 'De ce {{load}}?',
+  'gym.reason':
+    'În toate seriile de lucru ai atins limita superioară a intervalului de {{range}} repetări.',
+  'gym.keep': 'Păstrează {{load}}',
+  'gym.changed': 'Greutate modificată',
+  'gym.apply': 'Aplică acestei serii',
   'gym.settings': 'Setări pentru serii',
   'gym.reopen': 'Redeschide seria',
   'gym.previous': 'Data trecută',

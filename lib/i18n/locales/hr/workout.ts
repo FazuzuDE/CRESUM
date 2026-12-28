@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Pametno napredovanje',
+  'gym.try': 'Isprobaj {{load}}',
+  'gym.why': 'Zašto {{load}}?',
+  'gym.reason':
+    'U svim radnim serijama dosegnuta je gornja granica od {{range}} ponavljanja.',
+  'gym.keep': 'Zadrži {{load}}',
+  'gym.changed': 'Težina promijenjena',
+  'gym.apply': 'Primijeni na ovu seriju',
   'gym.settings': 'Postavke serija',
   'gym.reopen': 'Ponovno otvori seriju',
   'gym.previous': 'Prošli put',

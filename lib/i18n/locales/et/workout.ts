@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Nutikas edenemine',
+  'gym.try': 'Proovi {{load}}',
+  'gym.why': 'Miks {{load}}?',
+  'gym.reason':
+    'Kõigis tööseeriates jõudsid korduste vahemiku {{range}} ülempiirini.',
+  'gym.keep': 'Jäta {{load}}',
+  'gym.changed': 'Raskus muudetud',
+  'gym.apply': 'Rakenda sellele seeriale',
   'gym.settings': 'Seeriate sätted',
   'gym.reopen': 'Ava seeria uuesti',
   'gym.previous': 'Eelmine kord',

@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'Snjöll framvinda',
+  'gym.try': 'Prófa {{load}}',
+  'gym.why': 'Af hverju {{load}}?',
+  'gym.reason': 'Öll vinnusett náðu efri mörkum {{range}} endurtekninga.',
+  'gym.keep': 'Halda {{load}}',
+  'gym.changed': 'Þyngd breytt',
+  'gym.apply': 'Nota í þessu setti',
   'gym.settings': 'Stillingar setta',
   'gym.reopen': 'Opna settið aftur',
   'gym.previous': 'Síðast',

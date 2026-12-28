@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Slimme progressie',
+  'gym.try': 'Probeer {{load}}',
+  'gym.why': 'Waarom {{load}}?',
+  'gym.reason':
+    'Alle werksets bereikten de bovengrens van {{range}} herhalingen.',
+  'gym.keep': '{{load}} behouden',
+  'gym.changed': 'Gewicht gewijzigd',
+  'gym.apply': 'Toepassen op deze set',
   'gym.settings': 'Setinstellingen',
   'gym.reopen': 'Set opnieuw openen',
   'gym.previous': 'Vorige keer',

@@ -1,14 +1,20 @@
+import { LiquidSwitch } from './LiquidFeedback';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useEffect, useRef, useState } from 'react';
 import { Pressable, View } from 'react-native';
 import {
   gymHistoryKey,
+  gymPreferences,
   gymHistorySet,
   type GymHistoryMode,
 } from '@/lib/gym-history';
-import { workoutExerciseLabel } from '@/lib/i18n/catalog';
+import { catalogLabel, workoutExerciseLabel } from '@/lib/i18n/catalog';
 import { formatEntryNumber } from '@/lib/i18n/format';
-import { isSetComplete, type WorkoutSession } from '@/lib/workout-model';
+import {
+  isSetComplete,
+  type WorkoutSession,
+  type WorkoutTemplate,
+} from '@/lib/workout-model';
 import { previousExercise, suggestSetValues } from '@/lib/set-entry';
 import {
   DirectionalIcon as Icon,
@@ -24,13 +30,18 @@ import { ContentScrollView } from './ContentScrollView';
 export function useGymHistory() {
   const pending = useRef<Promise<void> | undefined>(undefined);
   const [mode, setMode] = useState<GymHistoryMode>();
+  const [plans, setPlans] = useState<string[]>([]);
   const [saving, setSaving] = useState(false);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
     let alive = true;
     void AsyncStorage.getItem(gymHistoryKey).then(
       (value) => {
-        if (alive) setMode(value === 'last' ? 'last' : 'ordinal');
+        if (alive) {
+          const prefs = gymPreferences(value);
+          setMode(prefs.mode);
+          setPlans(prefs.plans);
+        }
       },
       () => {
         if (alive) {
@@ -43,13 +54,19 @@ export function useGymHistory() {
       alive = false;
     };
   }, []);
-  async function save(next: GymHistoryMode) {
+  async function save(next: GymHistoryMode, selectedPlans = plans) {
     if (!mode || saving || pending.current) return false;
     setSaving(true);
     try {
-      pending.current = AsyncStorage.setItem(gymHistoryKey, next);
+      pending.current = AsyncStorage.setItem(
+        gymHistoryKey,
+        selectedPlans.length
+          ? JSON.stringify({ mode: next, plans: selectedPlans })
+          : next,
+      );
       await pending.current;
       setMode(next);
+      setPlans(selectedPlans);
       setFailed(false);
       return true;
     } catch {
@@ -62,11 +79,13 @@ export function useGymHistory() {
   }
   return {
     mode,
+    plans,
     save,
     failed,
     saving,
     flush: () => pending.current,
     reset: () => {
+      setPlans([]);
       setMode('ordinal');
       setFailed(false);
     },
@@ -75,16 +94,19 @@ export function useGymHistory() {
 
 export function GymSettings({
   settings,
+  templates = [],
   session,
   history,
   selected,
 }: {
+  templates?: readonly WorkoutTemplate[];
   settings: ReturnType<typeof useGymHistory>;
   session?: WorkoutSession | null;
   history: readonly WorkoutSession[];
   selected?: string;
 }) {
   const { mode, save, failed, saving } = settings;
+  const [chosenPlans, choosePlans] = useState<string[]>([]);
   const [draft, setDraft] = useState<GymHistoryMode>();
   const s = useStyles(),
     c = useAppColors(),
@@ -134,7 +156,10 @@ export function GymSettings({
       <Pressable
         accessibilityRole="button"
         disabled={!mode}
-        onPress={() => setDraft(mode)}
+        onPress={() => {
+          choosePlans(settings.plans);
+          setDraft(mode);
+        }}
         style={s.row}
         testID="gym-settings"
       >
@@ -204,6 +229,56 @@ export function GymSettings({
                 </View>
               );
             })}
+            {templates.length ? (
+              <>
+                <Text style={s.title}>{t('gym.progression')}</Text>
+                <Text style={s.caption}>
+                  {t('gym.previous')} · {t('entry.phReps')}{' '}
+                  {templates.some((plan) =>
+                    plan.plannedExercises?.some((e) => e.target),
+                  )
+                    ? t('gym.plan')
+                    : formatEntryNumber(locale, '8') +
+                      '–' +
+                      formatEntryNumber(locale, '12')}{' '}
+                  · {t('stack.weightStep')}
+                </Text>
+                {templates.map((plan) => {
+                  const checked = chosenPlans.includes(plan.id);
+                  return (
+                    <Pressable
+                      key={plan.id}
+                      accessibilityRole="switch"
+                      accessibilityState={{ checked, disabled: saving }}
+                      style={s.row}
+                      disabled={saving}
+                      onPress={() =>
+                        choosePlans((ids) =>
+                          ids.includes(plan.id)
+                            ? ids.filter((id) => id !== plan.id)
+                            : [...ids, plan.id],
+                        )
+                      }
+                    >
+                      <Text style={[s.title, { flex: 1 }]}>
+                        {catalogLabel(locale, 'template', plan.id, plan.name)}
+                      </Text>
+                      <View
+                        pointerEvents="none"
+                        accessibilityElementsHidden
+                        importantForAccessibility="no-hide-descendants"
+                      >
+                        <LiquidSwitch
+                          value={checked}
+                          disabled={saving}
+                          trackColor={{ true: c.primary }}
+                        />
+                      </View>
+                    </Pressable>
+                  );
+                })}
+              </>
+            ) : null}
             {failed ? (
               <Text accessibilityRole="alert" style={s.caption}>
                 {t('workout.retrySaveLoad')}
@@ -214,7 +289,7 @@ export function GymSettings({
               confirmMark
               disabled={saving}
               onPress={async () => {
-                if (await save(draft)) setDraft(undefined);
+                if (await save(draft, chosenPlans)) setDraft(undefined);
               }}
             />
             <AppButton

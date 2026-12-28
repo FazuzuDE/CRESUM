@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'سمارٹ پیش رفت',
+  'gym.try': '{{load}} آزمائیں',
+  'gym.why': '{{load}} کیوں؟',
+  'gym.reason':
+    'تمام ورکنگ سیٹوں میں آپ {{range}} تکرار کی بالائی حد تک پہنچ گئے۔',
+  'gym.keep': '{{load}} برقرار رکھیں',
+  'gym.changed': 'وزن تبدیل ہو گیا',
+  'gym.apply': 'اس سیٹ پر لاگو کریں',
   'gym.settings': 'سیٹ کی ترتیبات',
   'gym.reopen': 'سیٹ دوبارہ کھولیں',
   'gym.previous': 'پچھلی بار',

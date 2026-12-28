@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'Ухаалаг ахиц',
+  'gym.try': '{{load}} турших',
+  'gym.why': 'Яагаад {{load}} вэ?',
+  'gym.reason': 'Бүх үндсэн сетэд {{range}} давталтын дээд хязгаарт хүрсэн.',
+  'gym.keep': '{{load}} хэвээр үлдээх',
+  'gym.changed': 'Жин өөрчлөгдлөө',
+  'gym.apply': 'Энэ сетэд хэрэглэх',
   'gym.settings': 'Сетийн тохиргоо',
   'gym.reopen': 'Сетийг дахин нээх',
   'gym.previous': 'Өмнөх удаа',

@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Ақылды ілгерілеу',
+  'gym.try': '{{load}} байқап көру',
+  'gym.why': 'Неге {{load}}?',
+  'gym.reason':
+    'Барлық жұмыс сетінде {{range}} қайталау аралығының жоғарғы шегіне жеттіңіз.',
+  'gym.keep': '{{load}} қалдыру',
+  'gym.changed': 'Салмақ өзгерді',
+  'gym.apply': 'Осы сетке қолдану',
   'gym.settings': 'Сет параметрлері',
   'gym.reopen': 'Сетті қайта ашу',
   'gym.previous': 'Өткен жолы',
