@@ -1,3 +1,4 @@
+import { Edge } from './LiquidFeedback';
 import { View, type LayoutRectangle } from 'react-native';
 import type { Tile } from './WidgetBoard';
 import { symbols } from './WidgetBoard';
@@ -65,6 +66,7 @@ export function RawHomeTile({
         overflow: 'hidden',
       }}
     >
+      <Edge radius={radius.lg} />{' '}
       <Icon
         name={symbols[item.id as keyof typeof symbols] ?? 'grid-outline'}
         size={24}

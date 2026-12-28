@@ -1,0 +1,63 @@
+# Raw V11 · Liquid Glass feedback
+
+Base: [develop 46d5e227](https://github.com/FazuzuDE/CRESUM/commit/46d5e22768377293accdcf189a662abeef2220b4).
+[Visual contract](../DESIGN_SYSTEM.md) and [approval](../DECISIONS.md).
+The source review above is preserved as local commit a112be9. Integration
+[#679](https://github.com/FazuzuDE/CRESUM/issues/679) starts from
+[0.6.77](https://github.com/FazuzuDE/CRESUM/commit/015b155463772573f75000c3fd3a45b2b66af649).
+Keep the staged weight picker, new Raw Gym and existing Back behavior.
+No duplicate title or drag handle in the set sheet.
+
+## Recovery
+
+Before integration, keep develop unchanged by withdrawing this candidate.
+After integration revert the glass delta on a new branch from current develop.
+Use the actual integrated diff, retain subsequent fixes and shared template
+rules, and stamp the recovery PR by its own number. Do not reset develop,
+replace the saved training state or roll back #674, #675 or #677.
+Verify workout entry, gym profiles and slide confirmation before release.
+
+## Ownership
+
+- LiquidPolicy subscribes to accessibility preferences above modal hosts.
+  GlassMaterial retains the iOS API and availability checks, with the
+  existing iOS blur fallback and Android/Web tint.
+- LiquidFeedback owns only inset light, short transitions and measured
+  highlights. No frame loop, custom shader, new dependency or storage.
+  [Liquid Glass UI](https://github.com/bilalgursen/liquid-glass) served
+  as motion reference. No library source or assets were copied.
+- SlidingSelection retains the existing pan recognizer and selection callback.
+  RawLibrary uses the real localized tab layout. Press, focus and switch
+  feedback preserve the platform controls and the existing handlers.
+- AppPicker shares one band across its columns. Wheel state, WeightRuler,
+  AppSlider and SlideConfirm remain the sole owners of their values.
+  No feedback layer schedules a save or a destructive action.
+- Shared cards, banners, gym and widget menus, dialogs and set editor use
+  the same non-interactive edge. Record announcements and timers are unchanged.
+
+## Review
+
+Compare the same synthetic Raw dark Expo Web fixture on 320 × 640,
+374 × 700 and 398 × 918. Check Arabic tab order and wheel alignment,
+reduced motion, opaque fallback, interrupted slide and search focus.
+Keep the paired captures outside the app. No accepted baseline is replaced.
+Run the normal parallel CI and inspect the submitted SHA after publication
+is authorized. Keep all existing jobs, time limits and online Expo checks.
+On devices verify gesture arbitration, VoiceOver/TalkBack, native optics,
+wheel momentum, haptics, and GPU/battery behavior. Exports alone do not
+establish device acceptance.
+
+## Original 0.6.72 local evidence · 2026-12-28
+
+- Expo Web in Chromium, 24 paired states per size, 72 pairs total.
+  Rounded bounding boxes for 1,739 visible role and input instances agreed
+  with the base. This comparison checks layout, not optical fidelity.
+  A partial slide restored the label and kept three synthetic gyms. A full
+  slide removed one gym at each width. Arabic and reduced-motion captures
+  include a simulated reduced-transparency media query.
+- TypeScript, lint, formatting, localization inventory, anatomy, config,
+  visual regression tooling and source archive tests passed. The focused
+  Jest runs covered 30 suites and 241 tests. Full Jest and the exhaustive
+  synonym run produced no final report in the previous session.
+- Expo Web and both Hermes exports succeeded. No device build or physical
+  performance measurements. No remote CI run for this unpublished change.

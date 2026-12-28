@@ -1,3 +1,4 @@
+import { Edge } from '@/components/LiquidFeedback';
 import { useLayoutEffect, useState, type ReactNode } from 'react';
 import { View, type ViewStyle } from 'react-native';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
@@ -5,6 +6,7 @@ import Animated, {
   cancelAnimation,
   useAnimatedStyle,
   useSharedValue,
+  withSpring,
   withTiming,
   withSequence,
 } from 'react-native-reanimated';
@@ -46,7 +48,7 @@ export function SlidingSelection({
     const previous = selectedCell.get();
     selectedCell.set(selected);
     if (
-      liquid &&
+      !disabled &&
       !reduced &&
       !dragging.get() &&
       previous !== selected &&
@@ -63,10 +65,15 @@ export function SlidingSelection({
       position.set(
         reduced || selected < 0 || previous < 0
           ? selected
-          : withTiming(selected, { duration: 210 }),
+          : withSpring(selected, {
+              damping: 34,
+              stiffness: 320,
+              mass: 0.9,
+              overshootClamping: true,
+            }),
       );
     }
-  }, [dragging, position, reduced, selected, selectedCell, liquid, lifted]);
+  }, [disabled, dragging, position, reduced, selected, selectedCell, lifted]);
 
   const highlight = useAnimatedStyle(() => ({
     transform: [
@@ -141,7 +148,9 @@ export function SlidingSelection({
               { width: cell, backgroundColor: color },
               highlight,
             ]}
-          />
+          >
+            <Edge radius={radius.pill} band />
+          </Animated.View>
         ) : null}
         {children}
       </View>

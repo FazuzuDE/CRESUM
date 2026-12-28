@@ -1,3 +1,5 @@
+import { Edge } from '@/components/LiquidFeedback';
+import { useLiquidPolicy } from './LiquidPolicy';
 import { createThemedStyles, useAppTheme } from '@/components/AppThemeProvider';
 import { BlurView } from 'expo-blur';
 import {
@@ -13,15 +15,16 @@ export function GlassMaterial({
   borderRadius,
   edgeToEdge = false,
   floating = false,
-  solid,
+  solid: opaque = false,
   transparency = DEFAULT_GLASS_TRANSPARENCY,
 }: {
   borderRadius: number;
   edgeToEdge?: boolean;
   floating?: boolean;
-  solid: boolean;
+  solid?: boolean;
   transparency?: number;
 }) {
+  const solid = useLiquidPolicy().solid || opaque;
   const s = useStyles();
   const { scheme } = useAppTheme();
   const translucent = Platform.OS === 'ios' && !solid;
@@ -53,7 +56,10 @@ export function GlassMaterial({
       ) : null}
       <View pointerEvents="none" style={[bounds, s.tint, { opacity }]} />
       {edgeToEdge ? null : (
-        <View pointerEvents="none" style={[bounds, s.edge]} />
+        <>
+          <View pointerEvents="none" style={[bounds, s.edge]} />
+          <Edge radius={borderRadius} rest={!solid} />
+        </>
       )}
     </>
   );

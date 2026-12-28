@@ -1,3 +1,4 @@
+import { Edge } from '@/components/LiquidFeedback';
 import { AppButton } from './AppButton';
 import { SlideConfirm } from './SlideConfirm';
 import {
@@ -433,6 +434,7 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
           clearForm();
         }}
       >
+        <Edge radius={radius.md} active={open} rest={false} />
         <Icon name="location-outline" color={c.accentText} size={20} />
         <Text numberOfLines={1} style={[s.body, { flex: 1 }]}>
           {gym?.name ?? t('gym.none')}
@@ -445,6 +447,7 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
       </Pressable>
       {open && (
         <View style={s.group}>
+          <Edge radius={radius.md} enter />
           {removing ? (
             <>
               <Text style={[s.head, { padding: spacing.sm }]}>

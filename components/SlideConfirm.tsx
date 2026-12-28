@@ -1,5 +1,7 @@
+import { useLiquidPolicy } from './LiquidPolicy';
+import { Edge } from '@/components/LiquidFeedback';
 import { useState } from 'react';
-import { View, Pressable, Platform } from 'react-native';
+import { Pressable, Platform } from 'react-native';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
 import Animated, {
   useSharedValue,
@@ -38,7 +40,20 @@ export function SlideConfirm({
   const origin = useSharedValue(0);
   const position = useSharedValue(0);
   const sign = useLayoutDirection() === 'rtl' ? -1 : 1;
-  const reduced = useReducedMotion();
+  const { still, solid } = useLiquidPolicy();
+  const reduced = useReducedMotion() || still;
+  const trail = useAnimatedStyle(() => ({
+    opacity: travel > 0 ? (0.12 * position.get()) / travel : 0,
+    transform: [{ translateX: sign * (position.get() - travel) }],
+  }));
+  // Clear the label before the thumb crosses it. Preserve its layout and
+  // the parent button's accessible name even when the drag is cancelled.
+  const labelLight = useAnimatedStyle(() => ({
+    opacity: Math.max(
+      0,
+      1 - position.get() / Math.min(knob, Math.max(1, travel * 0.18)),
+    ),
+  }));
   const motion = useAnimatedStyle(() => ({
     transform: [{ translateX: sign * position.get() }],
   }));
@@ -103,12 +118,31 @@ export function SlideConfirm({
         onLayout={(e) => setWidth(e.nativeEvent.layout.width)}
         style={[s.track, disabled && s.dim]}
       >
-        <View pointerEvents="none" style={s.labels}>
+        <Edge radius={radius.xxl} />
+        {!solid ? (
+          <Animated.View
+            pointerEvents="none"
+            aria-hidden
+            style={[
+              {
+                position: 'absolute',
+                top: 0,
+                bottom: 0,
+                start: 0,
+                end: 0,
+                backgroundColor: c.dangerText,
+              },
+              trail,
+            ]}
+          />
+        ) : null}
+        <Animated.View pointerEvents="none" style={[s.labels, labelLight]}>
           <Text style={s.label}>{title}</Text>
           <Text style={s.hint}>{t('gym.slide')}</Text>
-        </View>
+        </Animated.View>
 
         <Animated.View testID="confirm-slider" style={[s.thumb, motion]}>
+          <Edge radius={knob / 2} band />
           <DirectionalIcon name="chevron-forward" color={c.surface} size={24} />
         </Animated.View>
       </Pressable>

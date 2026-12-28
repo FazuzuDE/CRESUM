@@ -1,5 +1,6 @@
+import { Edge } from '@/components/LiquidFeedback';
 import { createThemedStyles } from '@/components/AppThemeProvider';
-import { View, ViewStyle, type ViewProps } from 'react-native';
+import { StyleSheet, View, ViewStyle, type ViewProps } from 'react-native';
 import { cardShadow, radius, spacing } from '@/lib/theme';
 export function GlassCard({
   children,
@@ -13,6 +14,9 @@ export function GlassCard({
   const styles = useStyles();
   return (
     <View onLayout={onLayout} style={[styles.card, style]}>
+      <Edge
+        radius={Number(StyleSheet.flatten(style)?.borderRadius ?? radius.xl)}
+      />
       {children}
     </View>
   );

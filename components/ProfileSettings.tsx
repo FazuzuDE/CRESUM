@@ -1,3 +1,4 @@
+import { Edge, LiquidSwitch } from '@/components/LiquidFeedback';
 import {
   createThemedStyles,
   themePreferences,
@@ -35,7 +36,7 @@ import {
 } from './BrandHeader';
 import { DockSpace } from './DockSpace';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { Pressable, StyleSheet, Switch, View } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 import { GlassCard } from './GlassCard';
 import { AppButton } from './AppButton';
 import { ExerciseLibrary } from './ExerciseLibrary';
@@ -473,7 +474,7 @@ export function ProfileSettings({
                 accessibilityElementsHidden
                 importantForAccessibility="no-hide-descendants"
               >
-                <Switch
+                <LiquidSwitch
                   value={!!workoutDisplay.enabled}
                   disabled={
                     workoutDisplay.saving ||
@@ -595,6 +596,7 @@ function PercentSetting({
   const percent = formatNumber(locale, value / 100, { style: 'percent' });
   return (
     <GlassCard style={s.card}>
+      <Edge radius={radius.xxl} active={gestureValue !== null} rest={false} />
       <View style={s.percentHeading}>
         <Text style={s.percentLabel} accessibilityRole="header">
           {label}

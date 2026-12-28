@@ -1,3 +1,4 @@
+import { Edge } from '@/components/LiquidFeedback';
 import { useEffect, useState } from 'react';
 import { AccessibilityInfo, Platform, View } from 'react-native';
 import {
@@ -11,7 +12,7 @@ import {
 import { catalogLabel } from '@/lib/i18n/catalog';
 import { formatNumber } from '@/lib/i18n/format';
 import type { PersonalRecordNotice } from '@/lib/personal-record';
-import { spacing, typography } from '@/lib/theme';
+import { radius, spacing, typography } from '@/lib/theme';
 import { GlassCard } from './GlassCard';
 import { useLocalization } from './LocalizationProvider';
 import { useWeightUnits } from './WeightUnitsProvider';
@@ -65,6 +66,7 @@ export function PersonalRecordBanner({
   return (
     <View pointerEvents="none" style={s.anchor}>
       <GlassCard style={s.card}>
+        <Edge radius={radius.xl} enter rest={false} />
         <View
           accessible
           accessibilityLabel={announcement}

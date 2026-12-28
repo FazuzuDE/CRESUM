@@ -1,3 +1,4 @@
+import { Edge } from '@/components/LiquidFeedback';
 import {
   createContext,
   useCallback,
@@ -81,6 +82,7 @@ export function WeightRuler({
   const latest = useRef({ onSet, onActive });
   const click = useWheelClick(true);
   const lastPulse = useRef(-Infinity);
+  const [engaged, setEngaged] = useState(false);
   const [offset, setOffset] = useState(0);
   const stop = useCallback(() => {
     const moving = frame.current !== null || gesture.current !== null;
@@ -89,6 +91,7 @@ export function WeightRuler({
     gesture.current = null;
     interrupt?.(null);
     if (moving) {
+      setEngaged(false);
       setOffset(0);
       latest.current.onActive?.(false);
     }
@@ -210,6 +213,7 @@ export function WeightRuler({
           moved: false,
           velocity: 0,
         };
+        setEngaged(true);
         latest.current.onActive?.(true);
       }}
       onResponderMove={({ nativeEvent: e }) => {
@@ -277,6 +281,16 @@ export function WeightRuler({
         ]}
       >
         {marks}
+      </View>
+      <View
+        pointerEvents={transparentToTouches}
+        style={[
+          s.needle,
+          planCard && s.cardNeedle,
+          { width: 15, backgroundColor: 'transparent' },
+        ]}
+      >
+        <Edge radius={4} active={engaged} rest={false} />
       </View>
       <View
         pointerEvents={transparentToTouches}

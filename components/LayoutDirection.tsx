@@ -2,7 +2,9 @@ import {
   KeyboardModalHost,
   KeyboardFocusLayer,
 } from './KeyboardControlsContext';
-import { forwardRef, useContext } from 'react';
+import { useLiquidPolicy } from './LiquidPolicy';
+import { useAppColors } from './AppThemeProvider';
+import { forwardRef, useContext, useState } from 'react';
 import {
   Modal as NativeModal,
   Text as NativeText,
@@ -52,6 +54,8 @@ export const LocalizedTextInput = forwardRef<
   TextInputProps
 >(function LocalizedTextInput(props, ref) {
   const direction = useLayoutDirection();
+  const [focused, focus] = useState(false);
+  const colors = useAppColors();
   const focusLayer = useContext(KeyboardFocusLayer);
   const numeric =
     ['numeric', 'decimal-pad', 'number-pad', 'phone-pad'].includes(
@@ -65,9 +69,15 @@ export const LocalizedTextInput = forwardRef<
     props.autoComplete === 'email';
   return (
     <NativeTextInput
+      cursorColor={colors.primary}
       {...props}
+      onBlur={(event) => {
+        focus(false);
+        props.onBlur?.(event);
+      }}
       ref={ref}
       onFocus={(event) => {
+        focus(true);
         focusLayer?.();
         props.onFocus?.(event);
       }}
@@ -84,6 +94,9 @@ export const LocalizedTextInput = forwardRef<
           StyleSheet.flatten(props.style)?.textAlign,
         ),
         latin && { writingDirection: 'ltr' },
+        focused && StyleSheet.flatten(props.style)?.borderWidth
+          ? { borderColor: colors.primary }
+          : null,
       ]}
     />
   );
@@ -101,9 +114,13 @@ export function LocalizedModal({
   ...props
 }: LocalizedModalProps) {
   const direction = useLayoutDirection();
+  const { still } = useLiquidPolicy();
   const renderKeyboardHost = useContext(KeyboardModalHost);
   return (
-    <NativeModal {...props}>
+    <NativeModal
+      {...props}
+      animationType={still ? 'none' : props.animationType}
+    >
       <GestureHandlerRootView style={{ flex: 1 }}>
         <BackSwipeBoundary
           isolate

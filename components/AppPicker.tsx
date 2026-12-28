@@ -1,3 +1,4 @@
+import { Edge } from '@/components/LiquidFeedback';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import {
   useEffect,
@@ -89,6 +90,14 @@ export function AppPicker({
   onSettled,
 }: Props) {
   const s = useStyles();
+  const [moving, setMoving] = useState(false);
+  const interaction = useCallback(
+    (active: boolean) => {
+      setMoving(active);
+      onInteractionChange?.(active);
+    },
+    [onInteractionChange],
+  );
   const [revision, refreshSelection] = useReducer((n: number) => n + 1, 0);
   const [available, setAvailable] = useState<number | null>(null);
   const changed = (component: number, row: number) => {
@@ -126,9 +135,7 @@ export function AppPicker({
           labels={labels}
           selectionRevision={revision}
           wheelRowHeight={height}
-          onInteraction={({ nativeEvent }) =>
-            onInteractionChange?.(nativeEvent.active)
-          }
+          onInteraction={({ nativeEvent }) => interaction(nativeEvent.active)}
           style={s.nativePicker}
           onSelect={({ nativeEvent }) =>
             changed(nativeEvent.component, nativeEvent.row)
@@ -150,7 +157,7 @@ export function AppPicker({
             height={height}
             viewport={viewport}
             revision={revision}
-            onInteractionChange={onInteractionChange}
+            onInteractionChange={interaction}
             commitOnSettle={commitOnSettle}
             onSettled={onSettled}
             onChange={(row) => changed(component, row)}
@@ -166,7 +173,9 @@ export function AppPicker({
           planCard && s.cardLines,
           { height, marginTop: -height / 2 },
         ]}
-      />
+      >
+        <Edge radius={6} band active={moving} />
+      </View>
     </View>
   );
 }

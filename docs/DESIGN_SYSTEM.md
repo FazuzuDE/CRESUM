@@ -1,5 +1,42 @@
 # CRESUM Design System v1.0
 
+## 2026-12-28 — Shared UI templates
+
+Each repeated interaction has one owner. Change its shared implementation
+once so all consumers inherit the change. Screens supply translated content,
+values and callbacks. Add a reusable variant when a different layout is needed.
+
+| Interaction                               | Shared implementation                                                 |
+| ----------------------------------------- | --------------------------------------------------------------------- |
+| Windows, sheets and keyboard handling     | LocalizedModal, GlassDialog, WheelPickerSheet, popupLayout            |
+| Buttons, choices and touch feedback       | AppButton, LiquidPressable, LiquidSwitch                              |
+| Selection and navigation                  | SegmentedControl, SlidingSelection, MovingRim for variable tab widths |
+| Date, language and numeric wheels         | AppDatePicker and AppPicker                                           |
+| Measurement and adjustment                | WeightRuler, AppSlider                                                |
+| Search and input                          | LocalizedTextInput, KeyboardControls                                  |
+| Destructive confirmation                  | Confirmation, SlideConfirm                                            |
+| Cards, material, motion and accessibility | GlassCard, GlassMaterial, LiquidFeedback, LiquidPolicy                |
+
+Migrate remaining custom screens when touching their interaction. Reuse
+the underlying component, never fork its calculation or persistence logic.
+Document unavoidable exceptions and exercise affected consumers at 320,
+374 and 398 pt with RTL and reduced settings.
+
+## 2026-12-28 — Raw V11 · glass feedback
+
+Keep the existing dock, typography, palette, control bounds and hit areas.
+The selection follows measured tab bounds, snapping across wrapped rows.
+The center band belongs to AppPicker, not its individual rows. Ruler and
+slider illumination follows the existing gesture. It never writes a value.
+Use GlassMaterial for native glass on supported iOS and the existing blur
+or tint elsewhere. Use LiquidFeedback for inset edges and press light.
+Decorative layers ignore pointers and accessibility. No idle animation,
+screen sweep, simulated completion or repeated haptic feedback.
+LiquidPolicy observes motion and transparency preferences at the root.
+Reduced motion snaps decorative transitions. Reduced transparency removes
+optical layers, disables backdrop blur and keeps the material opaque.
+See [handoff](handoff/LIQUID-V11.md).
+
 ## 2026-12-27 — Profile gyms and input safety (#665)
 
 Hold any gym in Profile or the exercise picker to show a removal cross,

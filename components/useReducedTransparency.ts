@@ -6,14 +6,18 @@ export function useReducedTransparency(enabled = true) {
   useEffect(() => {
     if (!enabled || Platform.OS !== 'ios') return;
     let active = true;
+    let changed = false;
     void AccessibilityInfo.isReduceTransparencyEnabled()
       .then((value) => {
-        if (active) setReduced(value);
+        if (active && !changed) setReduced(value);
       })
       .catch(() => {});
     const subscription = AccessibilityInfo.addEventListener(
       'reduceTransparencyChanged',
-      setReduced,
+      (value) => {
+        changed = true;
+        if (active) setReduced(value);
+      },
     );
     return () => {
       active = false;

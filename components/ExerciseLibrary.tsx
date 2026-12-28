@@ -30,10 +30,8 @@ import { BrandHeader } from './BrandHeader';
 import { AppPicker } from './AppPicker';
 import { WheelPickerSheet } from './WheelPickerSheet';
 import { GlassMaterial } from './GlassMaterial';
-import { useReducedTransparency } from './useReducedTransparency';
-
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
-import { Pressable, Keyboard, Platform, View } from 'react-native';
+import { Pressable, Keyboard, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { ExerciseEquipmentRow } from './ExerciseEquipmentRow';
 import { ExerciseEquipmentSheet } from './ExerciseEquipmentSheet';
@@ -142,7 +140,6 @@ export function ExerciseLibrary({
     group: FilterGroup;
     row: number;
   }>();
-  const reduceTransparency = useReducedTransparency(visible);
   const filterTitles = {
     muscle: t('library.muscle'),
     equipment: t('library.equipment'),
@@ -462,10 +459,7 @@ export function ExerciseLibrary({
                 />
 
                 <View style={s.filterBar}>
-                  <GlassMaterial
-                    borderRadius={radius.pill}
-                    solid={Platform.OS === 'ios' && reduceTransparency}
-                  />
+                  <GlassMaterial borderRadius={radius.pill} />
                   {(['muscle', 'equipment'] as const).map((group) => (
                     <FilterButton
                       key={group}

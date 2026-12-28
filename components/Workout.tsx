@@ -1,6 +1,7 @@
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { GymHeader, GymFooter, RawGym } from './RawGym';
 import { gymHistorySet, type GymHistoryMode } from '@/lib/gym-history';
+import { LiquidPressable } from '@/components/LiquidFeedback';
 import { SlideConfirm } from './SlideConfirm';
 import { gymStep, gymPlates, gymSetting } from '@/lib/gym-profiles';
 import { PlanLauncher, type StartPrepared } from './PreWorkoutPlan';
@@ -2049,7 +2050,7 @@ export function Workout({
                               pendingSet?.id !== set.id ? (
                                 <View style={s.rawEmpty} />
                               ) : !focused ? (
-                                <Pressable
+                                <LiquidPressable
                                   accessibilityRole="checkbox"
                                   accessibilityLabel={t(
                                     'workout.completeNamed',
@@ -2092,7 +2093,7 @@ export function Workout({
                                           : '○'}
                                     </Text>
                                   )}
-                                </Pressable>
+                                </LiquidPressable>
                               ) : null}
                             </View>
                             {raw && focused ? (
