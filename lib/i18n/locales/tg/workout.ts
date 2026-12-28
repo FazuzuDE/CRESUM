@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Танзимоти сетҳо',
+  'gym.reopen': 'Сетро аз нав кушодан',
   'gym.previous': 'Дафъаи гузашта',
   'gym.ordinal': 'Аз рӯи рақами сет',
   'gym.last': 'Сети охирин',

@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'ސެޓް ސެޓިންގްސް',
+  'gym.reopen': 'ސެޓް އަލުން ހުޅުވާ',
   'gym.previous': 'ކުރީ ފަހަރު',
   'gym.ordinal': 'ސެޓް ނަންބަރުން',
   'gym.last': 'ފަހު ސެޓް',

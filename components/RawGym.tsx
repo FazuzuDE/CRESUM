@@ -1,4 +1,4 @@
-import { useRef, type ComponentRef } from 'react';
+import { useRef, useState, type ComponentRef } from 'react';
 import { Pressable, View, useWindowDimensions } from 'react-native';
 import { findExercise } from '@/lib/exercise-library';
 import { equipmentLabel } from '@/lib/exercise-taxonomy';
@@ -33,6 +33,7 @@ import {
   LocalizedText as Text,
 } from './LayoutDirection';
 import { createThemedStyles, useAppColors } from './AppThemeProvider';
+import { Confirmation } from './Confirmation';
 import { AppButton } from './AppButton';
 
 export function GymHeader({
@@ -180,6 +181,7 @@ type Props = {
   busy: boolean;
   update: (change: (session: WorkoutSession) => WorkoutSession) => void;
   select: (id: string) => void;
+  reopen: (index: number) => void;
   edit: (field?: 'weight' | 'reps') => void;
   plan: () => void;
   settings: () => void;
@@ -196,6 +198,7 @@ export function RawGym({
   busy,
   update,
   select,
+  reopen,
   edit,
   plan,
   settings,
@@ -321,6 +324,26 @@ export function RawGym({
   }
   const activeRef = useRef<ComponentRef<typeof View>>(null);
   const lastRevealed = useRef<string | undefined>(undefined);
+  const [review, setReview] = useState<{
+    sessionId: string;
+    exerciseId: string;
+    index: number;
+    set: typeof row;
+    ordinal: string;
+  }>();
+  const reviewed =
+    review &&
+    review.sessionId === session.id &&
+    review.exerciseId === e.id &&
+    e.sets[review.index] === review.set &&
+    isSetComplete(review.set)
+      ? review
+      : undefined;
+  const summaryFor = (set: typeof row) =>
+    t('entry.singleSummary', {
+      weight: entry(set.weight),
+      reps: formatEntryNumber(locale, set.reps),
+    });
   let warm = 0,
     work = 0;
   return (
@@ -465,13 +488,31 @@ export function RawGym({
             <Pressable
               key={set.id}
               style={[s.row, s.compact, compact && { minHeight: 44 }]}
-              disabled={busy || complete}
+              disabled={busy}
               accessibilityRole="button"
-              accessibilityState={{
-                checked: complete,
-                disabled: busy || complete,
+              accessibilityLabel={
+                complete
+                  ? [title, n, summaryFor(set), t('workout.tableDone')].join(
+                      ', ',
+                    )
+                  : undefined
+              }
+              accessibilityHint={
+                complete ? t('workout.confirmHint') : undefined
+              }
+              accessibilityState={{ disabled: busy }}
+              onPress={() => {
+                if (busy) return;
+                if (complete)
+                  setReview({
+                    sessionId: session.id,
+                    exerciseId: e.id,
+                    index,
+                    set,
+                    ordinal: n,
+                  });
+                else select(set.id);
               }}
-              onPress={() => select(set.id)}
             >
               <View
                 style={[s.label, isWarm && { backgroundColor: c.primaryTint }]}
@@ -536,6 +577,28 @@ export function RawGym({
           );
         })}
       </View>
+      {reviewed ? (
+        <Confirmation
+          visible
+          opaque
+          title={[
+            reviewed.set.type === 'warmup'
+              ? t('gym.warmup')
+              : t('setPlan.work'),
+            reviewed.ordinal,
+          ].join(' ')}
+          message={summaryFor(reviewed.set)}
+          confirmLabel={t('gym.reopen')}
+          cancelLabel={t('common.cancel')}
+          busy={busy}
+          onCancel={() => setReview(undefined)}
+          onConfirm={() => {
+            if (busy) return;
+            setReview(undefined);
+            reopen(reviewed.index);
+          }}
+        />
+      ) : null}
       <View style={[s.row, s.tools]}>
         <Pressable
           accessibilityRole="button"

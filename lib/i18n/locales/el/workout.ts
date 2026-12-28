@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Ρυθμίσεις σετ',
+  'gym.reopen': 'Άνοιγμα του σετ ξανά',
   'gym.previous': 'Τελευταία φορά',
   'gym.ordinal': 'Με αριθμό σετ',
   'gym.last': 'Τελευταίο σετ',

@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'تنظیمات ست‌ها',
+  'gym.reopen': 'ست را دوباره باز کنید',
   'gym.previous': 'بار گذشته',
   'gym.ordinal': 'نظر به شمارۀ ست',
   'gym.last': 'آخرین ست',

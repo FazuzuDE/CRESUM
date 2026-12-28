@@ -1,5 +1,12 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-28 — Raw Gym V11 completed set review (#678)
+
+Follow-up to #675. Verify confirmed reopening in the Raw live list, including
+cancellation, exact values, rest ownership, persistence and stale actions.
+Retain the accepted layout and independent specialist exercise flows.
+Physical iOS and Android interaction checks remain open.
+
 ## 2026-12-28 — Approved competitive follow-up (#676)
 
 The owner approved eight more acceptance criteria, extending existing workstreams:

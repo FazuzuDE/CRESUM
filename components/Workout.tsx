@@ -1,4 +1,5 @@
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { reopenGymSet } from '@/lib/raw-set-plan';
 import { GymHeader, GymFooter, RawGym } from './RawGym';
 import { gymHistorySet, type GymHistoryMode } from '@/lib/gym-history';
 import { SlideConfirm } from './SlideConfirm';
@@ -649,7 +650,15 @@ export function Workout({
     details?: SetEntryDetails,
   ) => {
     const set = session.exercises[child].sets[setIndex];
+    const reopening = gym && isSetComplete(set);
     const transform = (current: WorkoutSession) => {
+      if (reopening)
+        return reopenGymSet(
+          current,
+          session.id,
+          session.exercises[child],
+          setIndex,
+        );
       const target = current.exercises[child];
       const currentSet = target?.sets[setIndex];
       if (
@@ -685,6 +694,7 @@ export function Workout({
     };
     const notify = () => {
       setNow(Date.now());
+      if (reopening) selectGymSet(set.id);
       if (!isSetComplete(set)) successHaptic();
     };
     try {
@@ -2428,6 +2438,10 @@ export function Workout({
               busy={busy || !!pendingSet}
               update={update}
               select={selectGymSet}
+              reopen={(row) => {
+                if (!busy && !pendingSet && isSetComplete(exercise.sets[row]))
+                  toggle(row);
+              }}
               edit={(field) =>
                 setEditing({
                   field,

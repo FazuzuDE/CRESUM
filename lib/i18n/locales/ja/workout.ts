@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'セット設定',
+  'gym.reopen': 'セットを未完了に戻す',
   'gym.previous': '前回',
   'gym.ordinal': 'セット番号別',
   'gym.last': '最終セット',

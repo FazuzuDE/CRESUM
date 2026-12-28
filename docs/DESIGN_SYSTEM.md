@@ -1,5 +1,14 @@
 # CRESUM Design System v1.0
 
+## 2026-12-28 — Raw Gym V11 completed set review (#678)
+
+Keep the accepted [Raw live layout](handoff/VISUAL_GALLERY.md) and filled
+checkmark. The full completed row opens the shared confirmation dialog
+with its warm-up or working ordinal and localized recorded result. Cancel,
+backdrop and Back leave the record locked. Explicit confirmation reveals
+that same row in the existing active card. The ruler, step editor, previous
+result mode and plan retain their latest independent interaction rules.
+
 ## 2026-12-27 — Profile gyms and input safety (#665)
 
 Hold any gym in Profile or the exercise picker to show a removal cross,

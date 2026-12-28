@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'إعدادات المجموعات',
+  'gym.reopen': 'إعادة فتح المجموعة',
   'gym.previous': 'المرة الماضية',
   'gym.ordinal': 'حسب رقم المجموعة',
   'gym.last': 'المجموعة الأخيرة',

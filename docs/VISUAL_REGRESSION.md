@@ -4,6 +4,16 @@ Owner-approved 2026-12-25. This is a staged, development-only workflow.
 It does not change the app's design, add a paid service, or certify an
 unobserved device build.
 
+## 2026-12-28 — Raw Gym V11 completed set review (#678)
+
+For each shared control, compare against its latest approved state. Keep
+the 398 × 918 Raw/RU live reference from #675 and the #674 ruler gestures.
+At 320, 374 and 398 pt, open a checked working row, verify its own ordinal
+and actual result, cancel and compare stored data. Confirm reopening, check
+the selected card, reload and record it again. Reopen during its own rest
+and check that the timer stops. Check independent rest and stale actions
+in the plan tests. Keep screenshots private.
+
 ## Two separate acceptance checks
 
 1. **Design fidelity:** compare the rendered screen with the matching approved

@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'செட் அமைப்புகள்',
+  'gym.reopen': 'செட்டை மீண்டும் திற',
   'gym.previous': 'கடந்த முறை',
   'gym.ordinal': 'செட் எண் படி',
   'gym.last': 'கடைசி செட்',

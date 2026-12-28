@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Stelinstellings',
+  'gym.reopen': 'Heropen stel',
   'gym.previous': 'Laas keer',
   'gym.ordinal': 'Volgens stelnommer',
   'gym.last': 'Laaste stel',

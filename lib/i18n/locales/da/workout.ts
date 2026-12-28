@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Sætindstillinger',
+  'gym.reopen': 'Genåbn sæt',
   'gym.previous': 'Sidste gang',
   'gym.ordinal': 'Efter sætnummer',
   'gym.last': 'Sidste sæt',

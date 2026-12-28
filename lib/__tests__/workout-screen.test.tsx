@@ -1385,3 +1385,77 @@ it('keeps an unentered load distinct from an explicit zero in the live gym', asy
     await act(async () => view.unmount());
   }
 });
+
+it('previews a completed Raw set without writing and reopens only on confirmation', async () => {
+  await AsyncStorage.clear();
+  await completeOnboardingForTest();
+  await AsyncStorage.setItem(HOME_DESIGN_KEY, 'raw');
+  const state = JSON.parse(
+    JSON.stringify(
+      require('../../scripts/visual-web-fixture.json').syntheticState,
+    ),
+  );
+  const active = state.activeWorkout;
+  active.startedAt = Date.now() - 120000;
+  const completedAt = Date.now() - 10000;
+  const rows = (active.exercises[0].sets = [
+    { id: 'draft', weight: '49', reps: '8', entered: true },
+    {
+      id: 'logged',
+      weight: '20.46165665',
+      reps: '10',
+      completedAt,
+      plannedRestAfterSeconds: 90,
+    },
+  ]);
+  active.restEndsAt = completedAt + 90000;
+  active.restTrackingSetId = 'logged';
+  await AsyncStorage.setItem(STATE_KEY, JSON.stringify(state));
+  let view: ReturnType<typeof create>;
+  await act(async () => {
+    view = create(
+      <AppThemeProvider storage={AsyncStorage}>
+        <App />
+      </AppThemeProvider>,
+    );
+  });
+  try {
+    await act(async () => view.root.findByType(Dock).props.onChange('workout'));
+    const gym = () => view.root.findByType(RawGym);
+    const open = () =>
+      act(async () =>
+        gym()
+          .findAll(isPressable)
+          .find(
+            (b: any) =>
+              b.props.accessibilityHint &&
+              b.props.accessibilityLabel?.includes('Working'),
+          )
+          .props.onPress(),
+      );
+    const review = () => gym().findByType(Confirmation).props;
+    const before = await AsyncStorage.getItem(STATE_KEY);
+    await open();
+    expect(review().title).toBe('Working set 2');
+    expect(review().message).toContain('10');
+    expect(review().confirmLabel).toBe('Reopen set');
+    await act(async () => review().onCancel());
+    expect(await AsyncStorage.getItem(STATE_KEY)).toBe(before);
+    expect(gym().props.active).toBe(0);
+    await open();
+    await act(async () => review().onConfirm());
+    expect(gym().props.active).toBe(1);
+    expect(gym().props.value).toEqual({ weight: '20.46165665', reps: '10' });
+    const saved = JSON.parse(
+      (await AsyncStorage.getItem(STATE_KEY))!,
+    ).activeWorkout;
+    expect(saved.restEndsAt).toBeUndefined();
+    expect(saved.exercises[0].sets).toEqual([
+      rows[0],
+      { id: 'logged', weight: '20.46165665', reps: '10', entered: true },
+    ]);
+  } finally {
+    await act(async () => view.unmount());
+    await AsyncStorage.clear();
+  }
+}, 15000);

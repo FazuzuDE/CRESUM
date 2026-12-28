@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Mga setting ng set',
+  'gym.reopen': 'Buksan muli ang set',
   'gym.previous': 'Noong nakaraan',
   'gym.ordinal': 'Ayon sa numero ng set',
   'gym.last': 'Huling set',

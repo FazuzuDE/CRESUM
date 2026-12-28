@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'အကျော့ ဆက်တင်များ',
+  'gym.reopen': 'အတွဲကို ပြန်ဖွင့်ရန်',
   'gym.previous': 'ယခင်အကြိမ်',
   'gym.ordinal': 'အကျော့နံပါတ်အလိုက်',
   'gym.last': 'နောက်ဆုံးအကျော့',

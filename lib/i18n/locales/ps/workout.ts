@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'د سیټونو امستنې',
+  'gym.reopen': 'سېټ بیا پرانیزئ',
   'gym.previous': 'تېر ځل',
   'gym.ordinal': 'د سیټ د شمېرې له مخې',
   'gym.last': 'وروستی سیټ',

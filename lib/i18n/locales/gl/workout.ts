@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Axustes das series',
+  'gym.reopen': 'Volver abrir a serie',
   'gym.previous': 'Última vez',
   'gym.ordinal': 'Por número de serie',
   'gym.last': 'Última serie',

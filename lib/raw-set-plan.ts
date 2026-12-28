@@ -153,3 +153,27 @@ export function commitPlan(
   };
   return { ...session, exercises };
 }
+
+// Reopening is one-way. A late confirmation must never log the row again.
+export function reopenGymSet(
+  session: WorkoutSession,
+  sessionId: string,
+  expected: WorkoutExercise,
+  index: number,
+): WorkoutSession {
+  const set = expected.sets[index];
+  if (!set || !isSetComplete(set)) return session;
+  const sets = expected.sets.slice();
+  // Retain even an unflagged 10 reps as an explicit value on re-entry.
+  const draft = { ...set, entered: true as const };
+  delete draft.completedAt;
+  delete draft.plannedRestAfterSeconds;
+  delete draft.observedRestAfterMs;
+  sets[index] = draft;
+  const next = commitPlan(session, sessionId, expected, { ...expected, sets });
+  if (next !== session && session.restTrackingSetId === set.id) {
+    delete next.restTrackingSetId;
+    delete next.restEndsAt;
+  }
+  return next;
+}

@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Настройки подходов',
+  'gym.reopen': 'Вернуть в работу',
   'gym.previous': 'В прошлый раз',
   'gym.ordinal': 'По номеру подхода',
   'gym.last': 'Последний подход',

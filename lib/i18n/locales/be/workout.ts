@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Налады падыходаў',
+  'gym.reopen': 'Вярнуць падыход у працу',
   'gym.previous': 'Мінулым разам',
   'gym.ordinal': 'Па нумары падыходу',
   'gym.last': 'Апошні падыход',

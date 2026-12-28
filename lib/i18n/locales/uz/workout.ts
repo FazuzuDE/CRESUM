@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Set sozlamalari',
+  'gym.reopen': 'Setni qayta ochish',
   'gym.previous': 'O‘tgan safar',
   'gym.ordinal': 'Set raqami bo‘yicha',
   'gym.last': 'Oxirgi set',

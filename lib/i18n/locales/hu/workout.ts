@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Sorozatbeállítások',
+  'gym.reopen': 'Sorozat újbóli megnyitása',
   'gym.previous': 'Legutóbb',
   'gym.ordinal': 'Sorszám szerint',
   'gym.last': 'Utolsó sorozat',

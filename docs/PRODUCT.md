@@ -1,5 +1,13 @@
 # CRESUM — Product Definition
 
+## 2026-12-28 — Raw Gym V11 completed set review (#678)
+
+In a live Raw strength workout, tap a checked row to review its recorded
+weight and repetitions. Only an explicit reopen action removes completion.
+Preserve the exact values as the selected draft, including zero weight and
+previously logged ten-rep sets. End only rest tracked to that set. Reopening
+never edits finished History, another set or the source template.
+
 ## 2026-12-28 — Approved competitive refinements
 
 Extend upgrade checks so active workout, completed sets, rest deadline, settings and history/local data retain their exact identities and values across supported upgrades and interrupted retries. Fixture and installed-device evidence are distinct.

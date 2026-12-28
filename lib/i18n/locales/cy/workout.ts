@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Gosodiadau setiau',
+  'gym.reopen': 'Ailagor y set',
   'gym.previous': 'Y tro diwethaf',
   'gym.ordinal': 'Yn ôl rhif y set',
   'gym.last': 'Y set olaf',

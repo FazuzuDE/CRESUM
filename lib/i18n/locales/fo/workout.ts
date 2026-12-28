@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Stillingar fyri sett',
+  'gym.reopen': 'Lat settið upp aftur',
   'gym.previous': 'Seinast',
   'gym.ordinal': 'Eftir settnummari',
   'gym.last': 'Seinasta sett',

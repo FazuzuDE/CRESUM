@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Serieen ezarpenak',
+  'gym.reopen': 'Ireki seriea berriro',
   'gym.previous': 'Azken aldian',
   'gym.ordinal': 'Serie-zenbakiaren arabera',
   'gym.last': 'Azken seriea',

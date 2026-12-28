@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Cilësimet e serive',
+  'gym.reopen': 'Rihap serinë',
   'gym.previous': 'Herën e kaluar',
   'gym.ordinal': 'Sipas numrit të serisë',
   'gym.last': 'Seria e fundit',
