@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Vis {{remaining, number}} til',
+  'related.missing': 'Mangler på valgt senter',
+  'related.footer':
+    'Samme muskler betyr ikke samme belastning eller bevegelsesmekanikk.',
   'related.horizontal': 'Horisontalt press',
   'related.title': 'Lignende',
   'related.motion': 'Lignende bevegelse',

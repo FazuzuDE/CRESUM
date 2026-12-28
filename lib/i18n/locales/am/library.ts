@@ -1,4 +1,7 @@
 export default {
+  'related.more': 'ተጨማሪ {{remaining, number}}',
+  'related.missing': 'በተመረጠው ጂም የለም',
+  'related.footer': 'ተመሳሳይ ጡንቻዎች ማለት እኩል ጫና ወይም ተመሳሳይ የእንቅስቃሴ ዘዴ ማለት አይደለም።',
   'related.horizontal': 'አግድም መግፋት',
   'related.title': 'ተመሳሳይ',
   'related.motion': 'ተመሳሳይ እንቅስቃሴ',

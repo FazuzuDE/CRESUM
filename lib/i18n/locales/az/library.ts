@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Daha {{remaining, number}}',
+  'related.missing': 'Seçilmiş zalda yoxdur',
+  'related.footer':
+    'Eyni əzələlər eyni yük və ya hərəkət mexanikası demək deyil.',
   'related.horizontal': 'Üfüqi itələmə',
   'related.title': 'Oxşar',
   'related.motion': 'Oxşar hərəkət',

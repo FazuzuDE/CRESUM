@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Še {{remaining, number}}',
+  'related.missing': 'Ni v izbranem fitnesu',
+  'related.footer':
+    'Iste mišice ne pomenijo enake obremenitve ali mehanike gibanja.',
   'related.horizontal': 'Vodoravni potisk',
   'related.title': 'Podobne',
   'related.motion': 'Podoben gib',

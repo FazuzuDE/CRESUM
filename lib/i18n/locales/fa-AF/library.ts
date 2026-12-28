@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}} مورد دیگر',
+  'related.missing': 'در کلپ انتخابی نیست',
+  'related.footer':
+    'کار روی عضلات یکسان به معنای فشار یا میکانیک حرکت یکسان نیست.',
   'related.horizontal': 'پرس افقی',
   'related.title': 'مشابه',
   'related.motion': 'حرکت مشابه',

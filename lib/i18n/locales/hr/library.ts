@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Još {{remaining, number}}',
+  'related.missing': 'Nema u odabranoj teretani',
+  'related.footer':
+    'Isti mišići ne znače jednako opterećenje ili mehaniku pokreta.',
   'related.horizontal': 'Vodoravni potisak',
   'related.title': 'Slične',
   'related.motion': 'Sličan pokret',

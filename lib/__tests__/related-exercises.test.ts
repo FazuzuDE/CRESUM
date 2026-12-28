@@ -1,3 +1,5 @@
+import { createTranslator } from '../i18n/engine';
+import { formatNumber } from '../i18n/format';
 import { findExercise } from '../exercise-library';
 import { inventoryStatus, relatedExercises } from '../related-exercises';
 import type { GymProfile } from '../gym-profiles';
@@ -83,7 +85,49 @@ it('checks supports and accepts sufficient stations independently of the preview
       gym('plate-loaded-seated-chest-press-machine'),
     ),
   ).toBe('available');
-  expect(inventoryStatus(exercise('cable-chest-fly'), gym('cable'))).toBe(
+});
+it.each(['standing-dual-cable-reverse-fly', 'cable-chest-fly'])(
+  'requires two pulleys for %s',
+  (id) => {
+    const item = exercise(id);
+    expect(inventoryStatus(item, gym('cable'))).toBe('unknown');
+    expect(inventoryStatus(item, gym('single-adjustable-cable-tower'))).toBe(
+      'missing',
+    );
+    expect(inventoryStatus(item, gym())).toBe('missing');
+    expect(
+      inventoryStatus(item, gym('compact-dual-adjustable-cable-station')),
+    ).toBe('available');
+    expect(inventoryStatus(item, gym('bridged-high-cable-crossover'))).toBe(
+      'available',
+    );
+    expect(
+      inventoryStatus(
+        { ...item, equipment: ['cable', 'bench'] },
+        gym('bridged-high-cable-crossover'),
+      ),
+    ).toBe('missing');
+  },
+);
+it('keeps single pulley movements and checks every requirement', () => {
+  const item = exercise('cable-biceps-curl');
+  expect(inventoryStatus(item, gym('cable'))).toBe('available');
+  expect(inventoryStatus(item, gym('single-adjustable-cable-tower'))).toBe(
     'available',
   );
+  expect(
+    inventoryStatus(
+      { ...exercise('machine-chest-press'), equipment: ['machine', 'bench'] },
+      gym('plate-loaded-seated-chest-press-machine'),
+    ),
+  ).toBe('missing');
+});
+
+it('formats large remaining counts in the selected locale', () => {
+  for (const locale of ['ru', 'ar', 'en', 'zh-Hant'] as const) {
+    const remaining = 12345;
+    expect(createTranslator(locale)('related.more', { remaining })).toContain(
+      formatNumber(locale, remaining),
+    );
+  }
 });

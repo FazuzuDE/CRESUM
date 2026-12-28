@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'További {{remaining, number}}',
+  'related.missing': 'A választott teremben nincs',
+  'related.footer':
+    'Azonos izmok használata nem jelent azonos terhelést vagy mozgásmechanikát.',
   'related.horizontal': 'Vízszintes nyomás',
   'related.title': 'Hasonlók',
   'related.motion': 'Hasonló mozgás',

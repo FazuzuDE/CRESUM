@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'კიდევ {{remaining, number}}',
+  'related.missing': 'არჩეულ დარბაზში არ არის',
+  'related.footer':
+    'იგივე კუნთები ერთნაირ დატვირთვას ან მოძრაობის მექანიკას არ ნიშნავს.',
   'related.horizontal': 'ჰორიზონტალური ბიძგი',
   'related.title': 'მსგავსი',
   'related.motion': 'მსგავსი მოძრაობა',

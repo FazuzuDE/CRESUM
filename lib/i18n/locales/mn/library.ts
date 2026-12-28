@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Дахин {{remaining, number}}',
+  'related.missing': 'Сонгосон зааланд байхгүй',
+  'related.footer':
+    'Ижил булчин ажиллах нь ачаалал эсвэл хөдөлгөөний механик ижил гэсэн үг биш.',
   'related.horizontal': 'Хэвтээ шахалт',
   'related.title': 'Төстэй',
   'related.motion': 'Төстэй хөдөлгөөн',

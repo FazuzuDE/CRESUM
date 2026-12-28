@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Още {{remaining, number}}',
+  'related.missing': 'Липсва в избраната зала',
+  'related.footer':
+    'Едни и същи мускули не означават еднакво натоварване или механика на движението.',
   'related.horizontal': 'Хоризонтално избутване',
   'related.title': 'Сходни',
   'related.motion': 'Сходно движение',

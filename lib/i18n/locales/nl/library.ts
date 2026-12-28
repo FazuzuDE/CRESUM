@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Nog {{remaining, number}}',
+  'related.missing': 'Niet in gekozen sportschool',
+  'related.footer':
+    'Dezelfde spieren trainen betekent geen gelijke belasting of bewegingsmechanica.',
   'related.horizontal': 'Horizontaal duwen',
   'related.title': 'Verwant',
   'related.motion': 'Vergelijkbare beweging',

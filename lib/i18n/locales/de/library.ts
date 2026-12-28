@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}} weitere',
+  'related.missing': 'Nicht im gewählten Studio',
+  'related.footer':
+    'Gleiche Muskeln bedeuten weder gleiche Belastung noch gleiche Bewegungsmechanik.',
   'related.horizontal': 'Horizontales Drücken',
   'related.title': 'Ähnliche',
   'related.motion': 'Ähnliche Bewegung',

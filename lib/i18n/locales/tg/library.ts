@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Боз {{remaining, number}}',
+  'related.missing': 'Дар толори интихобшуда нест',
+  'related.footer':
+    'Мушакҳои якхела маънои сарборӣ ё механикаи якхелаи ҳаракатро надоранд.',
   'related.horizontal': 'Тела додани уфуқӣ',
   'related.title': 'Монанд',
   'related.motion': 'Ҳаракати монанд',

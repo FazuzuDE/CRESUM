@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Άλλες {{remaining, number}}',
+  'related.missing': 'Λείπει από το επιλεγμένο γυμναστήριο',
+  'related.footer':
+    'Οι ίδιοι μύες δεν σημαίνουν ίδια επιβάρυνση ή μηχανική κίνησης.',
   'related.horizontal': 'Οριζόντια πίεση',
   'related.title': 'Παρόμοιες',
   'related.motion': 'Παρόμοια κίνηση',

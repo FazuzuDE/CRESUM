@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Edhe {{remaining, number}}',
+  'related.missing': 'Mungon në palestrën e zgjedhur',
+  'related.footer':
+    'Të njëjtët muskuj nuk nënkuptojnë ngarkesë ose mekanikë të njëjtë.',
   'related.horizontal': 'Shtytje horizontale',
   'related.title': 'Të ngjashme',
   'related.motion': 'Lëvizje e ngjashme',

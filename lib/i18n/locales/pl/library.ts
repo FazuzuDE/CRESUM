@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Jeszcze {{remaining, number}}',
+  'related.missing': 'Brak w wybranej siłowni',
+  'related.footer':
+    'Te same mięśnie nie oznaczają takiego samego obciążenia ani mechaniki ruchu.',
   'related.horizontal': 'Wyciskanie poziome',
   'related.title': 'Podobne',
   'related.motion': 'Podobny ruch',

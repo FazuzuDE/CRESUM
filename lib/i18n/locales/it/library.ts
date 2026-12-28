@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Altri {{remaining, number}}',
+  'related.missing': 'Assente nella palestra scelta',
+  'related.footer':
+    'Usare gli stessi muscoli non implica lo stesso carico o la stessa meccanica.',
   'related.horizontal': 'Spinta orizzontale',
   'related.title': 'Simili',
   'related.motion': 'Movimento simile',

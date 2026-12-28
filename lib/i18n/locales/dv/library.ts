@@ -1,4 +1,7 @@
 export default {
+  'related.more': 'އިތުރަށް {{remaining, number}}',
+  'related.missing': 'ހޮވިފައިވާ ޖިމުގައި ނެތް',
+  'related.footer': 'އެއް މަސްތަކަކަށް ކަސްރަތު ކުރުމުން ބާރު ނުވަތަ ހަރަކާތުގެ ގޮތް އެއްގޮތް ވާނެކަމެއް ނޫން.',
   'related.horizontal': 'ހުރަސްކޮށް ފުޝްކުރުން',
   'related.title': 'އެއްގޮތް',
   'related.motion': 'އެއްގޮތް ހަރަކާތް',

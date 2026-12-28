@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}} de plus',
+  'related.missing': 'Absent de la salle choisie',
+  'related.footer':
+    'Solliciter les mêmes muscles ne garantit ni la même charge ni la même mécanique.',
   'related.horizontal': 'Poussée horizontale',
   'related.title': 'Similaires',
   'related.motion': 'Mouvement similaire',

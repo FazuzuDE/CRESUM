@@ -9,6 +9,31 @@ export type RelatedContext = {
   excludedIds?: readonly string[];
 };
 
+// Both technique guides require one handle from each of two pulleys.
+const dualCable = new Set([
+  'standing-dual-cable-reverse-fly',
+  'cable-chest-fly',
+]);
+const dualStations: readonly EquipmentId[] = [
+  'bridged-high-cable-crossover',
+  'compact-dual-adjustable-cable-station',
+];
+const singleTowerExercises = new Set([
+  'cable-rope-face-pull',
+  'cable-straight-arm-pulldown',
+  'cable-lateral-raise',
+  'cable-biceps-curl',
+  'cable-triceps-pushdown',
+  'overhead-cable-triceps-extension',
+  'cable-glute-kickback',
+  'standing-cable-hip-abduction',
+  'standing-cable-hip-adduction',
+  'cable-crunch',
+  'standing-cable-anti-rotation-press',
+  'standing-cable-wood-chop-high-to-low',
+  'cable-rope-pull-through',
+]);
+
 // Positive evidence only. These are sufficient station choices, not mandatory illustrations.
 const stations: Partial<Record<string, readonly EquipmentId[]>> = {
   'machine-chest-press': ['plate-loaded-seated-chest-press-machine'],
@@ -17,14 +42,6 @@ const stations: Partial<Record<string, readonly EquipmentId[]>> = {
   ],
   'plate-loaded-decline-chest-press': [
     'plate-loaded-decline-chest-press-machine',
-  ],
-  'cable-chest-fly': [
-    'bridged-high-cable-crossover',
-    'compact-dual-adjustable-cable-station',
-  ],
-  'standing-dual-cable-reverse-fly': [
-    'bridged-high-cable-crossover',
-    'compact-dual-adjustable-cable-station',
   ],
   'upright-stationary-bike': ['upright-exercise-bike'],
   'machine-hip-adduction': ['seated-hip-adduction-machine'],
@@ -74,19 +91,43 @@ export function inventoryStatus(exercise: LibraryExercise, gym?: GymProfile) {
   );
   if (!required.length && !equipment.includes('machine')) return 'available';
   if (!gym) return 'unknown';
+  // A station satisfies only its own requirement, never additional equipment.
+  let unconfirmed = false;
   if (
-    gym.equipment.some(
-      (id) =>
-        stations[exercise.id]?.includes(id) ||
-        (!required.length && compatibleExerciseEquipment(exercise.id, id)),
+    equipment.includes('machine') &&
+    (!required.length || stations[exercise.id])
+  ) {
+    if (
+      !gym.equipment.some(
+        (id) =>
+          stations[exercise.id]?.includes(id) ||
+          compatibleExerciseEquipment(exercise.id, id),
+      )
+    ) {
+      if (!gym.equipment.includes('machine')) return 'missing';
+      unconfirmed = true;
+    }
+  }
+  for (const id of required) {
+    if (id === 'cable' && dualCable.has(exercise.id)) {
+      if (gym.equipment.some((item) => dualStations.includes(item))) continue;
+      if (!gym.equipment.includes('cable')) return 'missing';
+      unconfirmed = true;
+      continue;
+    }
+    if (
+      id === 'cable' &&
+      singleTowerExercises.has(exercise.id) &&
+      gym.equipment.some(
+        (item) =>
+          item === 'single-adjustable-cable-tower' ||
+          dualStations.includes(item),
+      )
     )
-  )
-    return 'available';
-  if (!required.length)
-    return gym.equipment.includes('machine') ? 'unknown' : 'missing';
-  return required.every((id) => gym.equipment.includes(id))
-    ? 'available'
-    : 'missing';
+      continue;
+    if (!gym.equipment.includes(id)) return 'missing';
+  }
+  return unconfirmed ? 'unknown' : 'available';
 }
 
 export function relatedExercises(

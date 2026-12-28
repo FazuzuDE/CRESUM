@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Још {{remaining, number}}',
+  'related.missing': 'Нема у изабраној теретани',
+  'related.footer':
+    'Исти мишићи не значе исто оптерећење или механику покрета.',
   'related.horizontal': 'Хоризонтални потисак',
   'related.title': 'Сличне',
   'related.motion': 'Сличан покрет',

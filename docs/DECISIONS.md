@@ -2,7 +2,8 @@
 
 ## 2026-12-28 — Related exercises in Profile (#684)
 
-Owner approved the C28-02 Library detail proposal. Related is read-only
+Owner approved the C28-02 Library detail proposal and the 17:41 CET
+refinement to show three results per group with independent expansion. Related is read-only
 discovery, separate from planned and active substitutions. See
 [behavior](PRODUCT.md#exercise-library) and [visual references](handoff/VISUAL_GALLERY.md).
 

@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Veel {{remaining, number}}',
+  'related.missing': 'Valitud saalis puudub',
+  'related.footer':
+    'Samade lihaste kasutamine ei tähenda sama koormust ega liikumismehaanikat.',
   'related.horizontal': 'Horisontaalne surumine',
   'related.title': 'Sarnased',
   'related.motion': 'Sarnane liigutus',

@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}} نور',
+  'related.missing': 'په ټاکلي جم کې نشته',
+  'related.footer':
+    'ورته عضلې د یو شان بار یا د حرکت د یو شان میخانیک مانا نه لري.',
   'related.horizontal': 'افقي ټېل',
   'related.title': 'ورته',
   'related.motion': 'ورته حرکت',

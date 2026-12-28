@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Näytä {{remaining, number}} lisää',
+  'related.missing': 'Ei valitulla salilla',
+  'related.footer':
+    'Samojen lihasten käyttö ei tarkoita samaa kuormitusta tai liikemekaniikkaa.',
   'related.horizontal': 'Vaakasuuntainen työntö',
   'related.title': 'Vastaavat',
   'related.motion': 'Samankaltainen liike',

@@ -14722,5 +14722,189 @@
     "context": "TemplateExpression/JsxExpression/JsxAttribute:testID/JsxAttributes/JsxOpeningElement",
     "kind": "internal",
     "reason": "Exact exercise identity for navigation tests."
+  },
+  {
+    "file": "components/ExerciseTechnique.tsx",
+    "line": 212,
+    "text": "Related",
+    "context": "StringLiteral/BinaryExpression/BinaryExpression/ArrayLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Exercise detail tab identifier mapped to a localized label."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 14,
+    "text": "standing-dual-cable-reverse-fly",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 15,
+    "text": "cable-chest-fly",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 18,
+    "text": "bridged-high-cable-crossover",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 19,
+    "text": "compact-dual-adjustable-cable-station",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 22,
+    "text": "cable-rope-face-pull",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 23,
+    "text": "cable-straight-arm-pulldown",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 24,
+    "text": "cable-lateral-raise",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 25,
+    "text": "cable-biceps-curl",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 26,
+    "text": "cable-triceps-pushdown",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 27,
+    "text": "overhead-cable-triceps-extension",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 28,
+    "text": "cable-glute-kickback",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 29,
+    "text": "standing-cable-hip-abduction",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 30,
+    "text": "standing-cable-hip-adduction",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 31,
+    "text": "cable-crunch",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 32,
+    "text": "standing-cable-anti-rotation-press",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 33,
+    "text": "standing-cable-wood-chop-high-to-low",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 34,
+    "text": "cable-rope-pull-through",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "lib/related-exercises.ts",
+    "line": 130,
+    "text": "unknown",
+    "context": "StringLiteral/ConditionalExpression/ReturnStatement/Block/FunctionDeclaration",
+    "kind": "internal",
+    "reason": "Stable inventory state or catalog ID used for related exercise matching."
+  },
+  {
+    "file": "components/RelatedExercises.tsx",
+    "line": 86,
+    "text": "motion",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal group state keys and disclosure icon names."
+  },
+  {
+    "file": "components/RelatedExercises.tsx",
+    "line": 86,
+    "text": "muscles",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal group state keys and disclosure icon names."
+  },
+  {
+    "file": "components/RelatedExercises.tsx",
+    "line": 174,
+    "text": "chevron-up",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal group state keys and disclosure icon names."
+  },
+  {
+    "file": "components/RelatedExercises.tsx",
+    "line": 174,
+    "text": "chevron-down",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal group state keys and disclosure icon names."
   }
 ]

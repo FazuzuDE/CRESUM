@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Яшчэ {{remaining, number}}',
+  'related.missing': 'Няма ў выбранай зале',
+  'related.footer':
+    'Тыя ж мышцы не азначаюць аднолькавую нагрузку або механіку руху.',
   'related.horizontal': 'Гарызантальны жым',
   'related.title': 'Падобныя',
   'related.motion': 'Падобны рух',

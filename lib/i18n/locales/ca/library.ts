@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}} més',
+  'related.missing': 'No és al gimnàs triat',
+  'related.footer':
+    'Treballar els mateixos músculs no implica la mateixa càrrega ni mecànica.',
   'related.horizontal': 'Empenta horitzontal',
   'related.title': 'Similars',
   'related.motion': 'Moviment similar',

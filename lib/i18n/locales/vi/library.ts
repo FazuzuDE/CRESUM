@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Thêm {{remaining, number}}',
+  'related.missing': 'Không có ở phòng đã chọn',
+  'related.footer':
+    'Tập cùng nhóm cơ không có nghĩa là tải trọng hoặc cơ chế vận động giống nhau.',
   'related.horizontal': 'Đẩy ngang',
   'related.title': 'Tương tự',
   'related.motion': 'Chuyển động tương tự',

@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'மேலும் {{remaining, number}}',
+  'related.missing': 'தேர்ந்தெடுத்த உடற்பயிற்சிக் கூடத்தில் இல்லை',
+  'related.footer':
+    'ஒரே தசைகளைப் பயன்படுத்துவது சமமான சுமையையோ ஒரே இயக்க முறையையோ குறிக்காது.',
   'related.horizontal': 'கிடைமட்டத் தள்ளுதல்',
   'related.title': 'ஒத்தவை',
   'related.motion': 'ஒத்த அசைவு',

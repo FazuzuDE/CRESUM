@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Yana {{remaining, number}}',
+  'related.missing': 'Tanlangan zalda yo‘q',
+  'related.footer':
+    'Bir xil mushaklar yuklama yoki harakat mexanikasi bir xil degani emas.',
   'related.horizontal': 'Gorizontal itarish',
   'related.title': 'O‘xshash',
   'related.motion': 'O‘xshash harakat',

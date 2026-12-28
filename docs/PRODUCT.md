@@ -1297,7 +1297,14 @@ Check the selected gym inventory. Without a selected gym, only equipment-free
 movements are confirmed. An empty saved gym lists no equipment. A generic
 machine cannot confirm a station. Specific compatible stations can confirm a
 movement independently of illustration defaults. Available only hides both
-missing and unconfirmed rows. The child opens read-only. Back retains the
+missing and unconfirmed rows. Both cable fly guides require two pulleys.
+A generic cable entry leaves that requirement unconfirmed. A lone single
+tower cannot satisfy it. Other equipment must still be present.
+
+After filtering, each group shows its first three matches. Show the remaining
+count only for longer lists. Each group expands and collapses independently.
+Keep expansion choices through filtering and child navigation.
+The child opens read-only. Back retains the
 original detail, filter and scroll, then the underlying Library search and
 scroll. Workout and planning pickers keep their existing actions and tabs.
 

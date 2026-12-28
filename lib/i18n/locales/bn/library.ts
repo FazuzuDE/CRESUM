@@ -1,4 +1,7 @@
 export default {
+  'related.more': 'আরও {{remaining, number}}',
+  'related.missing': 'নির্বাচিত জিমে নেই',
+  'related.footer': 'একই পেশি ব্যবহারের অর্থ সমান চাপ বা একই ধরনের চলনকৌশল নয়।',
   'related.horizontal': 'অনুভূমিক ধাক্কা',
   'related.title': 'অনুরূপ',
   'related.motion': 'একই রকম নড়াচড়া',

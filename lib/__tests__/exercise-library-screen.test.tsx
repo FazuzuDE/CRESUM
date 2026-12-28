@@ -1,3 +1,6 @@
+import { RelatedExercises } from '../../components/RelatedExercises';
+import { ExerciseArtwork } from '../../components/ExerciseArtwork';
+import { relatedExercises } from '../related-exercises';
 import { renderedText } from './rendered-text';
 import { isPressable } from './pressable';
 import { expectReadableText } from './text-contrast';
@@ -217,7 +220,36 @@ it.each([
           .accessibilityState.selected,
       ).toBe(true);
       await press('Exercise detail Related');
+      const more = resultLabels(view, '').filter((label: string) =>
+        label.includes(' more · '),
+      );
+      const visibleArt = () =>
+        view.root
+          .findByType(RelatedExercises)
+          .findAllByType(ExerciseArtwork)
+          .map((node: { props: { imageKey: string } }) => node.props.imageKey)
+          .sort();
+      const all = relatedExercises(findExercise('incline-dumbbell-press')!, {})
+        .map(({ exercise }) => exercise.imageKey)
+        .sort();
+      expect(more).toHaveLength(2);
+      expect(visibleArt()).toHaveLength(6);
+      await press(more[0]);
+      expect(findPressable(view, more[1])).toBeDefined();
+      await press(more[1]);
+      expect(resultLabels(view, 'Collapse · ')).toHaveLength(2);
+      expect(visibleArt()).toEqual(all);
+      await press('Collapse · Same muscles');
+      expect(visibleArt().length).toBeLessThan(all.length);
+      expect(findPressable(view, more[1])).toBeDefined();
+      await press(more[1]);
       await press('Available only');
+      expect(resultLabels(view, 'Collapse · ')).toHaveLength(0);
+      expect(
+        resultLabels(view, '').filter((label: string) =>
+          label.includes(' more · '),
+        ),
+      ).toHaveLength(0);
       await press('View Push-Up,');
       const child = view.root.findAllByType(ExerciseTechnique)[1];
       expect(child.props.exercise.id).toBe('push-up');
@@ -228,6 +260,8 @@ it.each([
         findPressable(view, 'Available only').props.accessibilityState.checked,
       ).toBe(true);
       await press('Available only');
+      expect(resultLabels(view, 'Collapse · ')).toHaveLength(2);
+      expect(visibleArt()).toEqual(all);
       await press('Close exercise details');
       expect(search().props.value).toBe('press');
       expect(findPressable(view, 'Filter muscle Chest')).toBeDefined();

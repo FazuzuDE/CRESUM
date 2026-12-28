@@ -1,4 +1,7 @@
 export default {
+  'related.more': '再显示{{remaining, number}}项',
+  'related.missing': '所选健身房没有',
+  'related.footer': '锻炼相同的肌群并不意味着负荷或动作力学相同。',
   'related.horizontal': '水平推举',
   'related.title': '相似动作',
   'related.motion': '相似的动作模式',

@@ -1,4 +1,7 @@
 export default {
+  'related.more': 'ອີກ {{remaining, number}}',
+  'related.missing': 'ບໍ່ມີໃນຫ້ອງຝຶກທີ່ເລືອກ',
+  'related.footer': 'ການໃຊ້ກ້າມຊີ້ນດຽວກັນບໍ່ໄດ້ໝາຍເຖິງແຮງຕ້ານ ຫຼື ກົນໄກການເຄື່ອນໄຫວທີ່ຄືກັນ.',
   'related.horizontal': 'ດັນຕາມແນວນອນ',
   'related.title': 'ຄ້າຍກັນ',
   'related.motion': 'ການເຄື່ອນໄຫວຄ້າຍກັນ',

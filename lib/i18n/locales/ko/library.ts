@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}}개 더 보기',
+  'related.missing': '선택한 헬스장에 없음',
+  'related.footer':
+    '같은 근육을 써도 부하나 움직임의 원리가 같다는 뜻은 아닙니다.',
   'related.horizontal': '수평 밀기',
   'related.title': '관련 운동',
   'related.motion': '비슷한 동작',

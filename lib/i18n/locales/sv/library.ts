@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Visa {{remaining, number}} till',
+  'related.missing': 'Saknas på valt gym',
+  'related.footer':
+    'Samma muskler innebär inte samma belastning eller rörelsemekanik.',
   'related.horizontal': 'Horisontell press',
   'related.title': 'Liknande',
   'related.motion': 'Liknande rörelse',

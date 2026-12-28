@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'ほか{{remaining, number}}件',
+  'related.missing': '選択中のジムにありません',
+  'related.footer':
+    '同じ筋肉を使っても、負荷や動作の仕組みが同じとは限りません。',
   'related.horizontal': '水平プレス',
   'related.title': '関連',
   'related.motion': '似た動作',

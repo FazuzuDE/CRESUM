@@ -1,4 +1,7 @@
 export default {
+  'related.more': '{{remaining, number}} ទៀត',
+  'related.missing': 'មិនមាននៅក្លឹបដែលបានជ្រើស',
+  'related.footer': 'ការប្រើសាច់ដុំដូចគ្នាមិនមានន័យថាបន្ទុក ឬយន្តការចលនាដូចគ្នាទេ។',
   'related.horizontal': 'រុញផ្ដេក',
   'related.title': 'ស្រដៀង',
   'related.motion': 'ចលនាស្រដៀងគ្នា',

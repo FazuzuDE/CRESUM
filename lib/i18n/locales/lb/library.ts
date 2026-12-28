@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}} méi',
+  'related.missing': 'Net am gewielte Studio',
+  'related.footer':
+    'Déiselwecht Muskele bedeiten net déiselwecht Belaaschtung oder Beweegungsmechanik.',
   'related.horizontal': 'Horizontalt Drécken',
   'related.title': 'Änlech',
   'related.motion': 'Änlech Beweegung',

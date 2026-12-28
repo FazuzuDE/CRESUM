@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}} lagi',
+  'related.missing': 'Tiada di gim pilihan',
+  'related.footer':
+    'Melatih otot yang sama tidak bermakna beban atau mekanik pergerakan sama.',
   'related.horizontal': 'Tolakan mendatar',
   'related.title': 'Serupa',
   'related.motion': 'Pergerakan serupa',

@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}} arall',
+  'related.missing': 'Ddim yn y gampfa a ddewiswyd',
+  'related.footer':
+    'Nid yw defnyddio’r un cyhyrau’n golygu’r un llwyth na’r un mecaneg.',
   'related.horizontal': 'Gwthiad llorweddol',
   'related.title': 'Tebyg',
   'related.motion': 'Symudiad tebyg',

@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}} more',
+  'related.missing': 'Not in selected gym',
+  'related.footer':
+    'Working the same muscles doesn’t mean the load or mechanics are the same.',
   'related.horizontal': 'Horizontal press',
   'related.title': 'Related',
   'related.motion': 'Similar movement',

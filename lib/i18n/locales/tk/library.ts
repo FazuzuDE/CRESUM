@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Ýene {{remaining, number}}',
+  'related.missing': 'Saýlanan zalda ýok',
+  'related.footer':
+    'Şol bir myşsalar ýüküň ýa-da hereket mehanikasynyň birmeňzeşdigini aňlatmaýar.',
   'related.horizontal': 'Keseligine itermek',
   'related.title': 'Meňzeş',
   'related.motion': 'Meňzeş hereket',

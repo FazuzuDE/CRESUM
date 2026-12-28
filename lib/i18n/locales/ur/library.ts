@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'مزید {{remaining, number}}',
+  'related.missing': 'منتخب جم میں نہیں',
+  'related.footer':
+    'ایک جیسے عضلات کا مطلب ایک جیسا بوجھ یا حرکت کا ایک جیسا طریقہ نہیں۔',
   'related.horizontal': 'افقی دھکا',
   'related.title': 'ملتی جلتی',
   'related.motion': 'ملتی جلتی حرکت',

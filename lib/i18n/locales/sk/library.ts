@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Ďalšie {{remaining, number}}',
+  'related.missing': 'Vo vybranej posilňovni chýba',
+  'related.footer':
+    'Rovnaké svaly neznamenajú rovnakú záťaž ani mechaniku pohybu.',
   'related.horizontal': 'Vodorovný tlak',
   'related.title': 'Podobné',
   'related.motion': 'Podobný pohyb',

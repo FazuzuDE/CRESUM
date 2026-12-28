@@ -207,7 +207,10 @@ export function ExerciseTechnique({
             safeAreaEdges={['bottom']}
             keyboardShouldPersistTaps="handled"
             hideScrollReturn={tab === 'Related'}
-            contentContainerStyle={s.content}
+            contentContainerStyle={[
+              s.content,
+              tab === 'Related' && s.relatedContent,
+            ]}
           >
             <View testID={`detail-${exercise.id}`} style={s.detailHeading}>
               <View style={s.headingCopy}>
@@ -555,6 +558,7 @@ const useStyles = createThemedStyles((colors) => ({
     marginTop: spacing.xs,
   },
   content: { padding: spacing.md, gap: spacing.md },
+  relatedContent: { paddingTop: spacing.xs, gap: spacing.sm },
   techniqueContent: { gap: spacing.md },
   detailHeading: {
     flexDirection: 'row',

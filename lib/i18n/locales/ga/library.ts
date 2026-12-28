@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}} eile',
+  'related.missing': 'Níl sa seomra aclaíochta roghnaithe',
+  'related.footer':
+    'Ní hionann na matáin chéanna agus an t-ualach céanna nó an mheicnic chéanna.',
   'related.horizontal': 'Brú cothrománach',
   'related.title': 'Cosúil',
   'related.motion': 'Gluaiseacht chosúil',

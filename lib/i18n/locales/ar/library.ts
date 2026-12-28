@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}} أخرى',
+  'related.missing': 'غير متوفر في النادي المختار',
+  'related.footer':
+    'استهداف العضلات نفسها لا يعني تساوي الحمل أو تطابق آلية الحركة.',
   'related.horizontal': 'دفع أفقي',
   'related.title': 'مشابهة',
   'related.motion': 'حركة مشابهة',

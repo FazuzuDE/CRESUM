@@ -1,4 +1,7 @@
 export default {
+  'related.more': 'နောက်ထပ် {{remaining, number}} ခု',
+  'related.missing': 'ရွေးထားသော အားကစားရုံတွင် မရှိပါ',
+  'related.footer': 'ကြွက်သားတူသော်လည်း ဝန်အား သို့မဟုတ် လှုပ်ရှားပုံ တူသည်ဟု မဆိုလိုပါ။',
   'related.horizontal': 'အလျားလိုက် တွန်းခြင်း',
   'related.title': 'ဆင်တူ',
   'related.motion': 'ဆင်တူသော လှုပ်ရှားမှု',

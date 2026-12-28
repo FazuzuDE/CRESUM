@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Nog {{remaining, number}}',
+  'related.missing': 'Nie in gekose gimnasium nie',
+  'related.footer':
+    'Dieselfde spiere beteken nie dieselfde belasting of bewegingsmeganika nie.',
   'related.horizontal': 'Horisontale stoot',
   'related.title': 'Verwant',
   'related.motion': 'Soortgelyke beweging',

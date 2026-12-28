@@ -1,4 +1,7 @@
 export default {
+  'related.more': '{{remaining, number}} afturat',
+  'related.missing': 'Vantar í valdu venjingarstøðini',
+  'related.footer': 'Somu vøddar merkja ikki somu tyngd ella somu rørslufrøði.',
   'related.horizontal': 'Vatnrøtt pressa',
   'related.title': 'Líknandi',
   'related.motion': 'Líknandi rørsla',

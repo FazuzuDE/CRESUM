@@ -1,4 +1,7 @@
 export default {
+  'related.more': 'थप {{remaining, number}}',
+  'related.missing': 'छानिएको जिममा छैन',
+  'related.footer': 'उही मांसपेशीको प्रयोगले समान भार वा चालको समान तरिका जनाउँदैन।',
   'related.horizontal': 'तेर्सो धकेलाइ',
   'related.title': 'मिल्दाजुल्दा',
   'related.motion': 'मिल्दोजुल्दो चाल',

@@ -1,4 +1,7 @@
 export default {
+  'related.more': '{{remaining, number}} í viðbót',
+  'related.missing': 'Vantar í valda stöð',
+  'related.footer': 'Sömu vöðvar þýða ekki sama álag eða sömu hreyfifræði.',
   'related.horizontal': 'Lárétt pressa',
   'related.title': 'Svipaðar',
   'related.motion': 'Svipuð hreyfing',

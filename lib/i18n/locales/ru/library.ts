@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Ещё {{remaining, number}}',
+  'related.missing': 'Нет в выбранном зале',
+  'related.footer':
+    'Совпадение мышц не означает одинаковую нагрузку или механику движения.',
   'related.horizontal': 'Горизонтальный жим',
   'related.title': 'Похожие',
   'related.motion': 'Похожее движение',

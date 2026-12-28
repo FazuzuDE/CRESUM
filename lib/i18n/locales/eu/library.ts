@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Beste {{remaining, number}}',
+  'related.missing': 'Ez dago hautatutako gimnasioan',
+  'related.footer':
+    'Gihar berak lantzeak ez du esan nahi karga edo mugimenduaren mekanika berdinak direnik.',
   'related.horizontal': 'Bultzada horizontala',
   'related.title': 'Antzekoak',
   'related.motion': 'Antzeko mugimendua',

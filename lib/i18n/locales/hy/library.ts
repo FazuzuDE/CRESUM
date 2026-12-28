@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Եվս {{remaining, number}}',
+  'related.missing': 'Ընտրված մարզասրահում չկա',
+  'related.footer':
+    'Նույն մկանները չեն նշանակում նույն ծանրաբեռնվածություն կամ շարժման մեխանիկա։',
   'related.horizontal': 'Հորիզոնական հրում',
   'related.title': 'Նման',
   'related.motion': 'Նման շարժում',

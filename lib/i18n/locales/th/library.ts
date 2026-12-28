@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'อีก {{remaining, number}} รายการ',
+  'related.missing': 'ไม่มีในยิมที่เลือก',
+  'related.footer':
+    'การใช้กล้ามเนื้อเดียวกันไม่ได้หมายความว่าแรงที่รับหรือกลไกการเคลื่อนไหวจะเหมือนกัน',
   'related.horizontal': 'ดันแนวนอน',
   'related.title': 'คล้ายกัน',
   'related.motion': 'การเคลื่อนไหวคล้ายกัน',

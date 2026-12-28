@@ -529,7 +529,13 @@ the title, thumbnail, header actions and original Technique and Statistics
 content. Use the shared switch with a full-row target, the gym inventory,
 two movement groups and exact START artwork. Keep status text visible beside
 the color marker. Hide empty groups and leave the switch reachable when no
-results remain. Related children omit editing and selection controls.
+results remain. The Related switch uses a 46 × 26 indicator with a 20-point
+thumb on Web inside one focusable row. This preserves the approved proportions
+without nesting a second keyboard target. Native uses the shared LiquidSwitch.
+Keep all three initial bench examples visible at 320 × 640. Below each group
+with more than three results, show a 44-point More control with the localized
+remaining count, replaced by Collapse when open. Preserve the exact order and
+state of the other group. Related children omit editing and selection controls.
 
 Use the V7 contour for adding or selecting an exercise in the library and at
 the top of its detail sheet. The two opposite corners and plus use the approved

@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Vēl {{remaining, number}}',
+  'related.missing': 'Nav izvēlētajā zālē',
+  'related.footer':
+    'Tie paši muskuļi nenozīmē vienādu slodzi vai kustību mehāniku.',
   'related.horizontal': 'Horizontāla spiešana',
   'related.title': 'Līdzīgi',
   'related.motion': 'Līdzīga kustība',

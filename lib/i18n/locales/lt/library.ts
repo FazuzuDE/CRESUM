@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Dar {{remaining, number}}',
+  'related.missing': 'Nėra pasirinktoje salėje',
+  'related.footer':
+    'Tie patys raumenys nereiškia vienodos apkrovos ar judesio mechanikos.',
   'related.horizontal': 'Horizontalus spaudimas',
   'related.title': 'Panašūs',
   'related.motion': 'Panašus judesys',

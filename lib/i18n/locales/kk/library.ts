@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Тағы {{remaining, number}}',
+  'related.missing': 'Таңдалған залда жоқ',
+  'related.footer':
+    'Бірдей бұлшықеттер жүктеме немесе қозғалыс механикасы бірдей дегенді білдірмейді.',
   'related.horizontal': 'Көлденең итеру',
   'related.title': 'Ұқсас',
   'related.motion': 'Ұқсас қимыл',

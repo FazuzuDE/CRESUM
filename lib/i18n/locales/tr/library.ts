@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}} tane daha',
+  'related.missing': 'Seçili salonda yok',
+  'related.footer':
+    'Aynı kasları çalıştırmak, yükün veya hareket mekaniğinin aynı olduğu anlamına gelmez.',
   'related.horizontal': 'Yatay itiş',
   'related.title': 'Benzer',
   'related.motion': 'Benzer hareket',

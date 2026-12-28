@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}} pa',
+  'related.missing': 'Wala sa napiling gym',
+  'related.footer':
+    'Ang paggamit ng parehong kalamnan ay hindi nangangahulugang pareho ang bigat o mekanika ng galaw.',
   'related.horizontal': 'Pahalang na pagtulak',
   'related.title': 'Katulad',
   'related.motion': 'Katulad na galaw',

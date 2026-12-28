@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'आणखी {{remaining, number}}',
+  'related.missing': 'निवडलेल्या जिममध्ये नाही',
+  'related.footer':
+    'तेच स्नायू वापरले तरी भार किंवा हालचालीचे तंत्र सारखे असेलच असे नाही.',
   'related.horizontal': 'आडवा प्रेस',
   'related.title': 'सारखे',
   'related.motion': 'सारखी हालचाल',

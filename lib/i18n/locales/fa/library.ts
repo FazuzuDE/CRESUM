@@ -1,4 +1,7 @@
 export default {
+  'related.more': '{{remaining, number}} مورد دیگر',
+  'related.missing': 'در باشگاه انتخابی نیست',
+  'related.footer': 'عضلات یکسان به معنی بار یا مکانیک حرکت یکسان نیست.',
   'related.horizontal': 'پرس افقی',
   'related.title': 'مشابه',
   'related.motion': 'حرکت مشابه',

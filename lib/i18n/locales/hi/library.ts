@@ -1,4 +1,8 @@
 export default {
+  'related.more': '{{remaining, number}} और',
+  'related.missing': 'चुने हुए जिम में नहीं',
+  'related.footer':
+    'एक ही मांसपेशियों पर काम करने का मतलब समान भार या गति की समान यांत्रिकी नहीं है।',
   'related.horizontal': 'क्षैतिज पुश',
   'related.title': 'मिलते-जुलते',
   'related.motion': 'मिलती-जुलती गति',

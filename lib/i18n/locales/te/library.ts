@@ -1,4 +1,7 @@
 export default {
+  'related.more': 'మరో {{remaining, number}}',
+  'related.missing': 'ఎంచుకున్న జిమ్‌లో లేదు',
+  'related.footer': 'ఒకే కండరాలను వాడినంత మాత్రాన భారం లేదా కదలిక విధానం ఒకేలా ఉండవు.',
   'related.horizontal': 'అడ్డంగా నెట్టడం',
   'related.title': 'సారూప్యం',
   'related.motion': 'ఒకే తరహా కదలిక',

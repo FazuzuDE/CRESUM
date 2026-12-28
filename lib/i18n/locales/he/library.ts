@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'עוד {{remaining, number}}',
+  'related.missing': 'חסר במכון שנבחר',
+  'related.footer':
+    'עבודה על אותם שרירים אינה מבטיחה עומס זהה או מכניקת תנועה זהה.',
   'related.horizontal': 'דחיפה אופקית',
   'related.title': 'דומים',
   'related.motion': 'תנועה דומה',

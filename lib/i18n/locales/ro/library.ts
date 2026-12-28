@@ -1,4 +1,8 @@
 export default {
+  'related.more': 'Încă {{remaining, number}}',
+  'related.missing': 'Lipsește din sala aleasă',
+  'related.footer':
+    'Aceiași mușchi nu înseamnă aceeași solicitare sau mecanică a mișcării.',
   'related.horizontal': 'Împins orizontal',
   'related.title': 'Similare',
   'related.motion': 'Mișcare similară',
