@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Sarja-asetukset',
+  'gym.reopen': 'Avaa sarja uudelleen',
   'gym.previous': 'Viime kerralla',
   'gym.ordinal': 'Sarjan numeron mukaan',
   'gym.last': 'Viimeinen sarja',

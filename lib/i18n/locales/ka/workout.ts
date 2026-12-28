@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'სეტების პარამეტრები',
+  'gym.reopen': 'სეტის ხელახლა გახსნა',
   'gym.previous': 'წინა ჯერზე',
   'gym.ordinal': 'სეტის ნომრით',
   'gym.last': 'ბოლო სეტი',

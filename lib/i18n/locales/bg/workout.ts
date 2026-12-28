@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Настройки на сериите',
+  'gym.reopen': 'Отвори серията отново',
   'gym.previous': 'Миналия път',
   'gym.ordinal': 'По номер на серията',
   'gym.last': 'Последна серия',

@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'የሴት ቅንብሮች',
+  'gym.reopen': 'ሴቱን እንደገና ክፈት',
   'gym.previous': 'ያለፈው ጊዜ',
   'gym.ordinal': 'በሴት ቁጥር',
   'gym.last': 'የመጨረሻው ሴት',

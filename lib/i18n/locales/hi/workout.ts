@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'सेट सेटिंग',
+  'gym.reopen': 'सेट फिर से खोलें',
   'gym.previous': 'पिछली बार',
   'gym.ordinal': 'सेट नंबर के अनुसार',
   'gym.last': 'आखिरी सेट',

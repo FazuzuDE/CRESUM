@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Сетийн тохиргоо',
+  'gym.reopen': 'Сетийг дахин нээх',
   'gym.previous': 'Өмнөх удаа',
   'gym.ordinal': 'Сетийн дугаараар',
   'gym.last': 'Сүүлийн сет',

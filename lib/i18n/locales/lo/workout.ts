@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'ການຕັ້ງຄ່າເຊັດ',
+  'gym.reopen': 'ເປີດເຊັດຄືນໃໝ່',
   'gym.previous': 'ຄັ້ງກ່ອນ',
   'gym.ordinal': 'ຕາມໝາຍເລກເຊັດ',
   'gym.last': 'ເຊັດສຸດທ້າຍ',

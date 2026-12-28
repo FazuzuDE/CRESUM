@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Set sazlamalary',
+  'gym.reopen': 'Seti täzeden aç',
   'gym.previous': 'Geçen gezek',
   'gym.ordinal': 'Set belgisi boýunça',
   'gym.last': 'Soňky set',

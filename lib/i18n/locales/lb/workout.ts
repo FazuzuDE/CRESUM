@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Astellunge fir Sätz',
+  'gym.reopen': 'Saz nees opmaachen',
   'gym.previous': 'Déi leschte Kéier',
   'gym.ordinal': 'No Saznummer',
   'gym.last': 'Leschte Saz',

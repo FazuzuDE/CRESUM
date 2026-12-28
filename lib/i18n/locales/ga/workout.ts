@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Socruithe tacair',
+  'gym.reopen': 'Athoscail an tacar',
   'gym.previous': 'An uair dheireanach',
   'gym.ordinal': 'De réir uimhir an tacair',
   'gym.last': 'An tacar deireanach',

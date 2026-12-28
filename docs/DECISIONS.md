@@ -29,6 +29,21 @@ on web with both callable listener methods, retain the native gesture
 recognizer and existing web cleanup. No visual or persistence change.
 Preserve Agent B's branch and separate visual acceptance.
 
+## 2026-12-28 — Raw Gym V11 live set gestures and review (#678)
+
+Apply the latest accepted reference for each shared control. Preserve the
+28 December live screen from #675 and the active ruler and Back behavior
+from #674. Restore the interactive concept's explicit reopen action for a
+checked set within the active session. Keep inputs locked until confirmation,
+then use the existing verified set write. Device acceptance remains open.
+
+The owner approved live gestures and made the entire completed row a
+single review target, including the green check. Use the same movement,
+copy, deletion and stale-write guards as the plan editor. Copy the values
+visible on the active card, including a suggestion. The shared destructive
+slider protects deletion from either entry point. Offer one-step undo for
+list edits. Do not silently unlock a recorded result on a swipe.
+
 ## 2026-12-27 — Raw live gym and set comparison (#673)
 
 The owner approved the [rendered Raw Gym screen](handoff/VISUAL_GALLERY.md)

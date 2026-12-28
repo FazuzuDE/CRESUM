@@ -9,7 +9,7 @@ import { WorkoutListRow } from '../../components/WorkoutListRow';
 import { isPressable } from './pressable';
 import { startWorkout } from '../workout-engine';
 import { exerciseLibrary } from '../exercise-library';
-import { changePlan, commitPlan } from '../raw-set-plan';
+import { changePlan, commitPlan, reopenGymSet } from '../raw-set-plan';
 import type { WorkoutSession } from '../workout-model';
 const { act, create } = jest.requireActual('react-test-renderer');
 jest.mock('@react-native-async-storage/async-storage', () =>
@@ -460,4 +460,87 @@ it('preserves the mounted plan under an inert editor and routes back to the edit
   } finally {
     act(() => view.unmount());
   }
+});
+
+it('reopens only the reviewed row, preserving exact input, other drafts and unrelated rest', () => {
+  const s = fixture();
+  const e = s.exercises[0];
+  const set = (e.sets[1] = {
+    ...e.sets[1],
+    type: 'warmup',
+    weight: '20.46165665',
+    reps: '10',
+    completedAt: 123,
+    plannedRestAfterSeconds: 90,
+    observedRestAfterMs: 89000,
+  });
+  e.sets[2] = {
+    ...e.sets[2],
+    weight: '80',
+    reps: '6',
+    completedAt: 456,
+    plannedRestAfterSeconds: 60,
+  };
+  s.restEndsAt = 60456;
+  s.restTrackingSetId = e.sets[2].id;
+  const next = reopenGymSet(s, s.id, e, 1);
+  expect(next.exercises[0].sets[1]).toEqual({
+    id: set.id,
+    type: 'warmup',
+    weight: '20.46165665',
+    reps: '10',
+    entered: true,
+  });
+  expect(next.exercises[0].sets[0]).toBe(e.sets[0]);
+  expect(next.exercises[0].sets[2]).toBe(e.sets[2]);
+  expect(next.exercises[1]).toBe(s.exercises[1]);
+  expect(next.restTrackingSetId).toBe(s.restTrackingSetId);
+  expect(next.restEndsAt).toBe(s.restEndsAt);
+  expect(set.completedAt).toBe(123);
+  const own = reopenGymSet(s, s.id, e, 2);
+  expect(own.restEndsAt).toBeUndefined();
+  expect(own.restTrackingSetId).toBeUndefined();
+  expect(own.exercises[0].sets[2].plannedRestAfterSeconds).toBeUndefined();
+  expect(reopenGymSet(next, s.id, e, 1)).toBe(next);
+  expect(reopenGymSet(s, 'other', e, 1)).toBe(s);
+  expect(reopenGymSet(s, s.id, e, 0)).toBe(s);
+  for (const changed of [
+    { ...s, finishedAt: 567 },
+    { ...s, currentExerciseIndex: 1 },
+    {
+      ...s,
+      exercises: [
+        { ...e, sets: e.sets.map((row) => ({ ...row, weight: '12' })) },
+      ],
+    },
+  ])
+    expect(reopenGymSet(changed, s.id, e, 1)).toBe(changed);
+});
+
+it('copies the visible suggestion in either direction without rewriting the source or a recorded set', () => {
+  const s = fixture();
+  const e = s.exercises[0];
+  e.sets = ['a', 'b', 'c', 'd'].map((id, i) => ({
+    id,
+    weight: '12',
+    reps: '7',
+    ...(i === 3 ? { completedAt: 1 } : {}),
+  }));
+  const display = { weight: '20.46165665', reps: '8' };
+  const changed = changePlan(s, {
+    kind: 'copy',
+    index: 1,
+    displayed: display,
+  })!;
+  expect(changed.sets[0]).toMatchObject({ ...display, entered: true });
+  expect(changed.sets[2]).toMatchObject({ ...display, entered: true });
+  expect(changed.sets[1]).toEqual(e.sets[1]);
+  expect(changed.sets[3]).toEqual(e.sets[3]);
+  expect(
+    changePlan(s, {
+      kind: 'copy',
+      index: 1,
+      displayed: { ...display, reps: '0' },
+    }),
+  ).toBeUndefined();
 });

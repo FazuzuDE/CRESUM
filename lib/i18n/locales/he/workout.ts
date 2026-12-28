@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'הגדרות סטים',
+  'gym.reopen': 'פתיחה מחדש של הסט',
   'gym.previous': 'בפעם הקודמת',
   'gym.ordinal': 'לפי מספר הסט',
   'gym.last': 'הסט האחרון',

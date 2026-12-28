@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'سیٹ کی ترتیبات',
+  'gym.reopen': 'سیٹ دوبارہ کھولیں',
   'gym.previous': 'پچھلی بار',
   'gym.ordinal': 'سیٹ نمبر کے مطابق',
   'gym.last': 'آخری سیٹ',

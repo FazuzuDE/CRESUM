@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Pengaturan set',
+  'gym.reopen': 'Buka kembali set',
   'gym.previous': 'Terakhir kali',
   'gym.ordinal': 'Menurut nomor set',
   'gym.last': 'Set terakhir',

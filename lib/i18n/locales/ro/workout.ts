@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Setări pentru serii',
+  'gym.reopen': 'Redeschide seria',
   'gym.previous': 'Data trecută',
   'gym.ordinal': 'După numărul seriei',
   'gym.last': 'Ultima serie',

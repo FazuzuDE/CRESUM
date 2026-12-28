@@ -14085,6 +14085,38 @@
   },
   {
     "file": "components/RawGym.tsx",
+    "line": 767,
+    "text": "reorder-two-outline",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:name",
+    "kind": "internal",
+    "reason": "Directional icon for selecting or reordering a set."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 768,
+    "text": "chevron-forward",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:name",
+    "kind": "internal",
+    "reason": "Directional icon for selecting or reordering a set."
+  },
+  {
+    "file": "components/WorkoutListRow.tsx",
+    "line": 168,
+    "text": "`${-0.45 * direction}deg`",
+    "context": "TemplateExpression/ArrayLiteralExpression/PropertyAssignment:outputRange/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Rotation in degrees for alternating rows during live set editing."
+  },
+  {
+    "file": "components/WorkoutListRow.tsx",
+    "line": 168,
+    "text": "`${0.45 * direction}deg`",
+    "context": "TemplateExpression/ArrayLiteralExpression/PropertyAssignment:outputRange/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Rotation in degrees for alternating rows during live set editing."
+  },
+  {
+    "file": "components/RawGym.tsx",
     "line": 259,
     "text": "entry.increaseWeight",
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",

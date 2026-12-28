@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'ការកំណត់សិត',
+  'gym.reopen': 'បើកសិតឡើងវិញ',
   'gym.previous': 'លើកមុន',
   'gym.ordinal': 'តាមលេខសិត',
   'gym.last': 'សិតចុងក្រោយ',

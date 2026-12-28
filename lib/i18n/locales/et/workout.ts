@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Seeriate sätted',
+  'gym.reopen': 'Ava seeria uuesti',
   'gym.previous': 'Eelmine kord',
   'gym.ordinal': 'Seeria numbri järgi',
   'gym.last': 'Viimane seeria',

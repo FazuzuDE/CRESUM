@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Налаштування підходів',
+  'gym.reopen': 'Повернути підхід у роботу',
   'gym.previous': 'Минулого разу',
   'gym.ordinal': 'За номером підходу',
   'gym.last': 'Останній підхід',

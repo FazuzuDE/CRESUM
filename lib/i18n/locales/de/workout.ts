@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Satzeinstellungen',
+  'gym.reopen': 'Satz wieder öffnen',
   'gym.previous': 'Letztes Mal',
   'gym.ordinal': 'Nach Satznummer',
   'gym.last': 'Letzter Satz',

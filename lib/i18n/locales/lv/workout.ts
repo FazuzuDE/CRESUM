@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Piegājienu iestatījumi',
+  'gym.reopen': 'Atkārtoti atvērt piegājienu',
   'gym.previous': 'Iepriekšējā reizē',
   'gym.ordinal': 'Pēc piegājiena numura',
   'gym.last': 'Pēdējais piegājiens',

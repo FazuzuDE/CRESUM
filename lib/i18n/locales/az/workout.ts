@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Set parametrləri',
+  'gym.reopen': 'Seti yenidən aç',
   'gym.previous': 'Keçən dəfə',
   'gym.ordinal': 'Set nömrəsinə görə',
   'gym.last': 'Son set',

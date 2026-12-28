@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Nastavitve serij',
+  'gym.reopen': 'Znova odpri serijo',
   'gym.previous': 'Zadnjič',
   'gym.ordinal': 'Po številki serije',
   'gym.last': 'Zadnja serija',

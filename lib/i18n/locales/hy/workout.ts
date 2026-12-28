@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Մոտեցումների կարգավորումներ',
+  'gym.reopen': 'Նորից բացել մոտեցումը',
   'gym.previous': 'Նախորդ անգամ',
   'gym.ordinal': 'Ըստ մոտեցման համարի',
   'gym.last': 'Վերջին մոտեցում',

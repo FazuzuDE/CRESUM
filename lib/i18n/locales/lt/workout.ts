@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Serijų nuostatos',
+  'gym.reopen': 'Vėl atverti seriją',
   'gym.previous': 'Praėjusį kartą',
   'gym.ordinal': 'Pagal serijos numerį',
   'gym.last': 'Paskutinė serija',

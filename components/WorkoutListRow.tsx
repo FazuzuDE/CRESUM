@@ -1,6 +1,14 @@
+import { bindGymTouch } from './ExerciseGym';
 import { SlideConfirm } from './SlideConfirm';
-import { useLayoutEffect, useMemo, useState, type ReactNode } from 'react';
-import { Animated, Pressable, View } from 'react-native';
+import {
+  useRef,
+  type ComponentRef,
+  useLayoutEffect,
+  useMemo,
+  useState,
+  type ReactNode,
+} from 'react';
+import { Animated, Platform, Pressable, View } from 'react-native';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import * as Haptics from 'expo-haptics';
 import { useLocalization } from './LocalizationProvider';
@@ -11,27 +19,35 @@ import {
 import { createThemedStyles, useAppColors } from './AppThemeProvider';
 import { spacing, radius, typography } from '@/lib/theme';
 
-type RowProps = {
-  children: ReactNode;
-  label: string;
-  selected?: boolean;
-  disabled: boolean;
-  onPress?: () => void;
+type MotionProps = {
   onDelete?: () => void;
-  opensConfirmation?: boolean;
   onCopy?: () => void;
   index: number;
+  disabled: boolean;
   canMove: (to: number) => boolean;
   onMove: (to: number) => void;
   onLift: (held: boolean) => void;
+  menu?: boolean;
+  setMenu?: (open: boolean) => void;
+  live?: boolean;
+  onRelease?: () => void;
+  gap?: number;
+};
+
+type RowProps = MotionProps & {
   menu: boolean;
   setMenu: (open: boolean) => void;
+  children: ReactNode;
+  label: string;
+  selected?: boolean;
+  onPress?: () => void;
+  opensConfirmation?: boolean;
   warm?: boolean;
 };
 
 // Keep gesture state outside rendering. Timer ticks can change permissions
 // without interrupting an active drag or resetting its target.
-function createRowMotion(row: RowProps, setHeld: (value: boolean) => void) {
+function createRowMotion(row: MotionProps, setHeld: (value: boolean) => void) {
   const x = new Animated.Value(0),
     y = new Animated.Value(0);
   let height = 0,
@@ -40,11 +56,11 @@ function createRowMotion(row: RowProps, setHeld: (value: boolean) => void) {
   return {
     x,
     y,
-    update(next: RowProps) {
+    update(next: MotionProps) {
       row = next;
     },
     measure(value: number) {
-      height = value;
+      height = value + (row.gap ?? 0);
     },
     offset(dx: number) {
       x.setValue(
@@ -52,8 +68,12 @@ function createRowMotion(row: RowProps, setHeld: (value: boolean) => void) {
       );
     },
     release(dx: number, ok: boolean) {
+      row.onRelease?.();
       if (!ok || row.disabled) return;
-      if (dx <= -54 && row.onDelete) row.setMenu(true);
+      if (dx <= -54 && row.onDelete) {
+        if (row.live) row.onDelete();
+        else row.setMenu?.(true);
+      }
       if (dx >= 54) row.onCopy?.();
     },
     lift() {
@@ -82,11 +102,114 @@ function createRowMotion(row: RowProps, setHeld: (value: boolean) => void) {
     reset() {
       if (!active) return;
       active = false;
+      row.onRelease?.();
       row.onLift(false);
       setHeld(false);
       y.setValue(0);
     },
   };
+}
+
+function useRowGesture(props: MotionProps) {
+  const { disabled, menu, index, canMove, onDelete, onCopy, live } = props;
+  const [held, setHeld] = useState(false);
+  const [motion] = useState(() => createRowMotion(props, setHeld));
+  useLayoutEffect(() => motion.update(props), [motion, props]);
+  const { x, y, offset, release, lift, move, drop, reset } = motion;
+  const movable =
+    !disabled &&
+    !menu &&
+    ((live && !!onDelete) || canMove(index - 1) || canMove(index + 1));
+  const swipeable = !disabled && Boolean(onDelete || onCopy);
+  const gesture = useMemo(() => {
+    const swipe = Gesture.Pan()
+      .enabled(swipeable)
+      .maxPointers(1)
+      .activeOffsetX([-12, 12])
+      .failOffsetY([-10, 10])
+      .runOnJS(true)
+      .onUpdate((e) => offset(e.translationX))
+      .onEnd((e, ok) => release(e.translationX, ok))
+      .onFinalize(() => offset(0));
+    const drag = Gesture.Pan()
+      .enabled(movable)
+      .maxPointers(1)
+      .activateAfterLongPress(420)
+      .runOnJS(true)
+      .onStart(lift)
+      .onUpdate((e) => move(e.translationY))
+      .onEnd((_, ok) => drop(ok))
+      .onFinalize(reset);
+    if (live && Platform.OS === 'web')
+      drag.minDistance(Number.MAX_SAFE_INTEGER);
+    return Gesture.Race(swipe, drag);
+  }, [live, movable, swipeable, offset, release, lift, move, drop, reset]);
+  return { motion, held, x, y, gesture };
+}
+
+// Keep the detector mounted when the expanded card folds into an edit row.
+export function LiveSetRow(
+  props: MotionProps & { children: ReactNode; wiggle?: Animated.Value },
+) {
+  const { motion, held, x, y, gesture } = useRowGesture(props);
+  const c = useAppColors(),
+    s = useStyles();
+  const host = useRef<ComponentRef<typeof View>>(null);
+  const dragging = useRef(false);
+  useLayoutEffect(() => {
+    dragging.current = held;
+  }, [held]);
+  useLayoutEffect(() => bindGymTouch(host.current, () => dragging.current), []);
+  const direction = props.index % 2 ? 1 : -1;
+  const rotate = useMemo(
+    () =>
+      props.wiggle?.interpolate({
+        inputRange: [-1, 1],
+        outputRange: [`${-0.45 * direction}deg`, `${0.45 * direction}deg`],
+      }),
+    [direction, props.wiggle],
+  );
+  return (
+    <View
+      ref={host}
+      collapsable={false}
+      style={held && s.lifted}
+      onLayout={(e) => motion.measure(e.nativeEvent.layout.height)}
+    >
+      <Animated.View
+        pointerEvents="none"
+        style={[
+          s.tray,
+          {
+            opacity: x.interpolate({
+              inputRange: [-40, 0, 40],
+              outputRange: [1, 0, 1],
+              extrapolate: 'clamp',
+            }),
+          },
+        ]}
+        accessibilityElementsHidden
+        importantForAccessibility="no-hide-descendants"
+      >
+        <Icon name="copy-outline" size={22} color={c.primary} />
+        <Icon name="trash-outline" size={22} color={c.dangerText} />
+      </Animated.View>
+      <GestureDetector gesture={gesture} touchAction="pan-y">
+        <Animated.View
+          collapsable={false}
+          style={{ transform: [{ translateX: x }, { translateY: y }] }}
+        >
+          <Animated.View
+            style={
+              held ? s.raised : rotate ? { transform: [{ rotate }] } : undefined
+            }
+          >
+            {props.children}
+          </Animated.View>
+        </Animated.View>
+      </GestureDetector>
+    </View>
+  );
 }
 
 export function WorkoutListRow(props: RowProps) {
@@ -108,34 +231,7 @@ export function WorkoutListRow(props: RowProps) {
   const { t } = useLocalization(),
     c = useAppColors(),
     s = useStyles();
-  const [held, setHeld] = useState(false);
-  const [motion] = useState(() => createRowMotion(props, setHeld));
-  useLayoutEffect(() => motion.update(props), [motion, props]);
-  const { x, y, offset, release, lift, move, drop, reset } = motion;
-  const movable =
-    !disabled && !menu && (canMove(index - 1) || canMove(index + 1));
-  const swipeable = !disabled && Boolean(onDelete || onCopy);
-  const gesture = useMemo(() => {
-    const swipe = Gesture.Pan()
-      .enabled(swipeable)
-      .maxPointers(1)
-      .activeOffsetX([-12, 12])
-      .failOffsetY([-10, 10])
-      .runOnJS(true)
-      .onUpdate((e) => offset(e.translationX))
-      .onEnd((e, ok) => release(e.translationX, ok))
-      .onFinalize(() => offset(0));
-    const drag = Gesture.Pan()
-      .enabled(movable)
-      .maxPointers(1)
-      .activateAfterLongPress(420)
-      .runOnJS(true)
-      .onStart(lift)
-      .onUpdate((e) => move(e.translationY))
-      .onEnd((_, ok) => drop(ok))
-      .onFinalize(reset);
-    return Gesture.Race(swipe, drag);
-  }, [movable, swipeable, offset, release, lift, move, drop, reset]);
+  const { motion, held, x, y, gesture } = useRowGesture(props);
   const actions = [
     ...(canMove(index - 1)
       ? [{ label: t('workout.moveUp'), run: () => onMove(index - 1) }]
@@ -240,6 +336,7 @@ export function WorkoutListRow(props: RowProps) {
 const useStyles = createThemedStyles((c) => ({
   slot: { paddingVertical: spacing.xxs },
   lifted: { zIndex: 2 },
+  raised: { opacity: 0.9, transform: [{ scale: 1.02 }] },
   tray: {
     position: 'absolute',
     top: spacing.lg,

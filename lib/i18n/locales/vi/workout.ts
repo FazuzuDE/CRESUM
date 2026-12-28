@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Cài đặt hiệp',
+  'gym.reopen': 'Mở lại hiệp',
   'gym.previous': 'Lần trước',
   'gym.ordinal': 'Theo số thứ tự hiệp',
   'gym.last': 'Hiệp cuối',

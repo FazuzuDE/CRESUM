@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Nastavenia sérií',
+  'gym.reopen': 'Znova otvoriť sériu',
   'gym.previous': 'Minule',
   'gym.ordinal': 'Podľa čísla série',
   'gym.last': 'Posledná séria',

@@ -1,5 +1,6 @@
 export default {
   'gym.settings': '組別設定',
+  'gym.reopen': '將此組恢復為未完成',
   'gym.previous': '上次',
   'gym.ordinal': '依組別編號',
   'gym.last': '最後一組',

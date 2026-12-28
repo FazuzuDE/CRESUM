@@ -94,3 +94,16 @@ and settle. Compare a real nonzero scroll offset before and after the
 dialog rather than two absolute Y coordinates taken at different layout
 stages. Keep the existing horizontal layout, hit target and all other
 visual assertions. No library runtime change is needed for this correction.
+
+## Integrated receipt — 2026-12-28
+
+[PR #680](https://github.com/FazuzuDE/CRESUM/pull/680) final head
+`1a5b1f6c7b0b9e951b170916c98a4c057a82371d` and squash commit
+`72807bab8e4d6c7aad4d75254ba9bed8bc98f5df` have identical tree
+`f5eadf3966c622a1ff205c7bdb8a7200eb12706e`. Exact [PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52297123986)
+and [develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52301237288)
+both passed all 13 mandatory jobs. Actual synthetic Web captures at 320,
+374 and 398 points passed the full corrected harness, circular weight stepper
+contrast 12/15, 48-point controls and 18→23→18 round-trip. Light/Lime Tempo
+selection and focus passed. Issue #679 closed; native-device acceptance remains
+separate. No store release inferred.

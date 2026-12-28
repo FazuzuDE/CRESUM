@@ -1,5 +1,6 @@
 export default {
   'gym.settings': 'Setinstellingen',
+  'gym.reopen': 'Set opnieuw openen',
   'gym.previous': 'Vorige keer',
   'gym.ordinal': 'Op setnummer',
   'gym.last': 'Laatste set',
