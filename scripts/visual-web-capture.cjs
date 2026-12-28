@@ -998,7 +998,10 @@ async function main() {
         assert.deepEqual(rows, ['01:15', '01:30', '01:45']);
         await checkPopup(dialog, 'rest.png');
         await byName(catalog['common.cancel']).click();
-        await byName(catalog['setPlan.choose']).click();
+        await page
+          .getByTestId('raw-plan-header')
+          .getByRole('button', { name: catalog['setPlan.choose'], exact: true })
+          .click();
         await byName(catalog['setPlan.add']).click();
         const equipment = page
           .getByRole('button', { name: /^Фильтр оборудования/ })

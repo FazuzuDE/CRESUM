@@ -1,4 +1,8 @@
-import { ActiveWeightPicker, StepAction } from './ActiveWeightPicker';
+import {
+  ActiveWeightPicker,
+  StepAction,
+  type ActiveWeightDraft,
+} from './ActiveWeightPicker';
 import { popupInset } from './popupLayout';
 import { PlateChainSheet } from './PlateChainSheet';
 import {
@@ -233,8 +237,11 @@ export function SetEntrySheet({
   const rawRuler =
     !!onScale && repetitions && libraryId !== 'bodyweight-step-up';
   const [rulerActive, setRulerActive] = useState(false);
-  const [weightDraft, setWeightDraft] = useState<string | undefined>(() =>
-    initialField === 'weight' ? draft.weight || '0' : undefined,
+  const [weightDraft, setWeightDraft] = useState<ActiveWeightDraft | undefined>(
+    () =>
+      initialField === 'weight'
+        ? { display: draft.weight || '0', kilograms: values.weight || '0' }
+        : undefined,
   );
   const [editingStep, setEditingStep] = useState(false);
   const directRulerOpen = weightDraft !== undefined;
@@ -441,7 +448,15 @@ export function SetEntrySheet({
                   disabled={locked}
                   style={s.idleWeightValue}
                   onPress={() => {
-                    if (weight) setWeightDraft(columns[0][selected[0]] || '0');
+                    if (weight) {
+                      const display = columns[0][selected[0]] || '0';
+                      setWeightDraft({
+                        display,
+                        kilograms:
+                          canonical({ ...draft, weight: display }, sourceWeight)
+                            .weight || '0',
+                      });
+                    }
                     setDirectRepsOpen(!weight);
                   }}
                 >
@@ -584,7 +599,7 @@ export function SetEntrySheet({
       if (dragging.get()) restoreDrag();
     },
   });
-  const openStep = (value?: string) => {
+  const openStep = (value?: ActiveWeightDraft) => {
     if (locked) return;
     if (value !== undefined) setWeightDraft(value);
     setEditingStep(true);
@@ -608,10 +623,7 @@ export function SetEntrySheet({
         embeddedBack={planHost ? stackBack : undefined}
         fixed={{
           step: typeof step === 'number' ? step : entryStep(libraryId, unit),
-          weight:
-            weightDraft === undefined
-              ? values.weight
-              : storedWeight(weightDraft, unit),
+          weight: weightDraft?.kilograms ?? values.weight,
           apply: applyStep,
         }}
         initial={typeof step === 'number' ? undefined : step}
@@ -1364,19 +1376,20 @@ export function SetEntrySheet({
                 step={step}
                 busy={busy}
                 onStep={onStep ? openStep : undefined}
-                onCommit={(value) => {
+                onCommit={({ display, kilograms }) => {
                   if (initialField === 'weight') {
-                    const result = canonical(
-                      { ...draft, weight: value },
-                      sourceWeight,
-                    );
+                    const result = normalizedEntry({
+                      ...draft,
+                      weight: kilograms,
+                    });
                     if (entryIsValid(result, libraryId)) {
                       onSave(result);
                       return;
                     }
                   }
-                  retainWheelValues({ weight: value });
-                  change('weight', value);
+                  retainWheelValues({ weight: display });
+                  setSourceWeight(kilograms);
+                  change('weight', display);
                   setError(false);
                   setWeightDraft(undefined);
                 }}
@@ -1454,7 +1467,14 @@ export function SetEntrySheet({
       onRequestClose={closePage}
       swipeBack={{
         onPress: closePage,
-        disabled: rawRuler && !calculatorOpen && !quickTargets && !confirmation,
+        // Only a visible horizontal ruler owns the modal's horizontal drag.
+        // The idle, expanded direct editor and keypad retain ordinary Back.
+        disabled:
+          rawRuler &&
+          (directRulerOpen || (!directEntry && mode === 'wheel')) &&
+          !calculatorOpen &&
+          !quickTargets &&
+          !confirmation,
       }}
     >
       {directEntry &&

@@ -25,6 +25,9 @@ existing session model and completion safeguards. Store the comparison mode
 as a resettable device preference, independent of workout history. Preserve
 warm-up and work ordinals and require an explicit action to copy prior values.
 Keep the free ruler temporary so it cannot change the saved equipment setup.
+A free division is a physical 50 g even in lb mode. Preserve the canonical
+kilograms separately from rounded display values, across mode switching,
+step editing, save and reopen.
 
 ## 2026-12-27 — Guided CSV transfer source chooser
 
@@ -33,8 +36,9 @@ Owner approved the source/file chooser: Auto detection (default fast path), Hevy
 ## 2026-12-27 — Active weight ruler and step editing (#669)
 
 Use an isolated full-width weight draft in compact active Raw entry.
-Disable horizontal modal navigation while editing with the ruler to avoid
-competing for the same drag. Reuse the plate step editor and session step
+Disable horizontal modal navigation only while a horizontal ruler is
+visible, to avoid competing for the same drag. The direct idle, expanded
+and keypad states retain normal Back. Reuse the plate step editor and session step
 key. Only the outer viewport scrolls the expanded compact form vertically.
 Keep the existing plan entry layout. Device gesture feel and any proposed
 changes to the main workout layout require separate review.

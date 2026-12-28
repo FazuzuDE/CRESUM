@@ -14,24 +14,33 @@ The header now reserves space immediately. Empty loads stay distinct from zero.
 
 Local check:static passed. Rechecked types, file lint/format and 16 focused
 suites (253 tests). Expo Web Raw/RU passed at 398×918, 374×700 and 320×640.
-Two independent openings produced byte-identical pairs at each size.
+The original handoff reported 21/24 identical paired PNGs; first 320×640
+opening differed in thumbnail/blur raster, the repeat matched.
 See [visual review](../VISUAL_REGRESSION.md). Private captures available to owner.
 Owner accepted the 398×918 Raw/RU web view at 81fc45f on 2026-12-28.
-No native sign-off. Coordinate #669 with Lead, refresh against develop,
-stamp only the actual PR and run full parallel checks before integration.
-No release or merge to develop here.
+No native sign-off. #669 was subsequently merged as [#674](https://github.com/FazuzuDE/CRESUM/pull/674) (0.6.74),
+exact develop `8fa922b93780f9c4507cd28e4fe46c13aece7cb9`, tree
+`433c41434aff29618aa72f3cad402d2bacc4ddf5` identical to approved head
+`4a1e2c24564da888c7d9884bb049e61677779892`. Exact PR CI
+[52243193016](https://github.com/FazuzuDE/CRESUM/actions/runs/52243193016)
+13/13; exact post-merge [52247999811](https://github.com/FazuzuDE/CRESUM/actions/runs/52247999811) 13/13; #669 closed.
+Agent A reapplies only the #673 delta, retaining the #674 Back guards.
+Free weight now retains an exact 50 g physical step in either unit.
+Stamp only the actual PR after #674 exact integrated CI, run full parallel
+checks and repeat exact visual review. No store/native release claimed.
 
 ## 2026-12-27 — Agent B · Profile gyms #665
 
-[Issue #665](https://github.com/FazuzuDE/CRESUM/issues/665) on
-`work/issue-665` integrates #666, #668 and #671. Exact develop
-`f5e382084ff5fdc0467514f315a428ed7d0e2c05` passed
-[13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/52120937669).
-Reuse the integrated native guard. Owner approved the slider and revised library-style editor.
-Agent B aligns draft #672 with the three supplied references after
-[13/13 on d2b0197c](https://github.com/FazuzuDE/CRESUM/actions/runs/52130726985).
-Repeat CI for the updated source. [Verification and remaining checks](GYM-665.md).
-Lead reviews the stamped candidate. Keep #669 independent.
+[#672](https://github.com/FazuzuDE/CRESUM/pull/672) merged as 0.6.72 at
+`46d5e22768377293accdcf189a662abeef2220b4`, tree
+`d9d263dc5481e4fa8ea4fffc19d4b5fa0b586d81`, identical to the owner-approved
+candidate `95fa0df07462ce5ca6060557652f9f9b80ed08a4`. Exact PR CI
+[52167429466](https://github.com/FazuzuDE/CRESUM/actions/runs/52167429466)
+and exact develop CI [52170507274](https://github.com/FazuzuDE/CRESUM/actions/runs/52170507274)
+passed 13/13. #665 closed. [Evidence and remaining device checks](GYM-665.md).
+Agent A takes the #669 publication handoff; the independent #673 delta waits
+for #669's exact green develop. Neither live Expo Preview nor native device
+acceptance is claimed.
 
 ## 2026-12-27 — Native gym host guard, isolated from #665
 

@@ -45,6 +45,11 @@ to expose the editable set. The owner accepted the 398×918 live workout
 view on 2026-12-28 at 81fc45f. Compare the stamped PR build again with that
 reference. Native edge gestures and device motion need separate review.
 
+Check free weight with a 45 lb synthetic load: plus displays 45.11 lb and
+stores exactly 20.46165665 kg. Switch to configured and back, cancel a nested
+step edit, save and reopen; one reverse free division restores 20.41165665 kg.
+Verify that disabled mode, nudge and Save actions do not act during motion.
+
 ## Required visual review before merge
 
 For every PR that changes the UI, review actual rendered candidate screens
@@ -136,6 +141,10 @@ Enter 35 on the keypad, return to the idle value, then tap it to reveal the
 full-width ruler alone. Drag in both directions and check 37.5, 30 and
 37.5 kg. Save into the draft and decrement to 35. Check backdrop, cross
 and downward dismissal separately after moving. Each must preserve 35.
+Verify native Back registration outside the displayed ruler (idle, options,
+keypad and after closing), and that Save and other adjustments do not act
+while the ruler is in motion. Nested step cancellation must retain the
+provisional ruler value, without committing it to the outer set.
 Before any scrolling, check the top and bottom of the weight step button
 are both reachable at all three sizes. Change the step to 5 kg. Confirm a single increment
 now yields 40, then decrement back to 35.

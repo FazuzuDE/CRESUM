@@ -6,6 +6,7 @@ import {
   type WeightStep,
 } from '@/lib/plate-chain';
 import { adjustEntry, stepWindow } from '@/lib/set-entry';
+import { displayWeight, storedWeight } from '@/lib/weight-units';
 import { formatEntryNumber, formatNumber } from '@/lib/i18n/format';
 import { radius, spacing, typography } from '@/lib/theme';
 import { AppButton } from './AppButton';
@@ -23,17 +24,22 @@ export function StepAction({
   step,
   onPress,
   disabled,
+  physicalKg = false,
 }: {
   step: WeightStep;
   onPress?: () => void;
   disabled: boolean;
+  physicalKg?: boolean;
 }) {
   const s = useStyles(),
     colors = useAppColors(),
     { t, locale } = useLocalization();
   const summary =
     typeof step === 'number'
-      ? t('entry.stepWeight', { step: formatNumber(locale, step) })
+      ? t('entry.stepWeight', {
+          step: formatNumber(locale, step),
+          ...(physicalKg ? { weightUnit: t('progress.kg') } : {}),
+        })
       : t('stack.sequence');
   return onPress ? (
     <Pressable
@@ -42,7 +48,9 @@ export function StepAction({
       accessibilityLabel={t('stack.weightStep')}
       accessibilityValue={{ text: summary }}
       disabled={disabled}
-      onPress={onPress}
+      onPress={() => {
+        if (!disabled) onPress();
+      }}
     >
       <Text style={s.caption}>{summary}</Text>
       <Icon name="chevron-forward" size={16} color={colors.primary} />
@@ -52,6 +60,10 @@ export function StepAction({
   );
 }
 
+// Exact kilograms travel with the displayed value. Free steps are physical
+// 50 g in either display unit; configured equipment steps stay in their unit.
+export type ActiveWeightDraft = { display: string; kilograms: string };
+
 // Keep pointer updates local. Only the explicit commit touches the outer draft.
 export function ActiveWeightPicker({
   initial,
@@ -60,14 +72,14 @@ export function ActiveWeightPicker({
   onCommit,
   onStep,
 }: {
-  initial: string;
+  initial: ActiveWeightDraft;
   step: WeightStep;
   busy: boolean;
-  onCommit: (value: string) => void;
-  onStep?: (value: string) => void;
+  onCommit: (value: ActiveWeightDraft) => void;
+  onStep?: (value: ActiveWeightDraft) => void;
 }) {
   const { t, locale } = useLocalization(),
-    { label } = useWeightUnits(),
+    { unit, label } = useWeightUnits(),
     s = useStyles(),
     colors = useAppColors(),
     face = useRawFace(true);
@@ -76,33 +88,49 @@ export function ActiveWeightPicker({
   const [moving, setMoving] = useState(false);
   const [value, setValue] = useState(initial);
   const [origin, setOrigin] = useState(initial);
+  const coordinate = free ? value.kilograms : value.display;
+  const center = free ? origin.kilograms : origin.display;
   const rows = useMemo(
     () =>
       typeof step === 'number'
-        ? stepWindow(origin, step)
-        : chainOptions(step, origin),
-    [step, origin],
+        ? stepWindow(center, step)
+        : chainOptions(step, center),
+    [step, center],
   );
   const labels = useMemo(
-    () => rows.map((v) => formatEntryNumber(locale, v)),
-    [rows, locale],
+    () =>
+      rows.map((v) =>
+        formatEntryNumber(locale, free ? displayWeight(v, unit) : v),
+      ),
+    [rows, locale, free, unit],
   );
-  const position = rows.indexOf(value);
+  const position = rows.indexOf(coordinate);
   // Recenter only after settling at an edge, including accessibility nudges.
   if (
     !moving &&
     typeof step === 'number' &&
-    value !== origin &&
+    coordinate !== center &&
     (position < 5 || position >= rows.length - 5)
   )
     setOrigin(value);
   const disabled = moving || busy;
+  const select = (raw: string, recenter = false) => {
+    const next = free
+      ? { display: displayWeight(raw, unit), kilograms: raw }
+      : raw === value.display
+        ? value
+        : raw === origin.display
+          ? origin
+          : { display: raw, kilograms: storedWeight(raw, unit) };
+    if (recenter) setOrigin(next);
+    setValue(next);
+  };
   function nudge(sign: number) {
     const next =
       typeof step === 'number'
-        ? adjustEntry(value, sign, step, 0)
-        : adjacentLevel(step, value, sign);
-    const inactive = disabled || next === value;
+        ? adjustEntry(coordinate, sign, step, 0)
+        : adjacentLevel(step, coordinate, sign);
+    const inactive = disabled || next === coordinate;
     return (
       <Pressable
         accessibilityLabel={t(
@@ -112,8 +140,8 @@ export function ActiveWeightPicker({
         disabled={inactive}
         style={s.button}
         onPress={() => {
-          setOrigin(next);
-          setValue(next);
+          if (inactive) return;
+          select(next, true);
         }}
       >
         <Icon
@@ -127,31 +155,33 @@ export function ActiveWeightPicker({
   return (
     <>
       <View style={s.switcher}>
-        {[false, true].map((value) => (
+        {[false, true].map((nextFree) => (
           <Pressable
-            key={String(value)}
-            testID={value ? 'free-load' : 'configured-load'}
+            key={String(nextFree)}
+            testID={nextFree ? 'free-load' : 'configured-load'}
             accessibilityRole="radio"
-            accessibilityState={{ checked: free === value }}
+            accessibilityState={{ checked: free === nextFree }}
             disabled={disabled}
             onPress={() => {
-              setOrigin((current) => rows[position] ?? current);
-              setFree(value);
+              if (disabled || free === nextFree) return;
+              setOrigin(value);
+              setFree(nextFree);
             }}
             style={[
               s.tab,
-              free === value && { backgroundColor: colors.surfaceSubtle },
+              free === nextFree && { backgroundColor: colors.surfaceSubtle },
             ]}
           >
             <Text
               style={[
                 s.caption,
                 {
-                  color: free === value ? colors.primary : colors.textSecondary,
+                  color:
+                    free === nextFree ? colors.primary : colors.textSecondary,
                 },
               ]}
             >
-              {t(value ? 'gym.free' : 'stack.weightStep')}
+              {t(nextFree ? 'gym.free' : 'stack.weightStep')}
             </Text>
           </Pressable>
         ))}
@@ -176,12 +206,15 @@ export function ActiveWeightPicker({
           now: position,
           text: labels[position],
         }}
-        onSet={(row) => setValue(rows[row])}
+        onSet={(row) => {
+          if (rows[row] !== undefined) select(rows[row]);
+        }}
         onActive={setMoving}
       />
       <View style={s.bottom}>
         <StepAction
           step={step}
+          physicalKg={free}
           onPress={!free && onStep ? () => onStep(value) : undefined}
           disabled={disabled}
         />

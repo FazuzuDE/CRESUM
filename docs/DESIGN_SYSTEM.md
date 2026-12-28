@@ -25,8 +25,10 @@ and rep cards, history copy, step, rest and both add actions within reach. Revea
 the active row above the dock on compact screens.
 
 Tap the weight to open the full-width ruler. Horizontal dragging in either
-direction belongs to the ruler. Free mode moves by 0.05 displayed units
-(50 g in kg mode) without replacing the equipment step. Save commits the
+direction belongs to the ruler. Free mode moves by exactly 50 g in both
+kg and lb display modes without replacing the equipment step. Keep exact
+canonical kilograms when rounding the displayed pounds, changing mode,
+opening step settings or saving. Save commits the
 weight draft. The backdrop, close button and downward swipe discard it.
 
 ## 2026-12-27 — Exercise header, approved option 1 (#641)
@@ -62,7 +64,9 @@ by default. Compact the idle panel to 320 pt and its two cards to 92 pt
 without shrinking 44 pt targets. Tap weight to open a full-width bottom
 ruler. Keep it open after motion ends. Save stages the displayed weight
 in the editor. The close button, backdrop and downward swipe return to the
-editor with the previous weight. Horizontal motion belongs to the ruler.
+editor with the previous weight. Horizontal motion belongs to the visible
+ruler; ordinary Back remains available in the idle, options and keypad
+states and after the ruler closes.
 Tap repetitions to expand only its wheel in the 356 pt panel with 116 pt
 cards. Restore idle cards after repetition selection or settling, and on
 return from the keypad or options. Use one vertical scroll area for the

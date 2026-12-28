@@ -34,6 +34,11 @@ Skipped positions still count. Alternatively, use the last completed compatible
 set of that kind. For 20, 29, 36 and 30 kg the third working set shows 36 or
 30 kg respectively. Show a labeled example when there is no matching history.
 
+The free weight step is 50 g physically, independent of display units.
+A 45 lb load remains exactly 20.41165665 kg internally; one free step saves
+20.46165665 kg (45.11 lb displayed). Configured equipment steps stay in their
+chosen unit. Toggling or canceling does not round or modify the original.
+
 ## 2026-12-27 — Exercise actions and shared gyms (#641)
 
 The exercise header opens personal notes, equipment weight settings and
