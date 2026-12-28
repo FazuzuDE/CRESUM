@@ -71,3 +71,17 @@ Focused integration checks passed (264 tests in 32 suites). The reverse
 patch applied to an isolated index at 4ce6d80 and restored #677 application
 sources, retaining the shared template rules and the PR version metadata.
 See [#679](https://github.com/FazuzuDE/CRESUM/issues/679) for live results.
+
+## Lead correction — weight stepper contrast
+
+Independent visual review of all 144 submitted Web PNGs confirmed the reference
+composition, but the separate weight sheet's continuous optical fill changed
+the surrounding panel from RGB (33, 34, 30) to (44, 45, 41) beside the existing
+circle fill (44, 46, 40) at all three widths. Preserve the existing background
+and add only the inset glass rim on this sheet. Keep the 48-point circular
+buttons, original theme tokens, exact kilogram logic, save/cancel and free or
+configured step semantics. The regression test fails on the previous head and
+passes with the rim-only correction; 65 focused tests passed. A synthetic
+Web pixel check now detects loss of the circular affordance at each width.
+Final exact-head Web captures and representative Light/Lime Tempo selection
+checks remain required before integration. Native acceptance remains separate.

@@ -1361,7 +1361,9 @@ export function SetEntrySheet({
               style={[s.weightPanel, dragStyle]}
             >
               <EntryBackdrop />
-              <Edge radius={radius.xxl} enter rest={false} />
+              {/* Keep the glass rim without whitening the settled stepper
+                  background into the existing circular button fill. */}
+              <Edge radius={radius.xxl} />
               <View style={s.weightHeading}>
                 <View style={s.planHandle} />
                 <View style={s.titleRow}>

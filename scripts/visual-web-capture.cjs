@@ -1323,6 +1323,43 @@ async function main() {
         );
         assert.ok(await save.isEnabled());
         await checkPopup(wide, 'active-ruler.png');
+        // Retain the approved circular stepper affordance against the glass
+        // sheet. Sample unobstructed fill and adjacent panel at equal height;
+        // this is a fixture regression check, not a WCAG contrast claim.
+        const stepperPixels = PNG.sync.read(
+          await page.screenshot({ animations: 'disabled', scale: 'css' }),
+        );
+        const pixel = (x, y) => {
+          const index =
+            (Math.floor(y) * stepperPixels.width + Math.floor(x)) * 4;
+          return stepperPixels.data.subarray(index, index + 3);
+        };
+        for (const [sign, side] of [
+          ['decrease', 1],
+          ['increase', -1],
+        ]) {
+          const stepButton = await wide
+            .getByRole('button', {
+              name: catalog['entry.' + sign + 'Weight'],
+              exact: true,
+            })
+            .boundingBox();
+          assert.ok(
+            stepButton && stepButton.width >= 44 && stepButton.height >= 44,
+          );
+          const x = stepButton.x + stepButton.width / 2;
+          const y = stepButton.y + stepButton.height / 4;
+          const fill = pixel(x, y);
+          const background = pixel(x + side * (stepButton.width / 2 + 10), y);
+          assert.ok(
+            Math.max(
+              ...fill.map((channel, i) => Math.abs(channel - background[i])),
+            ) >= 8,
+            'Circular weight stepper must remain distinct from the settled sheet: ' +
+              sign,
+          );
+        }
+
         const liveRulerBox = await ruler.boundingBox();
         assert.ok(
           liveRulerBox &&
