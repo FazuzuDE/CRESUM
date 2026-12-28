@@ -31,6 +31,12 @@ sets (warm-up 36, work 36 and 41 kg), then 41 kg × 8. Give the same exercise
 previous working sets of 20, 29, 36 and 30 kg × 8. Check the active card,
 41 → 41.05 in free mode, draft copy, both profile choices after reload,
 two-way dragging, all dismissals, both add actions and rest controls.
+Compare two independent openings at each size. The header must reserve
+space before the first scroll measurement. With an empty weight and six
+reps, check for a dash and a disabled save action. Tap the active set
+heading to open the full editor, cancel and verify the blank is preserved.
+Reopen and save 35 kg × 6 via the keyboard. Tapping the weight itself
+opens the ruler.
 
 Compare against the [approved concept](handoff/VISUAL_GALLERY.md). The web
 fixture has a single progress segment, a longer catalog title and the app's

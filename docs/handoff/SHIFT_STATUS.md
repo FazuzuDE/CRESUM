@@ -1,5 +1,25 @@
 # CRESUM shift status
 
+## 2026-12-28 — Raw Gym V11 in the live workout
+
+Agent B / [#673](https://github.com/FazuzuDE/CRESUM/issues/673) · work/issue-673.
+[#672](https://github.com/FazuzuDE/CRESUM/pull/672) merged at
+`46d5e22768377293accdcf189a662abeef2220b4` (0.6.72),
+[13/13 on develop](https://github.com/FazuzuDE/CRESUM/actions/runs/52170507274).
+Integrated that base with the #669 picker checkpoint
+`b3982b92d0dbe93544bbc2824f5f3f49c7169a5e`, retaining slide confirmations.
+Implementation `239e895cadc0600778638e3658434913b191af15` covers the live
+strength list, free weight mode and Profile → My workouts comparison setting.
+The header now reserves space immediately. Empty loads stay distinct from zero.
+
+Local check:static passed. Rechecked types, file lint/format and 16 focused
+suites (253 tests). Expo Web Raw/RU passed at 398×918, 374×700 and 320×640.
+Two independent openings produced byte-identical pairs at each size.
+See [visual review](../VISUAL_REGRESSION.md). Private captures available to owner.
+No native sign-off. Coordinate #669 with Lead, refresh against develop,
+stamp only the actual PR and run full parallel checks before integration.
+No release or merge to develop here.
+
 ## 2026-12-27 — Agent B · Profile gyms #665
 
 [Issue #665](https://github.com/FazuzuDE/CRESUM/issues/665) on
@@ -31,20 +51,6 @@ on a native-like host; the isolated helper test failed before the platform
 and API checks, then passed. 17/17 targeted tests (including actual mounted
 picker, web registration/cleanup and existing gym/equipment regressions).
 Native device acceptance remains separate.
-
-## 2026-12-27 — Raw Gym V11 in the live workout
-
-Agent B / [#673](https://github.com/FazuzuDE/CRESUM/issues/673) · work/issue-673.
-Based on develop `f5e382084ff5fdc0467514f315a428ed7d0e2c05` and the separate
-#669 picker checkpoint `b3982b92d0dbe93544bbc2824f5f3f49c7169a5e`.
-Implementation `9ab376da7a4a8f047a27aec9a6e6f8f36b49f28a` covers the live
-strength list, free weight mode and Profile → My workouts comparison setting.
-Local check:static passed. After the narrow rest target adjustment, rechecked
-types, file lint/format, 9 focused suites (186 tests) and the Expo Web flow
-at 398×918, 374×700 and 320×640, Raw/RU. See [visual review](../VISUAL_REGRESSION.md).
-Private captures available to owner. No native sign-off. Coordinate after
-#672 and #669, refresh against develop, stamp only the actual PR and run
-the full parallel checks before integration. No release or merge here.
 
 ## 2026-12-27 — Guided source/file transfer
 

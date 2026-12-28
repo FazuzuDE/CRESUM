@@ -23,7 +23,9 @@ at least one step.
 
 For a regular repetition-based strength exercise in Raw, expand the selected
 unfinished set in the live list. Keep the weight, reps, prior result and explicit
-save action together. Copying a prior result only prepares the draft. The plan
+save action together. An empty weight shows a dash and blocks logging until
+a weight is entered. An explicit zero is valid for unloaded sets.
+Copying a prior result only prepares the draft. The plan
 editor and advanced exercise controls remain available during a workout.
 
 Profile → My workouts → Set settings selects how Raw compares the previous
