@@ -769,6 +769,15 @@ weight units and language, and a running program cardio timer. A separate
 legacy fixture simulates a rejected migration write and verifies that retry
 keeps the source documents and restores one copy of each workout.
 
+The frozen 0.3.75 fixture also exercises the current store's record and Finish
+transactions from both running and expired rest deadlines. A rejected set
+write and a rejected Finish leave the last acknowledged bytes intact; a fresh
+repository/store load simulates process loss. Record again, retry Finish once,
+and compare exact completed set IDs, weights, reps, timestamps, previous
+history, templates, rest preferences and independent profile/language/cardio
+records. Concurrent/repeated Finish cannot duplicate the workout. These are
+synthetic repository tests, not evidence of an installed older signed binary.
+
 Installed-build acceptance is still pending. On each platform, write the
 same representative data in an earlier installable build, record the
 build and values, and install the candidate over it without clearing data.

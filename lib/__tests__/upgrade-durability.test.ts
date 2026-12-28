@@ -2,7 +2,7 @@ import { cardioElapsed, loadCardioTimers } from '../cardio-timer';
 import { LocaleStore } from '../i18n/preference-store';
 import { OnboardingRepository } from '../onboarding-repository';
 import { resolveWeightUnit } from '../weight-units';
-import { remainingRestSeconds } from '../workout-engine';
+import { remainingRestSeconds, toggleSet } from '../workout-engine';
 import { WorkoutRepository } from '../workout-repository';
 import { WorkoutStore } from '../workout-store';
 
@@ -198,3 +198,108 @@ it('keeps all legacy documents after a failed migration write and retries on sta
   for (const [key, value] of legacyBytes)
     expect(storage.values.get(key)).toBe(value);
 });
+
+// Exercise the real record/finish transaction on the unchanged older disk
+// fixture. A cold repository load models restart, not an installed binary.
+it.each([
+  ['running', 40_000, 55],
+  ['expired', 100_000, 0],
+] as const)(
+  'resumes a frozen v1 workout with %s rest after rejected writes and finishes exactly once',
+  async (_restState, now, remaining) => {
+    const storage = storageWith({
+      [workoutKey]: savedState,
+      cresum_onboarding_v1: savedProfile,
+      cresum_language_preference_v1: { version: 1, preference: 'ru' },
+      'cresum.cardio-timers.v1': { 'program-slot': programTimer },
+    });
+    const original = new Map(storage.values);
+    const cold = async () => {
+      const store = new WorkoutStore(new WorkoutRepository(storage));
+      await store.load();
+      expect(store.getSnapshot().ready).toBe(true);
+      return store;
+    };
+    const marker = { id: 'active-2', index: 2, exerciseId: 'active-bench' };
+    const record = (session: Parameters<typeof toggleSet>[0]) =>
+      toggleSet(session, 0, 1, now).session;
+    const store = await cold();
+    expect(
+      remainingRestSeconds(store.getSnapshot().data.activeWorkout!, now),
+    ).toBe(remaining);
+    storage.setItem.mockRejectedValueOnce(new Error('Storage full'));
+    expect(await store.recordSet(record, marker)).toBe(false);
+    expect(store.getSnapshot().pendingSet).toEqual(marker);
+    expect(store.getSnapshot().data).toEqual(savedState);
+    expect(storage.values).toEqual(original);
+
+    // Simulate process loss before the rejected write is retried: only the
+    // previously acknowledged workout, deadline, IDs and preferences survive.
+    const restored = await cold();
+    expect(restored.getSnapshot().data).toEqual(savedState);
+    expect(
+      remainingRestSeconds(restored.getSnapshot().data.activeWorkout!, now),
+    ).toBe(remaining);
+    expect(await restored.recordSet(record, marker)).toBe(true);
+    const durable = await cold();
+    const recorded = durable.getSnapshot().data;
+    expect(recorded.activeWorkout).toMatchObject({
+      id: savedWorkout.id,
+      templateId: savedWorkout.templateId,
+      startedAt: savedWorkout.startedAt,
+      exercises: [
+        {
+          id: exercise.id,
+          libraryId: exercise.libraryId,
+          sets: [exercise.sets[0], { ...exercise.sets[1], completedAt: now }],
+        },
+      ],
+    });
+    expect(recorded.history).toEqual(savedState.history);
+    expect(recorded.templates).toEqual(savedState.templates);
+    expect(recorded.exerciseRestSeconds).toEqual(
+      savedState.exerciseRestSeconds,
+    );
+    const committed = new Map(storage.values);
+    storage.setItem.mockRejectedValueOnce(new Error('Storage full'));
+    const clock = jest.spyOn(Date, 'now').mockReturnValue(now + 1000);
+    try {
+      expect(await durable.finish()).toBeUndefined();
+      expect(durable.getSnapshot().data).toEqual(recorded);
+      expect(storage.values).toEqual(committed);
+      const retry = await cold();
+      expect(retry.getSnapshot().data).toEqual(recorded);
+      const [finished, duplicate] = await Promise.all([
+        retry.finish(),
+        retry.finish(),
+      ]);
+      expect(finished).toMatchObject({
+        id: savedWorkout.id,
+        startedAt: savedWorkout.startedAt,
+        finishedAt: now + 1000,
+      });
+      expect(duplicate).toBeUndefined();
+      expect(finished?.exercises[0].sets).toEqual(
+        recorded.activeWorkout!.exercises[0].sets,
+      );
+      const final = await cold();
+      expect(final.getSnapshot().data.activeWorkout).toBeNull();
+      expect(final.getSnapshot().data.history).toEqual([
+        finished,
+        ...savedState.history,
+      ]);
+      expect(final.getSnapshot().data.templates).toEqual(savedState.templates);
+      expect(final.getSnapshot().data.exerciseRestSeconds).toEqual(
+        savedState.exerciseRestSeconds,
+      );
+      for (const [k, v] of original)
+        if (k !== workoutKey) expect(storage.values.get(k)).toBe(v);
+      expect(await final.finish()).toBeUndefined();
+      expect((await cold()).getSnapshot().data).toEqual(
+        final.getSnapshot().data,
+      );
+    } finally {
+      clock.mockRestore();
+    }
+  },
+);
