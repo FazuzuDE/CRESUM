@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'រុញផ្ដេក',
+  'related.title': 'ស្រដៀង',
+  'related.motion': 'ចលនាស្រដៀងគ្នា',
+  'related.muscles': 'សាច់ដុំដូចគ្នា ចលនាផ្សេងគ្នា',
+  'related.only': 'តែអ្វីដែលមាន',
+  'related.available': 'មាន',
+  'related.unknown': 'មិនទាន់បញ្ជាក់',
+  'related.intro': 'មើលលំហាត់ស្រដៀងគ្នា។ គ្មានការជំនួសដោយស្វ័យប្រវត្តិទេ។',
   'library.programCardio': 'មានក្នុងកម្មវិធីសម្រាប់អ្នកចាប់ផ្ដើម',
   'exerciseMuscles.title': 'សាច់ដុំដែលប្រើ',
   'exerciseMuscles.more': 'ព័ត៌មានបន្ថែម',

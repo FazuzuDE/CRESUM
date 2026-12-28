@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': 'Οριζόντια πίεση',
+  'related.title': 'Παρόμοιες',
+  'related.motion': 'Παρόμοια κίνηση',
+  'related.muscles': 'Ίδιοι μύες, άλλη κίνηση',
+  'related.only': 'Μόνο διαθέσιμες',
+  'related.available': 'Διαθέσιμη',
+  'related.unknown': 'Χωρίς επιβεβαίωση',
+  'related.intro':
+    'Δείτε παρόμοιες ασκήσεις. Δεν γίνεται αυτόματη αντικατάσταση.',
   'library.programCardio': 'Διαθέσιμο στα εισαγωγικά προγράμματα',
   'exerciseMuscles.title': 'Μύες που δουλεύουν',
   'exerciseMuscles.more': 'Περισσότερες λεπτομέρειες',

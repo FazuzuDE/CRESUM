@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'అడ్డంగా నెట్టడం',
+  'related.title': 'సారూప్యం',
+  'related.motion': 'ఒకే తరహా కదలిక',
+  'related.muscles': 'అదే కండరాలు, వేరే కదలిక',
+  'related.only': 'అందుబాటులో ఉన్నవి మాత్రమే',
+  'related.available': 'అందుబాటులో ఉంది',
+  'related.unknown': 'నిర్ధారణ కాలేదు',
+  'related.intro': 'ఇలాంటి వ్యాయామాలను చూడండి. ఏదీ స్వయంచాలకంగా మారదు.',
   'library.programCardio': 'ప్రారంభ ప్రోగ్రామ్‌లలో అందుబాటులో ఉంది',
   'exerciseMuscles.title': 'పనిచేసే కండరాలు',
   'exerciseMuscles.more': 'మరిన్ని వివరాలు',

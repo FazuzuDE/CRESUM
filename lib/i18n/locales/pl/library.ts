@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': 'Wyciskanie poziome',
+  'related.title': 'Podobne',
+  'related.motion': 'Podobny ruch',
+  'related.muscles': 'Te same mięśnie, inny ruch',
+  'related.only': 'Tylko dostępne',
+  'related.available': 'Dostępne',
+  'related.unknown': 'Niepotwierdzone',
+  'related.intro':
+    'Zobacz podobne ćwiczenia. Nic nie zostanie zastąpione automatycznie.',
   'library.programCardio': 'Dostępne w programach startowych',
   'exerciseMuscles.title': 'Zaangażowane mięśnie',
   'exerciseMuscles.more': 'Więcej szczegółów',

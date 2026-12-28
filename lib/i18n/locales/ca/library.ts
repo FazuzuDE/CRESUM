@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': 'Empenta horitzontal',
+  'related.title': 'Similars',
+  'related.motion': 'Moviment similar',
+  'related.muscles': 'Mateixos músculs, altre moviment',
+  'related.only': 'Només disponibles',
+  'related.available': 'Disponible',
+  'related.unknown': 'Sense confirmar',
+  'related.intro':
+    'Explora exercicis similars. No se substitueix res automàticament.',
   'library.programCardio': 'Disponible als programes d’iniciació',
   'exerciseMuscles.title': 'Músculs implicats',
   'exerciseMuscles.more': 'Més detalls',

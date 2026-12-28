@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'Horizontales Drücken',
+  'related.title': 'Ähnliche',
+  'related.motion': 'Ähnliche Bewegung',
+  'related.muscles': 'Gleiche Muskeln, andere Bewegung',
+  'related.only': 'Nur verfügbare',
+  'related.available': 'Verfügbar',
+  'related.unknown': 'Unbestätigt',
+  'related.intro': 'Ähnliche Übungen ansehen. Nichts wird automatisch ersetzt.',
   'library.programCardio': 'In Einstiegsprogrammen verfügbar',
   'exerciseMuscles.title': 'Beanspruchte Muskeln',
   'exerciseMuscles.more': 'Mehr erfahren',

@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'तेर्सो धकेलाइ',
+  'related.title': 'मिल्दाजुल्दा',
+  'related.motion': 'मिल्दोजुल्दो चाल',
+  'related.muscles': 'उही मांसपेशी, फरक चाल',
+  'related.only': 'उपलब्ध मात्र',
+  'related.available': 'उपलब्ध',
+  'related.unknown': 'पुष्टि नभएको',
+  'related.intro': 'मिल्दाजुल्दा व्यायाम हेर्नुहोस्। कुनै पनि व्यायाम स्वतः बदलिँदैन।',
   'library.programCardio': 'सुरुवाती कार्यक्रमहरूमा उपलब्ध',
   'exerciseMuscles.title': 'काम गर्ने मांसपेशीहरू',
   'exerciseMuscles.more': 'थप विवरण',

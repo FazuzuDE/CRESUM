@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'Vízszintes nyomás',
+  'related.title': 'Hasonlók',
+  'related.motion': 'Hasonló mozgás',
+  'related.muscles': 'Azonos izmok, eltérő mozgás',
+  'related.only': 'Csak elérhetők',
+  'related.available': 'Elérhető',
+  'related.unknown': 'Nincs megerősítve',
+  'related.intro': 'Nézd meg a hasonló gyakorlatokat. Nincs automatikus csere.',
   'library.programCardio': 'A kezdőprogramokban elérhető',
   'exerciseMuscles.title': 'Dolgozó izmok',
   'exerciseMuscles.more': 'További részletek',

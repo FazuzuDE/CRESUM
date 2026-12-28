@@ -1287,6 +1287,20 @@ Future working-weight recommendations must primarily use history for the specifi
 
 ### Exercise Library
 
+Profile → Exercise Library → exercise details offers Related (#684). Match
+distinct, non-excluded variant IDs by shared primary muscle groups, including
+regional primary roles mapped to their parent. Separate matching movement
+patterns from other patterns. Preserve per-side labels. Discovery makes no
+claim of equivalent load and never substitutes an exercise.
+
+Check the selected gym inventory. Without a selected gym, only equipment-free
+movements are confirmed. An empty saved gym lists no equipment. A generic
+machine cannot confirm a station. Specific compatible stations can confirm a
+movement independently of illustration defaults. Available only hides both
+missing and unconfirmed rows. The child opens read-only. Back retains the
+original detail, filter and scroll, then the underlying Library search and
+scroll. Workout and planning pickers keep their existing actions and tabs.
+
 Find/select exercises and retain data required by workouts/history.
 
 The current 58-record catalog and its stable exercise IDs remain the compatibility baseline. The approved model groups exercises into stable families and mechanically meaningful variants, so equipment, attachments, grip, support, laterality, technique, muscle mapping, and artwork can later describe an exact movement rather than only a broad name. Additive family/variant types and a partial catalog adapter exist; the flat catalog still serves Core. The compact ergonomic Male pair is the first explicit local integration; other variants retain placeholders. See `EXERCISE_LIBRARY.md` for identity and compatibility rules and `EXERCISE_ASSETS.md` for production rules.

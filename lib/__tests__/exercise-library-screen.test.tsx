@@ -216,6 +216,18 @@ it.each([
         findPressable(view, 'Exercise detail Statistics').props
           .accessibilityState.selected,
       ).toBe(true);
+      await press('Exercise detail Related');
+      await press('Available only');
+      await press('View Push-Up,');
+      const child = view.root.findAllByType(ExerciseTechnique)[1];
+      expect(child.props.exercise.id).toBe('push-up');
+      expect(child.props.readOnly).toBe(true);
+      expect(child.props.renderAction).toBeUndefined();
+      await act(async () => child.props.onClose());
+      expect(
+        findPressable(view, 'Available only').props.accessibilityState.checked,
+      ).toBe(true);
+      await press('Available only');
       await press('Close exercise details');
       expect(search().props.value).toBe('press');
       expect(findPressable(view, 'Filter muscle Chest')).toBeDefined();

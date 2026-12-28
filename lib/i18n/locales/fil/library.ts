@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': 'Pahalang na pagtulak',
+  'related.title': 'Katulad',
+  'related.motion': 'Katulad na galaw',
+  'related.muscles': 'Parehong kalamnan, ibang galaw',
+  'related.only': 'Mga magagamit lang',
+  'related.available': 'Magagamit',
+  'related.unknown': 'Hindi kumpirmado',
+  'related.intro':
+    'Tingnan ang mga katulad na ehersisyo. Walang awtomatikong papalitan.',
   'library.programCardio': 'Available sa mga panimulang programa',
   'exerciseMuscles.title': 'Mga kalamnang gumagana',
   'exerciseMuscles.more': 'Higit pang detalye',

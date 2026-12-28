@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'आडवा प्रेस',
+  'related.title': 'सारखे',
+  'related.motion': 'सारखी हालचाल',
+  'related.muscles': 'तेच स्नायू, वेगळी हालचाल',
+  'related.only': 'फक्त उपलब्ध',
+  'related.available': 'उपलब्ध',
+  'related.unknown': 'पुष्टी नाही',
+  'related.intro': 'सारखे व्यायाम पाहा. कोणताही व्यायाम आपोआप बदलला जात नाही.',
   'library.programCardio': 'सुरुवातीच्या कार्यक्रमांमध्ये उपलब्ध',
   'exerciseMuscles.title': 'काम करणारे स्नायू',
   'exerciseMuscles.more': 'अधिक तपशील',

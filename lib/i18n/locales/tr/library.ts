@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': 'Yatay itiş',
+  'related.title': 'Benzer',
+  'related.motion': 'Benzer hareket',
+  'related.muscles': 'Aynı kaslar, farklı hareket',
+  'related.only': 'Yalnızca mevcut olanlar',
+  'related.available': 'Mevcut',
+  'related.unknown': 'Doğrulanmadı',
+  'related.intro':
+    'Benzer egzersizlere göz atın. Otomatik değişiklik yapılmaz.',
   'library.programCardio': 'Başlangıç programlarında kullanılabilir',
   'exerciseMuscles.title': 'Çalışan kaslar',
   'exerciseMuscles.more': 'Daha fazla detay',

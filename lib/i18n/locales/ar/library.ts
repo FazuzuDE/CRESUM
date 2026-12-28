@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'دفع أفقي',
+  'related.title': 'مشابهة',
+  'related.motion': 'حركة مشابهة',
+  'related.muscles': 'العضلات نفسها بحركة مختلفة',
+  'related.only': 'المتاحة فقط',
+  'related.available': 'متاح',
+  'related.unknown': 'غير مؤكد',
+  'related.intro': 'استكشف تمارين مشابهة. لا يتم استبدال أي تمرين تلقائيًا.',
   'library.programCardio': 'متاح في البرامج المبدئية',
   'exerciseMuscles.title': 'العضلات العاملة',
   'exerciseMuscles.more': 'مزيد من التفاصيل',

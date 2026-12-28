@@ -159,6 +159,11 @@ export function ProfileSettings({
       <ExerciseLibrary
         visible
         presentation="page"
+        related={{
+          gym: gyms?.value?.profiles.find(
+            ({ id }) => id === gyms.value?.selectedId,
+          ),
+        }}
         history={history}
         onClose={() => setLibraryOpen(false)}
       />

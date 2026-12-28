@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'افقي ټېل',
+  'related.title': 'ورته',
+  'related.motion': 'ورته حرکت',
+  'related.muscles': 'هماغه عضلې، بل حرکت',
+  'related.only': 'یوازې شته تمرینونه',
+  'related.available': 'شته',
+  'related.unknown': 'تایید شوی نه دی',
+  'related.intro': 'ورته تمرینونه وګورئ. هېڅ تمرین په اوتومات ډول نه بدلېږي.',
   'library.programCardio': 'په پیلېزو پروګرامونو کې شته',
   'exerciseMuscles.title': 'کارکوونکې عضلې',
   'exerciseMuscles.more': 'نور معلومات',

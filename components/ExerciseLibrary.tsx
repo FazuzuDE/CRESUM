@@ -1,3 +1,4 @@
+import type { RelatedContext } from '@/lib/related-exercises';
 import { useSheetInset } from './popupLayout';
 import { exerciseMuscleRoles } from '@/lib/exercise-muscle-roles';
 import {
@@ -63,6 +64,7 @@ const equipmentFilterOptions = equipmentTaxonomy.filter(
 );
 
 type ExerciseLibraryProps = {
+  related?: RelatedContext;
   visible: boolean;
   presentation?: 'sheet' | 'page';
   onClose: () => void;
@@ -86,6 +88,7 @@ type ExerciseLibraryProps = {
 
 export function ExerciseLibrary({
   visible,
+  related,
   presentation = 'sheet',
   onClose,
   onAdd,
@@ -659,6 +662,7 @@ export function ExerciseLibrary({
       {guide && !overlay ? (
         <ExerciseTechnique
           key={guide.id}
+          related={browsing && presentation === 'page' ? related : undefined}
           exercise={guide}
           actionDialog={actionDialog}
           renderAction={(exercise, name) => renderAction(exercise, name, true)}

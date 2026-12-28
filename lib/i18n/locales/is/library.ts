@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'Lárétt pressa',
+  'related.title': 'Svipaðar',
+  'related.motion': 'Svipuð hreyfing',
+  'related.muscles': 'Sömu vöðvar, önnur hreyfing',
+  'related.only': 'Aðeins í boði',
+  'related.available': 'Í boði',
+  'related.unknown': 'Óstaðfest',
+  'related.intro': 'Skoðaðu svipaðar æfingar. Engu er skipt út sjálfkrafa.',
   'library.programCardio': 'Í boði í byrjendaáætlunum',
   'exerciseMuscles.title': 'Vöðvar sem vinna',
   'exerciseMuscles.more': 'Nánar',

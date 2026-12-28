@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': 'Горизонтальный жим',
+  'related.title': 'Похожие',
+  'related.motion': 'Похожее движение',
+  'related.muscles': 'Те же мышцы · Другая механика',
+  'related.only': 'Только доступные',
+  'related.available': 'Доступно',
+  'related.unknown': 'Не подтверждено',
+  'related.intro':
+    'Найдите упражнения с похожим движением или нагрузкой на те же мышцы. Они не заменяют упражнение автоматически.',
   'library.programCardio': 'Доступно в стартовых программах',
   'exerciseMuscles.title': 'Работающие мышцы',
   'exerciseMuscles.more': 'Подробнее',

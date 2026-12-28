@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'Vodorovný tlak',
+  'related.title': 'Podobné',
+  'related.motion': 'Podobný pohyb',
+  'related.muscles': 'Rovnaké svaly, iný pohyb',
+  'related.only': 'Len dostupné',
+  'related.available': 'Dostupné',
+  'related.unknown': 'Nepotvrdené',
+  'related.intro': 'Pozrite si podobné cviky. Nič sa automaticky nenahradí.',
   'library.programCardio': 'Dostupné v úvodných programoch',
   'exerciseMuscles.title': 'Zapojené svaly',
   'exerciseMuscles.more': 'Viac podrobností',

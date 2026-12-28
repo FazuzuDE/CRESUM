@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'Vandret pres',
+  'related.title': 'Lignende',
+  'related.motion': 'Lignende bevægelse',
+  'related.muscles': 'Samme muskler, anden bevægelse',
+  'related.only': 'Kun tilgængelige',
+  'related.available': 'Tilgængelig',
+  'related.unknown': 'Ikke bekræftet',
+  'related.intro': 'Se lignende øvelser. Intet udskiftes automatisk.',
   'library.programCardio': 'Findes i begynderprogrammerne',
   'exerciseMuscles.title': 'Muskler i brug',
   'exerciseMuscles.more': 'Flere detaljer',

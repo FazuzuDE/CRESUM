@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'Spinta orizzontale',
+  'related.title': 'Simili',
+  'related.motion': 'Movimento simile',
+  'related.muscles': 'Stessi muscoli, movimento diverso',
+  'related.only': 'Solo disponibili',
+  'related.available': 'Disponibile',
+  'related.unknown': 'Da confermare',
+  'related.intro': 'Scopri esercizi simili. Nessuna sostituzione automatica.',
   'library.programCardio': 'Disponibile nei programmi iniziali',
   'exerciseMuscles.title': 'Muscoli coinvolti',
   'exerciseMuscles.more': 'Maggiori dettagli',

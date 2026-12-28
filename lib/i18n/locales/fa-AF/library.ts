@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': 'پرس افقی',
+  'related.title': 'مشابه',
+  'related.motion': 'حرکت مشابه',
+  'related.muscles': 'همان عضلات، حرکت دیگر',
+  'related.only': 'فقط موارد موجود',
+  'related.available': 'موجود',
+  'related.unknown': 'تأیید نشده',
+  'related.intro':
+    'تمرین‌های مشابه را ببینید. هیچ تمرینی به‌صورت خودکار تبدیل نمی‌شود.',
   'library.programCardio': 'در پلان‌های آغازین موجود است',
   'exerciseMuscles.title': 'عضلات درگیر',
   'exerciseMuscles.more': 'جزئیات بیشتر',

@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': 'Гарызантальны жым',
+  'related.title': 'Падобныя',
+  'related.motion': 'Падобны рух',
+  'related.muscles': 'Тыя ж мышцы, іншы рух',
+  'related.only': 'Толькі даступныя',
+  'related.available': 'Даступна',
+  'related.unknown': 'Не пацверджана',
+  'related.intro':
+    'Паглядзіце падобныя практыкаванні. Нічога не замяняецца аўтаматычна.',
   'library.programCardio': 'Даступна ў пачатковых праграмах',
   'exerciseMuscles.title': 'Мышцы ў практыкаванні',
   'exerciseMuscles.more': 'Больш падрабязна',

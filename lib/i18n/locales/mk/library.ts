@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'Хоризонтален потисок',
+  'related.title': 'Слични',
+  'related.motion': 'Слично движење',
+  'related.muscles': 'Исти мускули, друго движење',
+  'related.only': 'Само достапни',
+  'related.available': 'Достапно',
+  'related.unknown': 'Непотврдено',
+  'related.intro': 'Разгледајте слични вежби. Ништо не се заменува автоматски.',
   'library.programCardio': 'Достапно во почетните програми',
   'exerciseMuscles.title': 'Мускули што работат',
   'exerciseMuscles.more': 'Повеќе детали',

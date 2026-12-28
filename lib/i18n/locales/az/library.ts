@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'Üfüqi itələmə',
+  'related.title': 'Oxşar',
+  'related.motion': 'Oxşar hərəkət',
+  'related.muscles': 'Eyni əzələlər, fərqli hərəkət',
+  'related.only': 'Yalnız mövcud olanlar',
+  'related.available': 'Mövcuddur',
+  'related.unknown': 'Təsdiqlənməyib',
+  'related.intro': 'Oxşar məşqlərə baxın. Heç nə avtomatik əvəz edilmir.',
   'library.programCardio': 'Başlanğıc proqramlarında mövcuddur',
   'exerciseMuscles.title': 'İşləyən əzələlər',
   'exerciseMuscles.more': 'Ətraflı',

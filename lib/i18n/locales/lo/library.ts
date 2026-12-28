@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'ດັນຕາມແນວນອນ',
+  'related.title': 'ຄ້າຍກັນ',
+  'related.motion': 'ການເຄື່ອນໄຫວຄ້າຍກັນ',
+  'related.muscles': 'ກ້າມຊີ້ນດຽວກັນ ທ່າຕ່າງກັນ',
+  'related.only': 'ສະເພາະທີ່ໃຊ້ໄດ້',
+  'related.available': 'ໃຊ້ໄດ້',
+  'related.unknown': 'ຍັງບໍ່ຢືນຢັນ',
+  'related.intro': 'ເບິ່ງທ່າທີ່ຄ້າຍກັນ. ບໍ່ມີການປ່ຽນທ່າອັດຕະໂນມັດ.',
   'library.programCardio': 'ມີໃນໂປຣແກຣມສຳລັບຜູ້ເລີ່ມຕົ້ນ',
   'exerciseMuscles.title': 'ກ້າມຊີ້ນທີ່ໃຊ້',
   'exerciseMuscles.more': 'ລາຍລະອຽດເພີ່ມເຕີມ',

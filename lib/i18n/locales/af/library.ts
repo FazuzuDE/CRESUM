@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': 'Horisontale stoot',
+  'related.title': 'Verwant',
+  'related.motion': 'Soortgelyke beweging',
+  'related.muscles': 'Dieselfde spiere, ander beweging',
+  'related.only': 'Slegs beskikbaar',
+  'related.available': 'Beskikbaar',
+  'related.unknown': 'Onbevestig',
+  'related.intro':
+    'Bekyk soortgelyke oefeninge. Niks word outomaties vervang nie.',
   'library.programCardio': 'Beskikbaar in beginnersprogramme',
   'exerciseMuscles.title': 'Spiere wat werk',
   'exerciseMuscles.more': 'Meer besonderhede',

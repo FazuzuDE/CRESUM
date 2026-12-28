@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': '수평 밀기',
+  'related.title': '관련 운동',
+  'related.motion': '비슷한 동작',
+  'related.muscles': '같은 근육, 다른 동작',
+  'related.only': '가능한 운동만',
+  'related.available': '가능',
+  'related.unknown': '미확인',
+  'related.intro':
+    '비슷한 운동을 살펴보세요. 운동이 자동으로 교체되지 않습니다.',
   'library.programCardio': '스타터 프로그램에서 이용 가능',
   'exerciseMuscles.title': '사용 근육',
   'exerciseMuscles.more': '자세히 보기',

@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'ހުރަސްކޮށް ފުޝްކުރުން',
+  'related.title': 'އެއްގޮތް',
+  'related.motion': 'އެއްގޮތް ހަރަކާތް',
+  'related.muscles': 'އެ މަސްތައް، ތަފާތު ހަރަކާތް',
+  'related.only': 'ލިބެން ހުރި އެކަނި',
+  'related.available': 'ލިބެން ހުރި',
+  'related.unknown': 'ކަށަވަރު ނުވޭ',
+  'related.intro': 'އެއްގޮތް ކަސްރަތުތައް ބައްލަވާ. އޮޓޯއިން ބަދަލެއް ނުވޭ.',
   'library.programCardio': 'ސްޓާޓަރ ޕްރޮގްރާމްތަކުގައި ލިބެން ހުރެއެވެ',
   'exerciseMuscles.title': 'މަސައްކަތްކުރާ މަސްތަކެވެ',
   'exerciseMuscles.more': 'އިތުރު ތަފްސީލް',

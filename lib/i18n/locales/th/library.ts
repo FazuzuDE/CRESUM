@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'ดันแนวนอน',
+  'related.title': 'คล้ายกัน',
+  'related.motion': 'การเคลื่อนไหวคล้ายกัน',
+  'related.muscles': 'กล้ามเนื้อเดียวกัน ท่าเคลื่อนไหวต่างกัน',
+  'related.only': 'เฉพาะที่ใช้ได้',
+  'related.available': 'ใช้ได้',
+  'related.unknown': 'ยังไม่ยืนยัน',
+  'related.intro': 'ดูท่าออกกำลังกายที่คล้ายกัน ระบบจะไม่เปลี่ยนท่าโดยอัตโนมัติ',
   'library.programCardio': 'ใช้ได้ในโปรแกรมเริ่มต้น',
   'exerciseMuscles.title': 'กล้ามเนื้อที่ใช้',
   'exerciseMuscles.more': 'รายละเอียดเพิ่มเติม',

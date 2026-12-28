@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'অনুভূমিক ধাক্কা',
+  'related.title': 'অনুরূপ',
+  'related.motion': 'একই রকম নড়াচড়া',
+  'related.muscles': 'একই পেশি, ভিন্ন নড়াচড়া',
+  'related.only': 'শুধু উপলব্ধ',
+  'related.available': 'উপলব্ধ',
+  'related.unknown': 'অনিশ্চিত',
+  'related.intro': 'অনুরূপ ব্যায়াম দেখুন। কোনো ব্যায়াম স্বয়ংক্রিয়ভাবে বদলায় না।',
   'library.programCardio': 'প্রারম্ভিক প্রোগ্রামে উপলব্ধ',
   'exerciseMuscles.title': 'কাজ করা পেশি',
   'exerciseMuscles.more': 'আরও বিস্তারিত',

@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': 'Горизонтальний жим',
+  'related.title': 'Схожі',
+  'related.motion': 'Схожий рух',
+  'related.muscles': 'Ті самі м’язи, інший рух',
+  'related.only': 'Лише доступні',
+  'related.available': 'Доступно',
+  'related.unknown': 'Не підтверджено',
+  'related.intro':
+    'Перегляньте схожі вправи. Нічого не замінюється автоматично.',
   'library.programCardio': 'Доступно в стартових програмах',
   'exerciseMuscles.title': 'Задіяні м’язи',
   'exerciseMuscles.more': 'Докладніше',

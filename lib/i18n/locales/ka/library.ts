@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'ჰორიზონტალური ბიძგი',
+  'related.title': 'მსგავსი',
+  'related.motion': 'მსგავსი მოძრაობა',
+  'related.muscles': 'იგივე კუნთები, სხვა მოძრაობა',
+  'related.only': 'მხოლოდ ხელმისაწვდომი',
+  'related.available': 'ხელმისაწვდომია',
+  'related.unknown': 'დაუდასტურებელია',
+  'related.intro': 'ნახეთ მსგავსი ვარჯიშები. ავტომატურად არაფერი იცვლება.',
   'library.programCardio': 'ხელმისაწვდომია დამწყებთა პროგრამებში',
   'exerciseMuscles.title': 'მომუშავე კუნთები',
   'exerciseMuscles.more': 'დამატებითი დეტალები',

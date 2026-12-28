@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': 'Gwthiad llorweddol',
+  'related.title': 'Tebyg',
+  'related.motion': 'Symudiad tebyg',
+  'related.muscles': 'Yr un cyhyrau, symudiad gwahanol',
+  'related.only': 'Dim ond y rhai sydd ar gael',
+  'related.available': 'Ar gael',
+  'related.unknown': 'Heb gadarnhad',
+  'related.intro':
+    'Gweld ymarferion tebyg. Ni chaiff dim ei ddisodli’n awtomatig.',
   'library.programCardio': 'Ar gael mewn rhaglenni cychwynnol',
   'exerciseMuscles.title': 'Cyhyrau gweithio',
   'exerciseMuscles.more': 'Mwy o fanylion',

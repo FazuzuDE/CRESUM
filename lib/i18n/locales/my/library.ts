@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'အလျားလိုက် တွန်းခြင်း',
+  'related.title': 'ဆင်တူ',
+  'related.motion': 'ဆင်တူသော လှုပ်ရှားမှု',
+  'related.muscles': 'ကြွက်သားတူ၊ လှုပ်ရှားမှုကွဲ',
+  'related.only': 'ရနိုင်သည်များသာ',
+  'related.available': 'ရနိုင်သည်',
+  'related.unknown': 'မအတည်ပြုရသေးပါ',
+  'related.intro': 'ဆင်တူသော လေ့ကျင့်ခန်းများကို ကြည့်ပါ။ အလိုအလျောက် အစားမထိုးပါ။',
   'library.programCardio': 'အစပြုအစီအစဉ်များတွင် ရနိုင်သည်',
   'exerciseMuscles.title': 'အလုပ်လုပ်သော ကြွက်သားများ',
   'exerciseMuscles.more': 'အသေးစိတ် ကြည့်ရန်',

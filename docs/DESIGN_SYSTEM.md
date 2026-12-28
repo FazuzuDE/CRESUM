@@ -524,6 +524,13 @@ Preserve the existing glass dock, fixed header, V7 controls and shared Wheel/Key
 
 ## Exercise library actions
 
+In Profile browsing only, add Related to the existing detail tabs. Preserve
+the title, thumbnail, header actions and original Technique and Statistics
+content. Use the shared switch with a full-row target, the gym inventory,
+two movement groups and exact START artwork. Keep status text visible beside
+the color marker. Hide empty groups and leave the switch reachable when no
+results remain. Related children omit editing and selection controls.
+
 Use the V7 contour for adding or selecting an exercise in the library and at
 the top of its detail sheet. The two opposite corners and plus use the approved
 wordmark ink (#171D27 in light appearance). On press, close the slanted outline

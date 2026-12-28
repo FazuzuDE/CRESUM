@@ -1,5 +1,11 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-28 — C28-02 Library discovery (#684)
+
+Review [Related](PRODUCT.md#exercise-library) against the approved references.
+Native sheet dismissal, hardware Back, large text and assistive technology
+remain device acceptance work.
+
 ## 2026-12-28 — Raw Gym V11 live set gestures and review (#678)
 
 Follow-up to #675. Verify confirmed reopening in the Raw live list, including

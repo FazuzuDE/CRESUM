@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': 'Horizontaal duwen',
+  'related.title': 'Verwant',
+  'related.motion': 'Vergelijkbare beweging',
+  'related.muscles': 'Dezelfde spieren, andere beweging',
+  'related.only': 'Alleen beschikbare',
+  'related.available': 'Beschikbaar',
+  'related.unknown': 'Onbevestigd',
+  'related.intro':
+    'Bekijk vergelijkbare oefeningen. Er wordt niets automatisch vervangen.',
   'library.programCardio': "Beschikbaar in startprogramma's",
   'exerciseMuscles.title': 'Werkspieren',
   'exerciseMuscles.more': 'Meer details',

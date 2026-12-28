@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': 'Empurrar na horizontal',
+  'related.title': 'Semelhantes',
+  'related.motion': 'Movimento semelhante',
+  'related.muscles': 'Mesmos músculos, outro movimento',
+  'related.only': 'Apenas disponíveis',
+  'related.available': 'Disponível',
+  'related.unknown': 'Por confirmar',
+  'related.intro':
+    'Explore exercícios semelhantes. Não há substituições automáticas.',
   'library.programCardio': 'Disponível em programas iniciais',
   'exerciseMuscles.title': 'Músculos trabalhados',
   'exerciseMuscles.more': 'Mais detalhes',

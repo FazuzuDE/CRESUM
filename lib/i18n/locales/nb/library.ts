@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'Horisontalt press',
+  'related.title': 'Lignende',
+  'related.motion': 'Lignende bevegelse',
+  'related.muscles': 'Samme muskler, annen bevegelse',
+  'related.only': 'Kun tilgjengelige',
+  'related.available': 'Tilgjengelig',
+  'related.unknown': 'Ikke bekreftet',
+  'related.intro': 'Se lignende øvelser. Ingenting erstattes automatisk.',
   'library.programCardio': 'Tilgjengelig i startprogrammene',
   'exerciseMuscles.title': 'Muskler i bruk',
   'exerciseMuscles.more': 'Flere detaljer',

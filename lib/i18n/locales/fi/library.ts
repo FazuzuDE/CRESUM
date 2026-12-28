@@ -1,4 +1,13 @@
 export default {
+  'related.horizontal': 'Vaakasuuntainen työntö',
+  'related.title': 'Vastaavat',
+  'related.motion': 'Samankaltainen liike',
+  'related.muscles': 'Samat lihakset, eri liike',
+  'related.only': 'Vain saatavilla olevat',
+  'related.available': 'Saatavilla',
+  'related.unknown': 'Ei vahvistettu',
+  'related.intro':
+    'Tutustu vastaaviin harjoitteisiin. Mitään ei korvata automaattisesti.',
   'library.programCardio': 'Saatavilla aloitusohjelmissa',
   'exerciseMuscles.title': 'Työskentelevät lihakset',
   'exerciseMuscles.more': 'Lisätietoja',

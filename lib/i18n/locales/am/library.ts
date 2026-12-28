@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'አግድም መግፋት',
+  'related.title': 'ተመሳሳይ',
+  'related.motion': 'ተመሳሳይ እንቅስቃሴ',
+  'related.muscles': 'ተመሳሳይ ጡንቻዎች፣ የተለየ እንቅስቃሴ',
+  'related.only': 'የሚገኙት ብቻ',
+  'related.available': 'ይገኛል',
+  'related.unknown': 'አልተረጋገጠም',
+  'related.intro': 'ተመሳሳይ ልምምዶችን ይመልከቱ። ምንም በራስ ሰር አይተካም።',
   'library.programCardio': 'በመነሻ ፕሮግራሞች ውስጥ ይገኛል',
   'exerciseMuscles.title': 'የሚሠሩ ጡንቻዎች',
   'exerciseMuscles.more': 'ተጨማሪ ዝርዝሮች',

@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'דחיפה אופקית',
+  'related.title': 'דומים',
+  'related.motion': 'תנועה דומה',
+  'related.muscles': 'אותם שרירים, תנועה שונה',
+  'related.only': 'זמינים בלבד',
+  'related.available': 'זמין',
+  'related.unknown': 'לא מאומת',
+  'related.intro': 'אפשר לעיין בתרגילים דומים. אין החלפה אוטומטית.',
   'library.programCardio': 'זמין בתוכניות למתחילים',
   'exerciseMuscles.title': 'שרירים פעילים',
   'exerciseMuscles.more': 'פרטים נוספים',

@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': '水平推举',
+  'related.title': '相似动作',
+  'related.motion': '相似的动作模式',
+  'related.muscles': '相同肌群，不同动作',
+  'related.only': '仅显示可用项',
+  'related.available': '可用',
+  'related.unknown': '未确认',
+  'related.intro': '查看相似练习。不会自动替换任何练习。',
   'library.programCardio': '可在入门计划中使用',
   'exerciseMuscles.title': '参与肌群',
   'exerciseMuscles.more': '更多详情',

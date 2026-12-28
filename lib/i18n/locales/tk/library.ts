@@ -1,4 +1,12 @@
 export default {
+  'related.horizontal': 'Keseligine itermek',
+  'related.title': 'Meňzeş',
+  'related.motion': 'Meňzeş hereket',
+  'related.muscles': 'Şol bir myşsalar, başga hereket',
+  'related.only': 'Diňe elýeterliler',
+  'related.available': 'Elýeterli',
+  'related.unknown': 'Tassyklanmady',
+  'related.intro': 'Meňzeş maşklary görüň. Hiç zat awtomatik çalşylmaýar.',
   'library.programCardio': 'Başlangyç maksatnamalarynda elýeterli',
   'exerciseMuscles.title': 'Işleýän myşsalar',
   'exerciseMuscles.more': 'Has giňişleýin',
