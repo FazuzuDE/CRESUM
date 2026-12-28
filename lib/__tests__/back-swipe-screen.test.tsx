@@ -164,10 +164,12 @@ it.each([
       view.root
         .findAllByType(AppButton)
         .find((node: any) => node.props.title === label)!;
-    const buttonFill = (label: string) =>
-      StyleSheet.flatten(
-        button(label).find(isPressable).props.style({ pressed: false }),
+    const buttonFill = (label: string) => {
+      const { style } = button(label).find(isPressable).props;
+      return StyleSheet.flatten(
+        typeof style === 'function' ? style({ pressed: false }) : style,
       ).backgroundColor;
+    };
     try {
       const indicator = view.root.findByType(SlidingSelection);
       expect(indicator.props.color).toBe(colors.primaryTint);

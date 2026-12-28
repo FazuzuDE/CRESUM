@@ -117,6 +117,7 @@ export function AccountDeletionSection({
             <>
               <AppButton
                 title={recovery ? t('deletion.retry') : t('deletion.delete')}
+                opensConfirmation
                 destructive
                 secondary
                 presentation="text"

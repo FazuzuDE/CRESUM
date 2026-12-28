@@ -1,4 +1,7 @@
-import { KeyboardModalHost } from './KeyboardControlsContext';
+import {
+  KeyboardModalHost,
+  KeyboardFocusLayer,
+} from './KeyboardControlsContext';
 import { forwardRef, useContext } from 'react';
 import {
   Modal as NativeModal,
@@ -49,6 +52,7 @@ export const LocalizedTextInput = forwardRef<
   TextInputProps
 >(function LocalizedTextInput(props, ref) {
   const direction = useLayoutDirection();
+  const focusLayer = useContext(KeyboardFocusLayer);
   const numeric =
     ['numeric', 'decimal-pad', 'number-pad', 'phone-pad'].includes(
       props.keyboardType ?? '',
@@ -63,6 +67,10 @@ export const LocalizedTextInput = forwardRef<
     <NativeTextInput
       {...props}
       ref={ref}
+      onFocus={(event) => {
+        focusLayer?.();
+        props.onFocus?.(event);
+      }}
       onChangeText={
         props.onChangeText
           ? (value) =>

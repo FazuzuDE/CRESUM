@@ -567,6 +567,7 @@ function RangeEditor({
           </View>
         ) : (
           <AppButton
+            opensConfirmation
             destructive
             secondary
             title={

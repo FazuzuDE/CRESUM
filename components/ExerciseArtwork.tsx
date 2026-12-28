@@ -22,16 +22,20 @@ import { useExerciseCharacter } from './ExerciseCharacterProvider';
 export function ExerciseArtwork({
   imageKey,
   size = 56,
+  startOnly = false,
 }: {
   imageKey: string;
   size?: number;
+  startOnly?: boolean;
 }) {
   const colors = useAppColors();
   const s = useStyles();
   const { t, locale } = useLocalization();
   const { model } = useExerciseCharacter();
   const name = catalogLabel(locale, 'exercise', imageKey, imageKey);
-  const thumbnail = resolveNeutralExerciseThumbnail(imageKey, model);
+  const thumbnail = startOnly
+    ? undefined
+    : resolveNeutralExerciseThumbnail(imageKey, model);
   const source = thumbnail ?? resolveExerciseArtwork(imageKey, 'start', model);
   const frame = thumbnail
     ? undefined

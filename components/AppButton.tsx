@@ -1,3 +1,4 @@
+import { SlideConfirm } from './SlideConfirm';
 import {
   createThemedStyles,
   useAppColors,
@@ -35,6 +36,8 @@ export function AppButton({
   selected,
   checked,
   destructive = false,
+  opensConfirmation = false,
+  expanded,
   presentation = 'button',
   neutralText = false,
   wordmark = false,
@@ -61,6 +64,8 @@ export function AppButton({
   selected?: boolean;
   checked?: boolean;
   destructive?: boolean;
+  opensConfirmation?: boolean;
+  expanded?: boolean;
   presentation?: 'button' | 'row' | 'text' | 'choice' | 'settings';
   neutralText?: boolean;
   wordmark?: boolean;
@@ -70,6 +75,14 @@ export function AppButton({
   const colors = useAppColors();
   const { palette, customization } = useAppTheme();
   const s = useStyles();
+  if (destructive && !opensConfirmation)
+    return (
+      <SlideConfirm
+        title={accessibilityLabel ?? title}
+        onConfirm={onPress}
+        disabled={disabled}
+      />
+    );
   const schedule = presentation === 'row' && !!detail;
   const settings = presentation === 'settings';
   const choice = presentation === 'choice';
@@ -80,6 +93,7 @@ export function AppButton({
       accessibilityState={{
         disabled,
         ...(checked === undefined ? {} : { checked }),
+        ...(expanded === undefined ? {} : { expanded }),
         ...(selected === undefined ? {} : { selected }),
       }}
       disabled={disabled}
@@ -189,7 +203,13 @@ export function AppButton({
       presentation === 'row' ||
       (choice && selected === undefined && detail) ? (
         <Ionicons
-          name="chevron-forward"
+          name={
+            expanded === undefined
+              ? 'chevron-forward'
+              : expanded
+                ? 'chevron-up'
+                : 'chevron-down'
+          }
           size={20}
           color={colors.primary}
           accessible={false}

@@ -671,13 +671,16 @@ it('uses the selected V7 action to remove from the active workout with three cho
   act(() => remove()!.props.onPress());
   expect(findPressable(view, 'Remove without saving')).toBeDefined();
   await act(async () => {
-    await findPressable(view, 'Cancel')!.props.onPress();
+    await view.root
+      .findAllByType(AppButton)
+      .find((b: any) => b.props.title === 'Cancel' && b.props.swipeBack)
+      .props.onPress();
   });
   expect(removeExercises).not.toHaveBeenCalled();
 
   act(() => remove()!.props.onPress());
   await act(async () => {
-    await findPressable(view, 'Save and remove')!.props.onPress();
+    await findPressable(view, 'Save and remove')!.props.onAccessibilityTap();
   });
   expect(removeExercises).toHaveBeenCalledWith(initial.id, [exercise.id], true);
   expect(view.root.findByType(ExerciseLibrary).props.visible).toBe(true);

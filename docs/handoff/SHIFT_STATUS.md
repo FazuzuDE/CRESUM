@@ -1,5 +1,17 @@
 # CRESUM shift status
 
+## 2026-12-27 — Agent B · Profile gyms #665
+
+[Issue #665](https://github.com/FazuzuDE/CRESUM/issues/665) on
+`work/issue-665` integrates #666, #668 and #671. Exact develop
+`f5e382084ff5fdc0467514f315a428ed7d0e2c05` passed
+[13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/52120937669).
+Reuse the integrated native guard. Owner approved the slider and revised library-style editor.
+Agent B aligns draft #672 with the three supplied references after
+[13/13 on d2b0197c](https://github.com/FazuzuDE/CRESUM/actions/runs/52130726985).
+Repeat CI for the updated source. [Verification and remaining checks](GYM-665.md).
+Lead reviews the stamped candidate. Keep #669 independent.
+
 ## 2026-12-27 — Native gym host guard, isolated from #665
 
 [#668](https://github.com/FazuzuDE/CRESUM/pull/668) merged at

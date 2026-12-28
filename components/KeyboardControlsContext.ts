@@ -6,3 +6,7 @@ export const KeyboardModalHost = createContext<
 >(null);
 
 export const KeyboardControlsInset = createContext(0);
+
+export const KeyboardFocusLayer = createContext<(() => void) | undefined>(
+  undefined,
+);

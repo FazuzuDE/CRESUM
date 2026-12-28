@@ -341,6 +341,7 @@ function DeloadWeekForm({
       {existing && week.weekIndex >= current.weekIndex ? (
         <AppButton
           title={t('deload.remove')}
+          opensConfirmation={!clearing}
           destructive
           disabled={busy}
           onPress={() => (clearing ? void save(true) : setClearing(true))}

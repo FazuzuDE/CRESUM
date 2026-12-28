@@ -1,5 +1,6 @@
 import { GymHeader, GymFooter, RawGym } from './RawGym';
 import { gymHistorySet, type GymHistoryMode } from '@/lib/gym-history';
+import { SlideConfirm } from './SlideConfirm';
 import { gymStep, gymPlates, gymSetting } from '@/lib/gym-profiles';
 import { PlanLauncher, type StartPrepared } from './PreWorkoutPlan';
 import { WeightStepControls } from './WeightStepControls';
@@ -733,11 +734,7 @@ export function Workout({
     const ids = matches.map((entry) => entry.id);
     if (!ids.length) return;
     const name = catalogLabel(locale, 'exercise', item.id, item.name);
-    if (matches.some(hasExerciseProgress)) {
-      setRemoval({ sessionId: session.id, ids, name });
-    } else {
-      void removeExercises(session.id, ids, false);
-    }
+    setRemoval({ sessionId: session.id, ids, name });
   };
   const applyAlternative = async (
     candidate: LibraryExercise,
@@ -815,6 +812,17 @@ export function Workout({
       </ContentScrollView>
     </GlassDialog>
   ) : undefined;
+  const removalHasProgress =
+    !!removal &&
+    session.exercises.some(
+      (entry) => removal.ids.includes(entry.id) && hasExerciseProgress(entry),
+    );
+  const confirmRemoval = async (save: boolean) => {
+    if (!removal || busy || removal.sessionId !== session.id) return;
+    if (await removeExercises?.(removal.sessionId, removal.ids, save))
+      setRemoval(undefined);
+    else setRemoval({ ...removal, failed: true });
+  };
   const removalDialog =
     removal?.sessionId === session.id ? (
       <GlassDialog
@@ -826,45 +834,37 @@ export function Workout({
           <Text style={s.heading}>
             {t('library.removeQuestion', { name: removal.name })}
           </Text>
-          <Text style={s.previous}>{t('library.removeWarning')}</Text>
-          {removal.failed ? (
+          {removalHasProgress && (
+            <Text style={s.previous}>{t('library.removeWarning')}</Text>
+          )}
+          {removal.failed && (
             <Text accessibilityRole="alert" style={s.error}>
               {t('error.workoutOperation')}
             </Text>
-          ) : null}
-          {(
-            [
-              'common.cancel',
-              'library.saveAndRemove',
-              'library.discardAndRemove',
-            ] as const
-          ).map((key) => (
-            <ExerciseLibraryAction
-              key={key}
-              showIcon={false}
-              selected={false}
-              toggle={false}
-              unavailable={busy}
-              label={t(key)}
-              accessibilityLabel={t(key)}
-              onPress={async () => {
-                if (busy) return;
-                if (key === 'common.cancel') {
-                  setRemoval(undefined);
-                } else if (
-                  await removeExercises?.(
-                    removal.sessionId,
-                    removal.ids,
-                    key === 'library.saveAndRemove',
-                  )
-                ) {
-                  setRemoval(undefined);
-                } else {
-                  setRemoval({ ...removal, failed: true });
-                }
-              }}
+          )}
+          {removalHasProgress && (
+            <SlideConfirm
+              title={t('library.saveAndRemove')}
+              disabled={busy}
+              onConfirm={() => void confirmRemoval(true)}
             />
-          ))}
+          )}
+          <SlideConfirm
+            title={
+              removalHasProgress
+                ? t('library.discardAndRemove')
+                : t('templates.delete')
+            }
+            disabled={busy}
+            onConfirm={() => void confirmRemoval(false)}
+          />
+          <AppButton
+            secondary
+            swipeBack
+            title={t('common.cancel')}
+            disabled={busy}
+            onPress={() => setRemoval(undefined)}
+          />
         </ContentScrollView>
       </GlassDialog>
     ) : null;
@@ -2287,6 +2287,7 @@ export function Workout({
             {discard ? (
               <AppButton
                 title={t('workout.discard')}
+                opensConfirmation
                 destructive
                 presentation="text"
                 disabled={busy}
@@ -2307,6 +2308,7 @@ export function Workout({
         visible={removeIndex !== null}
         title={t('workout.removeTitle')}
         message={t('workout.removeMessage')}
+        destructive
         confirmLabel={t('workout.removeConfirm')}
         cancelLabel={t('workout.keepSet')}
         onCancel={() => setRemoveIndex(null)}
@@ -2576,6 +2578,7 @@ export function Workout({
                   );
                   return (
                     <ExerciseLibraryAction
+                      techniqueAdd
                       label={t(selected ? 'library.added' : 'library.add')}
                       accessibilityLabel={t(
                         selected ? 'library.removeName' : 'library.addName',

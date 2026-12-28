@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-12-27 — Profile gyms and input safety (#665)
+
+Use the existing profile ID and verified write path. The optional group
+label on GymProfile supports filtering and reuse across gyms with no
+separate index or migration. The existing settings map stores exercise
+notes and must not be used for group metadata. Only a weight action may
+replace the stored presets. Retain the native host guard from #671.
+
 ## 2026-12-27 — Isolate native gym picker crash (#670)
 
 Owner approved the DOM host guard separately from the broader Profile gym
