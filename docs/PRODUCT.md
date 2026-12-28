@@ -1,5 +1,20 @@
 # CRESUM — Product Definition
 
+## 2026-12-28 — Approved competitive follow-up
+
+The owner approved eight acceptance refinements (C28-01–C28-08):
+
+- P0: upgrade durability regression coverage for active workouts, history,
+  preferences and local data.
+- P1: Library alternatives, opt-in progression for custom programs, planned
+  exercise slots resolved during workouts, comparable relative-strength
+  research and incomplete-set review at finish.
+- P2: comparable fixed-distance cardio records and configurable week start.
+
+Extend existing workstreams rather than duplicate implementations. See the
+[acceptance criteria](COMPETITIVE_ACCEPTANCE_DEC28.md). Approval does not
+establish implementation, device acceptance or release.
+
 ## 2026-12-27 — Profile gyms and input safety (#665)
 
 Profile and exercise equipment use the same local gyms, selected ID and order.
