@@ -1,13 +1,5 @@
 # CRESUM Decision Log
 
-## 2026-12-28 — Raw Gym V11 completed set review (#678)
-
-Apply the latest accepted reference for each shared control. Preserve the
-28 December live screen from #675 and the active ruler and Back behavior
-from #674. Restore the interactive concept's explicit reopen action for a
-checked set within the active session. Keep inputs locked until confirmation,
-then use the existing verified set write. Device acceptance remains open.
-
 ## 2026-12-28 — Competitive Roadmap refinement (#676)
 
 The owner approved C28-01 through C28-08: P0 upgrade durability; P1 Library alternatives, opt-in progression for user-authored programs, planned slots resolved explicitly during the workout, relative strength research and incomplete-set review; P2 fixed-distance cardio records and first-day-of-week preference. Keep all existing Core safeguards and extend the corresponding workstreams without duplicate systems. Research is not an implemented metric; unknown values stay unknown. See [checklist and gates](COMPETITIVE_ACCEPTANCE_DEC28.md), [Roadmap](ROADMAP.md#2026-12-28--approved-competitive-follow-up-676) and [delivery index](COMPETITIVE_DELIVERY_STATUS.md). No runtime, visual, entitlement, store or external-service change is authorized by this documentation slice.
@@ -28,6 +20,21 @@ HTMLElement check without browser listener methods. Bind touchmove only
 on web with both callable listener methods, retain the native gesture
 recognizer and existing web cleanup. No visual or persistence change.
 Preserve Agent B's branch and separate visual acceptance.
+
+## 2026-12-28 — Raw Gym V11 live set gestures and review (#678)
+
+Apply the latest accepted reference for each shared control. Preserve the
+28 December live screen from #675 and the active ruler and Back behavior
+from #674. Restore the interactive concept's explicit reopen action for a
+checked set within the active session. Keep inputs locked until confirmation,
+then use the existing verified set write. Device acceptance remains open.
+
+The owner approved live gestures and made the entire completed row a
+single review target, including the green check. Use the same movement,
+copy, deletion and stale-write guards as the plan editor. Copy the values
+visible on the active card, including a suggestion. The shared destructive
+slider protects deletion from either entry point. Offer one-step undo for
+list edits. Do not silently unlock a recorded result on a swipe.
 
 ## 2026-12-27 — Raw live gym and set comparison (#673)
 

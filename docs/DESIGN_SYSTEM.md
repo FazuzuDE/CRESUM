@@ -1,14 +1,5 @@
 # CRESUM Design System v1.0
 
-## 2026-12-28 — Raw Gym V11 completed set review (#678)
-
-Keep the accepted [Raw live layout](handoff/VISUAL_GALLERY.md) and filled
-checkmark. The full completed row opens the shared confirmation dialog
-with its warm-up or working ordinal and localized recorded result. Cancel,
-backdrop and Back leave the record locked. Explicit confirmation reveals
-that same row in the existing active card. The ruler, step editor, previous
-result mode and plan retain their latest independent interaction rules.
-
 ## 2026-12-27 — Profile gyms and input safety (#665)
 
 Hold any gym in Profile or the exercise picker to show a removal cross,
@@ -24,6 +15,25 @@ reference is superseded. [Review status](handoff/GYM-665.md).
 ## 2026-12-27 — CSV identity review (#646)
 
 Keep mapping on the existing screen and use an explicit comparison step only for ambiguous incoming records. Saved identity and facts remain read-only; incoming choice radios are outlined with the current theme accent, and Continue remains disabled until every group is resolved. Uncertain changed groups show a disabled Add separately option and an explanatory note. Preserve the current navigation dock and usable controls at 320–398 pt, RTL, localized copy and no automatic save.
+
+## 2026-12-28 — Raw Gym V11 live set gestures and review (#678)
+
+Keep the accepted [Raw live layout](handoff/VISUAL_GALLERY.md) and filled
+checkmark. The full completed row opens the shared confirmation dialog
+with its warm-up or working ordinal and localized recorded result. Cancel,
+backdrop and Back leave the record locked. Explicit confirmation reveals
+that same row in the existing active card. The ruler, step editor, previous
+result mode and plan retain their latest independent interaction rules.
+
+Reuse the plan row detector in the live list. A horizontal drag of 54 pt
+copies to the right or requests deletion to the left. Hold an editable row
+for 420 ms to compact the list, show crosses, move handles and Done, and
+allow vertical movement within the unfinished group. Respect reduced motion
+and keep completed rows still. Pause list scrolling only during a lift.
+Expose equivalent accessibility actions. Show Undo only for the current
+list change. Keep the approved idle layout unchanged. Web confirmation
+dialogs pass the locale direction through to the slider so its thumb starts
+on the same edge as the gesture in both LTR and RTL.
 
 ## 2026-12-27 — Raw live gym and set comparison (#673)
 
@@ -203,10 +213,10 @@ filled accent. The equipment picker uses a checklist, a library action,
 leading artwork and circular selection.
 
 Share the workout row interaction across set and equipment lists. Hold
-to lift, drag vertically and release to move. A left swipe reveals Delete
-and requires a tap. A right swipe copies eligible set values. Keep menu
-alternatives for precise moves and non-gesture access. A downward header
-swipe returns one level.
+to lift, drag vertically and release to move. A left swipe reveals Delete.
+Confirm set deletion with the shared slider. A right swipe copies eligible
+set values. Keep menu alternatives for precise moves and non-gesture access.
+A downward header swipe returns one level.
 
 ## 2026-12-21 — Raw plate ranges and extra load
 

@@ -516,3 +516,31 @@ it('reopens only the reviewed row, preserving exact input, other drafts and unre
   ])
     expect(reopenGymSet(changed, s.id, e, 1)).toBe(changed);
 });
+
+it('copies the visible suggestion in either direction without rewriting the source or a recorded set', () => {
+  const s = fixture();
+  const e = s.exercises[0];
+  e.sets = ['a', 'b', 'c', 'd'].map((id, i) => ({
+    id,
+    weight: '12',
+    reps: '7',
+    ...(i === 3 ? { completedAt: 1 } : {}),
+  }));
+  const display = { weight: '20.46165665', reps: '8' };
+  const changed = changePlan(s, {
+    kind: 'copy',
+    index: 1,
+    displayed: display,
+  })!;
+  expect(changed.sets[0]).toMatchObject({ ...display, entered: true });
+  expect(changed.sets[2]).toMatchObject({ ...display, entered: true });
+  expect(changed.sets[1]).toEqual(e.sets[1]);
+  expect(changed.sets[3]).toEqual(e.sets[3]);
+  expect(
+    changePlan(s, {
+      kind: 'copy',
+      index: 1,
+      displayed: { ...display, reps: '0' },
+    }),
+  ).toBeUndefined();
+});

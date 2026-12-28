@@ -249,6 +249,11 @@ export function Workout({
   const [plateSetups, setPlateSetups] = useState<
     Partial<Record<string, PlateSetup>>
   >({});
+  const [listEdit, setListEdit] = useState<{
+    sessionId: string;
+    exerciseId: string;
+    held: boolean;
+  }>();
   const [stackFor, openStack] = useState<string>();
   const [showOverview, setShowOverview] = useState(false);
   const [now, setNow] = useState(Date.now());
@@ -373,6 +378,16 @@ export function Workout({
       subscription.remove();
     };
   }, [session?.id, deadline]);
+  if (
+    listEdit &&
+    (listEdit.sessionId !== session?.id ||
+      listEdit.exerciseId !==
+        session?.exercises[session.currentExerciseIndex]?.id ||
+      showOverview ||
+      focusMode ||
+      !raw)
+  )
+    setListEdit(undefined);
   if (!session)
     return (
       <AppScrollView branded dockAware contentContainerStyle={s.content}>
@@ -2376,7 +2391,14 @@ export function Workout({
         hideScrollReturn={gym}
         safeAreaEdges={gym ? [] : undefined}
         workoutFooter={
-          gym && (nextSet >= 0 || rest > 0) ? (
+          gym && listEdit ? (
+            <AppButton
+              title={t('common.done')}
+              confirmMark
+              disabled={listEdit.held || busy}
+              onPress={() => setListEdit(undefined)}
+            />
+          ) : gym && (nextSet >= 0 || rest > 0) ? (
             <GymFooter
               title={t('entry.saveSet')}
               accessibilityLabel={t('workout.completeNamed', {
@@ -2402,7 +2424,7 @@ export function Workout({
         }
         focusMode={focus}
         ref={attachRef}
-        scrollEnabled={!dragging}
+        scrollEnabled={!dragging && !listEdit?.held}
         onScroll={onScroll}
         scrollEventThrottle={16}
         onLayout={onLayout}
@@ -2423,6 +2445,16 @@ export function Workout({
               </Text>
             ) : null}
             <RawGym
+              key={JSON.stringify([session.id, exercise.id])}
+              editingList={!!listEdit}
+              onLift={(held) =>
+                setListEdit({
+                  sessionId: session.id,
+                  exerciseId: exercise.id,
+                  held,
+                })
+              }
+              endEditing={() => setListEdit(undefined)}
               reveal={reveal}
               session={session}
               active={nextSet}

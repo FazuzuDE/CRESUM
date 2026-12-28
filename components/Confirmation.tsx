@@ -1,5 +1,9 @@
 import { createThemedStyles } from '@/components/AppThemeProvider';
-import { LocalizedText as Text } from '@/components/LayoutDirection';
+import { Platform } from 'react-native';
+import {
+  LocalizedText as Text,
+  useLayoutDirection,
+} from '@/components/LayoutDirection';
 import { ContentScrollView } from './ContentScrollView';
 import { GlassDialog } from './GlassDialog';
 import { spacing, typography } from '@/lib/theme';
@@ -37,6 +41,10 @@ export function Confirmation({
 }) {
   const s = useStyles();
   const { t } = useLocalization();
+  // Web resolves logical start/end from the portal's locale context. CSS
+  // direction alone leaves the thumb opposite the armed edge in RTL.
+  const direction = useLayoutDirection();
+  const webDirection = Platform.OS === 'web' ? { dir: direction } : {};
   return (
     <GlassDialog
       visible={visible}
@@ -46,7 +54,11 @@ export function Confirmation({
         if (!busy) onCancel();
       }}
     >
-      <ContentScrollView style={s.scroll} contentContainerStyle={s.content}>
+      <ContentScrollView
+        {...webDirection}
+        style={s.scroll}
+        contentContainerStyle={s.content}
+      >
         <Text style={s.title}>{title}</Text>
         <Text style={s.body}>{message}</Text>
         {error ? (

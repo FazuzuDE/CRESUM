@@ -5,11 +5,12 @@ import {
   type WorkoutSession,
   type SetType,
 } from './workout-model';
-import { entryIsValid, normalizedEntry } from './set-entry';
+import { entryIsValid, normalizedEntry, type SetValues } from './set-entry';
 
 type Change =
   | { kind: 'add'; type: SetType }
-  | { kind: 'copy' | 'remove'; index: number }
+  | { kind: 'copy'; index: number; displayed?: SetValues }
+  | { kind: 'remove'; index: number }
   | { kind: 'move'; index: number; to: number };
 export function canMoveSet(
   { sets }: WorkoutExercise,
@@ -27,13 +28,14 @@ export function canMoveSet(
 export function copyTargets(
   { sets, libraryId }: WorkoutExercise,
   index: number,
+  displayed?: SetValues,
 ) {
   const source = sets[index];
   if (
     !source ||
     source.dropSegments ||
     source.performedToFailure ||
-    !entryIsValid(normalizedEntry(source), libraryId)
+    !entryIsValid(normalizedEntry(displayed ?? source), libraryId)
   )
     return [];
   return sets.filter(
@@ -95,9 +97,9 @@ export function changePlan(
     source = e.sets[index];
   if (!source) return;
   if (change.kind === 'copy') {
-    const targets = new Set(copyTargets(e, index));
+    const targets = new Set(copyTargets(e, index, change.displayed));
     if (!targets.size) return;
-    const values = normalizedEntry(source);
+    const values = normalizedEntry(change.displayed ?? source);
     return {
       ...e,
       sets: e.sets.map((set) => {

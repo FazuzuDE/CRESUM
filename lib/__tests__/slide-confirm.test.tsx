@@ -2,6 +2,7 @@ import { act, create } from 'react-test-renderer';
 import { Platform } from 'react-native';
 import * as motion from 'react-native-reanimated';
 import { Confirmation } from '../../components/Confirmation';
+import { ContentScrollView } from '../../components/ContentScrollView';
 import { LayoutDirectionContext } from '../../components/LayoutDirectionContext';
 import { SlideConfirm } from '../../components/SlideConfirm';
 import { isPressable } from './pressable';
@@ -129,6 +130,32 @@ it('accepts a web keyboard activation once and ignores pointer clicks', async ()
     expect(confirm).not.toHaveBeenCalled();
     button('Reset').onPress({ nativeEvent: { detail: 0 } });
     expect(confirm).toHaveBeenCalledTimes(1);
+  } finally {
+    Object.defineProperty(Platform, 'OS', os);
+  }
+});
+
+it('passes RTL to the web dialog so the thumb starts on its armed edge', async () => {
+  const os = Object.getOwnPropertyDescriptor(Platform, 'OS')!;
+  try {
+    Object.defineProperty(Platform, 'OS', { configurable: true, value: 'web' });
+    await act(async () => {
+      screen = create(
+        <LayoutDirectionContext.Provider value="rtl">
+          <Confirmation
+            visible
+            destructive
+            title="Remove?"
+            message="Synthetic"
+            confirmLabel="Reset"
+            cancelLabel="Cancel"
+            onConfirm={jest.fn()}
+            onCancel={jest.fn()}
+          />
+        </LayoutDirectionContext.Provider>,
+      );
+    });
+    expect(screen.root.findByType(ContentScrollView).props.dir).toBe('rtl');
   } finally {
     Object.defineProperty(Platform, 'OS', os);
   }
