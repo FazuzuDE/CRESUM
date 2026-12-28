@@ -1438,7 +1438,14 @@ export function SetEntrySheet({
       onRequestClose={closePage}
       swipeBack={{
         onPress: closePage,
-        disabled: rawRuler && !calculatorOpen && !quickTargets && !confirmation,
+        // Only a visible horizontal ruler owns the modal's horizontal drag.
+        // The idle, expanded direct editor and keypad retain ordinary Back.
+        disabled:
+          rawRuler &&
+          (directRulerOpen || (!directEntry && mode === 'wheel')) &&
+          !calculatorOpen &&
+          !quickTargets &&
+          !confirmation,
       }}
     >
       {directEntry &&

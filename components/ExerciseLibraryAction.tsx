@@ -8,6 +8,7 @@ type Props = {
   label: string;
   accessibilityLabel: string;
   selected: boolean;
+  techniqueAdd?: boolean;
   toggle: boolean;
   onPress: () => void;
   unavailable?: boolean;
@@ -23,6 +24,7 @@ export function ExerciseLibraryAction({
   onPress,
   unavailable = false,
   showIcon = true,
+  techniqueAdd = false,
   accessibilityHint,
 }: Props) {
   const colors = useAppColors();
@@ -32,7 +34,9 @@ export function ExerciseLibraryAction({
     ? colors.libraryAddedText
     : unavailable
       ? colors.textSecondary
-      : colors.libraryActionInk;
+      : techniqueAdd
+        ? colors.libraryAddedText
+        : colors.libraryActionInk;
   return (
     <Pressable
       accessibilityRole={toggle ? 'checkbox' : 'button'}

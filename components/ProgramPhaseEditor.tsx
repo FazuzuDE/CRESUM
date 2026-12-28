@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Alert, Keyboard, View } from 'react-native';
+import { Keyboard, View } from 'react-native';
 import { AppButton } from './AppButton';
 import { createThemedStyles } from './AppThemeProvider';
 import {
@@ -296,16 +296,8 @@ function PhaseForm({
           title={t('templates.deleteNamed', { name })}
           secondary
           disabled={saving}
-          onPress={() =>
-            Alert.alert(t('templates.deleteNamed', { name }), undefined, [
-              { text: t('common.cancel'), style: 'cancel' },
-              {
-                text: t('templates.delete'),
-                style: 'destructive',
-                onPress: () => void persist(remaining),
-              },
-            ])
-          }
+          destructive
+          onPress={() => void persist(remaining)}
         />
       ) : null}
       <AppButton

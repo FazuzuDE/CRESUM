@@ -7,6 +7,7 @@ import { equipmentTaxonomy, type EquipmentId } from './exercise-taxonomy';
 export type GymProfile = {
   id: string;
   name: string;
+  group?: string;
   equipment: EquipmentId[];
   settings: Record<string, string>;
   weights?: Record<string, Partial<Record<WeightUnit, GymWeight>>>;
@@ -34,6 +35,7 @@ export function isGymProfile(value: unknown): value is GymProfile {
     record(value) &&
     textWithin(value.id, 160) &&
     textWithin(value.name, gymNameLimit) &&
+    (value.group === undefined || textWithin(value.group, gymNameLimit)) &&
     Array.isArray(value.equipment) &&
     value.equipment.every(
       (id) => typeof id === 'string' && equipmentIds.has(id),
@@ -80,20 +82,23 @@ export function gymSetting(
 }
 
 export type GymWeight = WeightStep | PlateSetup;
+export type GymWeightEdit = {
+  exerciseId: string;
+  unit: WeightUnit;
+  value: GymWeight;
+};
 export type GymChange =
   | { select: string | undefined }
-  | { save: Omit<GymProfile, 'id' | 'weights'>; id?: string }
+  | {
+      save: Omit<GymProfile, 'id' | 'weights'>;
+      id?: string;
+      weightEdits?: GymWeightEdit[];
+    }
   | { remove: string }
   | { create: string }
+  | { rename: string; name: string }
   | { move: string; to: number }
-  | {
-      weight: {
-        id: string;
-        exerciseId: string;
-        unit: WeightUnit;
-        value: GymWeight;
-      };
-    };
+  | { weight: GymWeightEdit & { id: string } };
 
 function validGymWeight(value: unknown, unit: WeightUnit) {
   if (typeof value === 'number')
@@ -141,6 +146,15 @@ export function gymPlates(
   return w !== undefined && typeof w === 'object' && 'bar' in w ? w : undefined;
 }
 
+export function gymNameTaken(
+  profiles: GymProfile[],
+  name: string,
+  exceptId?: string,
+) {
+  const key = (s: string) => s.trim().normalize('NFC').toLowerCase();
+  return profiles.some((g) => g.id !== exceptId && key(g.name) === key(name));
+}
+
 // Merge into the latest verified profile, never a captured workout or a stale form.
 export function editGyms(
   current: GymProfiles,
@@ -178,13 +192,20 @@ export function editGyms(
             },
           },
     );
-  } else if ('create' in change) {
-    const name = change.create.trim();
+  } else if ('rename' in change) {
+    const name = change.name.trim();
     if (
       !name ||
-      profiles.some((g) => g.name.trim().toLowerCase() === name.toLowerCase())
+      !profiles.some((g) => g.id === change.rename) ||
+      gymNameTaken(profiles, name, change.rename)
     )
       return;
+    profiles = profiles.map((g) =>
+      g.id === change.rename ? { ...g, name } : g,
+    );
+  } else if ('create' in change) {
+    const name = change.create.trim();
+    if (!name || gymNameTaken(profiles, name)) return;
     selectedId = newId();
     profiles = [
       ...profiles,
@@ -193,9 +214,41 @@ export function editGyms(
   } else {
     const id = change.id ?? newId();
     if (change.id && !profiles.some((g) => g.id === id)) return;
-    const gym = { ...change.save, id };
+    const name = change.save.name.trim();
+    const key = (value: string) => value.trim().normalize('NFC').toLowerCase();
+    if (
+      !name ||
+      (profiles.find((g) => g.id === id)?.name !== name &&
+        gymNameTaken(profiles, name, id))
+    )
+      return;
+    const requested = change.save.group?.trim();
+    const group = requested
+      ? (profiles.find((g) => g.group && key(g.group) === key(requested))
+          ?.group ?? requested)
+      : undefined;
+    // Only explicit card edits can change weights. Never replay a form snapshot.
+    const edits = change.weightEdits ?? [];
+    const weights = { ...profiles.find((g) => g.id === id)?.weights };
+    for (const { exerciseId, unit, value } of edits) {
+      if (!textWithin(exerciseId, 160) || !validGymWeight(value, unit)) return;
+      weights[exerciseId] = { ...weights[exerciseId], [unit]: value };
+    }
+    const gym = {
+      id,
+      name,
+      ...('group' in change.save ? { group } : {}),
+      ...(edits.length ? { weights } : {}),
+      equipment: change.save.equipment,
+      settings: change.save.settings,
+    };
     profiles = change.id
-      ? profiles.map((g) => (g.id === id ? { ...g, ...gym } : g))
+      ? profiles.map((g) => {
+          if (g.id !== id) return g;
+          const next = { ...g, ...gym };
+          if (!next.group) delete next.group;
+          return next;
+        })
       : [...profiles, gym];
   }
   const gyms = { profiles, selectedId };

@@ -36,6 +36,7 @@ import { workoutExerciseLabel, workoutMuscleLabel } from '@/lib/i18n/catalog';
 import { formatEntryNumber, formatNumber } from '@/lib/i18n/format';
 import {
   exerciseRestPreference,
+  hasExerciseProgress,
   setCurrentExercise,
 } from '@/lib/workout-engine';
 import { moveWorkoutStation } from '@/lib/training-programs/exercise-order';
@@ -331,6 +332,9 @@ export function RawSetPlan({
                         targetIndex: to,
                       }),
                     )
+                  }
+                  opensConfirmation={
+                    !!onRemove && !onStart && items.some(hasExerciseProgress)
                   }
                   onDelete={onRemove ? () => onRemove(items, name) : undefined}
                 >

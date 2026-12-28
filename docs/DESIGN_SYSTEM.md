@@ -1,5 +1,17 @@
 # CRESUM Design System v1.0
 
+## 2026-12-27 — Profile gyms and input safety (#665)
+
+Hold any gym in Profile or the exercise picker to show a removal cross,
+drag handle and edit pencil together. Highlight the selected row on
+both surfaces. The picker uses compact rows and an inline Done action. The Profile editor uses top cancel, delete and save actions,
+name and group, localized library search, exercise and inventory tabs,
+then muscle and equipment wheels. Show four square START thumbnails
+per row with compact labels. Mark only settings saved for that gym and
+exercise. Use the existing green added-text token for both Add and Added
+on technique screens without changing the action. The prior editor
+reference is superseded. [Review status](handoff/GYM-665.md).
+
 ## 2026-12-27 — CSV identity review (#646)
 
 Keep mapping on the existing screen and use an explicit comparison step only for ambiguous incoming records. Saved identity and facts remain read-only; incoming choice radios are outlined with the current theme accent, and Continue remains disabled until every group is resolved. Uncertain changed groups show a disabled Add separately option and an explanatory note. Preserve the current navigation dock and usable controls at 320–398 pt, RTL, localized copy and no automatic save.
@@ -37,7 +49,9 @@ by default. Compact the idle panel to 320 pt and its two cards to 92 pt
 without shrinking 44 pt targets. Tap weight to open a full-width bottom
 ruler. Keep it open after motion ends. Save stages the displayed weight
 in the editor. The close button, backdrop and downward swipe return to the
-editor with the previous weight. Horizontal motion belongs to the ruler.
+editor with the previous weight. Horizontal motion belongs to the visible
+ruler; ordinary Back remains available in the idle, options and keypad
+states and after the ruler closes.
 Tap repetitions to expand only its wheel in the 356 pt panel with 116 pt
 cards. Restore idle cards after repetition selection or settling, and on
 return from the keypad or options. Use one vertical scroll area for the

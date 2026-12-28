@@ -24,6 +24,7 @@ import { KeyboardGlyph } from './KeyboardGlyph';
 import { spacing } from '@/lib/theme';
 import {
   KeyboardControlsInset,
+  KeyboardFocusLayer,
   KeyboardModalHost,
 } from './KeyboardControlsContext';
 import { useLocalization } from './LocalizationProvider';
@@ -35,6 +36,7 @@ import {
 type Layer = { id: symbol; ancestors: readonly symbol[] };
 const KeyboardState = createContext<{
   top?: number;
+  focus: (id?: symbol) => void;
   front?: symbol;
   register: (layer: Layer) => () => void;
 } | null>(null);
@@ -47,7 +49,10 @@ export function KeyboardControls({
   children: ReactNode;
   bottomOverlay?: number;
 }) {
-  const [top, setTop] = useState<number>();
+  const [top, setTop] = useState<number | undefined>(() =>
+    Platform.OS === 'web' ? undefined : Keyboard.metrics?.()?.screenY,
+  );
+  const [focused, focus] = useState<symbol>();
   const [layers, setLayers] = useState<Layer[]>([]);
   const register = useCallback((layer: Layer) => {
     setLayers((current) => {
@@ -62,7 +67,32 @@ export function KeyboardControls({
       setLayers((current) => current.filter(({ id }) => id !== layer.id));
   }, []);
   useEffect(() => {
-    if (Platform.OS === 'web') return;
+    if (Platform.OS === 'web') {
+      const viewport = window.visualViewport;
+      if (!viewport) return;
+      const resize = () => {
+        const bottom = viewport.offsetTop + viewport.height;
+        const field = document.activeElement;
+        setTop(
+          (field instanceof HTMLInputElement ||
+            field instanceof HTMLTextAreaElement) &&
+            viewport.scale === 1 &&
+            window.innerHeight - bottom > 80
+            ? bottom
+            : undefined,
+        );
+      };
+      viewport.addEventListener('resize', resize);
+      viewport.addEventListener('scroll', resize);
+      document.addEventListener('focusin', resize);
+      document.addEventListener('focusout', resize);
+      return () => {
+        viewport.removeEventListener('resize', resize);
+        viewport.removeEventListener('scroll', resize);
+        document.removeEventListener('focusin', resize);
+        document.removeEventListener('focusout', resize);
+      };
+    }
     const show = ({ endCoordinates }: KeyboardEvent) => {
       const { screenY, height } = endCoordinates;
       setTop(
@@ -71,22 +101,26 @@ export function KeyboardControls({
           : undefined,
       );
     };
-    const hide = () => setTop(undefined);
+    const hide = () => {
+      setTop(undefined);
+      focus(undefined);
+    };
     const subscriptions = [
       Keyboard.addListener('keyboardDidShow', show),
       Keyboard.addListener('keyboardDidHide', hide),
     ];
     if (Platform.OS === 'ios') {
       subscriptions.push(
+        Keyboard.addListener('keyboardWillShow', show),
         Keyboard.addListener('keyboardWillChangeFrame', show),
         Keyboard.addListener('keyboardWillHide', hide),
       );
     }
     return () => subscriptions.forEach((subscription) => subscription.remove());
   }, []);
-  const front = layers.at(-1);
+  const front = layers.find((layer) => layer.id === focused) ?? layers.at(-1);
   return (
-    <KeyboardState.Provider value={{ top, front: front?.id, register }}>
+    <KeyboardState.Provider value={{ top, front: front?.id, register, focus }}>
       <KeyboardModalHost.Provider value={renderModalKeyboardLayer}>
         <KeyboardLayer bottomOverlay={bottomOverlay}>{children}</KeyboardLayer>
       </KeyboardModalHost.Provider>
@@ -151,8 +185,22 @@ function KeyboardLayer({
     };
   }, [height, layout, top, width]);
 
-  const shown = top !== undefined && top === measured?.top;
-  const bottom = shown ? Math.max(measured.overlap, bottomOverlay) : 0;
+  // Present immediately, even when Fabric defers the page-sheet measurement.
+  const shown = top !== undefined;
+  const fallback = shown
+    ? Math.max(
+        0,
+        (Platform.OS === 'ios' ? Dimensions.get('screen').height : height) -
+          top,
+      )
+    : 0;
+  const overlap =
+    measured?.top === top && measured ? measured.overlap : fallback;
+  const bottom = shown
+    ? Math.max(bottomOverlay, overlap, Platform.OS === 'ios' ? fallback : 0)
+    : 0;
+  const focus = state?.focus;
+  const claim = useCallback(() => focus?.(id), [focus, id]);
   return (
     <KeyboardControlsInset.Provider
       value={shown ? bottom + FLOATING_GLASS_BUTTON_SIZE : 0}
@@ -163,12 +211,21 @@ function KeyboardLayer({
         style={styles.host}
         onLayout={() => setLayout((value) => value + 1)}
       >
-        {children}
+        <KeyboardFocusLayer.Provider value={claim}>
+          {children}
+        </KeyboardFocusLayer.Provider>
         {shown ? (
           <View style={[styles.button, { bottom: bottom + spacing.sm }]}>
             <FloatingGlassButton
               accessibilityLabel={t('library.hideKeyboard')}
-              onPress={Keyboard.dismiss}
+              onPress={() => {
+                if (
+                  Platform.OS === 'web' &&
+                  document.activeElement instanceof HTMLElement
+                )
+                  document.activeElement.blur();
+                else Keyboard.dismiss();
+              }}
             >
               <KeyboardGlyph hide color={colors.textPrimary} />
             </FloatingGlassButton>

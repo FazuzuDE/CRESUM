@@ -42,7 +42,9 @@ export function StepAction({
       accessibilityLabel={t('stack.weightStep')}
       accessibilityValue={{ text: summary }}
       disabled={disabled}
-      onPress={onPress}
+      onPress={() => {
+        if (!disabled) onPress();
+      }}
     >
       <Text style={s.caption}>{summary}</Text>
       <Icon name="chevron-forward" size={16} color={colors.primary} />
@@ -110,6 +112,7 @@ export function ActiveWeightPicker({
         disabled={inactive}
         style={s.button}
         onPress={() => {
+          if (inactive) return;
           setOrigin(next);
           setValue(next);
         }}

@@ -106,6 +106,7 @@ export function SessionEffortEditor({
           {effort !== undefined ? (
             <AppButton
               presentation="text"
+              destructive
               title={t('effort.clear')}
               disabled={lock}
               onPress={() => void commit(undefined)}

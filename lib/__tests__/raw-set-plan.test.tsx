@@ -190,7 +190,12 @@ it('uses the same gesture callbacks for editable sets and distinct machine snaps
   expect(session().exercises[0].sets[0].type).toBe('warmup');
   swipe(0, -80);
   expect(session().exercises[0].sets).toHaveLength(4);
-  press('Delete');
+  act(() =>
+    view.root
+      .findAll(isPressable)
+      .find((n: any) => n.props.accessibilityLabel === 'Delete')
+      .props.onAccessibilityTap(),
+  );
   expect(session().exercises[0].sets).toEqual(original.sets);
   press('Undo');
   expect(session().exercises[0].sets).toHaveLength(4);
@@ -206,7 +211,12 @@ it('uses the same gesture callbacks for editable sets and distinct machine snaps
   expect(session().currentExerciseIndex).toBe(1);
   expect(row(1).props.selected).toBe(true);
   swipe(0, -75);
-  press('Delete');
+  act(() =>
+    view.root
+      .findAll(isPressable)
+      .find((n: any) => n.props.accessibilityLabel === 'Delete')
+      .props.onAccessibilityTap(),
+  );
   expect(remove).toHaveBeenCalledWith([other], expect.any(String));
   act(() => row(0).props.onPress());
   expect(session().currentExerciseIndex).toBe(0);

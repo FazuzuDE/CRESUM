@@ -1,5 +1,38 @@
 # CRESUM shift status
 
+## 2026-12-27 — Agent B · Profile gyms #665
+
+[#672](https://github.com/FazuzuDE/CRESUM/pull/672) merged as 0.6.72 at
+`46d5e22768377293accdcf189a662abeef2220b4`, tree
+`d9d263dc5481e4fa8ea4fffc19d4b5fa0b586d81`, identical to the owner-approved
+candidate `95fa0df07462ce5ca6060557652f9f9b80ed08a4`. Exact PR CI
+[52167429466](https://github.com/FazuzuDE/CRESUM/actions/runs/52167429466)
+and exact develop CI [52170507274](https://github.com/FazuzuDE/CRESUM/actions/runs/52170507274)
+passed 13/13. #665 closed. [Evidence and remaining device checks](GYM-665.md).
+Agent A takes the #669 publication handoff; the independent #673 delta waits
+for #669's exact green develop. Neither live Expo Preview nor native device
+acceptance is claimed.
+
+## 2026-12-27 — Native gym host guard, isolated from #665
+
+[#668](https://github.com/FazuzuDE/CRESUM/pull/668) merged at
+`81da7998aa346dbe458be3b1d4562f956842ab2f` (0.6.68). Exact PR
+[52107799455](https://github.com/FazuzuDE/CRESUM/actions/runs/52107799455)
+and exact develop [52109176974](https://github.com/FazuzuDE/CRESUM/actions/runs/52109176974)
+both passed 13/13. #667 closed; 20 focused tests, 107/107 exact stamped Web
+comparison captures, 48/48 protected downstream captures unchanged from
+#663. Native acceptance remains separate. Owner approved a narrow crash
+guard only, Lead [#670](https://github.com/FazuzuDE/CRESUM/issues/670).
+Keep the existing native gesture recognizer; subscribe to DOM touch events
+only on web with callable listener methods. Agent B retains full #665 and
+separate #669; rebase after this exact develop control. No global
+confirmation, keyboard, layout, data, locale or dependency changes.
+The former DOM binding reproduced `node.addEventListener is not a function`
+on a native-like host; the isolated helper test failed before the platform
+and API checks, then passed. 17/17 targeted tests (including actual mounted
+picker, web registration/cleanup and existing gym/equipment regressions).
+Native device acceptance remains separate.
+
 ## 2026-12-27 — Guided source/file transfer
 
 [#666](https://github.com/FazuzuDE/CRESUM/pull/666) merged at

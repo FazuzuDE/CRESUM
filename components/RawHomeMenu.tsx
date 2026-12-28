@@ -1,3 +1,4 @@
+import { SlideConfirm } from './SlideConfirm';
 import { useState, type ComponentProps, type ReactNode } from 'react';
 import {
   Pressable,
@@ -73,6 +74,10 @@ export function RawHomeMenu({
     press: () => void,
     destructive = false,
   ) {
+    if (destructive && duplicate)
+      return (
+        <SlideConfirm title={title} disabled={disabled} onConfirm={press} />
+      );
     const color = destructive ? c.danger : c.textPrimary;
     return (
       <Pressable
