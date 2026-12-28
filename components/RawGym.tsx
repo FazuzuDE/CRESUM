@@ -476,8 +476,16 @@ export function RawGym({
       </Pressable>
       <View style={[s.row, { minHeight: compact ? 44 : 52 }]}>
         <Icon name="list" size={22} color={c.primary} />
-        <Text style={[s.heading, face, s.fill]}>
-          {t('equipment.configureSets')} {formatNumber(locale, done)} / 
+        <Text
+          style={[
+            s.heading,
+            face,
+            s.fill,
+            canUndo && width < 375 && fontScale <= 1.3 && s.undoHeading,
+          ]}
+        >
+          {t('equipment.configureSets')} {formatNumber(locale, done)}
+          {canUndo ? '\u202f/\u202f' : ' / '}
           {formatNumber(locale, e.sets.length)}
         </Text>
         {canUndo ? (
@@ -918,6 +926,7 @@ const useStyles = createThemedStyles((c) => ({
     color: c.textPrimary,
     fontWeight: '700',
   },
+  undoHeading: { fontSize: 20, lineHeight: 28 },
   muted: { fontSize: 14, color: c.textSecondary },
   small: {
     fontSize: 11,

@@ -1,3 +1,4 @@
+import { LiquidPressable } from '@/components/LiquidFeedback';
 import {
   createThemedStyles,
   useAppColors,
@@ -212,7 +213,7 @@ export function MuscleExerciseDiscovery({
                     </Pressable>
                     {open
                       ? group.muscles.map((id) => (
-                          <Pressable
+                          <LiquidPressable
                             key={id}
                             accessibilityRole="checkbox"
                             accessibilityLabel={label(id)}
@@ -239,7 +240,7 @@ export function MuscleExerciseDiscovery({
                               ) : null}
                             </View>
                             <Text style={s.checkboxLabel}>{label(id)}</Text>
-                          </Pressable>
+                          </LiquidPressable>
                         ))
                       : null}
                   </View>

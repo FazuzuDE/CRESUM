@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-12-28 — Material and interaction only
+
+Owner approved the Raw V11 glass direction across the existing components.
+Use shared native and Reanimated surfaces with the existing SVG dependency.
+Keep the native switch, slider, picker, confirmation threshold, navigation
+and workout state owners. No web runtime or third-party source is imported.
+[Implementation and acceptance](handoff/LIQUID-V11.md).
+
 ## 2026-12-28 — Competitive Roadmap refinement (#676)
 
 The owner approved C28-01 through C28-08: P0 upgrade durability; P1 Library alternatives, opt-in progression for user-authored programs, planned slots resolved explicitly during the workout, relative strength research and incomplete-set review; P2 fixed-distance cardio records and first-day-of-week preference. Keep all existing Core safeguards and extend the corresponding workstreams without duplicate systems. Research is not an implemented metric; unknown values stay unknown. See [checklist and gates](COMPETITIVE_ACCEPTANCE_DEC28.md), [Roadmap](ROADMAP.md#2026-12-28--approved-competitive-follow-up-676) and [delivery index](COMPETITIVE_DELIVERY_STATUS.md). No runtime, visual, entitlement, store or external-service change is authorized by this documentation slice.

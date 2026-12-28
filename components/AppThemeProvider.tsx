@@ -1,3 +1,4 @@
+import { LiquidPolicy } from './LiquidPolicy';
 import {
   createContext,
   useCallback,
@@ -202,7 +203,9 @@ export function AppThemeProvider({
     [preference, scheme, palette, homeDesign, select, customization],
   );
   return (
-    <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>
+    <ThemeContext.Provider value={value}>
+      <LiquidPolicy>{children}</LiquidPolicy>
+    </ThemeContext.Provider>
   );
 }
 

@@ -1,3 +1,4 @@
+import { LiquidPressable } from '@/components/LiquidFeedback';
 import { ProgramBaseline } from './ProgramBaseline';
 import type { ProgramBaselines } from '@/lib/training-programs/baseline';
 import { useWeightUnits } from './WeightUnitsProvider';
@@ -234,7 +235,7 @@ export function ExerciseAttachmentBlock({
                 </Text>
               </Pressable>
             ))}
-            <Pressable
+            <LiquidPressable
               accessibilityRole="checkbox"
               accessibilityLabel={t('workout.completeNamed', {
                 index: setNumberInGroup(session, index, i),
@@ -253,7 +254,7 @@ export function ExerciseAttachmentBlock({
               <Text style={[s.checkText, done && s.checkedText]}>
                 {pendingSetId === set.id ? '!' : done ? '✓' : '○'}
               </Text>
-            </Pressable>
+            </LiquidPressable>
           </View>
         );
       })}

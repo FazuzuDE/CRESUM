@@ -1,3 +1,5 @@
+import { Edge } from '@/components/LiquidFeedback';
+import { useLiquidPolicy } from './LiquidPolicy';
 import { useDialogInsets } from './popupLayout';
 import { LocalizedModal as Modal } from '@/components/LayoutDirection';
 import type { ReactNode } from 'react';
@@ -11,7 +13,6 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { GlassMaterial } from './GlassMaterial';
 import { cardShadow, radius, spacing } from '@/lib/theme';
-import { useReducedTransparency } from './useReducedTransparency';
 import { useAppColors } from './AppThemeProvider';
 
 export function GlassDialog({
@@ -29,12 +30,13 @@ export function GlassDialog({
   transparency?: number;
   avoidKeyboard?: boolean;
 }) {
-  const reduceTransparency = useReducedTransparency(visible && !opaque);
+  const { still } = useLiquidPolicy();
   const { dialogScrim } = useAppColors();
   const { panel, ...overlay } = useDialogInsets();
   const Overlay = avoidKeyboard ? KeyboardAvoidingView : View;
   return (
     <Modal
+      animationType={still ? 'none' : 'fade'}
       transparent
       visible={visible}
       onRequestClose={onClose}
@@ -66,8 +68,9 @@ export function GlassDialog({
             <GlassMaterial
               borderRadius={radius.xxl}
               transparency={transparency}
-              solid={opaque || (Platform.OS === 'ios' && reduceTransparency)}
+              solid={opaque}
             />
+            <Edge radius={radius.xxl} rest={opaque} enter />
             {children}
           </View>
         </Overlay>

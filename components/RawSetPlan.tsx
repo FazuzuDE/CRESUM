@@ -17,7 +17,7 @@ import {
 } from './LayoutDirection';
 import { Ionicons } from '@expo/vector-icons';
 import { BlurTargetView, BlurView } from 'expo-blur';
-import { useReducedTransparency } from './useReducedTransparency';
+import { useLiquidPolicy } from './LiquidPolicy';
 import { useRawFace } from './RawPerformance';
 import { useLocalization } from './LocalizationProvider';
 import { useWeightUnits } from './WeightUnitsProvider';
@@ -134,9 +134,8 @@ export function RawSetPlan({
   const { width, height, fontScale } = useWindowDimensions();
   const pinExercise = width >= 375 && height >= 700 && fontScale <= 1.2;
   const blurTarget = useRef<ComponentRef<typeof BlurTargetView> | null>(null);
-  const reduceTransparency = useReducedTransparency(!!entryOverlay);
-  const blurPlan =
-    !!entryOverlay && (Platform.OS !== 'ios' || !reduceTransparency);
+  const { solid } = useLiquidPolicy();
+  const blurPlan = !!entryOverlay && !solid;
   const [help, setHelp] = useState(false),
     [held, setHeld] = useState(false);
   const [menu, setMenu] = useState<string>();

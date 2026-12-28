@@ -9,13 +9,13 @@ import {
   DirectionalIcon as Ionicons,
 } from '@/components/LayoutDirection';
 
-import { Platform, Pressable, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { cardShadow, radius, spacing, typography } from '@/lib/theme';
 import { DEFAULT_GLASS_TRANSPARENCY, GlassMaterial } from './GlassMaterial';
 import { useLocalization } from './LocalizationProvider';
 import { SlidingSelection } from './SlidingSelection';
-import { useReducedTransparency } from './useReducedTransparency';
+import { useLiquidPolicy } from './LiquidPolicy';
 
 const standardTabs = [
   ['home', 'nav.home', 'home-outline'],
@@ -51,8 +51,7 @@ export function Dock({
   const colors = useAppColors();
   const s = useStyles();
   const { t } = useLocalization();
-  const reduceTransparency = useReducedTransparency();
-  const reduced = Platform.OS === 'ios' && reduceTransparency;
+  const { solid: reduced } = useLiquidPolicy();
   const direction = useLayoutDirection();
   const visualTabs = direction === 'rtl' ? [...tabs].reverse() : tabs;
   const selectedIndex = visualTabs.findIndex(([id]) => id === active);

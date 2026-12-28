@@ -1,3 +1,4 @@
+import { Edge } from './LiquidFeedback';
 import { View } from 'react-native';
 import Svg, { Line, Polyline, Circle } from 'react-native-svg';
 import {
@@ -114,6 +115,7 @@ export function RawProgressCard({
         gap: spacing.xxs,
       }}
     >
+      <Edge radius={radius.md} />{' '}
       {icon ? (
         <Icon
           name={symbols[item.id as keyof typeof symbols] ?? 'grid-outline'}

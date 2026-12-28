@@ -1,3 +1,4 @@
+import { LiquidPressable } from '@/components/LiquidFeedback';
 import { SlideConfirm } from './SlideConfirm';
 import {
   createThemedStyles,
@@ -10,7 +11,7 @@ import {
 } from '@/components/LayoutDirection';
 import { useBackSwipeAction } from './BackSwipe';
 import type { ComponentProps } from 'react';
-import { Pressable, View } from 'react-native';
+import { View } from 'react-native';
 
 import { spacing, typography } from '@/lib/theme';
 
@@ -87,7 +88,16 @@ export function AppButton({
   const settings = presentation === 'settings';
   const choice = presentation === 'choice';
   return (
-    <Pressable
+    <LiquidPressable
+      corner={
+        settings || schedule
+          ? 0
+          : palette === 'raw' && presentation === 'button'
+            ? confirmMark
+              ? spacing.sm
+              : 10
+            : 16
+      }
       accessibilityRole={checked === undefined ? 'button' : 'checkbox'}
       accessibilityLabel={accessibilityLabel}
       accessibilityState={{
@@ -215,7 +225,7 @@ export function AppButton({
           accessible={false}
         />
       ) : null}
-    </Pressable>
+    </LiquidPressable>
   );
 }
 const useStyles = createThemedStyles((colors) => ({

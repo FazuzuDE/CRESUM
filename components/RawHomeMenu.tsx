@@ -1,3 +1,5 @@
+import { Edge, LiquidPressable } from './LiquidFeedback';
+import { useLiquidPolicy } from './LiquidPolicy';
 import { SlideConfirm } from './SlideConfirm';
 import { useState, type ComponentProps, type ReactNode } from 'react';
 import {
@@ -52,6 +54,7 @@ export function RawHomeMenu({
   remove?: () => void;
 }) {
   const { t } = useLocalization();
+  const { solid } = useLiquidPolicy();
   const c = useAppColors(),
     s = styles();
   const { width, height } = useWindowDimensions();
@@ -80,7 +83,8 @@ export function RawHomeMenu({
       );
     const color = destructive ? c.danger : c.textPrimary;
     return (
-      <Pressable
+      <LiquidPressable
+        corner={0}
         accessibilityRole="button"
         disabled={disabled}
         onPress={press}
@@ -90,12 +94,19 @@ export function RawHomeMenu({
           {title}
         </Text>
         <Icon name={icon} size={22} color={color} />
-      </Pressable>
+      </LiquidPressable>
     );
   }
   return (
     <SafeAreaView style={{ flex: 1 }} onAccessibilityEscape={close}>
-      <BlurView intensity={22} tint="dark" style={StyleSheet.absoluteFill} />
+      {solid ? (
+        <View
+          pointerEvents="none"
+          style={[StyleSheet.absoluteFill, { backgroundColor: c.background }]}
+        />
+      ) : (
+        <BlurView intensity={22} tint="dark" style={StyleSheet.absoluteFill} />
+      )}
       <Pressable
         accessibilityLabel={t('home.cancel')}
         accessibilityRole="button"
@@ -135,6 +146,7 @@ export function RawHomeMenu({
           style={s.menu}
           onLayout={(e) => setMenuHeight(e.nativeEvent.layout.height)}
         >
+          <Edge radius={radius.lg} enter />
           {sizes.length > 1 ? (
             <View style={s.choices}>
               {options
@@ -145,7 +157,8 @@ export function RawHomeMenu({
                   const [cols, rows] = spans[v];
                   const unit = rows === 1 ? 17 : rows === 4 ? 5 : 9;
                   return (
-                    <Pressable
+                    <LiquidPressable
+                      corner={radius.sm}
                       key={v}
                       accessibilityRole="button"
                       disabled={disabled}
@@ -187,7 +200,7 @@ export function RawHomeMenu({
                       >
                         {dimensions[v]}
                       </Text>
-                    </Pressable>
+                    </LiquidPressable>
                   );
                 })}
             </View>

@@ -5,6 +5,8 @@ import { useState } from 'react';
 import { Modal, StyleSheet, Switch, TextInput } from 'react-native';
 import { SetEntrySheet } from '../../components/SetEntrySheet';
 import { AppPicker } from '../../components/AppPicker';
+import { Edge } from '../../components/LiquidFeedback';
+import { radius } from '../theme';
 import {
   LocalizedModal,
   LocalizedText,
@@ -1298,6 +1300,22 @@ it('opens directly on the gym ruler and preserves off-grid weights across both m
         .props.onPress(),
     );
   try {
+    // A settled sheet needs a rim, not a full-area light layer that
+    // washes the surface into the existing circular stepper fill.
+    const panel = v.root.findAllByProps({ testID: 'active-weight-panel' })[0];
+    const rim = panel
+      .findAllByType(Edge)
+      .find((node: any) => node.props.radius === radius.xxl);
+    expect(rim.props.enter).not.toBe(true);
+    expect(rim.props.rest).not.toBe(false);
+    for (const label of ['Increase weight', 'Decrease weight']) {
+      const style = StyleSheet.flatten(button(v, label).props.style);
+      expect(style).toMatchObject({
+        width: 48,
+        height: 48,
+        borderRadius: radius.pill,
+      });
+    }
     expect(ruler().values).toEqual(['9', '14', '18', '23']);
     mode('free-load');
     act(() => button(v, 'Increase weight').props.onPress());

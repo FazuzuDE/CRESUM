@@ -1533,6 +1533,16 @@ it('edits the live list by gesture, protects recorded rows and undoes only a mat
       '20.46165665',
     ]);
     expect(rows()[0]).toEqual(before[0]);
+    // The added Undo action must not split the completed/total ratio.
+    expect(
+      gym()
+        .findAllByType(Text)
+        .some((node: any) =>
+          Array.isArray(node.props.children)
+            ? node.props.children.includes('\u202f/\u202f')
+            : false,
+        ),
+    ).toBe(true);
     await undo();
     expect(rows()).toEqual(before);
     await swipe(2, -90);
@@ -1579,6 +1589,22 @@ it('edits the live list by gesture, protects recorded rows and undoes only a mat
     );
     expect(action('Undo')).toBeUndefined();
     expect(rows()[2].weight).toBe('72');
+    // A destructive confirmation must never follow an obsolete row index.
+    await swipe(2, -90);
+    const staleConfirm = dialog().onConfirm;
+    await act(async () =>
+      gym().props.update((s: WorkoutSession) => ({
+        ...s,
+        exercises: s.exercises.map((e) => ({
+          ...e,
+          sets: e.sets.map((r) => (r.id === 'b' ? { ...r, reps: '11' } : r)),
+        })),
+      })),
+    );
+    expect(gym().findAllByType(Confirmation)).toHaveLength(0);
+    const revised = rows();
+    await act(async () => staleConfirm());
+    expect(rows()).toEqual(revised);
     const stored = JSON.parse(
       (await AsyncStorage.getItem(STATE_KEY))!,
     ).activeWorkout;

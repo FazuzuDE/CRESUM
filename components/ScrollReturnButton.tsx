@@ -5,11 +5,9 @@ import {
 } from '@/components/AppThemeProvider';
 import { DirectionalIcon as Ionicons } from '@/components/LayoutDirection';
 import { createContext, useContext, type ReactNode } from 'react';
-import { Platform, Pressable } from 'react-native';
+import { Pressable } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-
 import { GlassMaterial, DEFAULT_GLASS_TRANSPARENCY } from './GlassMaterial';
-import { useReducedTransparency } from './useReducedTransparency';
 import { radius, spacing, cardShadow } from '@/lib/theme';
 import type { ScrollReturn } from './useScrollReturn';
 import { useLocalization } from './LocalizationProvider';
@@ -82,7 +80,6 @@ export function FloatingGlassButton({
 }) {
   const s = useStyles();
   const transparency = useContext(ScrollReturnTransparency);
-  const reduceTransparency = useReducedTransparency();
   return (
     <Pressable
       accessibilityRole="button"
@@ -95,7 +92,6 @@ export function FloatingGlassButton({
         floating
         borderRadius={radius.pill}
         transparency={transparency}
-        solid={Platform.OS === 'ios' && reduceTransparency}
       />
       {children}
     </Pressable>

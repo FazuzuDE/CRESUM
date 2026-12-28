@@ -1,3 +1,4 @@
+import { LiquidSwitch } from '@/components/LiquidFeedback';
 import {
   createThemedStyles,
   useAppColors,
@@ -8,7 +9,7 @@ import {
 } from '@/components/LayoutDirection';
 import { useLocalization } from './LocalizationProvider';
 import { useRef, useState, type ComponentRef } from 'react';
-import { Pressable, ScrollView, Switch, View } from 'react-native';
+import { Pressable, ScrollView, View } from 'react-native';
 
 import { AppScrollView } from './AppScrollView';
 import { GlassCard } from './GlassCard';
@@ -306,7 +307,7 @@ export function BackupPage({
       <GlassCard style={s.card}>
         <View style={s.row}>
           <Text style={[s.body, s.flex]}>{t('backup.automatic')}</Text>
-          <Switch
+          <LiquidSwitch
             accessibilityLabel={t('backup.automatic')}
             value={!!backup.policy?.enabled}
             disabled={

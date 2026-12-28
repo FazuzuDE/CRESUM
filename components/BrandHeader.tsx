@@ -8,15 +8,8 @@ import {
   LocalizedText as Text,
 } from '@/components/LayoutDirection';
 import { createContext, useContext } from 'react';
-import {
-  Platform,
-  Pressable,
-  StyleSheet,
-  View,
-  useWindowDimensions,
-} from 'react-native';
+import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
 import { DEFAULT_GLASS_TRANSPARENCY, GlassMaterial } from './GlassMaterial';
-import { useReducedTransparency } from './useReducedTransparency';
 import { spacing, typography } from '@/lib/theme';
 import { useBackSwipeAction, type BackSwipeAction } from './BackSwipe';
 import { BrandWordmark } from './BrandWordmark';
@@ -107,12 +100,11 @@ export function BrandHeaderBackdrop({
   horizontalInset = 0,
 }: { horizontalInset?: number } = {}) {
   const transparency = useContext(HeaderTransparency);
-  const reduced = useReducedTransparency();
   const glass = (
     <GlassMaterial
       borderRadius={0}
       edgeToEdge
-      solid={transparency === 0 || (Platform.OS === 'ios' && reduced)}
+      solid={transparency === 0}
       transparency={transparency}
     />
   );
