@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-12-29 — Opt-in smart progression (#690)
+
+The owner approved the three Gym V11 states, per-set confirmation and undo,
+optional guidance in profile, equipment steps and silence without evidence.
+The implementation uses the example range only without an authored target.
+The conservative session-effort cutoff is an implementation choice, not a
+measured RIR or a medical recommendation. Native acceptance remains open.
+
 ## 2026-12-28 — Finish review and publication ownership (#686)
 
 The owner selected the four-column Grid with recorded strength percentage,

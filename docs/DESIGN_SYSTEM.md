@@ -1,5 +1,15 @@
 # CRESUM Design System v1.0
 
+## Smart progression · Raw V11 (#690)
+
+Keep the existing set grid, tap-to-reopen, gestures and footer. Place a single
+tinted action below the previous result in the expanded working set. Open a
+bottom sheet on request. Show actual work sets, target range and increment.
+Offer a high-contrast primary action for this set and a secondary keep action.
+Close by handle swipe, backdrop, cross or system Back. Swap the strip for a
+check and undo after acceptance. Use independent profile switches, not a radio
+group. [Reference and comparison](handoff/VISUAL_GALLERY.md#gym-v11-progression).
+
 ## Finish review (#686)
 
 Use the existing GlassDialog and keep both actions outside the scrolling review.
