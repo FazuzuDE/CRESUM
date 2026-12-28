@@ -1,5 +1,15 @@
 # CRESUM — Product Definition
 
+## 2026-12-28 — Approved competitive refinements
+
+Extend upgrade checks so active workout, completed sets, rest deadline, settings and history/local data retain their exact identities and values across supported upgrades and interrupted retries. Fixture and installed-device evidence are distinct.
+
+Discover Library alternatives using movement pattern, muscle roles and available equipment; discovery does not replace an exercise. Let user-authored plans opt into explained, overridable progression guidance independently of the generator, using comparable actual history and exact equipment increments. Allow explicit resolution of a deliberately unresolved planned movement or muscle slot during a workout; keep planned intent separate from performed identity and never count unresolved slots as completed. Research clearly labeled comparable relative strength measures, including dumbbells, with an explicit load basis and no invented norms.
+
+During Finish review, distinguish incomplete, skipped and recorded sets, and allow continuing or explicitly saving valid actual results without losing the draft or duplicating history. Extend cardio with comparable measured fixed-distance best time, pace and optional recorded subjective effort; disclose provenance and unknown values. Offer an optional first day of week with consistent Calendar, reports and widgets, preserving historical timestamps and the locale default until changed.
+
+See [C28-01–08 acceptance criteria](COMPETITIVE_ACCEPTANCE_DEC28.md). This approval is requirements only; applicable UX, implementation and physical acceptance remain separate.
+
 ## 2026-12-27 — Profile gyms and input safety (#665)
 
 Profile and exercise equipment use the same local gyms, selected ID and order.

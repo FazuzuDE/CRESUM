@@ -1,5 +1,17 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-28 — Approved competitive follow-up (#676)
+
+The owner approved eight more acceptance criteria, extending existing workstreams:
+
+- P0: representative installed-version and fixture upgrade durability.
+- P1: Library alternatives; opt-in progression for user-authored plans; resolve a planned exercise slot during the workout; research relative strength including dumbbells; finish review for incomplete sets.
+- P2: comparable fixed-distance cardio records; optional first day of week.
+
+See the [acceptance checklist](COMPETITIVE_ACCEPTANCE_DEC28.md) and [51-ID delivery index](COMPETITIVE_DELIVERY_STATUS.md). Preserve Raw V11, Core, existing priorities and the single sequential numbered PR queue. These are approved requirements, not implementations.
+
+The accepted Raw Gym V11 scope #673 is integrated as [#675](https://github.com/FazuzuDE/CRESUM/pull/675), version 0.6.75 at `4a6dbdfca4cd42ef941ce7d6028695a88381821e`; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52252664124) passed 13/13. The exact Web layout and 50 g step were verified across three widths. Physical iOS/Android acceptance is separate.
+
 ## 2026-12-27 — Profile gyms and input safety (#665)
 
 [Issue #665](https://github.com/FazuzuDE/CRESUM/issues/665) follows #662.
@@ -40,8 +52,7 @@ C22-02 still awaits separate design approval.
 
 ## Competitive delivery checkpoint — 2026-12-27
 
-See the [delivery index](COMPETITIVE_DELIVERY_STATUS.md) for all 43 accepted
-December checklist IDs, shared workstreams, evidence, remaining gates and
+See the [delivery index](COMPETITIVE_DELIVERY_STATUS.md) for the December checklist IDs (43 as of this historical checkpoint), shared workstreams, evidence, remaining gates and
 sequence. The index distinguishes partial implementation from accepted
 device behavior and release; it does not duplicate or replace requirements.
 
