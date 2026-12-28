@@ -176,6 +176,10 @@ export default {
   'workout.finish': 'Məşqi bitir',
   'workout.discard': 'Məşqi ləğv et',
   'workout.finishTitle': 'Məşq bitirilsin?',
+  'workout.reviewSets': 'Qeydə alınmış setlər {{ratio}}',
+  'workout.reviewComplete': 'Tamamlanıb',
+  'workout.reviewPending': 'Tamamlanmayıb',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Tamamlanmış məşq Tarixçədə və İrəliləyiş bölməsində saxlanılsın?',
   'workout.finishPartial':

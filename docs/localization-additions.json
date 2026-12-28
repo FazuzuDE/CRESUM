@@ -14906,5 +14906,77 @@
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
     "reason": "Internal group state keys and disclosure icon names."
+  },
+  {
+    "file": "components/FinishReview.tsx",
+    "line": 47,
+    "text": "#43DC80",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Finish review theme color or Ionicons glyph identifier."
+  },
+  {
+    "file": "components/FinishReview.tsx",
+    "line": 50,
+    "text": "#546D00",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Finish review theme color or Ionicons glyph identifier."
+  },
+  {
+    "file": "components/FinishReview.tsx",
+    "line": 51,
+    "text": "#D9FC53",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Finish review theme color or Ionicons glyph identifier."
+  },
+  {
+    "file": "components/FinishReview.tsx",
+    "line": 55,
+    "text": "#FFC26A",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Finish review theme color or Ionicons glyph identifier."
+  },
+  {
+    "file": "components/FinishReview.tsx",
+    "line": 57,
+    "text": "#BC302D",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Finish review theme color or Ionicons glyph identifier."
+  },
+  {
+    "file": "components/FinishReview.tsx",
+    "line": 58,
+    "text": "#FF8583",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Finish review theme color or Ionicons glyph identifier."
+  },
+  {
+    "file": "components/FinishReview.tsx",
+    "line": 75,
+    "text": "#BC302D",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:backgroundColor/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Finish review theme color or Ionicons glyph identifier."
+  },
+  {
+    "file": "components/FinishReview.tsx",
+    "line": 79,
+    "text": "checkmark",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Finish review theme color or Ionicons glyph identifier."
+  },
+  {
+    "file": "components/FinishReview.tsx",
+    "line": 79,
+    "text": "close",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Finish review theme color or Ionicons glyph identifier."
   }
 ]

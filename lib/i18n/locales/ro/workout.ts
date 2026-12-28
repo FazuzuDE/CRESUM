@@ -176,6 +176,10 @@ export default {
   'workout.finish': 'Încheie antrenamentul',
   'workout.discard': 'Renunță la antrenament',
   'workout.finishTitle': 'Închei antrenamentul?',
+  'workout.reviewSets': 'Serii înregistrate {{ratio}}',
+  'workout.reviewComplete': 'Finalizate',
+  'workout.reviewPending': 'Nefinalizate',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Salvezi antrenamentul finalizat în Istoric și Progres?',
   'workout.finishPartial':

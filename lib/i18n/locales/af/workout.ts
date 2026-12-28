@@ -171,6 +171,10 @@ export default {
   'workout.finish': 'Voltooi oefensessie',
   'workout.discard': 'Gooi oefensessie weg',
   'workout.finishTitle': 'Voltooi oefensessie?',
+  'workout.reviewSets': 'Stelle aangeteken {{ratio}}',
+  'workout.reviewComplete': 'Voltooi',
+  'workout.reviewPending': 'Onvoltooi',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Stoor jou voltooide sessie in Geskiedenis en Vordering?',
   'workout.finishPartial':

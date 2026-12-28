@@ -168,6 +168,10 @@ export default {
   'workout.finish': 'Tamatkan sesi latihan',
   'workout.discard': 'Buang sesi latihan',
   'workout.finishTitle': 'Tamatkan sesi latihan?',
+  'workout.reviewSets': 'Set direkodkan {{ratio}}',
+  'workout.reviewComplete': 'Selesai',
+  'workout.reviewPending': 'Belum selesai',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Simpan sesi latihan yang selesai ke Sejarah dan Kemajuan?',
   'workout.finishPartial':

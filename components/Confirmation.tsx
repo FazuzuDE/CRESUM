@@ -14,6 +14,7 @@ export function Confirmation({
   visible,
   title,
   message,
+  review,
   confirmLabel,
   cancelLabel,
   busy = false,
@@ -28,6 +29,7 @@ export function Confirmation({
   visible: boolean;
   title: string;
   message: string;
+  review?: React.ReactNode;
   confirmLabel: string;
   cancelLabel: string;
   busy?: boolean;
@@ -45,11 +47,28 @@ export function Confirmation({
   // direction alone leaves the thumb opposite the armed edge in RTL.
   const direction = useLayoutDirection();
   const webDirection = Platform.OS === 'web' ? { dir: direction } : {};
+  const actions = (
+    <>
+      <AppButton
+        title={busy ? (busyLabel ?? t('workout.saving')) : confirmLabel}
+        disabled={busy}
+        destructive={destructive}
+        onPress={onConfirm}
+      />
+      <AppButton
+        title={cancelLabel}
+        swipeBack
+        disabled={busy}
+        secondary
+        onPress={onCancel}
+      />
+    </>
+  );
   return (
     <GlassDialog
       visible={visible}
       opaque={opaque}
-      transparency={transparency}
+      transparency={review ? Math.min(transparency ?? 26.5, 4) : transparency}
       onClose={() => {
         if (!busy) onCancel();
       }}
@@ -59,31 +78,29 @@ export function Confirmation({
         style={s.scroll}
         contentContainerStyle={s.content}
       >
-        <Text style={s.title}>{title}</Text>
-        <Text style={s.body}>{message}</Text>
+        {review ? (
+          <Text style={s.reviewTitle}>{title}</Text>
+        ) : (
+          <Text style={s.title}>{title}</Text>
+        )}
+
+        {!review ? <Text style={s.body}>{message}</Text> : null}
         {error ? (
           <Text accessibilityRole="alert" style={s.body}>
             {error}
           </Text>
         ) : null}
-        <AppButton
-          title={busy ? (busyLabel ?? t('workout.saving')) : confirmLabel}
-          disabled={busy}
-          destructive={destructive}
-          onPress={onConfirm}
-        />
-        <AppButton
-          title={cancelLabel}
-          swipeBack
-          disabled={busy}
-          secondary
-          onPress={onCancel}
-        />
+        {review}
+        {review ? <Text style={s.note}>{message}</Text> : null}
+        {!review ? actions : null}
       </ContentScrollView>
+      {review ? actions : null}
     </GlassDialog>
   );
 }
 const useStyles = createThemedStyles((colors) => ({
+  reviewTitle: { ...typography.title2, color: colors.textPrimary },
+  note: { ...typography.footnote, color: colors.textSecondary },
   scroll: { flexGrow: 0, flexShrink: 1 },
   content: { gap: spacing.sm },
   title: { ...typography.title1, color: colors.textPrimary },

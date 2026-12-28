@@ -176,6 +176,10 @@ export default {
   'workout.finish': 'Ολοκλήρωση προπόνησης',
   'workout.discard': 'Απόρριψη προπόνησης',
   'workout.finishTitle': 'Ολοκλήρωση προπόνησης;',
+  'workout.reviewSets': 'Καταγεγραμμένα σετ {{ratio}}',
+  'workout.reviewComplete': 'Ολοκληρωμένες',
+  'workout.reviewPending': 'Ημιτελείς',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Να αποθηκευτεί η προπόνηση στο Ιστορικό και στην Πρόοδο;',
   'workout.finishPartial':

@@ -171,6 +171,10 @@ export default {
   'workout.finish': 'سیشن ختم کریں',
   'workout.discard': 'سیشن ضائع کریں',
   'workout.finishTitle': 'سیشن ختم کریں؟',
+  'workout.reviewSets': 'ریکارڈ شدہ سیٹ {{ratio}}',
+  'workout.reviewComplete': 'مکمل',
+  'workout.reviewPending': 'نامکمل',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'مکمل ورزش ریکارڈ اور پیش رفت میں محفوظ کریں؟',
   'workout.finishPartial':
     'کچھ سیٹ نامکمل ہیں۔ پیش رفت میں صرف مکمل سیٹ شمار ہوں گے۔',

@@ -173,6 +173,10 @@ export default {
   'workout.finish': 'Заврши тренинг',
   'workout.discard': 'Одбаци тренинг',
   'workout.finishTitle': 'Завршити тренинг?',
+  'workout.reviewSets': 'Забележене серије {{ratio}}',
+  'workout.reviewComplete': 'Завршено',
+  'workout.reviewPending': 'Незавршено',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'Сачувати завршени тренинг у Историји и Напретку?',
   'workout.finishPartial':
     'Неке серије нису завршене. Само се завршене серије рачунају у напредак.',

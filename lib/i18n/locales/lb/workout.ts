@@ -177,6 +177,10 @@ export default {
   'workout.finish': 'Training ofschléissen',
   'workout.discard': 'Training verwerfen',
   'workout.finishTitle': 'Training ofschléissen?',
+  'workout.reviewSets': 'Erfaasst Sätz {{ratio}}',
+  'workout.reviewComplete': 'Ofgeschloss',
+  'workout.reviewPending': 'Net ofgeschloss',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Äre fäerdegen Training am Verlaf an am Fortschrëtt späicheren?',
   'workout.finishPartial':

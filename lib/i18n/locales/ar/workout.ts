@@ -177,6 +177,10 @@ export default {
   'workout.finish': 'إنهاء التمرين',
   'workout.discard': 'تجاهل التمرين',
   'workout.finishTitle': 'إنهاء التمرين؟',
+  'workout.reviewSets': 'المجموعات المسجلة {{ratio}}',
+  'workout.reviewComplete': 'مكتمل',
+  'workout.reviewPending': 'غير مكتمل',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'حفظ تمرينك المكتمل في السجل والتقدّم؟',
   'workout.finishPartial':
     'بعض المجموعات غير مكتملة. تُحتسب المكتملة فقط في تقدّمك.',

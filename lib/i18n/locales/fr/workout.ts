@@ -178,6 +178,10 @@ export default {
   'workout.finish': 'Terminer la séance',
   'workout.discard': 'Abandonner la séance',
   'workout.finishTitle': 'Terminer la séance ?',
+  'workout.reviewSets': 'Séries enregistrées {{ratio}}',
+  'workout.reviewComplete': 'Terminés',
+  'workout.reviewPending': 'Incomplets',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Enregistrer ta séance terminée dans l’historique et les progrès ?',
   'workout.finishPartial':

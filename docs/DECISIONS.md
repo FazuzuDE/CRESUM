@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-12-28 — Finish review and publication ownership (#686)
+
+The owner selected the four-column Grid with recorded strength percentage,
+replacing V2 and the horizontal strip. Keep the existing confirmation and
+store transaction. The implementer now owns publication through exact
+post-merge CI. Lead assistance is reserved for unresolved blockers. The
+single queue, visual comparison, conflict check and both 13/13 gates remain.
+
 ## 2026-12-28 — Related exercises in Profile (#684)
 
 Owner approved the C28-02 Library detail proposal and the 17:41 CET

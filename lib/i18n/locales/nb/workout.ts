@@ -172,6 +172,10 @@ export default {
   'workout.finish': 'Fullfør økt',
   'workout.discard': 'Forkast økt',
   'workout.finishTitle': 'Fullføre økta?',
+  'workout.reviewSets': 'Registrerte sett {{ratio}}',
+  'workout.reviewComplete': 'Fullført',
+  'workout.reviewPending': 'Ufullført',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'Lagre den fullførte økta i Historikk og Framgang?',
   'workout.finishPartial':
     'Noen sett er ikke fullført. Bare utførte sett teller med i framgangen.',

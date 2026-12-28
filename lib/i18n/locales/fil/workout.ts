@@ -176,6 +176,10 @@ export default {
   'workout.finish': 'Tapusin ang workout',
   'workout.discard': 'Huwag i-save ang workout',
   'workout.finishTitle': 'Tapusin ang workout?',
+  'workout.reviewSets': 'Mga naitalang set {{ratio}}',
+  'workout.reviewComplete': 'Tapos na',
+  'workout.reviewPending': 'Hindi tapos',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'I-save ang natapos na workout sa Kasaysayan at Progreso?',
   'workout.finishPartial':

@@ -173,6 +173,10 @@ export default {
   'workout.finish': 'Training afronden',
   'workout.discard': 'Training verwijderen',
   'workout.finishTitle': 'Training beëindigen?',
+  'workout.reviewSets': 'Geregistreerde sets {{ratio}}',
+  'workout.reviewComplete': 'Voltooid',
+  'workout.reviewPending': 'Onvoltooid',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Je voltooide training opslaan in Geschiedenis en Voortgang?',
   'workout.finishPartial':

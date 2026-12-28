@@ -176,6 +176,10 @@ export default {
   'workout.finish': 'Training beenden',
   'workout.discard': 'Training verwerfen',
   'workout.finishTitle': 'Training beenden?',
+  'workout.reviewSets': 'Erfasste Sätze {{ratio}}',
+  'workout.reviewComplete': 'Abgeschlossen',
+  'workout.reviewPending': 'Unvollständig',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Dein abgeschlossenes Training im Verlauf und Fortschritt speichern?',
   'workout.finishPartial':

@@ -1307,9 +1307,16 @@ export class WorkoutStore {
       this.publish({ busy: false });
     }
   }
-  async finish(): Promise<WorkoutSession | undefined> {
+  async finish(
+    expectedSessionId?: string,
+  ): Promise<WorkoutSession | undefined> {
     const { data, ready, busy } = this.snapshot;
     if (!ready || busy || !data.activeWorkout || this.pendingSetData) return;
+    if (
+      expectedSessionId !== undefined &&
+      data.activeWorkout.id !== expectedSessionId
+    )
+      return;
     let completed: WorkoutSession;
     try {
       completed = finishWorkout(data.activeWorkout);

@@ -182,6 +182,10 @@ export default {
   'workout.finish': 'Críochnaigh an seisiún',
   'workout.discard': 'Caith amach an seisiún',
   'workout.finishTitle': 'Críochnaigh an seisiún?',
+  'workout.reviewSets': 'Tacair taifeadta {{ratio}}',
+  'workout.reviewComplete': 'Críochnaithe',
+  'workout.reviewPending': 'Neamhchríochnaithe',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Sábháil an seisiún críochnaithe faoi «Stair» agus «Dul chun cinn»?',
   'workout.finishPartial':

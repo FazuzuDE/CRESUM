@@ -175,6 +175,10 @@ export default {
   'workout.finish': 'Ljúka æfingalotu',
   'workout.discard': 'Henda æfingalotu',
   'workout.finishTitle': 'Ljúka æfingalotu?',
+  'workout.reviewSets': 'Skráð sett {{ratio}}',
+  'workout.reviewComplete': 'Lokið',
+  'workout.reviewPending': 'Ólokið',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Viltu vista þessa æfingalotu í ferlinum og framfarayfirlitinu?',
   'workout.finishPartial':

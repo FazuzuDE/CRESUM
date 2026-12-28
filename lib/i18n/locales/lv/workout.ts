@@ -179,6 +179,10 @@ export default {
   'workout.finish': 'Pabeigt treniņu',
   'workout.discard': 'Atmest treniņu',
   'workout.finishTitle': 'Pabeigt treniņu?',
+  'workout.reviewSets': 'Reģistrētie piegājieni {{ratio}}',
+  'workout.reviewComplete': 'Pabeigts',
+  'workout.reviewPending': 'Nepabeigts',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Saglabāt pabeigto treniņu vēsturei un progresa uzskaitei?',
   'workout.finishPartial':

@@ -1,5 +1,15 @@
 # CRESUM Design System v1.0
 
+## Finish review (#686)
+
+Use the existing GlassDialog and keep both actions outside the scrolling review.
+Limit tint transparency to 4% here to prevent the underlying set editor from
+showing through text. Show four START illustrations per row with interactive
+completed details and non-actionable incomplete counts. Strength progress
+rounds to the nearest percent, caps unfinished work at 99 and omits the
+percentage without sets. Use coral below 50, amber from 50, lime from 80
+and green only at 100. Keep timed activity separate.
+
 ## 2026-12-28 — Shared UI templates
 
 Each repeated interaction has one owner. Change its shared implementation

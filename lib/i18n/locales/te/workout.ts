@@ -168,6 +168,10 @@ export default {
   'workout.finish': 'వర్కౌట్ ముగించండి',
   'workout.discard': 'వర్కౌట్ వదిలేయండి',
   'workout.finishTitle': 'వర్కౌట్ ముగించాలా?',
+  'workout.reviewSets': 'నమోదైన సెట్లు {{ratio}}',
+  'workout.reviewComplete': 'పూర్తయ్యాయి',
+  'workout.reviewPending': 'అసంపూర్తి',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'పూర్తయిన వర్కౌట్‌ను చరిత్రలో, పురోగతిలో సేవ్ చేయాలా?',
   'workout.finishPartial':
     'కొన్ని సెట్లు ఇంకా పూర్తికాలేదు. పూర్తయిన సెట్లు మాత్రమే పురోగతికి లెక్కవుతాయి.',

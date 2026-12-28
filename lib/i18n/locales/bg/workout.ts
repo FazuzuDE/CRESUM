@@ -171,6 +171,10 @@ export default {
   'workout.finish': 'Завърши тренировката',
   'workout.discard': 'Отхвърли тренировката',
   'workout.finishTitle': 'Да се завърши ли тренировката?',
+  'workout.reviewSets': 'Записани серии {{ratio}}',
+  'workout.reviewComplete': 'Завършени',
+  'workout.reviewPending': 'Незавършени',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Да се запази ли тренировката в „История“ и „Напредък“?',
   'workout.finishPartial':

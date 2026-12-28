@@ -178,6 +178,10 @@ export default {
   'workout.finish': "Finisci l'allenamento",
   'workout.discard': 'Scarta allenamento',
   'workout.finishTitle': "Finisci l'allenamento?",
+  'workout.reviewSets': 'Serie registrate {{ratio}}',
+  'workout.reviewComplete': 'Completati',
+  'workout.reviewPending': 'Incompleti',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Salvare l’allenamento completato in Cronologia e Progressi?',
   'workout.finishPartial':

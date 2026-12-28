@@ -178,6 +178,10 @@ export default {
   'workout.finish': 'Rematar adestramento',
   'workout.discard': 'Descartar adestramento',
   'workout.finishTitle': 'Rematar adestramento?',
+  'workout.reviewSets': 'Series rexistradas {{ratio}}',
+  'workout.reviewComplete': 'Completados',
+  'workout.reviewPending': 'Sen rematar',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Gardar o adestramento completado en Historial e Progreso?',
   'workout.finishPartial':

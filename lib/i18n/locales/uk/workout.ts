@@ -177,6 +177,10 @@ export default {
   'workout.finish': 'Завершити тренування',
   'workout.discard': 'Видалити тренування',
   'workout.finishTitle': 'Завершити тренування?',
+  'workout.reviewSets': 'Записано підходів {{ratio}}',
+  'workout.reviewComplete': 'Виконано',
+  'workout.reviewPending': 'Не завершено',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'Зберегти виконане тренування в історії та прогресі?',
   'workout.finishPartial':
     'Деякі підходи не виконано. У прогресі враховуються лише виконані підходи.',

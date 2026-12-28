@@ -169,6 +169,10 @@ export default {
   'workout.finish': 'ልምምዱን አጠናቅቅ',
   'workout.discard': 'ልምምዱን ሰርዝ',
   'workout.finishTitle': 'ልምምዱ ይጠናቀቅ?',
+  'workout.reviewSets': 'የተመዘገቡ ሴቶች {{ratio}}',
+  'workout.reviewComplete': 'የተጠናቀቁ',
+  'workout.reviewPending': 'ያልተጠናቀቁ',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'የተጠናቀቀው ልምምድ በታሪክና በእድገት ውስጥ ይቀመጥ?',
   'workout.finishPartial':
     'አንዳንድ ዙሮች አልተጠናቀቁም። በእድገት ውስጥ የሚቆጠሩት የተጠናቀቁት ብቻ ናቸው።',

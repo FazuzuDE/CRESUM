@@ -204,3 +204,24 @@ it('keeps durable active data and prior history after clock rollback, then finis
   expect(final.activeWorkout).toBeNull();
   expect(final.history).toEqual([finished, previous]);
 });
+
+it('rejects a stale confirmation before committing the replacement workout', async () => {
+  const values = new Map<string, string>();
+  const repository = new WorkoutRepository({
+    getItem: async (key) => values.get(key) ?? null,
+    setItem: async (key, value) => {
+      values.set(key, value);
+    },
+  });
+  const active = activeWorkout();
+  await repository.save({
+    ...(await repository.load()),
+    activeWorkout: active,
+  });
+  const store = new WorkoutStore(repository);
+  await store.load();
+  await expect(store.finish('previous')).resolves.toBeUndefined();
+  expect((await repository.load()).activeWorkout?.id).toBe(active.id);
+  await Promise.all([store.finish(active.id), store.finish(active.id)]);
+  expect((await repository.load()).history).toHaveLength(1);
+});

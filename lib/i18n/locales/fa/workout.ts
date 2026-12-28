@@ -172,6 +172,10 @@ export default {
   'workout.finish': 'پایان تمرین',
   'workout.discard': 'کنار گذاشتن تمرین',
   'workout.finishTitle': 'تمرین پایان یابد؟',
+  'workout.reviewSets': 'ست‌های ثبت‌شده {{ratio}}',
+  'workout.reviewComplete': 'تکمیل‌شده',
+  'workout.reviewPending': 'ناتمام',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'تمرین تکمیل‌شده در تاریخچه و بخش پیشرفت ذخیره شود؟',
   'workout.finishPartial':
     'بعضی ست‌ها ناقص‌اند. فقط ست‌های تکمیل‌شده در پیشرفت حساب می‌شوند.',

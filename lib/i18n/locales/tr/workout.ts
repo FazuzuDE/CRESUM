@@ -172,6 +172,10 @@ export default {
   'workout.finish': 'Bitirme antrenmanı',
   'workout.discard': 'Discard antrenmanı',
   'workout.finishTitle': 'Antrenmanı bitireyim mi?',
+  'workout.reviewSets': 'Kaydedilen setler {{ratio}}',
+  'workout.reviewComplete': 'Tamamlananlar',
+  'workout.reviewPending': 'Tamamlanmayanlar',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Tamamlanan antrenman Geçmiş ve İlerleme bölümlerine kaydedilsin mi?',
   'workout.finishPartial':

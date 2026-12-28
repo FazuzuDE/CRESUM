@@ -166,6 +166,10 @@ export default {
   'workout.finish': 'ވޯކްއައުޓް ނިންމާލާށެވެ',
   'workout.discard': 'ވޯކްއައުޓް އުކާލާށެވެ',
   'workout.finishTitle': 'ވޯކްއައުޓް ނިންމާލަންތަ؟',
+  'workout.reviewSets': 'ރެކޯޑުކުރެވުނު ސެޓުތައް {{ratio}}',
+  'workout.reviewComplete': 'ނިމިފައި',
+  'workout.reviewPending': 'ނުނިމޭ',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'ފުރިހަމަ ކޮށްފައިވާ ވޯކްއައުޓް ހީސްޓްރީ އެންޑް ޕްރޮގްރެސް އަށް ސޭވް ކޮށްލާށެވެ؟',
   'workout.finishPartial':
     'ބައެއް ސެޓްތައް ފުރިހަމަ ނުވެއެވެ. ތިބާގެ ކުރިއެރުމަށް ގުނާނީ ހަމައެކަނި ފުރިހަމަ ސެޓްތަކެވެ.',

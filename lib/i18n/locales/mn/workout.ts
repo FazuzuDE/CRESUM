@@ -172,6 +172,10 @@ export default {
   'workout.finish': 'Бэлтгэл дуусгах',
   'workout.discard': 'Бэлтгэлийг устгах',
   'workout.finishTitle': 'Бэлтгэлээ дуусгах уу?',
+  'workout.reviewSets': 'Бүртгэсэн сет {{ratio}}',
+  'workout.reviewComplete': 'Дууссан',
+  'workout.reviewPending': 'Дуусаагүй',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Дуусгасан бэлтгэлээ Түүх болон Ахиц хэсэгт хадгалах уу?',
   'workout.finishPartial':

@@ -168,6 +168,10 @@ export default {
   'workout.finish': 'Kết thúc buổi tập',
   'workout.discard': 'Bỏ buổi tập',
   'workout.finishTitle': 'Kết thúc buổi tập?',
+  'workout.reviewSets': 'Hiệp đã ghi {{ratio}}',
+  'workout.reviewComplete': 'Hoàn thành',
+  'workout.reviewPending': 'Chưa hoàn thành',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull': 'Lưu buổi tập đã hoàn thành vào Lịch sử và Tiến bộ?',
   'workout.finishPartial':
     'Một số hiệp chưa hoàn thành. Chỉ các hiệp đã hoàn thành được tính vào tiến bộ.',

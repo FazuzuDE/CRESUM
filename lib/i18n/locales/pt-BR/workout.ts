@@ -179,6 +179,10 @@ export default {
   'workout.finish': 'Terminar o treino',
   'workout.discard': 'Descartar o treino',
   'workout.finishTitle': 'Acabar o treino?',
+  'workout.reviewSets': 'Séries registradas {{ratio}}',
+  'workout.reviewComplete': 'Concluídos',
+  'workout.reviewPending': 'Incompletos',
+  'workout.reviewCount': '{{done, number}}/{{total, number}}',
   'workout.finishFull':
     'Salvar o treino concluído no Histórico e no Progresso?',
   'workout.finishPartial':
