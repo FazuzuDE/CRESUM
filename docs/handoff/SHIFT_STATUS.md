@@ -1,5 +1,11 @@
 # CRESUM shift status
 
+## 2026-12-28 — C28-03 comparable working sets
+
+C28-06 [#687](https://github.com/FazuzuDE/CRESUM/pull/687) merged at `883de5d1c1c7e23ab876f9d67a62578273eb0295` (0.6.87), [develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52396132178) passed 13/13. Native acceptance is still open.
+
+Agent B started [#688](https://github.com/FazuzuDE/CRESUM/issues/688) on `work/issue-688` from that base. Read-only evidence for manually authored plans is isolated from calibration #17. No runtime caller, persistence or UI changes. Keep thresholds and interaction design pending review. Seven local suites passed (79 tests), including finish review and backup.
+
 ## 2026-12-28 — C28-02 and C28-06
 
 C28-02 [#685](https://github.com/FazuzuDE/CRESUM/pull/685) merged at `bbfb846e5d950a554b5363e1a9d809871ac1e6af` (0.6.85), [develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52344512561) passed 13/13.
