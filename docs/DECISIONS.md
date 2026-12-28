@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-28 — Related exercises in Profile (#684)
+
+Owner approved the C28-02 Library detail proposal and the 17:41 CET
+refinement to show three results per group with independent expansion. Related is read-only
+discovery, separate from planned and active substitutions. See
+[behavior](PRODUCT.md#exercise-library) and [visual references](handoff/VISUAL_GALLERY.md).
+
 ## 2026-12-28 — Material and interaction only
 
 Owner approved the Raw V11 glass direction across the existing components.

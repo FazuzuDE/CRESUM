@@ -1,4 +1,16 @@
 export default {
+  'related.more': 'Altri {{remaining, number}}',
+  'related.missing': 'Assente nella palestra scelta',
+  'related.footer':
+    'Usare gli stessi muscoli non implica lo stesso carico o la stessa meccanica.',
+  'related.horizontal': 'Spinta orizzontale',
+  'related.title': 'Simili',
+  'related.motion': 'Movimento simile',
+  'related.muscles': 'Stessi muscoli, movimento diverso',
+  'related.only': 'Solo disponibili',
+  'related.available': 'Disponibile',
+  'related.unknown': 'Da confermare',
+  'related.intro': 'Scopri esercizi simili. Nessuna sostituzione automatica.',
   'library.programCardio': 'Disponibile nei programmi iniziali',
   'exerciseMuscles.title': 'Muscoli coinvolti',
   'exerciseMuscles.more': 'Maggiori dettagli',

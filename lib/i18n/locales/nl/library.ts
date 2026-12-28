@@ -1,4 +1,17 @@
 export default {
+  'related.more': 'Nog {{remaining, number}}',
+  'related.missing': 'Niet in gekozen sportschool',
+  'related.footer':
+    'Dezelfde spieren trainen betekent geen gelijke belasting of bewegingsmechanica.',
+  'related.horizontal': 'Horizontaal duwen',
+  'related.title': 'Verwant',
+  'related.motion': 'Vergelijkbare beweging',
+  'related.muscles': 'Dezelfde spieren, andere beweging',
+  'related.only': 'Alleen beschikbare',
+  'related.available': 'Beschikbaar',
+  'related.unknown': 'Onbevestigd',
+  'related.intro':
+    'Bekijk vergelijkbare oefeningen. Er wordt niets automatisch vervangen.',
   'library.programCardio': "Beschikbaar in startprogramma's",
   'exerciseMuscles.title': 'Werkspieren',
   'exerciseMuscles.more': 'Meer details',

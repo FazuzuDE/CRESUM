@@ -1,4 +1,16 @@
 export default {
+  'related.more': '{{remaining, number}} مورد دیگر',
+  'related.missing': 'در باشگاه انتخابی نیست',
+  'related.footer': 'عضلات یکسان به معنی بار یا مکانیک حرکت یکسان نیست.',
+  'related.horizontal': 'پرس افقی',
+  'related.title': 'مشابه',
+  'related.motion': 'حرکت مشابه',
+  'related.muscles': 'عضلات یکسان، حرکت متفاوت',
+  'related.only': 'فقط موارد در دسترس',
+  'related.available': 'در دسترس',
+  'related.unknown': 'تأیید نشده',
+  'related.intro':
+    'تمرین‌های مشابه را ببینید. هیچ تمرینی خودکار جایگزین نمی‌شود.',
   'library.programCardio': 'در برنامه‌های آغازین موجود است',
   'exerciseMuscles.title': 'عضلات درگیر',
   'exerciseMuscles.more': 'جزئیات بیشتر',

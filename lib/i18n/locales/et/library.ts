@@ -1,4 +1,17 @@
 export default {
+  'related.more': 'Veel {{remaining, number}}',
+  'related.missing': 'Valitud saalis puudub',
+  'related.footer':
+    'Samade lihaste kasutamine ei tähenda sama koormust ega liikumismehaanikat.',
+  'related.horizontal': 'Horisontaalne surumine',
+  'related.title': 'Sarnased',
+  'related.motion': 'Sarnane liigutus',
+  'related.muscles': 'Samad lihased, teine liigutus',
+  'related.only': 'Ainult saadaval olevad',
+  'related.available': 'Saadaval',
+  'related.unknown': 'Kinnitamata',
+  'related.intro':
+    'Vaata sarnaseid harjutusi. Midagi ei asendata automaatselt.',
   'library.programCardio': 'Saadaval alustajate treeningukavades',
   'exerciseMuscles.title': 'Töötavad lihased',
   'exerciseMuscles.more': 'Lisateave',

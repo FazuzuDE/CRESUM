@@ -1,4 +1,17 @@
 export default {
+  'related.more': '{{remaining, number}} more',
+  'related.missing': 'Not in selected gym',
+  'related.footer':
+    'Working the same muscles doesn’t mean the load or mechanics are the same.',
+  'related.horizontal': 'Horizontal press',
+  'related.title': 'Related',
+  'related.motion': 'Similar movement',
+  'related.muscles': 'Same muscles, different movement',
+  'related.only': 'Available only',
+  'related.available': 'Available',
+  'related.unknown': 'Unconfirmed',
+  'related.intro':
+    'Explore similar exercises. Nothing is replaced automatically.',
   'library.programCardio': 'Available in starter programs',
   'exerciseMuscles.title': 'Working muscles',
   'exerciseMuscles.more': 'More details',

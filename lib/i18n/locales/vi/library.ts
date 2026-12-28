@@ -1,4 +1,17 @@
 export default {
+  'related.more': 'Thêm {{remaining, number}}',
+  'related.missing': 'Không có ở phòng đã chọn',
+  'related.footer':
+    'Tập cùng nhóm cơ không có nghĩa là tải trọng hoặc cơ chế vận động giống nhau.',
+  'related.horizontal': 'Đẩy ngang',
+  'related.title': 'Tương tự',
+  'related.motion': 'Chuyển động tương tự',
+  'related.muscles': 'Cùng nhóm cơ, chuyển động khác',
+  'related.only': 'Chỉ hiện bài khả dụng',
+  'related.available': 'Khả dụng',
+  'related.unknown': 'Chưa xác nhận',
+  'related.intro':
+    'Xem các bài tập tương tự. Không bài nào bị tự động thay thế.',
   'library.programCardio': 'Có trong các chương trình khởi đầu',
   'exerciseMuscles.title': 'Các cơ tham gia',
   'exerciseMuscles.more': 'Chi tiết',

@@ -1,4 +1,16 @@
 export default {
+  'related.more': '{{remaining, number}} نور',
+  'related.missing': 'په ټاکلي جم کې نشته',
+  'related.footer':
+    'ورته عضلې د یو شان بار یا د حرکت د یو شان میخانیک مانا نه لري.',
+  'related.horizontal': 'افقي ټېل',
+  'related.title': 'ورته',
+  'related.motion': 'ورته حرکت',
+  'related.muscles': 'هماغه عضلې، بل حرکت',
+  'related.only': 'یوازې شته تمرینونه',
+  'related.available': 'شته',
+  'related.unknown': 'تایید شوی نه دی',
+  'related.intro': 'ورته تمرینونه وګورئ. هېڅ تمرین په اوتومات ډول نه بدلېږي.',
   'library.programCardio': 'په پیلېزو پروګرامونو کې شته',
   'exerciseMuscles.title': 'کارکوونکې عضلې',
   'exerciseMuscles.more': 'نور معلومات',

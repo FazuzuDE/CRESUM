@@ -82,6 +82,8 @@ export const tempoColors = {
 
 export type AppPalette = AppColorScheme | 'limeTempo' | 'raw';
 export const rawColors = {
+  switchTrack: '#464941',
+  switchEdge: '#62655C',
   ...palettes.dark,
   background: '#111210',
   surface: '#1E1F1B',

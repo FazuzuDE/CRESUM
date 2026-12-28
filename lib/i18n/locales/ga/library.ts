@@ -1,4 +1,17 @@
 export default {
+  'related.more': '{{remaining, number}} eile',
+  'related.missing': 'Níl sa seomra aclaíochta roghnaithe',
+  'related.footer':
+    'Ní hionann na matáin chéanna agus an t-ualach céanna nó an mheicnic chéanna.',
+  'related.horizontal': 'Brú cothrománach',
+  'related.title': 'Cosúil',
+  'related.motion': 'Gluaiseacht chosúil',
+  'related.muscles': 'Na matáin chéanna, gluaiseacht eile',
+  'related.only': 'Ar fáil amháin',
+  'related.available': 'Ar fáil',
+  'related.unknown': 'Gan deimhniú',
+  'related.intro':
+    'Féach ar chleachtaí cosúla. Ní athraítear aon rud go huathoibríoch.',
   'library.programCardio': 'Ar fáil i gcláir thosaigh',
   'exerciseMuscles.title': 'Matáin atá ag obair',
   'exerciseMuscles.more': 'Tuilleadh sonraí',

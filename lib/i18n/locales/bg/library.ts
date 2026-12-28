@@ -1,4 +1,16 @@
 export default {
+  'related.more': 'Още {{remaining, number}}',
+  'related.missing': 'Липсва в избраната зала',
+  'related.footer':
+    'Едни и същи мускули не означават еднакво натоварване или механика на движението.',
+  'related.horizontal': 'Хоризонтално избутване',
+  'related.title': 'Сходни',
+  'related.motion': 'Сходно движение',
+  'related.muscles': 'Същите мускули, друго движение',
+  'related.only': 'Само налични',
+  'related.available': 'Налично',
+  'related.unknown': 'Непотвърдено',
+  'related.intro': 'Вижте сходни упражнения. Нищо не се заменя автоматично.',
   'library.programCardio': 'Налично в началните програми',
   'exerciseMuscles.title': 'Работещи мускули',
   'exerciseMuscles.more': 'Още подробности',

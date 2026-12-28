@@ -1,4 +1,17 @@
 export default {
+  'related.more': 'Dar {{remaining, number}}',
+  'related.missing': 'Nėra pasirinktoje salėje',
+  'related.footer':
+    'Tie patys raumenys nereiškia vienodos apkrovos ar judesio mechanikos.',
+  'related.horizontal': 'Horizontalus spaudimas',
+  'related.title': 'Panašūs',
+  'related.motion': 'Panašus judesys',
+  'related.muscles': 'Tie patys raumenys, kitas judesys',
+  'related.only': 'Tik prieinami',
+  'related.available': 'Prieinama',
+  'related.unknown': 'Nepatvirtinta',
+  'related.intro':
+    'Peržiūrėkite panašius pratimus. Niekas nekeičiama automatiškai.',
   'library.programCardio': 'Galima rinktis pradinėse programose',
   'exerciseMuscles.title': 'Dirbantys raumenys',
   'exerciseMuscles.more': 'Išsamiau',

@@ -1,4 +1,16 @@
 export default {
+  'related.more': 'Дахин {{remaining, number}}',
+  'related.missing': 'Сонгосон зааланд байхгүй',
+  'related.footer':
+    'Ижил булчин ажиллах нь ачаалал эсвэл хөдөлгөөний механик ижил гэсэн үг биш.',
+  'related.horizontal': 'Хэвтээ шахалт',
+  'related.title': 'Төстэй',
+  'related.motion': 'Төстэй хөдөлгөөн',
+  'related.muscles': 'Ижил булчин, өөр хөдөлгөөн',
+  'related.only': 'Зөвхөн боломжтой',
+  'related.available': 'Боломжтой',
+  'related.unknown': 'Баталгаажаагүй',
+  'related.intro': 'Төстэй дасгалуудыг үзээрэй. Юу ч автоматаар солигдохгүй.',
   'library.programCardio': 'Анхан шатны хөтөлбөрүүдэд багтсан',
   'exerciseMuscles.title': 'Ажиллах булчингууд',
   'exerciseMuscles.more': 'Дэлгэрэнгүй',

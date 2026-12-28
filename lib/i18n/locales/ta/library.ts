@@ -1,4 +1,16 @@
 export default {
+  'related.more': 'மேலும் {{remaining, number}}',
+  'related.missing': 'தேர்ந்தெடுத்த உடற்பயிற்சிக் கூடத்தில் இல்லை',
+  'related.footer':
+    'ஒரே தசைகளைப் பயன்படுத்துவது சமமான சுமையையோ ஒரே இயக்க முறையையோ குறிக்காது.',
+  'related.horizontal': 'கிடைமட்டத் தள்ளுதல்',
+  'related.title': 'ஒத்தவை',
+  'related.motion': 'ஒத்த அசைவு',
+  'related.muscles': 'அதே தசைகள், வேறு அசைவு',
+  'related.only': 'கிடைப்பவை மட்டும்',
+  'related.available': 'கிடைக்கும்',
+  'related.unknown': 'உறுதியாகவில்லை',
+  'related.intro': 'ஒத்த பயிற்சிகளைப் பாருங்கள். எதுவும் தானாக மாற்றப்படாது.',
   'library.programCardio': 'துவக்க நிரல்களில் கிடைக்கும்',
   'exerciseMuscles.title': 'வேலை செய்யும் தசைகள்',
   'exerciseMuscles.more': 'மேலும் விவரங்கள்',

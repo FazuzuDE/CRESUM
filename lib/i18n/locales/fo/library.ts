@@ -1,4 +1,16 @@
 export default {
+  'related.more': '{{remaining, number}} afturat',
+  'related.missing': 'Vantar í valdu venjingarstøðini',
+  'related.footer': 'Somu vøddar merkja ikki somu tyngd ella somu rørslufrøði.',
+  'related.horizontal': 'Vatnrøtt pressa',
+  'related.title': 'Líknandi',
+  'related.motion': 'Líknandi rørsla',
+  'related.muscles': 'Somu vøddar, onnur rørsla',
+  'related.only': 'Bert tøkar',
+  'related.available': 'Tøk',
+  'related.unknown': 'Ikki váttað',
+  'related.intro':
+    'Sí líknandi venjingar. Einki verður skift út sjálvvirkandi.',
   'library.programCardio': 'Tøk í byrjanarætlanum',
   'exerciseMuscles.title': 'Vøddar, ið arbeiða',
   'exerciseMuscles.more': 'Fleiri upplýsingar',

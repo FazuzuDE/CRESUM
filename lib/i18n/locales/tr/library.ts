@@ -1,4 +1,17 @@
 export default {
+  'related.more': '{{remaining, number}} tane daha',
+  'related.missing': 'Seçili salonda yok',
+  'related.footer':
+    'Aynı kasları çalıştırmak, yükün veya hareket mekaniğinin aynı olduğu anlamına gelmez.',
+  'related.horizontal': 'Yatay itiş',
+  'related.title': 'Benzer',
+  'related.motion': 'Benzer hareket',
+  'related.muscles': 'Aynı kaslar, farklı hareket',
+  'related.only': 'Yalnızca mevcut olanlar',
+  'related.available': 'Mevcut',
+  'related.unknown': 'Doğrulanmadı',
+  'related.intro':
+    'Benzer egzersizlere göz atın. Otomatik değişiklik yapılmaz.',
   'library.programCardio': 'Başlangıç programlarında kullanılabilir',
   'exerciseMuscles.title': 'Çalışan kaslar',
   'exerciseMuscles.more': 'Daha fazla detay',

@@ -1,4 +1,17 @@
 export default {
+  'related.more': '{{remaining, number}} lagi',
+  'related.missing': 'Tiada di gim pilihan',
+  'related.footer':
+    'Melatih otot yang sama tidak bermakna beban atau mekanik pergerakan sama.',
+  'related.horizontal': 'Tolakan mendatar',
+  'related.title': 'Serupa',
+  'related.motion': 'Pergerakan serupa',
+  'related.muscles': 'Otot sama, pergerakan berbeza',
+  'related.only': 'Yang tersedia sahaja',
+  'related.available': 'Tersedia',
+  'related.unknown': 'Belum disahkan',
+  'related.intro':
+    'Lihat senaman serupa. Tiada senaman diganti secara automatik.',
   'library.programCardio': 'Tersedia dalam program permulaan',
   'exerciseMuscles.title': 'Otot yang digunakan',
   'exerciseMuscles.more': 'Butiran lanjut',

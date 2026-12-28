@@ -1,4 +1,17 @@
 export default {
+  'related.more': '{{remaining, number}} de plus',
+  'related.missing': 'Absent de la salle choisie',
+  'related.footer':
+    'Solliciter les mêmes muscles ne garantit ni la même charge ni la même mécanique.',
+  'related.horizontal': 'Poussée horizontale',
+  'related.title': 'Similaires',
+  'related.motion': 'Mouvement similaire',
+  'related.muscles': 'Mêmes muscles, autre mouvement',
+  'related.only': 'Disponibles uniquement',
+  'related.available': 'Disponible',
+  'related.unknown': 'À confirmer',
+  'related.intro':
+    'Découvrez des exercices similaires. Aucun remplacement automatique.',
   'library.programCardio': 'Disponible dans les programmes de démarrage',
   'exerciseMuscles.title': 'Muscles sollicités',
   'exerciseMuscles.more': 'En savoir plus',

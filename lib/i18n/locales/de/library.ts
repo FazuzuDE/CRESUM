@@ -1,4 +1,16 @@
 export default {
+  'related.more': '{{remaining, number}} weitere',
+  'related.missing': 'Nicht im gewählten Studio',
+  'related.footer':
+    'Gleiche Muskeln bedeuten weder gleiche Belastung noch gleiche Bewegungsmechanik.',
+  'related.horizontal': 'Horizontales Drücken',
+  'related.title': 'Ähnliche',
+  'related.motion': 'Ähnliche Bewegung',
+  'related.muscles': 'Gleiche Muskeln, andere Bewegung',
+  'related.only': 'Nur verfügbare',
+  'related.available': 'Verfügbar',
+  'related.unknown': 'Unbestätigt',
+  'related.intro': 'Ähnliche Übungen ansehen. Nichts wird automatisch ersetzt.',
   'library.programCardio': 'In Einstiegsprogrammen verfügbar',
   'exerciseMuscles.title': 'Beanspruchte Muskeln',
   'exerciseMuscles.more': 'Mehr erfahren',

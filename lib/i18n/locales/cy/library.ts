@@ -1,4 +1,17 @@
 export default {
+  'related.more': '{{remaining, number}} arall',
+  'related.missing': 'Ddim yn y gampfa a ddewiswyd',
+  'related.footer':
+    'Nid yw defnyddio’r un cyhyrau’n golygu’r un llwyth na’r un mecaneg.',
+  'related.horizontal': 'Gwthiad llorweddol',
+  'related.title': 'Tebyg',
+  'related.motion': 'Symudiad tebyg',
+  'related.muscles': 'Yr un cyhyrau, symudiad gwahanol',
+  'related.only': 'Dim ond y rhai sydd ar gael',
+  'related.available': 'Ar gael',
+  'related.unknown': 'Heb gadarnhad',
+  'related.intro':
+    'Gweld ymarferion tebyg. Ni chaiff dim ei ddisodli’n awtomatig.',
   'library.programCardio': 'Ar gael mewn rhaglenni cychwynnol',
   'exerciseMuscles.title': 'Cyhyrau gweithio',
   'exerciseMuscles.more': 'Mwy o fanylion',

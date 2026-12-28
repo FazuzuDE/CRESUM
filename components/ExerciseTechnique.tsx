@@ -48,7 +48,12 @@ import { useLocalization } from './LocalizationProvider';
 import { formatDate } from '@/lib/i18n/format';
 import { localizedTechnique } from '@/lib/i18n/technique';
 
+import { RelatedExercises } from './RelatedExercises';
+import type { RelatedContext } from '@/lib/related-exercises';
+type DetailTab = 'Technique' | 'Statistics' | 'Related';
 export function ExerciseTechnique({
+  related,
+  readOnly,
   exercise: initialExercise,
   onClose,
   history,
@@ -59,6 +64,8 @@ export function ExerciseTechnique({
   actionDialog,
 }: {
   exercise: LibraryExercise;
+  related?: RelatedContext;
+  readOnly?: boolean;
   onClose: () => void;
   history?: readonly WorkoutSession[];
   initialTab?: 'Technique' | 'Statistics';
@@ -117,7 +124,16 @@ export function ExerciseTechnique({
     exercise.id,
     exercise.name,
   );
-  const [tab, setTab] = useState(initialTab);
+  const [tab, setTab] = useState<DetailTab>(initialTab);
+  const [detail, setDetail] = useState<LibraryExercise>();
+  const labels = {
+    Technique: t('technique.title'),
+    Statistics: t('technique.statistics'),
+    Related: t('related.title'),
+  };
+  const tabs: DetailTab[] = related
+    ? ['Technique', 'Statistics', 'Related']
+    : ['Technique', 'Statistics'];
   const guide = localizedTechnique(locale, exercise.id);
   const [phase, setPhase] = useState<TechniquePhase>('START'),
     [videoSelected, setVideoSelected] = useState(false),
@@ -179,11 +195,8 @@ export function ExerciseTechnique({
           <ExerciseHeader
             key={exercise.id}
             exercise={exercise}
-            title={
-              tab === 'Technique'
-                ? t('technique.title')
-                : t('technique.statistics')
-            }
+            readOnly={readOnly}
+            title={labels[tab]}
             back={raw ? back : undefined}
             action={action}
             select={selectAction}
@@ -193,9 +206,13 @@ export function ExerciseTechnique({
           <AppScrollView
             safeAreaEdges={['bottom']}
             keyboardShouldPersistTaps="handled"
-            contentContainerStyle={s.content}
+            hideScrollReturn={tab === 'Related'}
+            contentContainerStyle={[
+              s.content,
+              tab === 'Related' && s.relatedContent,
+            ]}
           >
-            <View style={s.detailHeading}>
+            <View testID={`detail-${exercise.id}`} style={s.detailHeading}>
               <View style={s.headingCopy}>
                 <Text
                   accessibilityRole="header"
@@ -213,6 +230,9 @@ export function ExerciseTechnique({
                       catalogLabel(locale, 'equipment', id, equipmentLabel(id)),
                     )
                     .join(' · ')}
+                  {tab === 'Related' &&
+                    exercise.perSide &&
+                    ' · ' + t('sharing.perSide')}
                 </Text>
               </View>
               {history !== undefined ? (
@@ -246,26 +266,22 @@ export function ExerciseTechnique({
             />
             {history !== undefined ? (
               <View style={s.tabs}>
-                {(['Technique', 'Statistics'] as const).map((value) => (
+                {tabs.map((value) => (
                   <Pressable
                     key={value}
                     accessibilityRole="button"
                     accessibilityLabel={t('technique.tab', {
-                      tab:
-                        value === 'Technique'
-                          ? t('technique.title')
-                          : t('technique.statistics'),
+                      tab: labels[value],
                     })}
                     accessibilityState={{ selected: tab === value }}
+                    aria-selected={tab === value}
                     onPress={() => setTab(value)}
                     style={[s.tab, value === tab && s.activeTab]}
                   >
                     <Text
                       style={[s.metadata, value === tab && s.activeTabText]}
                     >
-                      {value === 'Technique'
-                        ? t('technique.title')
-                        : t('technique.statistics')}
+                      {labels[value]}
                     </Text>
                   </Pressable>
                 ))}
@@ -287,6 +303,14 @@ export function ExerciseTechnique({
                 />
               </View>
             ) : null}
+            {tab === 'Related' && related && (
+              <RelatedExercises
+                key={exercise.id}
+                source={exercise}
+                context={related}
+                open={setDetail}
+              />
+            )}
             <View
               accessibilityElementsHidden={tab !== 'Technique'}
               importantForAccessibility={
@@ -294,7 +318,7 @@ export function ExerciseTechnique({
               }
               style={[
                 s.techniqueContent,
-                tab === 'Statistics' && { display: 'none' },
+                tab !== 'Technique' && { display: 'none' },
               ]}
             >
               {video?.selected &&
@@ -333,11 +357,13 @@ export function ExerciseTechnique({
                 video={video}
               />
               <ExerciseMuscles key={exercise.id} exercise={exercise} />
-              <ExerciseEquipmentRow
-                exerciseId={exercise.id}
-                focusRef={equipmentFocus}
-                onPress={() => setEquipmentOpen(true)}
-              />
+              {!readOnly && (
+                <ExerciseEquipmentRow
+                  exerciseId={exercise.id}
+                  focusRef={equipmentFocus}
+                  onPress={() => setEquipmentOpen(true)}
+                />
+              )}
               {guide ? (
                 <>
                   <Text style={s.metadata}>{guide.scope}</Text>
@@ -441,6 +467,16 @@ export function ExerciseTechnique({
           />
         ) : null}
         {actionDialog}
+        {detail && (
+          <ExerciseTechnique
+            key={detail.id}
+            readOnly
+            exercise={detail}
+            history={history}
+            now={now}
+            onClose={() => setDetail(undefined)}
+          />
+        )}
         {viewer ? (
           <TechniqueViewer
             name={exerciseName}
@@ -522,6 +558,7 @@ const useStyles = createThemedStyles((colors) => ({
     marginTop: spacing.xs,
   },
   content: { padding: spacing.md, gap: spacing.md },
+  relatedContent: { paddingTop: spacing.xs, gap: spacing.sm },
   techniqueContent: { gap: spacing.md },
   detailHeading: {
     flexDirection: 'row',

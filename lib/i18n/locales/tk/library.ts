@@ -1,4 +1,16 @@
 export default {
+  'related.more': 'Ýene {{remaining, number}}',
+  'related.missing': 'Saýlanan zalda ýok',
+  'related.footer':
+    'Şol bir myşsalar ýüküň ýa-da hereket mehanikasynyň birmeňzeşdigini aňlatmaýar.',
+  'related.horizontal': 'Keseligine itermek',
+  'related.title': 'Meňzeş',
+  'related.motion': 'Meňzeş hereket',
+  'related.muscles': 'Şol bir myşsalar, başga hereket',
+  'related.only': 'Diňe elýeterliler',
+  'related.available': 'Elýeterli',
+  'related.unknown': 'Tassyklanmady',
+  'related.intro': 'Meňzeş maşklary görüň. Hiç zat awtomatik çalşylmaýar.',
   'library.programCardio': 'Başlangyç maksatnamalarynda elýeterli',
   'exerciseMuscles.title': 'Işleýän myşsalar',
   'exerciseMuscles.more': 'Has giňişleýin',

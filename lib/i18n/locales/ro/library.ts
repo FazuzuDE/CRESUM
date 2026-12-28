@@ -1,4 +1,16 @@
 export default {
+  'related.more': 'Încă {{remaining, number}}',
+  'related.missing': 'Lipsește din sala aleasă',
+  'related.footer':
+    'Aceiași mușchi nu înseamnă aceeași solicitare sau mecanică a mișcării.',
+  'related.horizontal': 'Împins orizontal',
+  'related.title': 'Similare',
+  'related.motion': 'Mișcare similară',
+  'related.muscles': 'Aceiași mușchi, altă mișcare',
+  'related.only': 'Doar disponibile',
+  'related.available': 'Disponibil',
+  'related.unknown': 'Neconfirmat',
+  'related.intro': 'Vezi exerciții similare. Nimic nu se înlocuiește automat.',
   'library.programCardio': 'Disponibil în programele pentru începători',
   'exerciseMuscles.title': 'Mușchi solicitați',
   'exerciseMuscles.more': 'Mai multe detalii',

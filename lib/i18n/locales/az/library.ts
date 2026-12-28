@@ -1,4 +1,16 @@
 export default {
+  'related.more': 'Daha {{remaining, number}}',
+  'related.missing': 'Seçilmiş zalda yoxdur',
+  'related.footer':
+    'Eyni əzələlər eyni yük və ya hərəkət mexanikası demək deyil.',
+  'related.horizontal': 'Üfüqi itələmə',
+  'related.title': 'Oxşar',
+  'related.motion': 'Oxşar hərəkət',
+  'related.muscles': 'Eyni əzələlər, fərqli hərəkət',
+  'related.only': 'Yalnız mövcud olanlar',
+  'related.available': 'Mövcuddur',
+  'related.unknown': 'Təsdiqlənməyib',
+  'related.intro': 'Oxşar məşqlərə baxın. Heç nə avtomatik əvəz edilmir.',
   'library.programCardio': 'Başlanğıc proqramlarında mövcuddur',
   'exerciseMuscles.title': 'İşləyən əzələlər',
   'exerciseMuscles.more': 'Ətraflı',

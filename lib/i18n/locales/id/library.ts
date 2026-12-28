@@ -1,4 +1,17 @@
 export default {
+  'related.more': '{{remaining, number}} lagi',
+  'related.missing': 'Tidak ada di pusat kebugaran pilihan',
+  'related.footer':
+    'Melatih otot yang sama tidak berarti beban atau mekanika gerakannya sama.',
+  'related.horizontal': 'Dorongan horizontal',
+  'related.title': 'Serupa',
+  'related.motion': 'Gerakan serupa',
+  'related.muscles': 'Otot sama, gerakan berbeda',
+  'related.only': 'Hanya yang tersedia',
+  'related.available': 'Tersedia',
+  'related.unknown': 'Belum dikonfirmasi',
+  'related.intro':
+    'Lihat latihan serupa. Tidak ada latihan yang diganti otomatis.',
   'library.programCardio': 'Tersedia di program awal',
   'exerciseMuscles.title': 'Otot yang bekerja',
   'exerciseMuscles.more': 'Detail lainnya',

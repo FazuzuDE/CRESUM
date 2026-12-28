@@ -1,4 +1,17 @@
 export default {
+  'related.more': 'مزید {{remaining, number}}',
+  'related.missing': 'منتخب جم میں نہیں',
+  'related.footer':
+    'ایک جیسے عضلات کا مطلب ایک جیسا بوجھ یا حرکت کا ایک جیسا طریقہ نہیں۔',
+  'related.horizontal': 'افقی دھکا',
+  'related.title': 'ملتی جلتی',
+  'related.motion': 'ملتی جلتی حرکت',
+  'related.muscles': 'وہی عضلات، مختلف حرکت',
+  'related.only': 'صرف دستیاب',
+  'related.available': 'دستیاب',
+  'related.unknown': 'غیر مصدقہ',
+  'related.intro':
+    'ملتی جلتی ورزشیں دیکھیں۔ کوئی ورزش خود بخود تبدیل نہیں ہوتی۔',
   'library.programCardio': 'ابتدائی پروگراموں میں دستیاب',
   'exerciseMuscles.title': 'استعمال ہونے والے عضلات',
   'exerciseMuscles.more': 'مزید تفصیل',

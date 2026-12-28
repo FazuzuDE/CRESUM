@@ -1,4 +1,17 @@
 export default {
+  'related.more': 'Mais {{remaining, number}}',
+  'related.missing': 'Não existe no ginásio escolhido',
+  'related.footer':
+    'Trabalhar os mesmos músculos não implica uma carga ou mecânica igual.',
+  'related.horizontal': 'Empurrar na horizontal',
+  'related.title': 'Semelhantes',
+  'related.motion': 'Movimento semelhante',
+  'related.muscles': 'Mesmos músculos, outro movimento',
+  'related.only': 'Apenas disponíveis',
+  'related.available': 'Disponível',
+  'related.unknown': 'Por confirmar',
+  'related.intro':
+    'Explore exercícios semelhantes. Não há substituições automáticas.',
   'library.programCardio': 'Disponível em programas iniciais',
   'exerciseMuscles.title': 'Músculos trabalhados',
   'exerciseMuscles.more': 'Mais detalhes',

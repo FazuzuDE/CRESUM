@@ -1,4 +1,17 @@
 export default {
+  'related.more': 'Yana {{remaining, number}}',
+  'related.missing': 'Tanlangan zalda yo‘q',
+  'related.footer':
+    'Bir xil mushaklar yuklama yoki harakat mexanikasi bir xil degani emas.',
+  'related.horizontal': 'Gorizontal itarish',
+  'related.title': 'O‘xshash',
+  'related.motion': 'O‘xshash harakat',
+  'related.muscles': 'Bir xil mushaklar, boshqa harakat',
+  'related.only': 'Faqat mavjudlari',
+  'related.available': 'Mavjud',
+  'related.unknown': 'Tasdiqlanmagan',
+  'related.intro':
+    'O‘xshash mashqlarni ko‘ring. Hech narsa avtomatik almashtirilmaydi.',
   'library.programCardio': 'Boshlangʻich dasturlarda mavjud',
   'exerciseMuscles.title': 'Ishlaydigan mushaklar',
   'exerciseMuscles.more': 'Batafsil',

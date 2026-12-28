@@ -1,4 +1,17 @@
 export default {
+  'related.more': 'Edhe {{remaining, number}}',
+  'related.missing': 'Mungon në palestrën e zgjedhur',
+  'related.footer':
+    'Të njëjtët muskuj nuk nënkuptojnë ngarkesë ose mekanikë të njëjtë.',
+  'related.horizontal': 'Shtytje horizontale',
+  'related.title': 'Të ngjashme',
+  'related.motion': 'Lëvizje e ngjashme',
+  'related.muscles': 'Të njëjtët muskuj, lëvizje tjetër',
+  'related.only': 'Vetëm të disponueshme',
+  'related.available': 'Në dispozicion',
+  'related.unknown': 'E pakonfirmuar',
+  'related.intro':
+    'Shih ushtrime të ngjashme. Asgjë nuk zëvendësohet automatikisht.',
   'library.programCardio': 'Në dispozicion në programet fillestare',
   'exerciseMuscles.title': 'Muskujt që punojnë',
   'exerciseMuscles.more': 'Më shumë hollësi',

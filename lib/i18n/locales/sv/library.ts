@@ -1,4 +1,16 @@
 export default {
+  'related.more': 'Visa {{remaining, number}} till',
+  'related.missing': 'Saknas på valt gym',
+  'related.footer':
+    'Samma muskler innebär inte samma belastning eller rörelsemekanik.',
+  'related.horizontal': 'Horisontell press',
+  'related.title': 'Liknande',
+  'related.motion': 'Liknande rörelse',
+  'related.muscles': 'Samma muskler, annan rörelse',
+  'related.only': 'Endast tillgängliga',
+  'related.available': 'Tillgänglig',
+  'related.unknown': 'Ej bekräftat',
+  'related.intro': 'Se liknande övningar. Inget byts ut automatiskt.',
   'library.programCardio': 'Tillgänglig i startprogram',
   'exerciseMuscles.title': 'Muskler som arbetar',
   'exerciseMuscles.more': 'Mer detaljer',

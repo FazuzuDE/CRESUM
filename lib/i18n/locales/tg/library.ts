@@ -1,4 +1,16 @@
 export default {
+  'related.more': 'Боз {{remaining, number}}',
+  'related.missing': 'Дар толори интихобшуда нест',
+  'related.footer':
+    'Мушакҳои якхела маънои сарборӣ ё механикаи якхелаи ҳаракатро надоранд.',
+  'related.horizontal': 'Тела додани уфуқӣ',
+  'related.title': 'Монанд',
+  'related.motion': 'Ҳаракати монанд',
+  'related.muscles': 'Ҳамон мушакҳо, ҳаракати дигар',
+  'related.only': 'Танҳо дастрасҳо',
+  'related.available': 'Дастрас',
+  'related.unknown': 'Тасдиқ нашудааст',
+  'related.intro': 'Машқҳои монандро бинед. Ҳеҷ чиз худкор иваз намешавад.',
   'library.programCardio': 'Дар барномаҳои ибтидоӣ дастрас аст',
   'exerciseMuscles.title': 'Мушакҳои даргир',
   'exerciseMuscles.more': 'Тафсилоти бештар',

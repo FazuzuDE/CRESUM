@@ -1,4 +1,16 @@
 export default {
+  'related.more': 'Vis {{remaining, number}} til',
+  'related.missing': 'Mangler på valgt senter',
+  'related.footer':
+    'Samme muskler betyr ikke samme belastning eller bevegelsesmekanikk.',
+  'related.horizontal': 'Horisontalt press',
+  'related.title': 'Lignende',
+  'related.motion': 'Lignende bevegelse',
+  'related.muscles': 'Samme muskler, annen bevegelse',
+  'related.only': 'Kun tilgjengelige',
+  'related.available': 'Tilgjengelig',
+  'related.unknown': 'Ikke bekreftet',
+  'related.intro': 'Se lignende øvelser. Ingenting erstattes automatisk.',
   'library.programCardio': 'Tilgjengelig i startprogrammene',
   'exerciseMuscles.title': 'Muskler i bruk',
   'exerciseMuscles.more': 'Flere detaljer',

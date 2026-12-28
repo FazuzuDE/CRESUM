@@ -1,4 +1,16 @@
 export default {
+  'related.more': 'Beste {{remaining, number}}',
+  'related.missing': 'Ez dago hautatutako gimnasioan',
+  'related.footer':
+    'Gihar berak lantzeak ez du esan nahi karga edo mugimenduaren mekanika berdinak direnik.',
+  'related.horizontal': 'Bultzada horizontala',
+  'related.title': 'Antzekoak',
+  'related.motion': 'Antzeko mugimendua',
+  'related.muscles': 'Muskulu berak, beste mugimendu bat',
+  'related.only': 'Erabilgarriak soilik',
+  'related.available': 'Erabilgarri',
+  'related.unknown': 'Baieztatu gabe',
+  'related.intro': 'Ikusi antzeko ariketak. Ez da ezer automatikoki ordezten.',
   'library.programCardio': 'Hasierako programetan erabilgarri',
   'exerciseMuscles.title': 'Lantzen diren muskuluak',
   'exerciseMuscles.more': 'Xehetasun gehiago',

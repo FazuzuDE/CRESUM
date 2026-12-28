@@ -1,4 +1,16 @@
 export default {
+  'related.more': 'Še {{remaining, number}}',
+  'related.missing': 'Ni v izbranem fitnesu',
+  'related.footer':
+    'Iste mišice ne pomenijo enake obremenitve ali mehanike gibanja.',
+  'related.horizontal': 'Vodoravni potisk',
+  'related.title': 'Podobne',
+  'related.motion': 'Podoben gib',
+  'related.muscles': 'Iste mišice, drugačen gib',
+  'related.only': 'Samo razpoložljive',
+  'related.available': 'Na voljo',
+  'related.unknown': 'Nepotrjeno',
+  'related.intro': 'Oglejte si podobne vaje. Nič se ne zamenja samodejno.',
   'library.programCardio': 'Na voljo v začetnih programih',
   'exerciseMuscles.title': 'Aktivne mišice',
   'exerciseMuscles.more': 'Več podrobnosti',

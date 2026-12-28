@@ -1,4 +1,17 @@
 export default {
+  'related.more': 'Եվս {{remaining, number}}',
+  'related.missing': 'Ընտրված մարզասրահում չկա',
+  'related.footer':
+    'Նույն մկանները չեն նշանակում նույն ծանրաբեռնվածություն կամ շարժման մեխանիկա։',
+  'related.horizontal': 'Հորիզոնական հրում',
+  'related.title': 'Նման',
+  'related.motion': 'Նման շարժում',
+  'related.muscles': 'Նույն մկանները, այլ շարժում',
+  'related.only': 'Միայն հասանելի',
+  'related.available': 'Հասանելի է',
+  'related.unknown': 'Հաստատված չէ',
+  'related.intro':
+    'Դիտեք նման վարժությունները։ Ոչինչ ինքնաբերաբար չի փոխարինվում։',
   'library.programCardio': 'Հասանելի է սկսնակների ծրագրերում',
   'exerciseMuscles.title': 'Աշխատող մկաններ',
   'exerciseMuscles.more': 'Մանրամասներ',

@@ -1,4 +1,17 @@
 export default {
+  'related.more': 'Vēl {{remaining, number}}',
+  'related.missing': 'Nav izvēlētajā zālē',
+  'related.footer':
+    'Tie paši muskuļi nenozīmē vienādu slodzi vai kustību mehāniku.',
+  'related.horizontal': 'Horizontāla spiešana',
+  'related.title': 'Līdzīgi',
+  'related.motion': 'Līdzīga kustība',
+  'related.muscles': 'Tie paši muskuļi, cita kustība',
+  'related.only': 'Tikai pieejamie',
+  'related.available': 'Pieejams',
+  'related.unknown': 'Nav apstiprināts',
+  'related.intro':
+    'Apskati līdzīgus vingrinājumus. Nekas netiek aizstāts automātiski.',
   'library.programCardio': 'Pieejams sākuma programmās',
   'exerciseMuscles.title': 'Iesaistītie muskuļi',
   'exerciseMuscles.more': 'Plašāka informācija',

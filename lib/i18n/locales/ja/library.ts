@@ -1,4 +1,16 @@
 export default {
+  'related.more': 'ほか{{remaining, number}}件',
+  'related.missing': '選択中のジムにありません',
+  'related.footer':
+    '同じ筋肉を使っても、負荷や動作の仕組みが同じとは限りません。',
+  'related.horizontal': '水平プレス',
+  'related.title': '関連',
+  'related.motion': '似た動作',
+  'related.muscles': '同じ筋肉、異なる動作',
+  'related.only': '利用可能のみ',
+  'related.available': '利用可能',
+  'related.unknown': '未確認',
+  'related.intro': '似た種目を探せます。種目は自動で置き換わりません。',
   'library.programCardio': 'スタータープログラムで利用できます',
   'exerciseMuscles.title': '使われる筋肉',
   'exerciseMuscles.more': '詳しく見る',

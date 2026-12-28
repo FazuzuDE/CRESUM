@@ -28,6 +28,7 @@ const icons = {
 } as const;
 export type ExerciseAction = keyof typeof icons;
 export function ExerciseHeader({
+  readOnly,
   exercise,
   title,
   back,
@@ -37,6 +38,7 @@ export function ExerciseHeader({
   setHasNote,
 }: {
   exercise: LibraryExercise;
+  readOnly?: boolean;
   title: string;
   back?: { accessibilityLabel: string; onPress: () => void };
   action?: ExerciseAction;
@@ -98,51 +100,53 @@ export function ExerciseHeader({
       >
         {title}
       </Text>
-      <View style={{ width: size * visible.length }}>
-        <SlidingSelection
-          liquid
-          count={visible.length}
-          selected={selected}
-          onPick={(i) => select(visible[i])}
-          color={c.primaryTint}
-        >
-          {visible.map((key) => {
-            const on = key === action;
-            const label = t(`exerciseAction.${key}`);
-            return (
-              <Pressable
-                key={key}
-                accessibilityRole="button"
-                accessibilityLabel={
-                  key === 'notes'
-                    ? t('notes.title')
-                    : key === 'weight'
-                      ? t('gym.setup')
-                      : t('feedback.title')
-                }
-                accessibilityState={{ expanded: on, selected: on }}
-                onPress={() => select(on ? undefined : key)}
-                style={s.tab}
-              >
-                <Icon
-                  name={icons[key]}
-                  size={21}
-                  color={on ? c.accentText : c.textPrimary}
-                />
-                <Text
-                  adjustsFontSizeToFit
-                  minimumFontScale={0.8}
-                  numberOfLines={2}
-                  style={[s.caption, on && s.selected]}
+      {!readOnly && (
+        <View style={{ width: size * visible.length }}>
+          <SlidingSelection
+            liquid
+            count={visible.length}
+            selected={selected}
+            onPick={(i) => select(visible[i])}
+            color={c.primaryTint}
+          >
+            {visible.map((key) => {
+              const on = key === action;
+              const label = t(`exerciseAction.${key}`);
+              return (
+                <Pressable
+                  key={key}
+                  accessibilityRole="button"
+                  accessibilityLabel={
+                    key === 'notes'
+                      ? t('notes.title')
+                      : key === 'weight'
+                        ? t('gym.setup')
+                        : t('feedback.title')
+                  }
+                  accessibilityState={{ expanded: on, selected: on }}
+                  onPress={() => select(on ? undefined : key)}
+                  style={s.tab}
                 >
-                  {label}
-                </Text>
-                {key === 'notes' && hasNote ? <View style={s.dot} /> : null}
-              </Pressable>
-            );
-          })}
-        </SlidingSelection>
-      </View>
+                  <Icon
+                    name={icons[key]}
+                    size={21}
+                    color={on ? c.accentText : c.textPrimary}
+                  />
+                  <Text
+                    adjustsFontSizeToFit
+                    minimumFontScale={0.8}
+                    numberOfLines={2}
+                    style={[s.caption, on && s.selected]}
+                  >
+                    {label}
+                  </Text>
+                  {key === 'notes' && hasNote ? <View style={s.dot} /> : null}
+                </Pressable>
+              );
+            })}
+          </SlidingSelection>
+        </View>
+      )}
     </View>
   );
 }

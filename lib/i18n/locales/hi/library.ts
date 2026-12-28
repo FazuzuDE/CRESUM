@@ -1,4 +1,16 @@
 export default {
+  'related.more': '{{remaining, number}} और',
+  'related.missing': 'चुने हुए जिम में नहीं',
+  'related.footer':
+    'एक ही मांसपेशियों पर काम करने का मतलब समान भार या गति की समान यांत्रिकी नहीं है।',
+  'related.horizontal': 'क्षैतिज पुश',
+  'related.title': 'मिलते-जुलते',
+  'related.motion': 'मिलती-जुलती गति',
+  'related.muscles': 'वही मांसपेशियाँ, अलग गति',
+  'related.only': 'केवल उपलब्ध',
+  'related.available': 'उपलब्ध',
+  'related.unknown': 'अपुष्ट',
+  'related.intro': 'मिलते-जुलते व्यायाम देखें। कोई व्यायाम अपने आप नहीं बदलेगा।',
   'library.programCardio': 'शुरुआती कार्यक्रमों में उपलब्ध',
   'exerciseMuscles.title': 'काम करने वाली मांसपेशियाँ',
   'exerciseMuscles.more': 'और जानकारी',

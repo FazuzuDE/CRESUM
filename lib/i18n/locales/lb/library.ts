@@ -1,4 +1,16 @@
 export default {
+  'related.more': '{{remaining, number}} méi',
+  'related.missing': 'Net am gewielte Studio',
+  'related.footer':
+    'Déiselwecht Muskele bedeiten net déiselwecht Belaaschtung oder Beweegungsmechanik.',
+  'related.horizontal': 'Horizontalt Drécken',
+  'related.title': 'Änlech',
+  'related.motion': 'Änlech Beweegung',
+  'related.muscles': 'Déiselwecht Muskelen, aner Beweegung',
+  'related.only': 'Nëmme verfügbar',
+  'related.available': 'Verfügbar',
+  'related.unknown': 'Net bestätegt',
+  'related.intro': 'Kuck änlech Übungen. Näischt gëtt automatesch ersat.',
   'library.programCardio': 'An Ufanksprogrammer disponibel',
   'exerciseMuscles.title': 'Bedeelegt Muskelen',
   'exerciseMuscles.more': 'Méi Detailer',
