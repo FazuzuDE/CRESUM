@@ -1,3 +1,4 @@
+import { LiquidPressable } from '@/components/LiquidFeedback';
 import { popupInset } from './popupLayout';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
@@ -215,7 +216,7 @@ export function ExerciseEquipmentCatalog({
               : catalogLabel(locale, 'equipment', item.id, item.label);
           const checked = draft?.includes(item.id) ?? false;
           return (
-            <Pressable
+            <LiquidPressable
               key={item.id}
               testID={(selected ? 'required-' : 'catalog-') + item.id}
               disabled={saving}
@@ -251,7 +252,7 @@ export function ExerciseEquipmentCatalog({
               <Text numberOfLines={2} style={s.caption}>
                 {name}
               </Text>
-            </Pressable>
+            </LiquidPressable>
           );
         })}
       </View>

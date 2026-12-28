@@ -1,3 +1,4 @@
+import { LiquidSwitch } from '@/components/LiquidFeedback';
 import {
   createThemedStyles,
   useAppColors,
@@ -12,13 +13,7 @@ import { useState } from 'react';
 import { RawHomeMenu } from './RawHomeMenu';
 import { RawHomeTile, type RawHomePreview } from './RawHomeTile';
 import { useProgramScroll } from './useProgramScroll';
-import {
-  Pressable,
-  ScrollView,
-  Switch,
-  View,
-  useWindowDimensions,
-} from 'react-native';
+import { Pressable, ScrollView, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppScrollView } from './AppScrollView';
@@ -789,7 +784,7 @@ export function WidgetEditor<Id extends string>({
                                   ? t('home.shown')
                                   : t('home.hidden')}
                               </Text>
-                              <Switch
+                              <LiquidSwitch
                                 accessibilityLabel={t('home.show', { label })}
                                 disabled={saving}
                                 value={widget.visible}

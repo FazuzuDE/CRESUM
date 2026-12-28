@@ -1,5 +1,12 @@
 # CRESUM shift status
 
+## 2026-12-28 — Raw V11 · shared UI templates and glass feedback #679
+
+Owner approved the local 0.6.72 review. Integrate on `work/issue-679`
+from 0.6.77 (`015b1554`, [13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/52265300963)).
+Keep #678 recorded-set actions separate. Lead reviews the stamped head.
+[Scope, review and device checks](LIQUID-V11.md).
+
 ## 2026-12-28 — Competitive Roadmap #676
 
 Lead coordinated the [owner-approved eight requirements](../COMPETITIVE_ACCEPTANCE_DEC28.md) after integrating #675, version 0.6.75, exact develop `4a6dbdfca4cd42ef941ce7d6028695a88381821e`, tree `547d063e8129164dd10ee06fdb70c924e79086f8` identical to reviewed head `c87ce0cee8083aa0e8d40f3e44c740a2b90bb51a`. [Exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52250715079) and [develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52252664124) 13/13; #673 closed. Raw Gym exact Web and free 50 g physical step passed in both units at three widths; no native acceptance claim.

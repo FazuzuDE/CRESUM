@@ -3,6 +3,7 @@ import {
   StepAction,
   type ActiveWeightDraft,
 } from './ActiveWeightPicker';
+import { LiquidSwitch, Edge } from '@/components/LiquidFeedback';
 import { popupInset } from './popupLayout';
 import { PlateChainSheet } from './PlateChainSheet';
 import {
@@ -36,7 +37,6 @@ import {
   Pressable,
   ScrollView,
   StyleSheet,
-  Switch,
   View,
   useWindowDimensions,
 } from 'react-native';
@@ -57,7 +57,7 @@ import {
   EntrySymbol,
 } from './RawEntryCard';
 import { BlurView } from 'expo-blur';
-import { useReducedTransparency } from './useReducedTransparency';
+import { useLiquidPolicy } from './LiquidPolicy';
 import { KeyboardGlyph } from './KeyboardGlyph';
 import { RawSetKeypad } from './RawSetKeypad';
 import * as Haptics from 'expo-haptics';
@@ -261,7 +261,6 @@ export function SetEntrySheet({
   const directEntry = compactEntry && !planHost;
   // Rotation or text scaling can switch to the expanded fallback mid-drag.
   if (!directEntry && directRulerOpen) setWeightDraft(undefined);
-  const reduceTransparency = useReducedTransparency(directEntry);
   const scrollEntry = compactEntry
     ? detailsOpen && (directEntry || height < 700)
     : !!planHost && rawRuler;
@@ -538,7 +537,8 @@ export function SetEntrySheet({
     if (stackOpen || editingStep) stackBack.current?.();
     else closePage();
   });
-  const reduceMotion = useReducedMotion();
+  const { solid, still } = useLiquidPolicy();
+  const reduceMotion = useReducedMotion() || still;
   const dragOffset = useSharedValue(0);
   const dragStart = useSharedValue(0);
   const dragging = useSharedValue(false);
@@ -894,6 +894,9 @@ export function SetEntrySheet({
                   cards && { borderColor: colors.primary },
                 ]}
               >
+                {cards ? (
+                  <Edge radius={radius.md} active={rulerActive} />
+                ) : null}
                 {cards ? <EntryCaption weight active /> : null}
                 {directWeightIdle ? (
                   idleControls('weight', weightLabel)
@@ -942,6 +945,7 @@ export function SetEntrySheet({
                   : s.wheel
               }
             >
+              {cards ? <Edge radius={radius.md} active={wheelActive} /> : null}
               {cards ? <EntryCaption weight={false} active={false} /> : null}
               {directRepsIdle ? (
                 idleControls('reps', displayColumns[1][selected[1]])
@@ -1186,7 +1190,7 @@ export function SetEntrySheet({
             ) : null}
             <View style={s.failureRow}>
               <Text style={s.previous}>{t('workout.toFailure')}</Text>
-              <Switch
+              <LiquidSwitch
                 accessibilityLabel={t('workout.toFailure')}
                 disabled={locked}
                 value={failure}
@@ -1317,7 +1321,12 @@ export function SetEntrySheet({
       style={[panelStyle, dragStyle]}
       behavior={panelBehavior}
     >
-      {cards ? <EntryBackdrop /> : null}
+      {cards ? (
+        <>
+          <EntryBackdrop />
+          <Edge radius={radius.xxl} enter rest={false} />
+        </>
+      ) : null}
       {header}
       {panelBody}
       {actions}
@@ -1352,6 +1361,9 @@ export function SetEntrySheet({
               style={[s.weightPanel, dragStyle]}
             >
               <EntryBackdrop />
+              {/* Keep the glass rim without whitening the settled stepper
+                  background into the existing circular button fill. */}
+              <Edge radius={radius.xxl} />
               <View style={s.weightHeading}>
                 <View style={s.planHandle} />
                 <View style={s.titleRow}>
@@ -1479,8 +1491,8 @@ export function SetEntrySheet({
     >
       {directEntry &&
       bottomSheet &&
-      (Platform.OS === 'web' ||
-        (Platform.OS === 'ios' && !reduceTransparency)) ? (
+      !solid &&
+      (Platform.OS === 'web' || Platform.OS === 'ios') ? (
         <BlurView
           testID="raw-workout-background-blur"
           pointerEvents="none"

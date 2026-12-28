@@ -13,6 +13,9 @@ from START_HERE, preserve older snapshots, and separate merged code and CI from
 device acceptance, store releases, and unpublished or private artifacts.
 
 Before UI work, read `docs/DESIGN_SYSTEM.md`.
+Use the shared UI templates listed there for repeated windows, buttons,
+controls and gestures. Change the shared owner for global behavior and
+verify callers. Avoid screen-local copies. Document a necessary exception.
 Before product/feature work, read `docs/PRODUCT.md` and `docs/ROADMAP.md`.
 These documents are the source of truth.
 

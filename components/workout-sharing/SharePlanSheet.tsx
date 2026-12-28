@@ -1,8 +1,9 @@
+import { LiquidSwitch } from '@/components/LiquidFeedback';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
 import { OwnedLinks } from './OwnedLinks';
 import { useRef, useState } from 'react';
-import { Share, Switch, View } from 'react-native';
+import { Share, View } from 'react-native';
 import * as Clipboard from 'expo-clipboard';
 import Svg, { Path, Rect } from 'react-native-svg';
 import createQr from 'qrcode-generator';
@@ -87,7 +88,7 @@ export function SharePlanSheet({
         <>
           <View style={s.row}>
             <Text style={s.copy}>{t('sharing.weights')}</Text>
-            <Switch
+            <LiquidSwitch
               accessibilityLabel={t('sharing.weights')}
               value={weights}
               disabled={busy}

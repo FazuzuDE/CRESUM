@@ -14242,5 +14242,53 @@
     "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
     "reason": "Gym comparison mode, storage identifier, translation key, test selector or view styling token."
+  },
+  {
+    "file": "components/AppSlider.tsx",
+    "line": 73,
+    "text": "flex-end",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:alignSelf/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Logical alignment of the slider light in React Native."
+  },
+  {
+    "file": "components/AppSlider.tsx",
+    "line": 73,
+    "text": "flex-start",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:alignSelf/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Logical alignment of the slider light in React Native."
+  },
+  {
+    "file": "components/GlassDialog.tsx",
+    "line": 41,
+    "text": "none",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:animationType/JsxAttributes",
+    "kind": "internal",
+    "reason": "Native modal animation type."
+  },
+  {
+    "file": "components/GlassDialog.tsx",
+    "line": 41,
+    "text": "fade",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:animationType/JsxAttributes",
+    "kind": "internal",
+    "reason": "Native modal animation type."
+  },
+  {
+    "file": "components/LayoutDirection.tsx",
+    "line": 122,
+    "text": "none",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:animationType/JsxAttributes",
+    "kind": "internal",
+    "reason": "Native reduced-motion modal animation type."
+  },
+  {
+    "file": "components/LiquidPolicy.tsx",
+    "line": 31,
+    "text": "(prefers-reduced-transparency: reduce)",
+    "context": "StringLiteral/CallExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Web accessibility media query for reduced transparency."
   }
 ]

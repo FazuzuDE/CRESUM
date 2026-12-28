@@ -1,3 +1,4 @@
+import { LiquidPressable } from '@/components/LiquidFeedback';
 import { Pressable, View, useWindowDimensions } from 'react-native';
 import { createThemedStyles, useAppColors } from './AppThemeProvider';
 import {
@@ -61,7 +62,7 @@ export function StarterProgramSchedule({
           const unavailable =
             disabled || changesDisabled || (valid && !checked);
           return (
-            <Pressable
+            <LiquidPressable
               key={day}
               testID={`program-weekday-${day}`}
               accessibilityRole="checkbox"
@@ -82,7 +83,7 @@ export function StarterProgramSchedule({
                   {weekday(day, 'short')}
                 </Text>
               </View>
-            </Pressable>
+            </LiquidPressable>
           );
         })}
       </View>

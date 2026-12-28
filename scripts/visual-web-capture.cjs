@@ -606,10 +606,10 @@ async function main() {
           });
           assert.deepEqual(style, [fill, border, '14px']);
           assert.ok(box && box.y === height - 264 && box.height === 116);
-          const title = await card
-            .getByText(label, { exact: true })
-            .boundingBox();
-          const icon = await card.locator('svg').boundingBox();
+          // The picker can render its own SVG outside the caption.
+          const caption = card.getByText(label, { exact: true });
+          const title = await caption.boundingBox();
+          const icon = await caption.locator('..').locator('svg').boundingBox();
           assert.ok(
             title &&
               icon &&
@@ -1048,14 +1048,44 @@ async function main() {
           'Keep both filters on the same row: ' +
             JSON.stringify({ left, right }),
         );
+        // The modal's safe-area inset may settle after the initial row
+        // geometry measurement when Reduce Motion disables its slide. Test
+        // the actual scroll offset, at a nonzero position, not screen Y.
+        const libraryOffset = () =>
+          equipment.evaluate(async (button) => {
+            let scroll = button.parentElement;
+            while (
+              scroll &&
+              !(
+                ['auto', 'scroll'].includes(
+                  getComputedStyle(scroll).overflowY,
+                ) && scroll.scrollHeight > scroll.clientHeight
+              )
+            )
+              scroll = scroll.parentElement;
+            if (!scroll) throw Error('Library scroll container missing');
+            let previous = -1;
+            let stable = 0;
+            for (let frame = 0; frame < 60; frame++) {
+              await new Promise((resolve) => requestAnimationFrame(resolve));
+              const offset = scroll.scrollTop;
+              stable = offset === previous && offset > 0 ? stable + 1 : 0;
+              if (stable >= 3) return offset;
+              previous = offset;
+            }
+            throw Error('Nonzero library scroll offset did not settle');
+          });
+        await equipment.hover();
+        await page.mouse.wheel(0, 75);
+        const beforeFilter = await libraryOffset();
         await equipment.click();
         await checkPopup(dialog, 'equipment-filter.png');
         await byName(catalog['common.cancel']).click();
         await equipment.waitFor();
         assert.equal(
-          (await equipment.boundingBox())?.y,
-          right.y,
-          'Opening and closing the picker must preserve the library scroll position',
+          await libraryOffset(),
+          beforeFilter,
+          'Opening and closing the picker must preserve the actual library scroll offset',
         );
         // Keep History's fixture separate from the preceding approved plan
         // captures; use a synthetic copy only after those checks finish.
@@ -1323,6 +1353,43 @@ async function main() {
         );
         assert.ok(await save.isEnabled());
         await checkPopup(wide, 'active-ruler.png');
+        // Retain the approved circular stepper affordance against the glass
+        // sheet. Sample unobstructed fill and adjacent panel at equal height;
+        // this is a fixture regression check, not a WCAG contrast claim.
+        const stepperPixels = PNG.sync.read(
+          await page.screenshot({ animations: 'disabled', scale: 'css' }),
+        );
+        const pixel = (x, y) => {
+          const index =
+            (Math.floor(y) * stepperPixels.width + Math.floor(x)) * 4;
+          return stepperPixels.data.subarray(index, index + 3);
+        };
+        for (const [sign, side] of [
+          ['decrease', 1],
+          ['increase', -1],
+        ]) {
+          const stepButton = await wide
+            .getByRole('button', {
+              name: catalog['entry.' + sign + 'Weight'],
+              exact: true,
+            })
+            .boundingBox();
+          assert.ok(
+            stepButton && stepButton.width >= 44 && stepButton.height >= 44,
+          );
+          const x = stepButton.x + stepButton.width / 2;
+          const y = stepButton.y + stepButton.height / 4;
+          const fill = pixel(x, y);
+          const background = pixel(x + side * (stepButton.width / 2 + 10), y);
+          assert.ok(
+            Math.max(
+              ...fill.map((channel, i) => Math.abs(channel - background[i])),
+            ) >= 8,
+            'Circular weight stepper must remain distinct from the settled sheet: ' +
+              sign,
+          );
+        }
+
         const liveRulerBox = await ruler.boundingBox();
         assert.ok(
           liveRulerBox &&

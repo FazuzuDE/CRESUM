@@ -1,3 +1,5 @@
+import type { LayoutRectangle } from 'react-native';
+import { Edge, MovingRim, LiquidPressable } from '@/components/LiquidFeedback';
 import { useSheetInset, popupInset, stackPopupControls } from './popupLayout';
 import { useState, type ReactNode } from 'react';
 import {
@@ -111,16 +113,16 @@ export function RawLibraryBar({
       </View>
       {menu ? (
         <View>
-          <Pressable
+          <LiquidPressable
             style={s.menuRow}
             accessibilityRole="button"
             onPress={close}
           >
             <Icon name="chevron-back" size={22} color={c.primary} />
             <Text style={s.link}>{backLabel}</Text>
-          </Pressable>
+          </LiquidPressable>
           {(['muscle', 'equipment'] as const).map((group) => (
-            <Pressable
+            <LiquidPressable
               key={group}
               style={s.menuRow}
               accessibilityRole="button"
@@ -131,7 +133,7 @@ export function RawLibraryBar({
             >
               <Icon name="options-outline" size={22} color={c.textPrimary} />
               <Text style={s.normal}>{t(`library.${group}`)}</Text>
-            </Pressable>
+            </LiquidPressable>
           ))}
         </View>
       ) : null}
@@ -182,6 +184,11 @@ export function RawLibraryHeader({
   const tabs: LibraryScope[] = hasHistory
     ? ['all', 'recent', 'favorites']
     : ['all', 'favorites'];
+  const [focused, focus] = useState(false);
+  const [bounds, measure] = useState<
+    Partial<Record<LibraryScope, LayoutRectangle>>
+  >({});
+  const box = bounds[scope];
   const current =
     scope === 'all' ? t('workout.allExercises') : t(`library.${scope}`);
   const busy = favorites.state === 'loading' && scope === 'favorites';
@@ -197,9 +204,12 @@ export function RawLibraryHeader({
       </Text>
       {feedback}
       <View style={s.search}>
+        <Edge radius={radius.md} active={focused} rest={false} />
         <Icon name="search-outline" size={22} color={c.textSecondary} />
         <Input
           style={s.input}
+          onFocus={() => focus(true)}
+          onBlur={() => focus(false)}
           accessibilityLabel={t('library.searchLabel')}
           placeholderTextColor={c.textSecondary}
           placeholder={t('library.searchPlaceholder')}
@@ -222,8 +232,20 @@ export function RawLibraryHeader({
       </View>
       <View style={s.tabs}>
         {tabs.map((id) => (
-          <Pressable
+          <LiquidPressable
             key={id}
+            onLayout={({ nativeEvent: { layout } }) =>
+              measure((old) => {
+                const prev = old[id];
+                return prev &&
+                  prev.x === layout.x &&
+                  prev.y === layout.y &&
+                  prev.width === layout.width &&
+                  prev.height === layout.height
+                  ? old
+                  : { ...old, [id]: layout };
+              })
+            }
             accessibilityRole="tab"
             accessibilityState={{ selected: scope === id }}
             style={[s.tab, scope === id && s.active]}
@@ -241,15 +263,16 @@ export function RawLibraryHeader({
             >
               {t(`library.${id}`)}
             </Text>
-          </Pressable>
+          </LiquidPressable>
         ))}
+        {box ? <MovingRim box={box} radius={radius.sm} /> : null}
       </View>
       {scope === 'all' || active ? (
         <View style={[s.filters, compact && { flexDirection: 'column' }]}>
           {(['muscle', 'equipment'] as const).map((group) => {
             const value = filters[group];
             return (
-              <Pressable
+              <LiquidPressable
                 key={group}
                 accessibilityRole="button"
                 accessibilityLabel={t(
@@ -274,7 +297,7 @@ export function RawLibraryHeader({
                   size={17}
                   color={value ? c.primary : c.textPrimary}
                 />
-              </Pressable>
+              </LiquidPressable>
             );
           })}
         </View>
@@ -473,7 +496,7 @@ export function RawLibraryRow({
         <View style={{ flex: 1 }}>
           <View style={s.rowTop}>
             {details}
-            <Pressable
+            <LiquidPressable
               accessibilityRole="checkbox"
               disabled={favorites.state !== 'ready'}
               accessibilityState={{
@@ -489,7 +512,7 @@ export function RawLibraryRow({
                 color={fav ? c.primary : c.textSecondary}
                 size={21}
               />
-            </Pressable>
+            </LiquidPressable>
           </View>
           {children}
           <View style={s.actions}>
