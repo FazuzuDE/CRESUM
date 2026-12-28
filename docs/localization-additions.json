@@ -324,49 +324,56 @@
     "text": "common.cancel",
     "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
     "kind": "internal",
-    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized."
+    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized.",
+    "line": 790
   },
   {
     "file": "components/Workout.tsx",
     "text": "library.saveAndRemove",
     "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
     "kind": "internal",
-    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized."
+    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized.",
+    "line": 791
   },
   {
     "file": "components/Workout.tsx",
     "text": "library.discardAndRemove",
     "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
     "kind": "internal",
-    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized."
+    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized.",
+    "line": 792
   },
   {
     "file": "components/Workout.tsx",
     "text": "library.added",
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:label",
     "kind": "internal",
-    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized."
+    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized.",
+    "line": 2419
   },
   {
     "file": "components/Workout.tsx",
     "text": "library.add",
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:label",
     "kind": "internal",
-    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized."
+    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized.",
+    "line": 2419
   },
   {
     "file": "components/Workout.tsx",
     "text": "library.removeName",
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
     "kind": "internal",
-    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized."
+    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized.",
+    "line": 2421
   },
   {
     "file": "components/Workout.tsx",
     "text": "library.addName",
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
     "kind": "internal",
-    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized."
+    "reason": "Translation key or internal error metadata for removing an exercise. User-facing errors are localized.",
+    "line": 2421
   },
   {
     "file": "lib/workout-engine.ts",
@@ -7525,7 +7532,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 461,
+    "line": 569,
     "text": "previous-set",
     "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
@@ -7533,7 +7540,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 461,
+    "line": 569,
     "text": "history",
     "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
@@ -7541,7 +7548,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 488,
+    "line": 596,
     "text": "`${t('entry.title', { index: nextSet + 1 })} · ${repeatReviewSource}`",
     "context": "TemplateExpression/VariableDeclaration/VariableDeclarationList/FirstStatement/Block",
     "kind": "internal",
@@ -11229,7 +11236,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 1382,
+    "line": 1951,
     "text": "raw-set-value",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -11253,7 +11260,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 1459,
+    "line": 2517,
     "text": "entry.decreaseWeight",
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
     "kind": "internal",
@@ -11261,7 +11268,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 1460,
+    "line": 2518,
     "text": "entry.increaseWeight",
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
     "kind": "internal",
@@ -11269,7 +11276,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 1462,
+    "line": 2520,
     "text": "entry.decreaseReps",
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
     "kind": "internal",
@@ -11277,7 +11284,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 1463,
+    "line": 2521,
     "text": "entry.increaseReps",
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
     "kind": "internal",
@@ -11285,7 +11292,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 1523,
+    "line": 2561,
     "text": "remove",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
@@ -11293,7 +11300,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 1523,
+    "line": 2561,
     "text": "add",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
@@ -11549,7 +11556,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 866,
+    "line": 908,
     "text": "text",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentation/JsxAttributes",
     "kind": "internal",
@@ -11557,7 +11564,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 866,
+    "line": 908,
     "text": "settings",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentation/JsxAttributes",
     "kind": "internal",
@@ -11597,7 +11604,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 1781,
+    "line": 2022,
     "text": "weight",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:field/JsxAttributes",
     "reason": "Field identifier for the inline set stepper.",
@@ -11605,7 +11612,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 1782,
+    "line": 2023,
     "text": "reps",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:field/JsxAttributes",
     "reason": "Field identifier for the inline set stepper.",
@@ -11613,7 +11620,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 1888,
+    "line": 2147,
     "text": "chevron-down",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "reason": "Directional icon identifier for the previous result disclosure.",
@@ -11621,7 +11628,7 @@
   },
   {
     "file": "components/Workout.tsx",
-    "line": 1889,
+    "line": 2148,
     "text": "chevron-forward",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "reason": "Directional icon identifier for the previous result disclosure.",
@@ -12357,7 +12364,7 @@
   },
   {
     "file": "components/WeightRuler.tsx",
-    "line": 254,
+    "line": 262,
     "text": "increment",
     "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
     "kind": "internal",
@@ -12365,7 +12372,7 @@
   },
   {
     "file": "components/WeightRuler.tsx",
-    "line": 254,
+    "line": 262,
     "text": "decrement",
     "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
     "kind": "internal",
@@ -12373,7 +12380,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 144,
+    "line": 113,
     "text": "entry.increaseWeight",
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
     "kind": "internal",
@@ -12381,7 +12388,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 144,
+    "line": 113,
     "text": "entry.decreaseWeight",
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
     "kind": "internal",
@@ -12397,7 +12404,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 431,
+    "line": 966,
     "text": "stack.marks",
     "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
     "kind": "internal",
@@ -12405,7 +12412,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 431,
+    "line": 966,
     "text": "stack.deltas",
     "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
     "kind": "internal",
@@ -12413,7 +12420,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 640,
+    "line": 1573,
     "text": "tabular-nums",
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:large",
     "kind": "internal",
@@ -12517,7 +12524,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 759,
+    "line": 808,
     "text": "pick",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ExpressionStatement/Block",
     "kind": "internal",
@@ -12525,7 +12532,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 759,
+    "line": 808,
     "text": "edit",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ExpressionStatement/Block",
     "kind": "internal",
@@ -12533,7 +12540,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 863,
+    "line": 989,
     "text": "stack.pick",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/ConditionalExpression",
     "kind": "internal",
@@ -12541,7 +12548,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 863,
+    "line": 989,
     "text": "stack.templates",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/ConditionalExpression",
     "kind": "internal",
@@ -12549,7 +12556,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 954,
+    "line": 1168,
     "text": "checkmark-circle",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
@@ -12557,7 +12564,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 954,
+    "line": 1168,
     "text": "layers-outline",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
@@ -12597,7 +12604,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 1029,
+    "line": 1033,
     "text": "guide",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:key/JsxAttributes",
     "kind": "internal",
@@ -12605,7 +12612,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 1029,
+    "line": 1033,
     "text": "uniform",
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:key",
     "kind": "internal",
@@ -12613,7 +12620,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 1044,
+    "line": 1048,
     "text": "even",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:value/JsxAttributes",
     "kind": "internal",
@@ -12621,7 +12628,7 @@
   },
   {
     "file": "components/PlateChainSheet.tsx",
-    "line": 1044,
+    "line": 1048,
     "text": "uneven",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:value/JsxAttributes",
     "kind": "internal",
@@ -12653,7 +12660,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1339,
+    "line": 1667,
     "text": "tabular-nums",
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:rawValue",
     "kind": "internal",
@@ -12693,7 +12700,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 530,
+    "line": 671,
     "text": "padding",
     "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
@@ -12701,7 +12708,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 530,
+    "line": 671,
     "text": "height",
     "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
@@ -12709,7 +12716,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1031,
+    "line": 1235,
     "text": "keypad",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
     "kind": "internal",
@@ -12717,7 +12724,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1031,
+    "line": 1235,
     "text": "wheel",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
     "kind": "internal",
@@ -12725,7 +12732,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1099,
+    "line": 1309,
     "text": "raw-plan-entry-panel",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -12781,7 +12788,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 669,
+    "line": 871,
     "text": "raw-plan-weight-card",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -12789,7 +12796,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 708,
+    "line": 916,
     "text": "raw-plan-reps-card",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -12797,7 +12804,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1036,
+    "line": 1240,
     "text": "#c6c7c1",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:color/JsxAttributes",
     "kind": "internal",
@@ -12829,7 +12836,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1119,
+    "line": 1318,
     "text": "top",
     "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
     "kind": "internal",
@@ -12837,7 +12844,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1119,
+    "line": 1318,
     "text": "left",
     "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
     "kind": "internal",
@@ -12845,7 +12852,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1119,
+    "line": 1318,
     "text": "right",
     "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
     "kind": "internal",
@@ -12853,7 +12860,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 424,
+    "line": 431,
     "text": "raw-direct-weight-value",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -12861,7 +12868,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 424,
+    "line": 431,
     "text": "raw-direct-reps-value",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -13946,5 +13953,45 @@
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
     "reason": "Ionicons glyph identifier for a separately labeled action."
+  },
+  {
+    "file": "components/ActiveWeightPicker.tsx",
+    "line": 107,
+    "text": "entry.increaseWeight",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Existing localized accessible action key passed to t()."
+  },
+  {
+    "file": "components/ActiveWeightPicker.tsx",
+    "line": 107,
+    "text": "entry.decreaseWeight",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Existing localized accessible action key passed to t()."
+  },
+  {
+    "file": "components/ActiveWeightPicker.tsx",
+    "line": 118,
+    "text": "add",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons glyph name for the weight adjustment button."
+  },
+  {
+    "file": "components/ActiveWeightPicker.tsx",
+    "line": 118,
+    "text": "remove",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons glyph name for the weight adjustment button."
+  },
+  {
+    "file": "components/ActiveWeightPicker.tsx",
+    "line": 181,
+    "text": "tabular-nums",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:value",
+    "kind": "internal",
+    "reason": "Fixed-width numerals for the Raw weight value."
   }
 ]

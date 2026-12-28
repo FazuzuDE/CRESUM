@@ -2,15 +2,16 @@
 
 ## 2026-12-27 — Agent B · Profile gyms #665
 
-[Issue #665](https://github.com/FazuzuDE/CRESUM/issues/665) on
-`work/issue-665` integrates #666, #668 and #671. Exact develop
-`f5e382084ff5fdc0467514f315a428ed7d0e2c05` passed
-[13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/52120937669).
-Reuse the integrated native guard. Owner approved the slider and revised library-style editor.
-Agent B aligns draft #672 with the three supplied references after
-[13/13 on d2b0197c](https://github.com/FazuzuDE/CRESUM/actions/runs/52130726985).
-Repeat CI for the updated source. [Verification and remaining checks](GYM-665.md).
-Lead reviews the stamped candidate. Keep #669 independent.
+[#672](https://github.com/FazuzuDE/CRESUM/pull/672) merged as 0.6.72 at
+`46d5e22768377293accdcf189a662abeef2220b4`, tree
+`d9d263dc5481e4fa8ea4fffc19d4b5fa0b586d81`, identical to the owner-approved
+candidate `95fa0df07462ce5ca6060557652f9f9b80ed08a4`. Exact PR CI
+[52167429466](https://github.com/FazuzuDE/CRESUM/actions/runs/52167429466)
+and exact develop CI [52170507274](https://github.com/FazuzuDE/CRESUM/actions/runs/52170507274)
+passed 13/13. #665 closed. [Evidence and remaining device checks](GYM-665.md).
+Agent A takes the #669 publication handoff; the independent #673 delta waits
+for #669's exact green develop. Neither live Expo Preview nor native device
+acceptance is claimed.
 
 ## 2026-12-27 — Native gym host guard, isolated from #665
 

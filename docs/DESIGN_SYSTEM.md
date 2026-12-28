@@ -39,19 +39,27 @@ exchange and one primary action. Keep Sign Out separate and available during
 sync. Keep scrolling available without a floating button covering Retry.
 Respect dynamic type, RTL, theme tokens and the 320–398 pt layout.
 
-## 2026-12-26 — Raw set entry from an active workout (#633)
+## 2026-12-27 — Raw set entry from an active workout (#633, #669)
 
 Opening a standard strength set from its weight or repetitions in an active
 workout uses the same compact V11 editor as opening it from the plan.
 Keep the workout visible behind the panel. For direct active-workout entry,
 show centered weight and repetitions with accessible minus/plus controls
 by default. Compact the idle panel to 320 pt and its two cards to 92 pt
-without shrinking 44 pt targets. The touched value alone reveals its existing
-precise horizontal ruler or vertical repetition wheel with the other card
-remaining idle. Expand to the existing 356 pt panel and 116 pt cards for
-the active picker, so all three repetition values and ruler graduations
-remain readable. Return to the shorter idle value/step cards after selection
-or touch motion settles, or on returning from keypad or expanded options.
+without shrinking 44 pt targets. Tap weight to open a full-width bottom
+ruler. Keep it open after motion ends. Save stages the displayed weight
+in the editor. The close button, backdrop and downward swipe return to the
+editor with the previous weight. Horizontal motion belongs to the visible
+ruler; ordinary Back remains available in the idle, options and keypad
+states and after the ruler closes.
+Tap repetitions to expand only its wheel in the 356 pt panel with 116 pt
+cards. Restore idle cards after repetition selection or settling, and on
+return from the keypad or options. Use one vertical scroll area for the
+expanded compact editor with fixed actions. Expose weight step from both
+the large ruler and expanded options. In expanded workout entry, put the
+step directly under the weight, before plate selection and the calculator.
+In a cycle with multiple steps, place
+a 44 pt removal action next to each step, independent of ruler selection.
 The tap itself never changes either value. Preserve the already-approved
 plan route and keep Save locked until motion settles. Show the previous-set copy,
 calculator, quick text entry and batch actions in the expanded options when

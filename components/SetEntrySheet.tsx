@@ -1,3 +1,4 @@
+import { ActiveWeightPicker, StepAction } from './ActiveWeightPicker';
 import { popupInset } from './popupLayout';
 import { PlateChainSheet } from './PlateChainSheet';
 import {
@@ -100,6 +101,7 @@ export function SetEntrySheet({
   set,
   setNumber,
   weightStep,
+  onStep,
   onScale,
   libraryId,
   previous,
@@ -118,6 +120,7 @@ export function SetEntrySheet({
   set: WorkoutSet;
   setNumber: number;
   weightStep?: WeightStep;
+  onStep?: (value: WeightStep) => void;
   onScale?: (levels: readonly number[]) => void;
   libraryId: string;
   previous?: WorkoutSet;
@@ -140,7 +143,7 @@ export function SetEntrySheet({
   const colors = useAppColors();
   const s = useStyles();
   const { t, locale } = useLocalization();
-  const { unit, entry: weightText } = useWeightUnits();
+  const { unit, label, entry: weightText } = useWeightUnits();
   const [sourceWeight, setSourceWeight] = useState(set.weight);
   const [setType, setSetType] = useState<SetType | 'unclassified'>(
     set.type ?? 'unclassified',
@@ -228,7 +231,9 @@ export function SetEntrySheet({
   const rawRuler =
     !!onScale && repetitions && libraryId !== 'bodyweight-step-up';
   const [rulerActive, setRulerActive] = useState(false);
-  const [directRulerOpen, setDirectRulerOpen] = useState(false);
+  const [weightDraft, setWeightDraft] = useState<string>();
+  const [editingStep, setEditingStep] = useState(false);
+  const directRulerOpen = weightDraft !== undefined;
   const [directRepsOpen, setDirectRepsOpen] = useState(false);
   const locked = busy || wheelActive || rulerActive;
   const { width, height, fontScale } = useWindowDimensions();
@@ -243,12 +248,14 @@ export function SetEntrySheet({
     height >= 600 &&
     (!!planHost || width >= 320);
   const directEntry = compactEntry && !planHost;
+  // Rotation or text scaling can switch to the expanded fallback mid-drag.
+  if (!directEntry && directRulerOpen) setWeightDraft(undefined);
   const reduceTransparency = useReducedTransparency(directEntry);
   const scrollEntry = compactEntry
     ? detailsOpen && (directEntry || height < 700)
     : !!planHost && rawRuler;
   const cards = compactEntry && !detailsOpen;
-  const directWeightIdle = directEntry && cards && !directRulerOpen;
+  const directWeightIdle = directEntry;
   const directRepsIdle = directEntry && cards && !directRepsOpen;
   const directIdleCards = directWeightIdle && directRepsIdle;
   const narrowPlan = compactEntry && width < 375;
@@ -357,7 +364,7 @@ export function SetEntrySheet({
       setDraft(normalized);
       Keyboard.dismiss();
     }
-    setDirectRulerOpen(false);
+    setWeightDraft(undefined);
     setDirectRepsOpen(false);
     setMode(next);
     setError(false);
@@ -430,7 +437,7 @@ export function SetEntrySheet({
                   disabled={locked}
                   style={s.idleWeightValue}
                   onPress={() => {
-                    setDirectRulerOpen(weight);
+                    if (weight) setWeightDraft(columns[0][selected[0]] || '0');
                     setDirectRepsOpen(!weight);
                   }}
                 >
@@ -496,16 +503,18 @@ export function SetEntrySheet({
     Keyboard.dismiss();
     setQuickTargets(undefined);
   };
-  const closePage = quickTargets
-    ? closeQuick
-    : calculatorOpen
-      ? closeCalculator
-      : confirmation
-        ? () => setConfirmation(undefined)
-        : onCancel;
+  const closePage = directRulerOpen
+    ? () => setWeightDraft(undefined)
+    : quickTargets
+      ? closeQuick
+      : calculatorOpen
+        ? closeCalculator
+        : confirmation
+          ? () => setConfirmation(undefined)
+          : onCancel;
   useImperativeHandle(planHost, () => () => {
     if (busy) return;
-    if (stackOpen) stackBack.current?.();
+    if (stackOpen || editingStep) stackBack.current?.();
     else closePage();
   });
   const reduceMotion = useReducedMotion();
@@ -560,7 +569,8 @@ export function SetEntrySheet({
         (translationY > 65 || (translationY > 24 && velocityY > 800));
       if (commit) {
         dragging.set(false);
-        scheduleOnRN(onCancel);
+        dragOffset.set(0);
+        scheduleOnRN(closePage);
       } else restoreDrag();
     },
     onFinalize: () => {
@@ -568,6 +578,44 @@ export function SetEntrySheet({
       if (dragging.get()) restoreDrag();
     },
   });
+  const openStep = (value?: string) => {
+    if (locked) return;
+    if (value !== undefined) setWeightDraft(value);
+    setEditingStep(true);
+  };
+  if (editingStep && onStep) {
+    const applyStep = (next: WeightStep) => {
+      const current = normalizedEntry(draft).weight;
+      const options =
+        typeof next === 'number'
+          ? stepWindow(current, next)
+          : chainOptions(next, current);
+      setColumns((old) => [
+        [...(current ? [] : ['']), ...options],
+        ...old.slice(1),
+      ]);
+      onStep(next);
+      setEditingStep(false);
+    };
+    return (
+      <PlateChainSheet
+        embeddedBack={planHost ? stackBack : undefined}
+        fixed={{
+          step: typeof step === 'number' ? step : entryStep(libraryId, unit),
+          weight:
+            weightDraft === undefined
+              ? values.weight
+              : storedWeight(weightDraft, unit),
+          apply: applyStep,
+        }}
+        initial={typeof step === 'number' ? undefined : step}
+        exerciseId={libraryId}
+        name={quickExerciseName ?? t('stack.weightStep')}
+        onClose={() => setEditingStep(false)}
+        onApply={applyStep}
+      />
+    );
+  }
   if (stackOpen && onScale)
     return (
       <PlateChainSheet
@@ -642,7 +690,7 @@ export function SetEntrySheet({
             disabled={locked}
             style={s.planIcon}
             onPress={() => {
-              setDirectRulerOpen(false);
+              setWeightDraft(undefined);
               setDirectRepsOpen(false);
               setDetailsOpen((value) => !value);
             }}
@@ -675,19 +723,72 @@ export function SetEntrySheet({
       ) : null}
     </View>
   );
+  const header = compactEntry ? (
+    <GestureDetector gesture={planPan}>
+      <View collapsable={false}>
+        <View style={s.planHandleArea}>
+          <View style={s.planHandle} />
+        </View>
+        {entryTitle}
+      </View>
+    </GestureDetector>
+  ) : null;
+  // The step belongs directly under the weight in expanded workout entry.
+  // Keep the existing plate and calculator order on the plan and other routes.
+  const plateTools = (
+    <>
+      {onScale && libraryId !== 'bodyweight-step-up' ? (
+        compactEntry ? (
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={t('stack.pick')}
+            style={[s.planPlateLink, cards && s.cardPlateLink]}
+            disabled={locked}
+            onPress={() => {
+              Keyboard.dismiss();
+              setWeightDraft(undefined);
+              setDirectRepsOpen(false);
+              setStackOpen(true);
+            }}
+          >
+            <EntrySymbol name="stack" color={colors.primary} />
+            <Text
+              style={[s.link, s.planPlateName, cards && typography.subheadline]}
+            >
+              {t('stack.pick')}
+            </Text>
+            <Icon name="chevron-forward" color={colors.primary} size={22} />
+          </Pressable>
+        ) : (
+          <AppButton
+            secondary
+            title={t('stack.pick')}
+            disabled={locked}
+            onPress={() => {
+              Keyboard.dismiss();
+              setStackOpen(true);
+            }}
+          />
+        )
+      ) : null}
+      {showDetails && showCalculator ? (
+        <AppButton
+          title={t('plates.title')}
+          secondary
+          disabled={locked}
+          onPress={() => {
+            Keyboard.dismiss();
+            setCalculatorOpen(true);
+          }}
+        />
+      ) : null}
+    </>
+  );
   const panelChildren = (
     <>
-      {cards ? <EntryBackdrop /> : null}
-      {compactEntry ? (
-        <GestureDetector gesture={planPan}>
-          <View collapsable={false} style={s.planHandleArea}>
-            <View style={s.planHandle} />
-          </View>
-        </GestureDetector>
-      ) : null}
-      {compactEntry ? entryTitle : null}
       {!compactEntry || showDetails ? (
-        <ScrollView
+        <EntrySection
+          flat={scrollEntry}
           style={s.header}
           contentContainerStyle={[s.headerContent, rawRuler && s.rawHeader]}
           keyboardShouldPersistTaps="handled"
@@ -735,7 +836,7 @@ export function SetEntrySheet({
             />
           ) : null}
           {!rawRuler ? modeSwitch : null}
-        </ScrollView>
+        </EntrySection>
       ) : null}
       {rawRuler && !compactEntry ? modeSwitch : null}
       <View
@@ -804,11 +905,7 @@ export function SetEntrySheet({
                         now: selected[0],
                         text: weightLabel,
                       }}
-                      onActive={(active) => {
-                        setRulerActive(active);
-                        if (!active && directEntry && cards)
-                          setDirectRulerOpen(false);
-                      }}
+                      onActive={setRulerActive}
                       onSet={(row) => pick(0, row)}
                     />
                   </>
@@ -847,11 +944,7 @@ export function SetEntrySheet({
                   columns={displayColumns.slice(pickerOffset)}
                   selected={selected.slice(pickerOffset)}
                   labels={labels.slice(pickerOffset)}
-                  onInteractionChange={(active) => {
-                    setWheelActive(active);
-                    if (active && directEntry && cards)
-                      setDirectRulerOpen(false);
-                  }}
+                  onInteractionChange={setWheelActive}
                   onChange={(component, row) =>
                     pick(component + pickerOffset, row)
                   }
@@ -898,120 +991,102 @@ export function SetEntrySheet({
           </ScrollView>
         )}
       </View>
-      <ScrollView
+      <EntrySection
+        flat={scrollEntry}
         style={s.footer}
         contentContainerStyle={[s.footerContent, rawRuler && s.rawHeader]}
         keyboardShouldPersistTaps="handled"
       >
-        {onScale && libraryId !== 'bodyweight-step-up' ? (
-          compactEntry ? (
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel={t('stack.pick')}
-              style={[s.planPlateLink, cards && s.cardPlateLink]}
-              disabled={locked}
-              onPress={() => {
-                Keyboard.dismiss();
-                setDirectRulerOpen(false);
-                setDirectRepsOpen(false);
-                setStackOpen(true);
-              }}
-            >
-              <EntrySymbol name="stack" color={colors.primary} />
-              <Text
-                style={[
-                  s.link,
-                  s.planPlateName,
-                  cards && typography.subheadline,
-                ]}
-              >
-                {t('stack.pick')}
-              </Text>
-              <Icon name="chevron-forward" color={colors.primary} size={22} />
-            </Pressable>
-          ) : (
-            <AppButton
-              secondary
-              title={t('stack.pick')}
-              disabled={locked}
-              onPress={() => {
-                Keyboard.dismiss();
-                setStackOpen(true);
-              }}
-            />
-          )
-        ) : null}
-        {showDetails && showCalculator ? (
-          <AppButton
-            title={t('plates.title')}
-            secondary
-            disabled={locked}
-            onPress={() => {
-              Keyboard.dismiss();
-              setCalculatorOpen(true);
-            }}
-          />
-        ) : null}
+        {!directEntry ? plateTools : null}
         {showDetails && (!rawRuler || mode === 'wheel') ? (
           <View style={s.adjusters}>
-            {keys.map((k) => (
-              <View key={k} style={s.adjuster}>
-                <View style={s.buttons}>
-                  {([-1, 1] as const).map((sign) => (
-                    <Fragment key={sign}>
-                      {sign === 1 && !compact ? (
-                        <Text style={[s.step, { flex: 1 }]}>
-                          {k === 'weight'
-                            ? typeof step !== 'number'
-                              ? t('stack.sequence')
-                              : t('entry.stepWeight', {
-                                  step: formatNumber(locale, step),
-                                })
-                            : t('entry.stepReps')}
-                        </Text>
-                      ) : null}
-                      <Pressable
-                        accessibilityRole="button"
-                        accessibilityLabel={t(
-                          adjustLabels[k][sign < 0 ? 'minus' : 'plus'],
-                        )}
-                        disabled={
-                          locked ||
-                          (k === 'weight' &&
-                            typeof step !== 'number' &&
-                            adjacentLevel(step, draft.weight, sign) ===
-                              draft.weight) ||
-                          !draft[k]!.trim() ||
-                          !Number.isFinite(
-                            Number(draft[k]!.replace(',', '.')),
-                          ) ||
-                          (sign < 0 &&
-                            Number(draft[k]!.replace(',', '.')) <=
-                              (k === 'weight' ? 0 : 1))
-                        }
-                        onPress={() => adjust(k, sign)}
-                        style={s.stepButton}
-                      >
-                        <Text style={s.stepSymbol}>{sign < 0 ? '−' : '+'}</Text>
-                      </Pressable>
-                    </Fragment>
-                  ))}
+            {keys.map((k) =>
+              directEntry && k === 'weight' ? (
+                <View key={k} style={s.adjuster}>
+                  <StepAction
+                    disabled={locked}
+                    step={step}
+                    onPress={onStep ? () => openStep() : undefined}
+                  />
                 </View>
-                {compact ? (
-                  <Text style={s.step}>
-                    {k === 'weight'
-                      ? typeof step !== 'number'
-                        ? t('stack.sequence')
-                        : t('entry.stepWeight', {
-                            step: formatNumber(locale, step),
-                          })
-                      : t('entry.stepReps')}
-                  </Text>
-                ) : null}
-              </View>
-            ))}
+              ) : (
+                <View key={k} style={s.adjuster}>
+                  <View style={s.buttons}>
+                    {([-1, 1] as const).map((sign) => (
+                      <Fragment key={sign}>
+                        {sign === 1 && !compact ? (
+                          rawRuler && k === 'weight' && onStep ? (
+                            <StepAction
+                              disabled={locked}
+                              step={step}
+                              onPress={() => openStep()}
+                            />
+                          ) : (
+                            <Text style={[s.step, { flex: 1 }]}>
+                              {k === 'weight'
+                                ? typeof step !== 'number'
+                                  ? t('stack.sequence')
+                                  : t('entry.stepWeight', {
+                                      step: formatNumber(locale, step),
+                                    })
+                                : t('entry.stepReps')}
+                            </Text>
+                          )
+                        ) : null}
+                        <Pressable
+                          accessibilityRole="button"
+                          accessibilityLabel={t(
+                            adjustLabels[k][sign < 0 ? 'minus' : 'plus'],
+                          )}
+                          disabled={
+                            locked ||
+                            (k === 'weight' &&
+                              typeof step !== 'number' &&
+                              adjacentLevel(step, draft.weight, sign) ===
+                                draft.weight) ||
+                            !draft[k]!.trim() ||
+                            !Number.isFinite(
+                              Number(draft[k]!.replace(',', '.')),
+                            ) ||
+                            (sign < 0 &&
+                              Number(draft[k]!.replace(',', '.')) <=
+                                (k === 'weight' ? 0 : 1))
+                          }
+                          onPress={() => adjust(k, sign)}
+                          style={s.stepButton}
+                        >
+                          <Text style={s.stepSymbol}>
+                            {sign < 0 ? '−' : '+'}
+                          </Text>
+                        </Pressable>
+                      </Fragment>
+                    ))}
+                  </View>
+                  {compact ? (
+                    rawRuler && k === 'weight' && onStep ? (
+                      <StepAction
+                        disabled={locked}
+                        step={step}
+                        onPress={() => openStep()}
+                      />
+                    ) : (
+                      <Text style={s.step}>
+                        {k === 'weight'
+                          ? typeof step !== 'number'
+                            ? t('stack.sequence')
+                            : t('entry.stepWeight', {
+                                step: formatNumber(locale, step),
+                              })
+                          : t('entry.stepReps')}
+                      </Text>
+                    )
+                  ) : null}
+                </View>
+              ),
+            )}
           </View>
         ) : null}
+        {directEntry ? plateTools : null}
         {showDetails && repetitions ? (
           <View style={s.extendedFields}>
             {drops.map((segment, index) => {
@@ -1109,7 +1184,7 @@ export function SetEntrySheet({
               : t('entry.errorNumbers')}
           </Text>
         ) : null}
-      </ScrollView>
+      </EntrySection>
       {showDetails &&
       onQuickApply &&
       quickExerciseName &&
@@ -1140,67 +1215,67 @@ export function SetEntrySheet({
           }}
         />
       ) : null}
-      <View style={rawRuler ? [s.actions, cards && s.cardActions] : undefined}>
-        {compactEntry ? (
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel={
-              mode === 'wheel'
-                ? t('entry.useKeypad')
-                : t('library.hideKeyboard')
-            }
-            disabled={locked}
-            accessibilityState={{
-              expanded: mode === 'keypad',
-              disabled: locked,
-            }}
-            aria-expanded={mode === 'keypad'}
-            style={[s.planKeypad, mode === 'keypad' && s.planKeypadOn]}
-            onPress={() => switchMode(mode === 'wheel' ? 'keypad' : 'wheel')}
-          >
-            <KeyboardGlyph
-              size={32}
-              hide={mode === 'keypad'}
-              color={mode === 'keypad' ? colors.background : '#c6c7c1'}
-            />
-          </Pressable>
-        ) : null}
-        <AppButton
-          paired={rawRuler}
-          confirmMark={compactEntry}
-          accessibilityLabel={t('entry.saveValues')}
-          title={
-            rawRuler
-              ? t('stack.save')
-              : canSave && !extended
-                ? t('entry.saveSummary', { summary })
-                : t('entry.saveSet')
-          }
-          disabled={locked || !canSave}
-          onPress={() => {
-            if (locked || !canSave) return;
-            if (extended)
-              onSave(
-                values,
-                setType === 'unclassified' ? undefined : setType,
-                extensions,
-              );
-            else if (setType === 'unclassified') onSave(values);
-            else onSave(values, setType);
-          }}
-        />
-        {rawRuler && !compactEntry ? (
-          <AppButton
-            paired
-            secondary
-            disabled={busy}
-            title={t('common.cancel')}
-            accessibilityLabel={t('entry.cancelLabel')}
-            onPress={onCancel}
-          />
-        ) : null}
-      </View>
     </>
+  );
+  const actions = (
+    <View style={rawRuler ? [s.actions, cards && s.cardActions] : undefined}>
+      {compactEntry ? (
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={
+            mode === 'wheel' ? t('entry.useKeypad') : t('library.hideKeyboard')
+          }
+          disabled={locked}
+          accessibilityState={{
+            expanded: mode === 'keypad',
+            disabled: locked,
+          }}
+          aria-expanded={mode === 'keypad'}
+          style={[s.planKeypad, mode === 'keypad' && s.planKeypadOn]}
+          onPress={() => switchMode(mode === 'wheel' ? 'keypad' : 'wheel')}
+        >
+          <KeyboardGlyph
+            size={32}
+            hide={mode === 'keypad'}
+            color={mode === 'keypad' ? colors.background : '#c6c7c1'}
+          />
+        </Pressable>
+      ) : null}
+      <AppButton
+        paired={rawRuler}
+        confirmMark={compactEntry}
+        accessibilityLabel={t('entry.saveValues')}
+        title={
+          rawRuler
+            ? t('stack.save')
+            : canSave && !extended
+              ? t('entry.saveSummary', { summary })
+              : t('entry.saveSet')
+        }
+        disabled={locked || !canSave}
+        onPress={() => {
+          if (locked || !canSave) return;
+          if (extended)
+            onSave(
+              values,
+              setType === 'unclassified' ? undefined : setType,
+              extensions,
+            );
+          else if (setType === 'unclassified') onSave(values);
+          else onSave(values, setType);
+        }}
+      />
+      {rawRuler && !compactEntry ? (
+        <AppButton
+          paired
+          secondary
+          disabled={busy}
+          title={t('common.cancel')}
+          accessibilityLabel={t('entry.cancelLabel')}
+          onPress={onCancel}
+        />
+      ) : null}
+    </View>
   );
   const panelBody = scrollEntry ? (
     <ScrollView
@@ -1210,9 +1285,13 @@ export function SetEntrySheet({
       contentContainerStyle={s.scrollPlan}
     >
       {panelChildren}
+      {!compactEntry ? actions : null}
     </ScrollView>
   ) : (
-    panelChildren
+    <>
+      {panelChildren}
+      {!compactEntry ? actions : null}
+    </>
   );
   const entryPanel = compactEntry ? (
     <AnimatedKeyboardAvoidingView
@@ -1220,7 +1299,10 @@ export function SetEntrySheet({
       style={[panelStyle, dragStyle]}
       behavior={panelBehavior}
     >
+      {cards ? <EntryBackdrop /> : null}
+      {header}
       {panelBody}
+      {actions}
     </AnimatedKeyboardAvoidingView>
   ) : (
     <KeyboardAvoidingView
@@ -1237,7 +1319,56 @@ export function SetEntrySheet({
       style={bottomSheet ? s.backdrop : s.root}
       accessibilityViewIsModal={!!planHost}
     >
-      {calculatorOpen ? (
+      {directRulerOpen ? (
+        <>
+          <Pressable
+            testID="weight-dismiss"
+            accessible={false}
+            style={s.dismiss}
+            onPress={closePage}
+          />
+          <GestureDetector gesture={planPan}>
+            <Animated.View
+              collapsable={false}
+              testID="active-weight-panel"
+              style={[s.weightPanel, dragStyle]}
+            >
+              <EntryBackdrop />
+              <View style={s.weightHeading}>
+                <View style={s.planHandle} />
+                <View style={s.titleRow}>
+                  <Text
+                    accessibilityRole="header"
+                    style={[s.title, s.compactTitle, compactFace]}
+                  >
+                    {t('raw.weight').replace(label.toUpperCase(), label)}
+                  </Text>
+                  <Pressable
+                    style={s.planIcon}
+                    accessibilityRole="button"
+                    accessibilityLabel={t('library.close')}
+                    onPress={closePage}
+                  >
+                    <Icon name="close" size={23} color={colors.textPrimary} />
+                  </Pressable>
+                </View>
+              </View>
+              <ActiveWeightPicker
+                initial={weightDraft}
+                step={step}
+                busy={busy}
+                onStep={onStep ? openStep : undefined}
+                onCommit={(value) => {
+                  retainWheelValues({ weight: value });
+                  change('weight', value);
+                  setError(false);
+                  setWeightDraft(undefined);
+                }}
+              />
+            </Animated.View>
+          </GestureDetector>
+        </>
+      ) : calculatorOpen ? (
         <PlateCalculator
           key={unit}
           targetWeight={draft.weight}
@@ -1305,7 +1436,17 @@ export function SetEntrySheet({
       presentationStyle={transparent ? undefined : sheetStyle.page}
       allowSwipeDismissal={!directEntry && !calculatorOpen}
       onRequestClose={closePage}
-      swipeBack={{ onPress: closePage }}
+      swipeBack={{
+        onPress: closePage,
+        // Only a visible horizontal ruler owns the modal's horizontal drag.
+        // The idle, expanded direct editor and keypad retain ordinary Back.
+        disabled:
+          rawRuler &&
+          (directRulerOpen || (!directEntry && mode === 'wheel')) &&
+          !calculatorOpen &&
+          !quickTargets &&
+          !confirmation,
+      }}
     >
       {directEntry &&
       bottomSheet &&
@@ -1325,8 +1466,36 @@ export function SetEntrySheet({
     </Modal>
   );
 }
+// Only the outer viewport owns vertical scrolling in expanded Raw entry.
+function EntrySection({
+  flat,
+  ...props
+}: React.ComponentProps<typeof ScrollView> & { flat: boolean }) {
+  return flat ? (
+    <View style={props.contentContainerStyle}>{props.children}</View>
+  ) : (
+    <ScrollView {...props} />
+  );
+}
 const sheetStyle = { page: 'pageSheet' } as const;
 const useStyles = createThemedStyles((colors) => ({
+  dismiss: { flex: 1 },
+  weightPanel: {
+    width: '100%',
+    maxWidth: 600,
+    alignSelf: 'center',
+    borderTopLeftRadius: radius.xxl,
+    borderTopRightRadius: radius.xxl,
+    overflow: 'hidden',
+    paddingBottom: spacing.lg,
+    gap: spacing.xs,
+    backgroundColor: colors.surface,
+  },
+  weightHeading: {
+    paddingHorizontal: spacing.md,
+    paddingTop: spacing.sm,
+    gap: spacing.xs,
+  },
   backdrop: {
     flex: 1,
     justifyContent: 'flex-end',
@@ -1403,6 +1572,7 @@ const useStyles = createThemedStyles((colors) => ({
   },
   planHandle: {
     width: 42,
+    alignSelf: 'center',
     height: 5,
     borderRadius: radius.pill,
     backgroundColor: '#787974',
