@@ -19,7 +19,8 @@ Preserve Agent B's branch and separate visual acceptance.
 
 ## 2026-12-27 — Raw live gym and set comparison (#673)
 
-Use the approved Gym V11 revision for live Raw strength logging. Keep the
+The owner approved the [rendered Raw Gym screen](handoff/VISUAL_GALLERY.md)
+on 2026-12-28 at 81fc45f. Use that layout for live Raw strength logging. Keep the
 existing session model and completion safeguards. Store the comparison mode
 as a resettable device preference, independent of workout history. Preserve
 warm-up and work ordinals and require an explicit action to copy prior values.

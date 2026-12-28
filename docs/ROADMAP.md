@@ -18,8 +18,9 @@ Wider transfer and physical device acceptance remain separate.
 ## 2026-12-27 — Raw live gym and set comparison (#673)
 
 Approved live Raw set controls and Profile comparison preference are staged
-on work/issue-673 with the #669 weight picker prerequisite. Remaining gates
-include integration in release order, complete CI and visual/device review.
+on work/issue-673 with the #669 weight picker prerequisite. Owner accepted the
+[Raw Gym web screen](handoff/VISUAL_GALLERY.md) on 2026-12-28. Pending gates
+include release order, stamped candidate comparison, full CI and device review.
 Keep specialized, timed, bilateral and grouped flows on their dedicated UI.
 
 ## 2026-12-27 — C26-01 buffered image feedback correction (#664)

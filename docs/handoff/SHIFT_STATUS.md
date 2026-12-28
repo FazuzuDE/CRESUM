@@ -16,6 +16,7 @@ Local check:static passed. Rechecked types, file lint/format and 16 focused
 suites (253 tests). Expo Web Raw/RU passed at 398×918, 374×700 and 320×640.
 Two independent openings produced byte-identical pairs at each size.
 See [visual review](../VISUAL_REGRESSION.md). Private captures available to owner.
+Owner accepted the 398×918 Raw/RU web view at 81fc45f on 2026-12-28.
 No native sign-off. Coordinate #669 with Lead, refresh against develop,
 stamp only the actual PR and run full parallel checks before integration.
 No release or merge to develop here.

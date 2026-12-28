@@ -41,8 +41,9 @@ opens the ruler.
 Compare against the [approved concept](handoff/VISUAL_GALLERY.md). The web
 fixture has a single progress segment, a longer catalog title and the app's
 shared dock. On 320×640 the exercise heading can scroll above the viewport
-to expose the editable set. Review these differences before accepting a
-baseline. Native edge gestures and device motion need separate review.
+to expose the editable set. The owner accepted the 398×918 live workout
+view on 2026-12-28 at 81fc45f. Compare the stamped PR build again with that
+reference. Native edge gestures and device motion need separate review.
 
 ## Required visual review before merge
 
