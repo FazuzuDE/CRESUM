@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Darba svars',
+  'strength.relative': 'Relatīvais spēks',
+  'strength.missing': 'Iepriekšējās 7 dienās nav derīga svara mērījuma',
+  'strength.unmatched': 'Nav salīdzināma piegājiena',
+  'strength.calculation': 'Aprēķins',
   'stats.sidePeaks': 'Maksimālais atkārtojumu skaits katrai pusei',
   'stats.unpairedReps':
     'Dažiem piegājieniem dati nav reģistrēti atsevišķi katrai pusei.',

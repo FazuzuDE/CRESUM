@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'వ్యాయామ బరువు',
+  'strength.relative': 'సాపేక్ష బలం',
+  'strength.missing': 'గత 7 రోజుల్లో సరైన శరీర బరువు కొలత లేదు',
+  'strength.unmatched': 'పోల్చదగిన సెట్ లేదు',
+  'strength.calculation': 'గణన',
   'stats.sidePeaks': 'ప్రతి వైపు గరిష్ఠ రెప్స్',
   'stats.unpairedReps': 'కొన్ని సెట్లు ప్రతి వైపుకు విడిగా నమోదు కాలేదు.',
   'wrapped.asOf': '{{date}} నాటికి',

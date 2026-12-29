@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'تمریني وزن',
+  'strength.relative': 'نسبي ځواک',
+  'strength.missing': 'په تېرو ۷ ورځو کې د وزن معتبره اندازه نشته',
+  'strength.unmatched': 'د پرتله کولو وړ سیټ نشته',
+  'strength.calculation': 'د حساب طریقه',
   'stats.sidePeaks': 'د هر اړخ د تکرارونو تر ټولو لوړه شمېره',
   'stats.unpairedReps': 'ځینې دورې د هر اړخ لپاره جلا نه دي ثبت شوې.',
   'wrapped.asOf': 'تر {{date}} پورې',

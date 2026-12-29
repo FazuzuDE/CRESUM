@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Carga de treino',
+  'strength.relative': 'Força relativa',
+  'strength.missing': 'Sem pesagem válida nos 7 dias anteriores',
+  'strength.unmatched': 'Nenhuma série comparável',
+  'strength.calculation': 'Como se calcula',
   'stats.sidePeaks': 'Máximo de repetições por lado',
   'stats.unpairedReps':
     'Algumas séries não foram registadas separadamente por lado.',

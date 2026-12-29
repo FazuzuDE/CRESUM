@@ -1,5 +1,19 @@
 # Cloud Sync Foundation and History Integration
 
+## Completed workout loads (History protocol v6)
+
+Apply `20261229211000_history_load_evidence.sql` before rolling out clients
+that sync confirmed loads. The optional JSONB field `load_evidence` carries
+the equipment configuration and original CSV quantity, unit, source and
+basis. The migration leaves old rows empty. Measurements remain separate.
+The client checks the configuration against the exercise and the stored kg.
+
+With `historyLoadEvidence: 1` and all v5 capabilities, use v6 for publish,
+get, pull and conflict resolution. A client on an older server refuses
+to publish a workout containing evidence. Older endpoints reject snapshots
+containing these fields to prevent silent loss. Check upgrade, retries and
+conflict copies on two devices before release.
+
 ## Completed workout set details (History protocol v5)
 
 `20261203103255_history_set_extensions.sql` preserves ordered drop segments and

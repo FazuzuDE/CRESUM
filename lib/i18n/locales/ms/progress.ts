@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Beban latihan',
+  'strength.relative': 'Kekuatan relatif',
+  'strength.missing': 'Tiada timbangan sah dalam 7 hari sebelumnya',
+  'strength.unmatched': 'Tiada set yang setara',
+  'strength.calculation': 'Cara pengiraan',
   'stats.sidePeaks': 'Ulangan maksimum setiap sisi',
   'stats.unpairedReps':
     'Sesetengah set tidak direkodkan secara berasingan bagi setiap sisi.',

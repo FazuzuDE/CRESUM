@@ -15674,5 +15674,77 @@
     "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
     "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "components/RelativeStrength.tsx",
+    "line": 148,
+    "text": "chart.next",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Relative strength translation or icon key, CSV header, period or gap identifier. Display text uses the locale registry."
+  },
+  {
+    "file": "components/RelativeStrength.tsx",
+    "line": 148,
+    "text": "chart.previous",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Relative strength translation or icon key, CSV header, period or gap identifier. Display text uses the locale registry."
+  },
+  {
+    "file": "components/RelativeStrength.tsx",
+    "line": 155,
+    "text": "chevron-forward",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Relative strength translation or icon key, CSV header, period or gap identifier. Display text uses the locale registry."
+  },
+  {
+    "file": "components/RelativeStrength.tsx",
+    "line": 155,
+    "text": "chevron-back",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Relative strength translation or icon key, CSV header, period or gap identifier. Display text uses the locale registry."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 32,
+    "text": "load_evidence",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Relative strength translation or icon key, CSV header, period or gap identifier. Display text uses the locale registry."
+  },
+  {
+    "file": "lib/relative-strength.ts",
+    "line": 110,
+    "text": "ALL",
+    "context": "StringLiteral/CallExpression/ForOfStatement/Block/IfStatement",
+    "kind": "internal",
+    "reason": "Relative strength translation or icon key, CSV header, period or gap identifier. Display text uses the locale registry."
+  },
+  {
+    "file": "lib/relative-strength.ts",
+    "line": 210,
+    "text": "load",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:gap/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Relative strength translation or icon key, CSV header, period or gap identifier. Display text uses the locale registry."
+  },
+  {
+    "file": "lib/relative-strength.ts",
+    "line": 212,
+    "text": "setup",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/PropertyAssignment:gap/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Relative strength translation or icon key, CSV header, period or gap identifier. Display text uses the locale registry."
+  },
+  {
+    "file": "lib/relative-strength.ts",
+    "line": 213,
+    "text": "reps",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/PropertyAssignment:gap/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Relative strength translation or icon key, CSV header, period or gap identifier. Display text uses the locale registry."
   }
 ]

@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Pracovní váha',
+  'strength.relative': 'Relativní síla',
+  'strength.missing': 'Chybí platné vážení za předchozích 7 dní',
+  'strength.unmatched': 'Žádná srovnatelná série',
+  'strength.calculation': 'Výpočet',
   'stats.sidePeaks': 'Maximum opakování na každou stranu',
   'stats.unpairedReps':
     'Některé série nebyly zaznamenány zvlášť pro každou stranu.',

@@ -1,4 +1,8 @@
-import { cresumCsvColumns, cresumCsvRestColumn } from './cresum-csv-format';
+import {
+  cresumCsvLoadColumn,
+  cresumCsvColumns,
+  cresumCsvRestColumn,
+} from './cresum-csv-format';
 import { previewCresumCsv } from './cresum-csv-import';
 import type { WorkoutSession } from './workout-model';
 import { csvSourceWorkoutId } from './workout-snapshot-id';
@@ -579,6 +583,9 @@ export function cresumCsvColumnCount(prefix: string): number | undefined {
     header &&
     !header.malformed &&
     (header.fields.length === cresumCsvColumns.length ||
+      (header.fields.length === cresumCsvColumns.length + 2 &&
+        header.fields.at(-2) === cresumCsvRestColumn &&
+        header.fields.at(-1) === cresumCsvLoadColumn) ||
       (header.fields.length === cresumCsvColumns.length + 1 &&
         header.fields.at(-1) === cresumCsvRestColumn)) &&
     cresumCsvColumns.every((column, i) => column === header.fields[i])

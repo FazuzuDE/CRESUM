@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Arbeitsgewicht',
+  'strength.relative': 'Relative Kraft',
+  'strength.missing': 'Keine gültige Wägung in den 7 Tagen davor',
+  'strength.unmatched': 'Kein vergleichbarer Satz',
+  'strength.calculation': 'Berechnung',
   'stats.sidePeaks': 'Maximale Wiederholungen pro Seite',
   'stats.unpairedReps':
     'Einige Sätze wurden nicht getrennt nach Seiten erfasst.',

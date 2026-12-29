@@ -1,4 +1,10 @@
 export default {
+  'strength.working': 'Работна тежест',
+  'strength.relative': 'Относителна сила',
+  'strength.missing':
+    'Няма подходящо измерване на теглото за предходните 7 дни',
+  'strength.unmatched': 'Няма сравнима серия',
+  'strength.calculation': 'Изчисление',
   'stats.sidePeaks': 'Максимум повторения за всяка страна',
   'stats.unpairedReps': 'Някои серии не са записани поотделно за всяка страна.',
   'wrapped.asOf': 'Към {{date}}',

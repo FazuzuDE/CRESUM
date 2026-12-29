@@ -1,3 +1,4 @@
+import { loadEvidence } from './load-evidence';
 import { cardioElapsed } from './cardio-timer';
 import { completedSetTimestamp } from './workout-metrics';
 import type { WorkoutSession } from './workout-model';
@@ -7,6 +8,7 @@ import {
   canonicalCsvDecimalText,
   cresumCsvColumns,
   cresumCsvRestColumn,
+  cresumCsvLoadColumn,
   isCsvFormulaText,
 } from './cresum-csv-format';
 
@@ -41,7 +43,23 @@ function iso(timestamp: number): string | undefined {
 export function exportWorkoutHistoryCsv(
   history: readonly WorkoutSession[],
 ): string {
-  const rows = [[...cresumCsvColumns, cresumCsvRestColumn].join(',')];
+  const withEvidence = history.some(
+    (workout) =>
+      workout.finishedAt !== undefined &&
+      workout.exercises.some((e) =>
+        e.sets.some(
+          (s) =>
+            s.completedAt !== undefined && (s.loadSetup || s.csvLoadOrigin),
+        ),
+      ),
+  );
+  const rows = [
+    [
+      ...cresumCsvColumns,
+      cresumCsvRestColumn,
+      ...(withEvidence ? [cresumCsvLoadColumn] : []),
+    ].join(','),
+  ];
   for (const workout of history) {
     const { finishedAt, startTimeContext, finishTimeContext } = workout;
     if (finishedAt === undefined) continue;
@@ -87,6 +105,7 @@ export function exportWorkoutHistoryCsv(
             set.observedRestAfterMs,
             undefined,
             set.plannedRestAfterSeconds,
+            ...(withEvidence ? [JSON.stringify(loadEvidence(set))] : []),
           ]),
         );
         set.dropSegments?.forEach((segment, segmentIndex) => {
@@ -108,6 +127,7 @@ export function exportWorkoutHistoryCsv(
               undefined,
               undefined,
               undefined,
+              ...(withEvidence ? [undefined] : []),
             ]),
           );
         });
@@ -122,6 +142,7 @@ export function exportWorkoutHistoryCsv(
             ...Array<Cell>(11).fill(undefined),
             elapsed,
             undefined,
+            ...(withEvidence ? [undefined] : []),
           ]),
         );
       }

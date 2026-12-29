@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'სამუშაო წონა',
+  'strength.relative': 'ფარდობითი ძალა',
+  'strength.missing': 'წინა 7 დღეში წონის სანდო გაზომვა არ არის',
+  'strength.unmatched': 'შესადარებელი სეტი არ არის',
+  'strength.calculation': 'გამოთვლა',
   'stats.sidePeaks': 'გამეორებების მაქსიმალური რაოდენობა თითოეულ მხარეს',
   'stats.unpairedReps':
     'ზოგი სეტი მხარეების მიხედვით ცალ-ცალკე არ არის ჩაწერილი.',

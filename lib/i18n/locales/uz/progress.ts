@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Ish vazni',
+  'strength.relative': 'Nisbiy kuch',
+  'strength.missing': 'Avvalgi 7 kun ichida yaroqli vazn oʻlchovi yoʻq',
+  'strength.unmatched': 'Taqqoslanadigan set yoʻq',
+  'strength.calculation': 'Hisoblash',
   'stats.sidePeaks': 'Har bir tomon uchun eng koʻp takrorlar',
   'stats.unpairedReps':
     'Baʼzi setlar har bir tomon uchun alohida qayd etilmagan.',

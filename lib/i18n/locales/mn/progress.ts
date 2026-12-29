@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Ажлын жин',
+  'strength.relative': 'Харьцангуй хүч',
+  'strength.missing': 'Өмнөх 7 хоногт биеийн жингийн зөв хэмжилт алга',
+  'strength.unmatched': 'Харьцуулах сет алга',
+  'strength.calculation': 'Тооцоолол',
   'stats.sidePeaks': 'Тал бүрийн хамгийн олон давталт',
   'stats.unpairedReps': 'Зарим сетийг тал бүрээр тусад нь бүртгээгүй.',
   'wrapped.asOf': '{{date}}-ны байдлаар',

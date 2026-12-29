@@ -29,6 +29,7 @@ export const cresumCsvColumns = [
 export const isCsvFormulaText = (value: string): boolean =>
   /^[\t\r\n]/.test(value) || /^\s*[=+\-@＝＋－＠]/u.test(value);
 
+export const cresumCsvLoadColumn = 'load_evidence';
 export const cresumCsvRestColumn = 'planned_rest_after_seconds';
 
 export function expandCsvDecimal(value: number): string {

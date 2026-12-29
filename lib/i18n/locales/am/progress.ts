@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'የልምምድ ክብደት',
+  'strength.relative': 'አንጻራዊ ጥንካሬ',
+  'strength.missing': 'ባለፉት 7 ቀናት የሰውነት ክብደት ልኬት የለም',
+  'strength.unmatched': 'ተመጣጣኝ ስብስብ የለም',
+  'strength.calculation': 'ስሌት',
   'stats.sidePeaks': 'የእያንዳንዱ ጎን ከፍተኛ የድግግሞሽ ብዛት',
   'stats.unpairedReps': 'አንዳንድ ዙሮች በግራና በቀኝ ተለይተው አልተመዘገቡም።',
   'wrapped.asOf': 'እስከ {{date}}',

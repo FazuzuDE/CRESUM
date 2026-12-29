@@ -40,7 +40,11 @@ selected radio row. Show 24 kg, 24 + 24 kg or 48 kg for the same pair.
 
 In Progress, keep Working weight available and add Relative strength
 with selectable per-dumbbell and combined values, a fixed repetition
-count, 4/8 weeks, gaps and point details. In the import preview, show
+count, 4/8 weeks in Raw and the current Progress window elsewhere.
+Break the line for missing evidence. Provide previous and next point
+controls, stack cards for large type or narrow layouts and mirror time
+in RTL. The point sheet shows the working set, measurement, dates,
+source and division for each available basis. In the import preview, show
 the source row and resulting pair beside each interpretation. Require
 a choice, including the option to preserve an unknown weight basis.
 [Eight approved views](handoff/VISUAL_GALLERY.md#gym-v11-paired-weight).

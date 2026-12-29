@@ -1,3 +1,7 @@
+import { RelativeStrength } from './RelativeStrength';
+import { ExerciseArtwork } from './ExerciseArtwork';
+import { SegmentedControl } from './SegmentedControl';
+import type { BodyWeightEntry } from '@/lib/body-weight';
 import { useSheetInset } from './popupLayout';
 import { useRawFace } from './RawPerformance';
 import { RawLoadTrend } from './RawLoadTrend';
@@ -40,12 +44,18 @@ import type { WorkoutSession } from '@/lib/workout-model';
 import { progressTypography, radius, spacing, typography } from '@/lib/theme';
 
 type Props = {
+  measurements?: readonly BodyWeightEntry[];
   history: readonly WorkoutSession[];
   period: ProgressPeriodId;
   now: number;
 };
 
-export function ExercisePerformance({ history, period, now }: Props) {
+export function ExercisePerformance({
+  history,
+  period,
+  now,
+  measurements = [],
+}: Props) {
   const colors = useAppColors();
   const paddingHorizontal = useSheetInset();
   const s = useStyles();
@@ -53,6 +63,7 @@ export function ExercisePerformance({ history, period, now }: Props) {
   const { recordedWeight } = useWeightUnits();
   const raw = useAppTheme().palette === 'raw';
   const face = useRawFace(raw);
+  const [metric, setMetric] = useState<'working' | 'relative'>('working');
   const [picked, setIdentityKey] = useState<string>();
   const [selectorOpen, setSelectorOpen] = useState(false);
   const [setsOpen, setSetsOpen] = useState(false);
@@ -153,6 +164,9 @@ export function ExercisePerformance({ history, period, now }: Props) {
               pressed && s.pressed,
             ]}
           >
+            {raw && selected ? (
+              <ExerciseArtwork size={48} imageKey={selected.sourceId} />
+            ) : null}
             <Text
               style={[
                 s.chooseText,
@@ -172,49 +186,81 @@ export function ExercisePerformance({ history, period, now }: Props) {
           </Pressable>
           {selected ? (
             <>
-              {raw && identityKey ? (
-                <RawLoadTrend
-                  entries={weeklyEntries}
+              <SegmentedControl
+                value={metric}
+                onChange={setMetric}
+                options={[
+                  { value: 'working', label: t('strength.working') },
+                  { value: 'relative', label: t('strength.relative') },
+                ]}
+              />
+              {metric === 'relative' ? (
+                <RelativeStrength
+                  key={selected.identityKey}
+                  history={history}
+                  identity={selected.identityKey}
+                  measurements={measurements}
                   now={now}
+                  period={period}
                   weeks={weeks}
-                  onChange={setWeeks}
-                  onOpen={() => {
-                    setTrendSource(true);
+                  onWeeks={setWeeks}
+                  name={selected.name}
+                  onSets={() => {
+                    setTrendSource(raw);
                     setSetsOpen(true);
                   }}
                 />
-              ) : null}
-              {entries.some((entry) =>
-                entry.sets.some((set) => set.otherSideReps !== undefined),
-              ) ? (
-                <Text style={s.empty}>{t('performance.paired')}</Text>
-              ) : null}
-              {entries.some((entry) =>
-                entry.sets.some((set) => set.weight === 0),
-              ) ? (
-                <Text style={s.empty}>{t('performance.zero')}</Text>
-              ) : null}
-              <EstimatedOneRepMaxSeries
-                points={estimates}
-                period={period}
-                now={now}
-              />
-              {entries.length === 0 ? (
-                <Text style={s.empty}>
-                  {t('performance.noSets', { period: periodLabel(t, period) })}
-                </Text>
               ) : (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={t('performance.viewSets')}
-                  style={s.close}
-                  onPress={() => {
-                    setTrendSource(false);
-                    setSetsOpen(true);
-                  }}
-                >
-                  <Text style={s.closeText}>{t('performance.viewSets')}</Text>
-                </Pressable>
+                <>
+                  {raw && identityKey ? (
+                    <RawLoadTrend
+                      entries={weeklyEntries}
+                      now={now}
+                      weeks={weeks}
+                      onChange={setWeeks}
+                      onOpen={() => {
+                        setTrendSource(true);
+                        setSetsOpen(true);
+                      }}
+                    />
+                  ) : null}
+                  {entries.some((entry) =>
+                    entry.sets.some((set) => set.otherSideReps !== undefined),
+                  ) ? (
+                    <Text style={s.empty}>{t('performance.paired')}</Text>
+                  ) : null}
+                  {entries.some((entry) =>
+                    entry.sets.some((set) => set.weight === 0),
+                  ) ? (
+                    <Text style={s.empty}>{t('performance.zero')}</Text>
+                  ) : null}
+                  <EstimatedOneRepMaxSeries
+                    points={estimates}
+                    period={period}
+                    now={now}
+                  />
+                  {entries.length === 0 ? (
+                    <Text style={s.empty}>
+                      {t('performance.noSets', {
+                        period: periodLabel(t, period),
+                      })}
+                    </Text>
+                  ) : (
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel={t('performance.viewSets')}
+                      style={s.close}
+                      onPress={() => {
+                        setTrendSource(false);
+                        setSetsOpen(true);
+                      }}
+                    >
+                      <Text style={s.closeText}>
+                        {t('performance.viewSets')}
+                      </Text>
+                    </Pressable>
+                  )}
+                </>
               )}
             </>
           ) : null}

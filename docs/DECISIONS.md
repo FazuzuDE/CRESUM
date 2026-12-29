@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-12-29 — Progress relative strength (#705)
+
+The owner approved C28-05 following CSV confirmation. Compute the ratio
+on demand from confirmed external loads, exact reps and a body measurement
+at or before workout start, up to 168 hours old. Preserve gaps, the working
+weight default and existing history. Carry the original evidence through
+CRESUM CSV and History v6. Keep measurements out of the workout payload.
+
 ## 2026-12-29 — Hevy and Strong load confirmation (#702)
 
 The owner approved choosing per-dumbbell or combined weight and

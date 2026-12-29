@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Vinnuþyngd',
+  'strength.relative': 'Hlutfallslegur styrkur',
+  'strength.missing': 'Engin gild vigtun síðustu 7 daga á undan',
+  'strength.unmatched': 'Ekkert sambærilegt sett',
+  'strength.calculation': 'Útreikningur',
   'stats.sidePeaks': 'Hámarksfjöldi endurtekninga á hvorri hlið',
   'stats.unpairedReps':
     'Sumar lotur voru ekki skráðar sérstaklega fyrir hvora hlið.',

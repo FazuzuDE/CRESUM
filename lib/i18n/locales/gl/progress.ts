@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Peso de traballo',
+  'strength.relative': 'Forza relativa',
+  'strength.missing': 'Sen pesaxe válida nos 7 días anteriores',
+  'strength.unmatched': 'Non hai series comparables',
+  'strength.calculation': 'Cálculo',
   'stats.sidePeaks': 'Máximo de repeticións por lado',
   'stats.unpairedReps':
     'Algunhas series non se rexistraron por separado para cada lado.',

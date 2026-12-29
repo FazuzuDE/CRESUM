@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Pesha e punës',
+  'strength.relative': 'Forca relative',
+  'strength.missing': 'Asnjë peshim i vlefshëm në 7 ditët e mëparshme',
+  'strength.unmatched': 'Nuk ka seri të krahasueshme',
+  'strength.calculation': 'Llogaritja',
   'stats.sidePeaks': 'Numri maksimal i përsëritjeve për secilën anë',
   'stats.unpairedReps':
     'Disa seri nuk janë regjistruar veçmas për secilën anë.',

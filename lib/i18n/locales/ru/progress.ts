@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Рабочий вес',
+  'strength.relative': 'Относительная сила',
+  'strength.missing': 'Нет подходящего замера за предыдущие 7 дней',
+  'strength.unmatched': 'Нет сопоставимого подхода',
+  'strength.calculation': 'Как считается показатель',
   'stats.sidePeaks': 'Максимум повторений каждой стороны',
   'stats.unpairedReps':
     'Некоторые подходы записаны без разделения по сторонам.',

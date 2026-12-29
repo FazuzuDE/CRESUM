@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'व्यायामाचे वजन',
+  'strength.relative': 'सापेक्ष ताकद',
+  'strength.missing': 'मागील ७ दिवसांत शरीराच्या वजनाची वैध नोंद नाही',
+  'strength.unmatched': 'तुलना करण्याजोगा सेट नाही',
+  'strength.calculation': 'गणना',
   'stats.sidePeaks': 'प्रत्येक बाजूच्या कमाल पुनरावृत्ती',
   'stats.unpairedReps': 'काही सेट प्रत्येक बाजूसाठी स्वतंत्रपणे नोंदवलेले नाहीत.',
   'wrapped.asOf': '{{date}} पर्यंत',

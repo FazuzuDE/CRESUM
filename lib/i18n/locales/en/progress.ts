@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Working weight',
+  'strength.relative': 'Relative strength',
+  'strength.missing': 'No valid weigh-in in the previous 7 days',
+  'strength.unmatched': 'No comparable set',
+  'strength.calculation': 'How it’s calculated',
   'stats.sidePeaks': 'Maximum repetitions per side',
   'stats.unpairedReps': 'Some sets were not recorded separately by side.',
   'wrapped.asOf': 'As of {{date}}',

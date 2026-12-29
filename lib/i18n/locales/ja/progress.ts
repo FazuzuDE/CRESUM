@@ -1,4 +1,9 @@
 export default {
+  'strength.working': '使用重量',
+  'strength.relative': '相対筋力',
+  'strength.missing': '直前の7日間に有効な体重記録がありません',
+  'strength.unmatched': '比較できるセットがありません',
+  'strength.calculation': '計算方法',
   'stats.sidePeaks': '左右それぞれの最大反復回数',
   'stats.unpairedReps': '左右別に記録されていないセットがあります。',
   'wrapped.asOf': '{{date}} 時点',

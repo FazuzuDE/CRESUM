@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'လေ့ကျင့်ခန်းအလေးချိန်',
+  'strength.relative': 'နှိုင်းရအင်အား',
+  'strength.missing': 'ယခင် ၇ ရက်အတွင်း မှန်ကန်သော ကိုယ်အလေးချိန်မှတ်တမ်း မရှိပါ',
+  'strength.unmatched': 'နှိုင်းယှဉ်နိုင်သော အတွဲ မရှိပါ',
+  'strength.calculation': 'တွက်ချက်ပုံ',
   'stats.sidePeaks': 'တစ်ဖက်စီ၏ အများဆုံး အကြိမ်ရေ',
   'stats.unpairedReps': 'အချို့သော အတွဲများကို ဘယ်ညာ သီးခြား မှတ်တမ်းတင်ထားခြင်း မရှိပါ။',
   'wrapped.asOf': '{{date}} အထိ',

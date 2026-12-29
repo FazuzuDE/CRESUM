@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Pes de treball',
+  'strength.relative': 'Força relativa',
+  'strength.missing': 'Cap pes corporal vàlid els 7 dies anteriors',
+  'strength.unmatched': 'Cap sèrie comparable',
+  'strength.calculation': 'Càlcul',
   'stats.sidePeaks': 'Màxim de repeticions per costat',
   'stats.unpairedReps':
     "Algunes sèries no s'han registrat per separat per costat.",

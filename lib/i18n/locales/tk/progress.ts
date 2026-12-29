@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Iş agramy',
+  'strength.relative': 'Otnositel güýç',
+  'strength.missing': 'Öňki 7 günde dogry agram ölçegi ýok',
+  'strength.unmatched': 'Deňeşdirip bolýan toplum ýok',
+  'strength.calculation': 'Hasaplama',
   'stats.sidePeaks': 'Her tarap üçin iň köp gaýtalama sany',
   'stats.unpairedReps':
     'Käbir toplumlar her tarap üçin aýratyn ýazga alynmandyr.',
