@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Hur registrerade du vikten?',
+  'csv.loadExceptions': 'Anpassa per övning',
+  'csv.withBar': 'Inklusive stången',
+  'csv.platesOnly': 'Bara viktskivor',
+  'csv.unsure': 'Minns inte',
   'csv.transferTitle': 'Överför träningspass',
   'csv.transferStep': 'Steg {{step}} av {{total}} · Källa och fil',
   'csv.transferPrompt': 'Välj varifrån din historik ska överföras.',

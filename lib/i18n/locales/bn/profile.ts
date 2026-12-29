@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'ওজন কীভাবে লিখেছিলেন?',
+  'csv.loadExceptions': 'ব্যায়াম অনুযায়ী ঠিক করুন',
+  'csv.withBar': 'বারসহ',
+  'csv.platesOnly': 'শুধু প্লেট',
+  'csv.unsure': 'মনে নেই',
   'csv.transferTitle': 'ওয়ার্কআউট স্থানান্তর',
   'csv.transferStep': 'ধাপ {{step}} / {{total}} · উৎস ও ফাইল',
   'csv.transferPrompt': 'আপনার ইতিহাসের উৎস বেছে নিন।',

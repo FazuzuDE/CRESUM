@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Вазнро чӣ гуна сабт мекардед?',
+  'csv.loadExceptions': 'Барои ҳар машқ танзим кунед',
+  'csv.withBar': 'Бо вазни меҳвар',
+  'csv.platesOnly': 'Танҳо дискҳо',
+  'csv.unsure': 'Дар ёд надорам',
   'csv.transferTitle': 'Интиқоли машқҳо',
   'csv.transferStep': 'Қадами {{step}} аз {{total}} · Манбаъ ва файл',
   'csv.transferPrompt': 'Манбаи таърихи машқҳоро интихоб кунед.',

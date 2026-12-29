@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'ທ່ານບັນທຶກນ້ຳໜັກແນວໃດ?',
+  'csv.loadExceptions': 'ປັບຕາມທ່າຝຶກ',
+  'csv.withBar': 'ລວມນ້ຳໜັກຄານ',
+  'csv.platesOnly': 'ສະເພາະແຜ່ນນ້ຳໜັກ',
+  'csv.unsure': 'ຈື່ບໍ່ໄດ້',
   'csv.transferTitle': 'ໂອນປະຫວັດການຝຶກ',
   'csv.transferStep': 'ຂັ້ນຕອນ {{step}} / {{total}} · ແຫຼ່ງ ແລະ ໄຟລ໌',
   'csv.transferPrompt': 'ເລືອກແຫຼ່ງປະຫວັດການຝຶກຂອງທ່ານ.',

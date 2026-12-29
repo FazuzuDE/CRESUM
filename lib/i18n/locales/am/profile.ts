@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'ክብደቱ እንዴት ተመዘገበ?',
+  'csv.loadExceptions': 'ለእያንዳንዱ ልምምድ ያስተካክሉ',
+  'csv.withBar': 'የባሩን ክብደት ጨምሮ',
+  'csv.platesOnly': 'የዲስኮቹ ክብደት ብቻ',
+  'csv.unsure': 'አላስታውስም',
   'csv.transferTitle': 'ልምምዶችን ማስተላለፍ',
   'csv.transferStep': 'ደረጃ {{step}} ከ {{total}} · ምንጭ እና ፋይል',
   'csv.transferPrompt': 'የልምምድ ታሪክዎን ምንጭ ይምረጡ።',

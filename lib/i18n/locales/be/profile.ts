@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Як вы запісвалі вагу?',
+  'csv.loadExceptions': 'Удакладніць па практыкаваннях',
+  'csv.withBar': 'З грыфам',
+  'csv.platesOnly': 'Толькі дыскі',
+  'csv.unsure': 'Не памятаю',
   'csv.transferTitle': 'Перанос трэніровак',
   'csv.transferStep': 'Крок {{step}} з {{total}} · Крыніца і файл',
   'csv.transferPrompt': 'Выберыце, адкуль пераносіце гісторыю.',

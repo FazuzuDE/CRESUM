@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Sut cofnodwyd y pwysau?',
+  'csv.loadExceptions': 'Addasu fesul ymarfer',
+  'csv.withBar': 'Gan gynnwys y bar',
+  'csv.platesOnly': 'Platiau yn unig',
+  'csv.unsure': 'Dydw i ddim yn cofio',
   'csv.transferTitle': 'Trosglwyddo sesiynau ymarfer',
   'csv.transferStep': 'Cam {{step}} o {{total}} · Ffynhonnell a ffeil',
   'csv.transferPrompt': 'Dewiswch ffynhonnell eich hanes ymarfer.',

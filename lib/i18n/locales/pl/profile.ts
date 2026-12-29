@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Jak zapisywano ciężar?',
+  'csv.loadExceptions': 'Dostosuj dla każdego ćwiczenia',
+  'csv.withBar': 'Z gryfem',
+  'csv.platesOnly': 'Tylko talerze',
+  'csv.unsure': 'Nie pamiętam',
   'csv.transferTitle': 'Przenoszenie treningów',
   'csv.transferStep': 'Krok {{step}} z {{total}} · Źródło i plik',
   'csv.transferPrompt': 'Wybierz źródło swojej historii.',

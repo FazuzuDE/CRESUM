@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Cum ai înregistrat greutatea?',
+  'csv.loadExceptions': 'Ajustează pe exercițiu',
+  'csv.withBar': 'Cu bara inclusă',
+  'csv.platesOnly': 'Doar discurile',
+  'csv.unsure': 'Nu îmi amintesc',
   'csv.transferTitle': 'Transferul antrenamentelor',
   'csv.transferStep': 'Pasul {{step}} din {{total}} · Sursă și fișier',
   'csv.transferPrompt': 'Alege de unde transferi istoricul.',

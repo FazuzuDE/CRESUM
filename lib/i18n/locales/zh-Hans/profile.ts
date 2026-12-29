@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': '之前如何记录重量？',
+  'csv.loadExceptions': '按动作调整',
+  'csv.withBar': '含杠铃杆',
+  'csv.platesOnly': '仅杠铃片',
+  'csv.unsure': '不记得了',
   'csv.transferTitle': '迁移训练记录',
   'csv.transferStep': '第 {{step}} 步，共 {{total}} 步 · 来源和文件',
   'csv.transferPrompt': '请选择训练记录的来源。',

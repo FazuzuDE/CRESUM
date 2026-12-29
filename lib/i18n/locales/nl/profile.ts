@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Hoe noteerde je het gewicht?',
+  'csv.loadExceptions': 'Per oefening aanpassen',
+  'csv.withBar': 'Inclusief stang',
+  'csv.platesOnly': 'Alleen schijven',
+  'csv.unsure': 'Weet ik niet meer',
   'csv.transferTitle': 'Trainingen overzetten',
   'csv.transferStep': 'Stap {{step}} van {{total}} · Bron en bestand',
   'csv.transferPrompt': 'Kies waar je trainingsgeschiedenis vandaan komt.',

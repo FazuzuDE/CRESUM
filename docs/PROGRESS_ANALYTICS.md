@@ -1,5 +1,14 @@
 # CRESUM Progress Analytics
 
+## 2026-12-29 — Hevy and Strong load confirmation (#702)
+
+Local CSV imports retain source, quantity, unit and basis on matched sets.
+Only confirmed pairs get pair metadata. The plates-only option stores the
+bar mass plus the combined plates once. A bar-inclusive total gives no
+evidence of the bar mass. Existing scalar records stay unchanged. Sync and
+CRESUM CSV export do not yet guarantee transport of this metadata. Do not
+derive a comparison from missing evidence.
+
 ## Gym V11 load evidence (#696)
 
 New simultaneous sets store one total in kg plus optional setup metadata.

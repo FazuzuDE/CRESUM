@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'အလေးချိန်ကို ဘယ်လိုမှတ်ခဲ့သလဲ။',
+  'csv.loadExceptions': 'လေ့ကျင့်ခန်းအလိုက် ပြင်ဆင်ရန်',
+  'csv.withBar': 'ဘားတံအလေးချိန်ပါသည်',
+  'csv.platesOnly': 'အလေးပြားများသာ',
+  'csv.unsure': 'မမှတ်မိပါ',
   'csv.transferTitle': 'လေ့ကျင့်ခန်းမှတ်တမ်း ပြောင်းရွှေ့ရန်',
   'csv.transferStep': 'အဆင့် {{step}} / {{total}} · ရင်းမြစ်နှင့် ဖိုင်',
   'csv.transferPrompt': 'သင့်လေ့ကျင့်ခန်းမှတ်တမ်း၏ ရင်းမြစ်ကို ရွေးပါ။',

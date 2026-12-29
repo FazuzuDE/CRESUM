@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'وزن را چطور ثبت می‌کردید؟',
+  'csv.loadExceptions': 'تنظیم برای هر تمرین',
+  'csv.withBar': 'با وزن میله',
+  'csv.platesOnly': 'فقط صفحه‌ها',
+  'csv.unsure': 'به یاد ندارم',
   'csv.transferTitle': 'انتقال تمرین‌ها',
   'csv.transferStep': 'مرحله {{step}} از {{total}} · منبع و فایل',
   'csv.transferPrompt': 'انتخاب کنید سابقه را از کجا انتقال می‌دهید.',

@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'బరువును ఎలా నమోదు చేశారు?',
+  'csv.loadExceptions': 'వ్యాయామం వారీగా మార్చండి',
+  'csv.withBar': 'బార్‌తో కలిపి',
+  'csv.platesOnly': 'ప్లేట్లు మాత్రమే',
+  'csv.unsure': 'గుర్తు లేదు',
   'csv.transferTitle': 'వ్యాయామాలను బదిలీ చేయండి',
   'csv.transferStep': 'దశ {{step}} / {{total}} · మూలం మరియు ఫైల్',
   'csv.transferPrompt': 'మీ వ్యాయామ చరిత్ర మూలాన్ని ఎంచుకోండి.',

@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Kako ste beležili težo?',
+  'csv.loadExceptions': 'Prilagodi po vajah',
+  'csv.withBar': 'Skupaj s palico',
+  'csv.platesOnly': 'Samo plošče',
+  'csv.unsure': 'Ne spomnim se',
   'csv.transferTitle': 'Prenos vadb',
   'csv.transferStep': 'Korak {{step}} od {{total}} · Vir in datoteka',
   'csv.transferPrompt': 'Izberite vir svoje zgodovine.',

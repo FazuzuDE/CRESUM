@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'كيف سجّلت الوزن؟',
+  'csv.loadExceptions': 'التخصيص لكل تمرين',
+  'csv.withBar': 'يشمل وزن البار',
+  'csv.platesOnly': 'الأقراص فقط',
+  'csv.unsure': 'لا أتذكر',
   'csv.transferTitle': 'نقل التمارين',
   'csv.transferStep': 'الخطوة {{step}} من {{total}} · المصدر والملف',
   'csv.transferPrompt': 'اختر مصدر سجل تمارينك.',

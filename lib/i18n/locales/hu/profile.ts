@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Hogyan rögzítetted a súlyt?',
+  'csv.loadExceptions': 'Beállítás gyakorlatonként',
+  'csv.withBar': 'Rúddal együtt',
+  'csv.platesOnly': 'Csak a tárcsák',
+  'csv.unsure': 'Nem emlékszem',
   'csv.transferTitle': 'Edzések átvitele',
   'csv.transferStep': '{{step}}. lépés / {{total}} · Forrás és fájl',
   'csv.transferPrompt': 'Válaszd ki az előzmények forrását.',

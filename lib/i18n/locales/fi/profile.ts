@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Miten kirjasit painon?',
+  'csv.loadExceptions': 'Säädä liikkeittäin',
+  'csv.withBar': 'Tanko mukana',
+  'csv.platesOnly': 'Vain levypainot',
+  'csv.unsure': 'En muista',
   'csv.transferTitle': 'Siirrä harjoitukset',
   'csv.transferStep': 'Vaihe {{step}} / {{total}} · Lähde ja tiedosto',
   'csv.transferPrompt': 'Valitse harjoitushistoriasi lähde.',

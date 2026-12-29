@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'איך המשקל נרשם?',
+  'csv.loadExceptions': 'התאמה לכל תרגיל',
+  'csv.withBar': 'כולל המוט',
+  'csv.platesOnly': 'צלחות בלבד',
+  'csv.unsure': 'לא זכור לי',
   'csv.transferTitle': 'העברת אימונים',
   'csv.transferStep': 'שלב {{step}} מתוך {{total}} · מקור וקובץ',
   'csv.transferPrompt': 'בחרו את המקור של היסטוריית האימונים.',

@@ -1,5 +1,12 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-29 — Hevy and Strong load confirmation (#702)
+
+P1. Confirm the basis of new Hevy and Strong loads before import.
+Verify on physical devices. Follow with provenance checks across sync,
+edits and exports before enabling C28-05 comparisons. Keep the existing
+parallel checks.
+
 ## 2026-12-29 — Raw V11 · Workout details (#700)
 
 First approved builder block covers details editing and return to the

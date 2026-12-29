@@ -86,6 +86,9 @@ it('requires every explicit choice and final confirmation; keeps user edit and r
     );
   });
   act(() => button(view, 'kg').props.onPress());
+  act(() => button(view, 'Barbell').props.onPress());
+  act(() => button(view, 'Including the bar').props.onPress());
+  act(() => button(view, 'Continue').props.onPress());
   expect(text(view)).toContain('Need review');
   expect(button(view, 'Import').props.disabled).toBe(true);
   act(() => button(view, 'Review records (2)').props.onPress());
@@ -134,6 +137,9 @@ it('invalidates choices when the underlying history changes, including while con
     view = create(render(history));
   });
   act(() => button(view, 'kg').props.onPress());
+  act(() => button(view, 'Barbell').props.onPress());
+  act(() => button(view, 'Including the bar').props.onPress());
+  act(() => button(view, 'Continue').props.onPress());
   act(() => button(view, 'Review records (2)').props.onPress());
   act(() => radios(view, 'Skip record')[0].props.onPress());
   act(() => radios(view, 'Add separately')[1].props.onPress());
@@ -180,6 +186,9 @@ it('changed grouped source offers only explicit skip and no write on skip-only o
     );
   });
   act(() => button(view, 'kg').props.onPress());
+  act(() => button(view, 'Barbell').props.onPress());
+  act(() => button(view, 'Including the bar').props.onPress());
+  act(() => button(view, 'Continue').props.onPress());
   act(() => button(view, 'Review records (1)').props.onPress());
   expect(text(view)).toContain('Adding separately requires further review.');
   expect(radios(view, 'Add separately')[0].props.disabled).toBe(true);
@@ -189,5 +198,67 @@ it('changed grouped source offers only explicit skip and no write on skip-only o
   await act(async () => view.root.findByType(Confirmation).props.onConfirm());
   expect(onImport).not.toHaveBeenCalled();
   expect(text(view)).toContain('Records explicitly skipped');
+  act(() => view.unmount());
+});
+
+it('requires a file decision, previews both pairs, allows exceptions and waits for confirmation', async () => {
+  const preview = await prepareWorkoutCsvPreview(
+    [
+      'title,start_time,end_time,exercise_title,set_index,set_type,weight_kg,reps',
+      'Push,2026-07-15T09:52:00Z,2026-07-15T10:52:00Z,Bench Press (Dumbbell),0,normal,24,8',
+      'Push,2026-07-15T09:52:00Z,2026-07-15T10:52:00Z,Shoulder Press (Dumbbell),0,normal,24,8',
+    ].join('\n'),
+    [],
+  );
+  const onImport = jest.fn(async () => ({ added: 1, duplicates: 0 }));
+  let view: any;
+  act(() => {
+    view = create(
+      <WorkoutCsvImportReview
+        preview={preview}
+        history={[]}
+        disabled={false}
+        onClose={jest.fn()}
+        onImport={onImport}
+      />,
+    );
+  });
+  const tap = (title: string) => act(() => button(view, title).props.onPress());
+  expect(button(view, 'Import 1 workout').props.disabled).toBe(true);
+  tap('Dumbbell');
+  expect(text(view)).toContain('24 + 24 kg');
+  expect(text(view)).toContain('12 + 12 kg');
+  expect(button(view, 'Continue').props.disabled).toBe(true);
+  act(() =>
+    radios(view, 'Each, Total weight · 48 kg, 24 + 24 kg')[0].props.onPress(),
+  );
+  tap('Adjust by exercise');
+  tap('Dumbbell Shoulder Press');
+  act(() =>
+    radios(
+      view,
+      'Total weight, Total weight · 24 kg, 12 + 12 kg',
+    )[0].props.onPress(),
+  );
+  tap('Done');
+  tap('Continue');
+  expect(button(view, 'Import 1 workout').props.disabled).toBe(false);
+  tap('Import 1 workout');
+  expect(onImport).not.toHaveBeenCalled();
+  await act(async () => view.root.findByType(Confirmation).props.onConfirm());
+  expect(onImport).toHaveBeenCalledWith([
+    expect.objectContaining({
+      workout: expect.objectContaining({
+        exercises: [
+          expect.objectContaining({
+            sets: [expect.objectContaining({ weight: '48' })],
+          }),
+          expect.objectContaining({
+            sets: [expect.objectContaining({ weight: '24' })],
+          }),
+        ],
+      }),
+    }),
+  ]);
   act(() => view.unmount());
 });

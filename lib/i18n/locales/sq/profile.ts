@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Si e regjistruat peshën?',
+  'csv.loadExceptions': 'Rregullo sipas ushtrimit',
+  'csv.withBar': 'Me shufrën',
+  'csv.platesOnly': 'Vetëm disqet',
+  'csv.unsure': 'Nuk më kujtohet',
   'csv.transferTitle': 'Transfero stërvitjet',
   'csv.transferStep': 'Hapi {{step}} nga {{total}} · Burimi dhe skedari',
   'csv.transferPrompt': 'Zgjidh burimin e historikut tënd.',

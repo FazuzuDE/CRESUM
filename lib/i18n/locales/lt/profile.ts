@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Kaip žymėjote svorį?',
+  'csv.loadExceptions': 'Tikslinti pagal pratimą',
+  'csv.withBar': 'Su štangos virbalu',
+  'csv.platesOnly': 'Tik diskai',
+  'csv.unsure': 'Nepamenu',
   'csv.transferTitle': 'Treniruočių perkėlimas',
   'csv.transferStep': '{{step}} žingsnis iš {{total}} · Šaltinis ir failas',
   'csv.transferPrompt': 'Pasirinkite savo istorijos šaltinį.',

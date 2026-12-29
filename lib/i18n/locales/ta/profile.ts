@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'எடையை எப்படிப் பதிவு செய்தீர்கள்?',
+  'csv.loadExceptions': 'பயிற்சி வாரியாக மாற்று',
+  'csv.withBar': 'கம்பி உட்பட',
+  'csv.platesOnly': 'எடைத் தட்டுகள் மட்டும்',
+  'csv.unsure': 'நினைவில்லை',
   'csv.transferTitle': 'பயிற்சிகளை மாற்றுதல்',
   'csv.transferStep': 'படி {{step}} / {{total}} · மூலம் மற்றும் கோப்பு',
   'csv.transferPrompt': 'உங்கள் பயிற்சி வரலாற்றின் மூலத்தைத் தேர்ந்தெடுக்கவும்.',

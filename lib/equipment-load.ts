@@ -137,6 +137,7 @@ function combine(x: string, y: string, sign: 1 | -1, halve = false) {
     fraction = raw.slice(-digits).replace(/0+$/, '');
   return raw.slice(0, -digits) + (fraction ? '.' + fraction : '');
 }
+export const addMass = (a: string, b: string) => combine(a, b, 1);
 export function loadValid(v: LoadEntry) {
   const s = v.loadSetup;
   if (!s) return true;

@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'آپ نے وزن کیسے درج کیا تھا؟',
+  'csv.loadExceptions': 'ہر ورزش کے لیے الگ طے کریں',
+  'csv.withBar': 'بار سمیت',
+  'csv.platesOnly': 'صرف پلیٹیں',
+  'csv.unsure': 'یاد نہیں',
   'csv.transferTitle': 'ورزشیں منتقل کریں',
   'csv.transferStep': 'مرحلہ {{step}} از {{total}} · ماخذ اور فائل',
   'csv.transferPrompt': 'اپنی ورزش کی تاریخ کا ماخذ منتخب کریں۔',

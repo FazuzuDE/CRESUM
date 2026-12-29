@@ -15522,5 +15522,157 @@
     "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
     "kind": "internal",
     "reason": "Equipment discriminator or canonical exercise ID used to select the initial load configuration."
+  },
+  {
+    "file": "components/CsvLoadReview.tsx",
+    "line": 50,
+    "text": "dumbbell",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "components/CsvLoadReview.tsx",
+    "line": 50,
+    "text": "barbell",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "components/CsvLoadReview.tsx",
+    "line": 94,
+    "text": "· CSV",
+    "context": "JsxText/JsxElement/JsxFragment/ParenthesizedExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "components/CsvLoadReview.tsx",
+    "line": 121,
+    "text": "kg",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "components/CsvLoadReview.tsx",
+    "line": 121,
+    "text": "lb",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "lib/csv-load.ts",
+    "line": 25,
+    "text": "Hevy",
+    "context": "StringLiteral/LiteralType/UnionType/PropertySignature/TypeLiteral",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "lib/csv-load.ts",
+    "line": 25,
+    "text": "Strong",
+    "context": "StringLiteral/LiteralType/UnionType/PropertySignature/TypeLiteral",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "lib/csv-load.ts",
+    "line": 66,
+    "text": "each",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:display/ObjectLiteralExpression/PropertyAssignment:loadSetup",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "lib/csv-load.ts",
+    "line": 66,
+    "text": "total",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:display/ObjectLiteralExpression/PropertyAssignment:loadSetup",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "lib/csv-load.ts",
+    "line": 89,
+    "text": "Hevy",
+    "context": "StringLiteral/BinaryExpression/BinaryExpression/ParenthesizedExpression/BinaryExpression",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "lib/csv-load.ts",
+    "line": 89,
+    "text": "Strong",
+    "context": "StringLiteral/BinaryExpression/BinaryExpression/ParenthesizedExpression/BinaryExpression",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 221,
+    "text": "CRESUM",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 247,
+    "text": "CRESUM",
+    "context": "StringLiteral/BinaryExpression/BinaryExpression/ConditionalExpression/ParenthesizedExpression",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "components/CsvLoadReview.tsx",
+    "line": 252,
+    "text": "csv.loadExceptions",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "components/CsvLoadReview.tsx",
+    "line": 252,
+    "text": "csv.loadQuestion",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "components/CsvLoadReview.tsx",
+    "line": 290,
+    "text": "common.done",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "components/CsvLoadReview.tsx",
+    "line": 290,
+    "text": "onboarding.continue",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 433,
+    "text": "barbell",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 433,
+    "text": "dumbbell",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
   }
 ]

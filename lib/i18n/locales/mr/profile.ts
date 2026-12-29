@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'वजन कसे नोंदवले होते?',
+  'csv.loadExceptions': 'प्रत्येक व्यायामासाठी बदला',
+  'csv.withBar': 'बारसह',
+  'csv.platesOnly': 'फक्त प्लेट्स',
+  'csv.unsure': 'आठवत नाही',
   'csv.transferTitle': 'वर्कआउट हस्तांतरित करा',
   'csv.transferStep': 'टप्पा {{step}} / {{total}} · स्रोत आणि फाइल',
   'csv.transferPrompt': 'तुमचा इतिहास कुठून आणायचा ते निवडा.',

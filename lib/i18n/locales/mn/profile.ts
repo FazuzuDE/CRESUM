@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Жинг хэрхэн бүртгэсэн бэ?',
+  'csv.loadExceptions': 'Дасгал тус бүрээр тохируулах',
+  'csv.withBar': 'Гол төмөртэй хамт',
+  'csv.platesOnly': 'Зөвхөн диск',
+  'csv.unsure': 'Санахгүй байна',
   'csv.transferTitle': 'Дасгалын түүх шилжүүлэх',
   'csv.transferStep': 'Алхам {{step}} / {{total}} · Эх сурвалж ба файл',
   'csv.transferPrompt': 'Дасгалын түүхийн эх сурвалжаа сонгоно уу.',

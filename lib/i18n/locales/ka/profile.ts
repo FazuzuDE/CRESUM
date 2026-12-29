@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'როგორ იწერდით წონას?',
+  'csv.loadExceptions': 'სავარჯიშოების მიხედვით დაზუსტება',
+  'csv.withBar': 'ღერძის ჩათვლით',
+  'csv.platesOnly': 'მხოლოდ დისკები',
+  'csv.unsure': 'არ მახსოვს',
   'csv.transferTitle': 'ვარჯიშების გადატანა',
   'csv.transferStep': 'ნაბიჯი {{step}} / {{total}} · წყარო და ფაილი',
   'csv.transferPrompt': 'აირჩიეთ ვარჯიშების ისტორიის წყარო.',

@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'คุณบันทึกน้ำหนักอย่างไร',
+  'csv.loadExceptions': 'ปรับแยกตามท่า',
+  'csv.withBar': 'รวมน้ำหนักบาร์',
+  'csv.platesOnly': 'เฉพาะแผ่นน้ำหนัก',
+  'csv.unsure': 'จำไม่ได้',
   'csv.transferTitle': 'ย้ายข้อมูลการออกกำลังกาย',
   'csv.transferStep': 'ขั้นตอน {{step}} จาก {{total}} · แหล่งที่มาและไฟล์',
   'csv.transferPrompt': 'เลือกแหล่งที่มาของประวัติการออกกำลังกาย',

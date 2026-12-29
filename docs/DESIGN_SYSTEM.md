@@ -1,5 +1,14 @@
 # CRESUM Design System v1.0
 
+## 2026-12-29 — Hevy and Strong load confirmation (#702)
+
+Use the CSV mapping screen to open a separate weight review per equipment
+type. Show the source, counts, a real example and its interpretations before
+selection. Keep equal pairs side by side or stack the result below the label
+on small screens. Allow exercise exceptions and return to the mapping
+summary before final confirmation. Use the existing header, accent,
+choice controls and Raw face. See [views 04 and 08](handoff/VISUAL_GALLERY.md#gym-v11-paired-weight).
+
 ## 2026-12-29 — Raw V11 · Workout details (#700)
 
 In the Raw template builder, the full cover is the edit target. Keep the

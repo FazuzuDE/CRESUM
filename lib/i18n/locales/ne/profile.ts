@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'तौल कसरी लेख्नुभएको थियो?',
+  'csv.loadExceptions': 'व्यायामअनुसार मिलाउनुहोस्',
+  'csv.withBar': 'बारसहित',
+  'csv.platesOnly': 'प्लेटहरू मात्र',
+  'csv.unsure': 'याद छैन',
   'csv.transferTitle': 'कसरत स्थानान्तरण गर्नुहोस्',
   'csv.transferStep': 'चरण {{step}} / {{total}} · स्रोत र फाइल',
   'csv.transferPrompt': 'आफ्नो कसरत इतिहासको स्रोत छान्नुहोस्।',

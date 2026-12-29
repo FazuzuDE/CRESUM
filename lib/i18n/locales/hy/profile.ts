@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Ինչպե՞ս եք գրանցել քաշը։',
+  'csv.loadExceptions': 'Ըստ վարժության ճշգրտել',
+  'csv.withBar': 'Ձողով միասին',
+  'csv.platesOnly': 'Միայն սկավառակները',
+  'csv.unsure': 'Չեմ հիշում',
   'csv.transferTitle': 'Մարզումների տեղափոխում',
   'csv.transferStep': 'Քայլ {{step}} / {{total}} · Աղբյուր և ֆայլ',
   'csv.transferPrompt': 'Ընտրեք ձեր մարզումների պատմության աղբյուրը։',
