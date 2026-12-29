@@ -361,7 +361,29 @@ it('edits Raw Home from the live menu, with reversible changes and independent P
   const event = (x: number) => ({ nativeEvent: { pageX: x, pageY: 80 } });
   const gesture = async (id: string, delta: number, cancel = false) => {
     const props = () => find(id).props;
-    await act(async () => props().onResponderGrant(event(40)));
+    if (id.startsWith('move-')) {
+      jest.useFakeTimers();
+      try {
+        await act(async () => props().onResponderGrant(event(40)));
+        act(() => {
+          jest.advanceTimersByTime(449);
+        });
+        expect(props().onResponderTerminationRequest()).toBe(true);
+        await act(async () => props().onResponderMove(event(48)));
+        act(() => {
+          jest.advanceTimersByTime(50);
+        });
+        expect(find('widget-destination')).toBeUndefined();
+        await act(async () => props().onResponderRelease(event(48)));
+        await act(async () => props().onResponderGrant(event(40)));
+        act(() => {
+          jest.advanceTimersByTime(450);
+        });
+        expect(props().onResponderTerminationRequest()).toBe(false);
+      } finally {
+        jest.useRealTimers();
+      }
+    } else await act(async () => props().onResponderGrant(event(40)));
     await act(async () => props().onResponderMove(event(40 + delta)));
     if (id.startsWith('move-'))
       expect(find('widget-destination')).toBeDefined();

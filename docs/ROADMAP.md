@@ -1247,3 +1247,10 @@ and a recurring weekday calendar. Check both themes on a phone, including
 month rollover, switching locales and returning to Home after saving.
 Standalone treadmill and cycling catalog records and artwork remain separate
 from program guidance.
+
+## 2026-12-29 — Raw V11 follow-up
+
+Verify Home scrolling, calendar, widget pickup and tab transitions on devices.
+Then align shared editors, gym-specific machines and the template builder.
+Check cardio eligibility, equipment coverage and START/FINISH in both models.
+The new screens are proposals pending visual acceptance.
