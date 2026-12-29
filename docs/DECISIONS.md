@@ -5504,3 +5504,16 @@ next publication. Count distinct languages separately from regional picker
 variants and visibly labeled previews; independent linguistic and device
 acceptance stays separate from integration. The target after both is 70
 non-preview languages, not a store release claim.
+
+## 2026-12-29 — Home gestures and workout planning
+
+Owner approved the sequence in the [roadmap](ROADMAP.md). See the
+[interaction rules](DESIGN_SYSTEM.md) and [data boundaries](PRODUCT.md).
+Local patch only. Native verification, CI and mockup review remain open.
+
+## 2026-12-29 — Owner approval triggers delivery by block
+
+Project-wide decision. Publish each completed approved block immediately.
+The implementer owns the PR, verification, corrections, merge and post-merge
+checks without another routine approval prompt. Preserve waiting work on a
+remote branch. See [delivery protocol](MULTI_AGENT_PROTOCOL.md) and AGENTS.md.

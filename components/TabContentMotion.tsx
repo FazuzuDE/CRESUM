@@ -156,13 +156,17 @@ export function TabScene({
     () => ({ transition: contentTransition, headerHeight, visible }),
     [contentTransition, headerHeight, visible],
   );
-  const progress = entering?.progress;
+  const exiting = raw && !selected && visible;
+  const slide = exiting ? transition : entering;
+  const progress = slide?.progress;
   const { width } = useWindowDimensions();
-  const travel = Math.sign(entering?.offset ?? 0) * width;
+  const travel = Math.sign(slide?.offset ?? 0) * width;
   // Raw has no shared masthead. Use one native slide, without a moving mask
   // counter-translated against the scrolling view.
   const reveal = useAnimatedStyle(() => ({
-    transform: [{ translateX: travel * (1 - (progress?.get() ?? 1)) }],
+    transform: [
+      { translateX: travel * ((exiting ? 0 : 1) - (progress?.get() ?? 1)) },
+    ],
   }));
   // Counter the moving clip so the fixed header never slides with its edge.
   const fixed = useAnimatedStyle(() => ({

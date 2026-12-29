@@ -202,3 +202,19 @@ Never claim completion while relevant checks fail. Clearly distinguish pre-exist
 ## Completion report
 
 Report: implemented; key files changed; checks/results; known limitations; recommended next task. Then stop.
+
+## Approved delivery rule for the whole application (2026-12-29)
+
+Treat each approved, independently shippable block as a delivery checkpoint.
+On owner approval, publish the completed block immediately and open its draft
+PR into develop as soon as the single versioned slot is free. Do not batch it
+with later work or wait for a separate publication or merge prompt. If the
+slot is occupied, preserve completed work on an unversioned remote branch.
+Never leave it only in chat or local scratch storage. Design approval starts
+implementation. It does not make unfinished code ready to merge.
+
+The implementer follows docs/MULTI_AGENT_PROTOCOL.md through visual review,
+actual PR versioning, fixes and all required checks, then merges without a
+second approval request. Verify the exact develop merge and 13/13 checks
+before the next PR. Record blockers, branch, SHA, PR and next action.
+Respect explicit holds.

@@ -93,13 +93,26 @@ export function WidgetBoard<Id extends string>({
   const gap = layout.density === 'compact' ? spacing.xs : spacing.sm;
   const available = measured ?? Math.max(1, width - spacing.md * 2);
   type Entry = Widget<Id | MetricId>;
+  // Full-width sections flow with the page. A fixed grid viewport would
+  // otherwise scroll the seven days and the template list independently.
+  const gridItem = (item: Entry) =>
+    Boolean(
+      item.metric ||
+      (item.size &&
+        !(
+          rawHome === true &&
+          item.size === 'medium' &&
+          (item.id === 'week' || item.id === 'templates') &&
+          !item.slots &&
+          !item.spaceBefore
+        )),
+    );
   const bands: Entry[][] = [];
   for (const item of layout.widgets) {
     if (!item.visible || (!isMetric(item.id) && !tiles[item.id]?.content))
       continue;
     const tail = bands.at(-1);
-    if ((item.metric || item.size) && tail && (tail[0].metric || tail[0].size))
-      tail.push(item);
+    if (gridItem(item) && tail && gridItem(tail[0])) tail.push(item);
     else bands.push([item]);
   }
   const close = () => setExpanded(undefined);
@@ -125,7 +138,7 @@ export function WidgetBoard<Id extends string>({
     >
       {bands.map((band) => {
         const first = band[0];
-        if (!first.metric && !first.size && !isMetric(first.id))
+        if (!gridItem(first) && !isMetric(first.id))
           return (
             <View
               key={first.id}
