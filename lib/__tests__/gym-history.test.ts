@@ -1,4 +1,4 @@
-import { gymHistorySet } from '../gym-history';
+import { gymPreferences, gymHistorySet } from '../gym-history';
 import type { WorkoutSet } from '../workout-model';
 const row = (weight: number, warm = false): WorkoutSet => ({
   weight: String(weight),
@@ -32,4 +32,11 @@ test('preserves holes and excludes incomplete or incompatible entries', () => {
   expect(gymHistorySet(plan, 4, rows, 'ordinal')?.weight).toBe('36');
   expect(gymHistorySet(plan, 5, rows, 'last')?.weight).toBe('36');
   expect(gymHistorySet(plan, -1, rows, 'last')).toBeUndefined();
+});
+it('preserves legacy comparison modes without opting any plan in', () => {
+  expect(gymPreferences('last')).toEqual({ mode: 'last', plans: [] });
+  for (const raw of [null, 'ordinal', '{', '{"mode":"last","plans":[false]}'])
+    expect(gymPreferences(raw).plans).toEqual([]);
+  const prefs = { mode: 'last', plans: ['own-1', 'own-2'] };
+  expect(gymPreferences(JSON.stringify(prefs))).toEqual(prefs);
 });

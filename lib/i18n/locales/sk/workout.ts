@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Inteligentná progresia',
+  'gym.try': 'Skúsiť {{load}}',
+  'gym.why': 'Prečo {{load}}?',
+  'gym.reason':
+    'Vo všetkých pracovných sériách si dosiahol hornú hranicu {{range}} opakovaní.',
+  'gym.keep': 'Ponechať {{load}}',
+  'gym.changed': 'Hmotnosť zmenená',
+  'gym.apply': 'Použiť na túto sériu',
   'gym.settings': 'Nastavenia sérií',
   'gym.reopen': 'Znova otvoriť sériu',
   'gym.previous': 'Minule',

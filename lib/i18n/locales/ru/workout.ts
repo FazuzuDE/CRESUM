@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Умная прогрессия',
+  'gym.try': 'Попробовать {{load}}',
+  'gym.why': 'Почему {{load}}?',
+  'gym.reason':
+    'Во всех рабочих подходах достигнута верхняя граница диапазона {{range}} повторов.',
+  'gym.keep': 'Оставить {{load}}',
+  'gym.changed': 'Вес изменён',
+  'gym.apply': 'Применить к подходу',
   'gym.settings': 'Настройки подходов',
   'gym.reopen': 'Вернуть в работу',
   'gym.previous': 'В прошлый раз',

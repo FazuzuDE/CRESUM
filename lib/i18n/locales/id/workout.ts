@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Progresi cerdas',
+  'gym.try': 'Coba {{load}}',
+  'gym.why': 'Mengapa {{load}}?',
+  'gym.reason':
+    'Semua set kerja mencapai batas atas rentang {{range}} repetisi.',
+  'gym.keep': 'Pertahankan {{load}}',
+  'gym.changed': 'Beban diubah',
+  'gym.apply': 'Terapkan ke set ini',
   'gym.settings': 'Pengaturan set',
   'gym.reopen': 'Buka kembali set',
   'gym.previous': 'Terakhir kali',

@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Intelligens fejlődés',
+  'gym.try': 'Próbáld ki ezt a súlyt: {{load}}',
+  'gym.why': 'Miért {{load}}?',
+  'gym.reason':
+    'Minden munkasorozatban elérted a(z) {{range}} ismétléses tartomány felső határát.',
+  'gym.keep': '{{load}} megtartása',
+  'gym.changed': 'Súly módosítva',
+  'gym.apply': 'Alkalmazás erre a sorozatra',
   'gym.settings': 'Sorozatbeállítások',
   'gym.reopen': 'Sorozat újbóli megnyitása',
   'gym.previous': 'Legutóbb',

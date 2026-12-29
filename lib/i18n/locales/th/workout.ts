@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'เพิ่มน้ำหนักอัจฉริยะ',
+  'gym.try': 'ลอง {{load}}',
+  'gym.why': 'ทำไมต้อง {{load}}?',
+  'gym.reason': 'ทุกเซ็ตหลักทำได้ถึงขีดบนของช่วง {{range}} ครั้งแล้ว',
+  'gym.keep': 'คงไว้ที่ {{load}}',
+  'gym.changed': 'เปลี่ยนน้ำหนักแล้ว',
+  'gym.apply': 'ใช้กับเซ็ตนี้',
   'gym.settings': 'การตั้งค่าเซต',
   'gym.reopen': 'เปิดเซตอีกครั้ง',
   'gym.previous': 'ครั้งก่อน',

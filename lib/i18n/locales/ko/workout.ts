@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': '스마트 증량',
+  'gym.try': '{{load}} 시도하기',
+  'gym.why': '왜 {{load}}인가요?',
+  'gym.reason':
+    '모든 본 세트에서 목표 반복 범위({{range}}회)의 상한에 도달했어요.',
+  'gym.keep': '{{load}} 유지',
+  'gym.changed': '중량 변경됨',
+  'gym.apply': '이 세트에 적용',
   'gym.settings': '세트 설정',
   'gym.reopen': '세트를 미완료로 되돌리기',
   'gym.previous': '지난번',

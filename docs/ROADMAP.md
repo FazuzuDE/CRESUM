@@ -1,5 +1,12 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-29 — C28-03 Gym V11 progression (#690)
+
+The [evidence selector](https://github.com/FazuzuDE/CRESUM/pull/689) now
+has a candidate consumer in Raw V11. Check one-set confirmation, undo and
+profile opt-in on native devices. Keep calibration #17, per-side UI and
+generated programs separate. [Delivery index](COMPETITIVE_DELIVERY_STATUS.md).
+
 ## 2026-12-28 — C28-02 Library discovery (#684)
 
 Review [Related](PRODUCT.md#exercise-library) against the approved references.

@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'התקדמות חכמה',
+  'gym.try': 'לנסות {{load}}',
+  'gym.why': 'למה {{load}}?',
+  'gym.reason': 'בכל סטי העבודה הגעת לגבול העליון של טווח החזרות {{range}}.',
+  'gym.keep': 'להשאיר {{load}}',
+  'gym.changed': 'המשקל השתנה',
+  'gym.apply': 'החלה על הסט הזה',
   'gym.settings': 'הגדרות סטים',
   'gym.reopen': 'פתיחה מחדש של הסט',
   'gym.previous': 'בפעם הקודמת',

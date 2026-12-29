@@ -1,4 +1,7 @@
-import { authoredProgressionEvidence as evidence } from '../authored-progression';
+import {
+  progressionOffer,
+  authoredProgressionEvidence as evidence,
+} from '../authored-progression';
 import type { WorkoutSession } from '../workout-model';
 import { WorkoutRepository } from '../workout-repository';
 
@@ -210,4 +213,125 @@ it('reconstructs evidence from persisted snapshots without adding fields or writ
     select([prior], active),
   );
   expect(storage.setItem).not.toHaveBeenCalled();
+});
+
+function scenario() {
+  const now = workout('now'),
+    prior = workout('prior', 300);
+  for (const session of [prior, now]) {
+    for (const row of session.exercises[0].sets.slice(1)) {
+      row.weight = '60';
+      row.reps = session === now ? '8' : '12';
+    }
+  }
+  const offer = (
+    step: number | number[] = 2.5,
+    configured = true,
+    unit: 'kg' | 'lb' = 'kg',
+  ) =>
+    progressionOffer(
+      now,
+      [prior],
+      'manual',
+      1,
+      now.exercises[0].sets[1],
+      unit,
+      step,
+      configured,
+    );
+  return { now, prior, offer };
+}
+it('offers one increment without changing the workout or history', () => {
+  const { now, prior, offer } = scenario();
+  const snapshot = JSON.stringify([now, prior]);
+  expect(offer()).toMatchObject({
+    weight: '62.5',
+    min: 8,
+    max: 12,
+    increment: '2.5',
+  });
+  expect(offer(0.05)?.weight).toBe('60.05');
+  expect(offer([5500, 6000, 6375])?.weight).toBe('63.75');
+  expect(offer([5500, 6000])).toBeUndefined();
+  expect(offer([5500, 6200])).toBeUndefined();
+  expect(JSON.stringify([now, prior])).toEqual(snapshot);
+});
+it('uses the prescribed ceiling, never a changed target', () => {
+  const { now, prior, offer } = scenario();
+  now.exercises[0].target = {
+    kind: 'authored',
+    repMin: 8,
+    repMax: 14,
+    restMin: 60,
+    restMax: 90,
+  };
+  expect(offer()).toBeUndefined();
+  prior.exercises[0].target = now.exercises[0].target;
+  expect(offer()).toBeUndefined();
+  prior.exercises[0].sets.slice(1).forEach((row) => (row.reps = '14'));
+  expect(offer()?.max).toBe(14);
+});
+it.each([
+  'effort',
+  'failure',
+  'missing',
+  'mixed',
+  'reps',
+  'entered',
+  'complete',
+  'deload',
+  'wrong gym',
+])('declines %s', (mode) => {
+  const { now, prior, offer } = scenario();
+  const row = prior.exercises[0].sets[2];
+  if (mode === 'effort') prior.effort = 9;
+  if (mode === 'failure') row.performedToFailure = true;
+  if (mode === 'missing') delete row.completedAt;
+  if (mode === 'mixed') row.weight = '61';
+  if (mode === 'reps') row.reps = '11';
+  if (mode === 'entered') now.exercises[0].sets[1].entered = true;
+  if (mode === 'complete') now.exercises[0].sets[1].completedAt = 1100;
+  if (mode === 'deload')
+    prior.deload = {} as NonNullable<WorkoutSession['deload']>;
+  if (mode === 'wrong gym') prior.gym!.id = 'elsewhere';
+  expect(offer()).toBeUndefined();
+});
+it('requires a configured machine and excludes assistance', () => {
+  const { now, prior, offer } = scenario();
+  for (const s of [now, prior]) {
+    s.exercises[0].libraryId = 'machine-shoulder-press';
+    s.gym!.equipment = ['machine'];
+  }
+  expect(offer(5, false)).toBeUndefined();
+  expect(offer([6000, 6650])?.weight).toBe('66.5');
+  for (const s of [now, prior])
+    s.exercises[0].libraryId = 'assisted-dip-machine';
+  expect(offer()).toBeUndefined();
+});
+it('keeps exact per-hand pound increments and rejects lossy conversion', () => {
+  const { now, prior, offer } = scenario();
+  expect(offer(5, true, 'lb')).toBeUndefined();
+  for (const s of [now, prior]) {
+    s.exercises[0].libraryId = 'dumbbell-bench-press';
+    s.exercises[0].sets.slice(1).forEach((row) => (row.weight = '22.6796185'));
+  }
+  expect(offer(5, true, 'lb')?.weight).toBe('24.94758035');
+});
+it('rejects opt-out, warmups, mismatched setup and an unavailable barbell load', () => {
+  const { now, prior, offer } = scenario();
+  const row = now.exercises[0].sets[1];
+  expect(
+    progressionOffer(now, [prior], undefined, 1, row, 'kg', 2.5, true),
+  ).toBeUndefined();
+  expect(
+    progressionOffer(now, [prior], 'manual', 0, row, 'kg', 2.5, true),
+  ).toBeUndefined();
+  expect(
+    progressionOffer(now, [prior], 'manual', 1, row, 'kg', 2.5, true, {
+      bar: '20',
+      pairs: ['0', '1'],
+    }),
+  ).toBeUndefined();
+  now.gym!.settings[bench] = 'other';
+  expect(offer()).toBeUndefined();
 });

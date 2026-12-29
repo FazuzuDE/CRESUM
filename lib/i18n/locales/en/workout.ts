@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'Smart progression',
+  'gym.try': 'Try {{load}}',
+  'gym.why': 'Why {{load}}?',
+  'gym.reason': 'All working sets reached the top of the {{range}} rep range.',
+  'gym.keep': 'Keep {{load}}',
+  'gym.changed': 'Weight changed',
+  'gym.apply': 'Apply to this set',
   'gym.settings': 'Set settings',
   'gym.reopen': 'Reopen set',
   'gym.previous': 'Last time',

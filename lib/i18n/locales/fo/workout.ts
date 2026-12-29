@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Snild framgongd',
+  'gym.try': 'Royn {{load}}',
+  'gym.why': 'Hví {{load}}?',
+  'gym.reason':
+    'Øll arbeiðssett rukku ovara markinum fyri {{range}} endurtøkur.',
+  'gym.keep': 'Varðveit {{load}}',
+  'gym.changed': 'Vekt broytt',
+  'gym.apply': 'Nýt í hesum settinum',
   'gym.settings': 'Stillingar fyri sett',
   'gym.reopen': 'Lat settið upp aftur',
   'gym.previous': 'Seinast',

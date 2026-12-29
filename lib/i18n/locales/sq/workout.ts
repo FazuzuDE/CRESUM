@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Përparim inteligjent',
+  'gym.try': 'Provo {{load}}',
+  'gym.why': 'Pse {{load}}?',
+  'gym.reason':
+    'Të gjitha seritë e punës arritën kufirin e sipërm të {{range}} përsëritjeve.',
+  'gym.keep': 'Mbaj {{load}}',
+  'gym.changed': 'Pesha ndryshoi',
+  'gym.apply': 'Zbato për këtë seri',
   'gym.settings': 'Cilësimet e serive',
   'gym.reopen': 'Rihap serinë',
   'gym.previous': 'Herën e kaluar',

@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Akylly ösüş',
+  'gym.try': '{{load}} synap gör',
+  'gym.why': 'Näme üçin {{load}}?',
+  'gym.reason':
+    'Ähli iş setlerinde {{range}} gaýtalamanyň ýokarky çägine ýetdiň.',
+  'gym.keep': '{{load}} sakla',
+  'gym.changed': 'Agram üýtgedi',
+  'gym.apply': 'Şu sete ulan',
   'gym.settings': 'Set sazlamalary',
   'gym.reopen': 'Seti täzeden aç',
   'gym.previous': 'Geçen gezek',

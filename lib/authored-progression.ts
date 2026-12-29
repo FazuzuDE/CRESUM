@@ -1,6 +1,14 @@
 import { findExercise } from './exercise-library';
-import { gymStep } from './gym-profiles';
-import { isPriorWorkout } from './set-entry';
+import { gymSetting, gymStep } from './gym-profiles';
+import { calculatePlateLoad, type PlateSetup } from './plate-calculator';
+import { adjacentLevel, type WeightStep } from './plate-chain';
+import { displayWeight, storedWeight } from './weight-units';
+import {
+  adjustEntry,
+  entryIsValid,
+  isPriorWorkout,
+  type SetValues,
+} from './set-entry';
 import type { WeightUnit } from './weight-units';
 import { completedSetMetrics } from './workout-metrics';
 import {
@@ -10,6 +18,9 @@ import {
   type WorkoutSession,
 } from './workout-model';
 
+function machine(item: string) {
+  return item === 'machine' || item === 'cable' || item.endsWith('-machine');
+}
 function workingRows(exercise: WorkoutExercise) {
   return exercise.sets.filter((row) => row.type !== 'warmup');
 }
@@ -49,8 +60,10 @@ export function authoredProgressionEvidence(
     !definition ||
     definition.id !== id ||
     definition.measurement !== 'repetitions' ||
+    id.startsWith('assisted-') ||
+    definition.equipment.includes('bodyweight') ||
     !definition.equipment.some(
-      (item) => item === 'barbell' || item === 'dumbbell',
+      (item) => item === 'barbell' || item === 'dumbbell' || machine(item),
     ) ||
     active.exercises.filter((e) => e.libraryId === id).length !== 1
   )
@@ -86,9 +99,20 @@ export function authoredProgressionEvidence(
       tied = false;
     } else if (session.finishedAt === previous.finishedAt) tied = true;
   }
-  if (!previous || tied) return;
+  if (
+    !previous ||
+    tied ||
+    gymSetting(previous.gym, id) !== gymSetting(active.gym, id)
+  )
+    return;
   const matches = previous.exercises.filter((e) => e.libraryId === id);
   if (matches.length !== 1 || !manual(matches[0])) return;
+  if (
+    matches[0].target?.repMin !== exercise.target?.repMin ||
+    matches[0].target?.repMax !== exercise.target?.repMax ||
+    !!matches[0].target?.perSide !== !!exercise.target?.perSide
+  )
+    return;
   const rows = workingRows(matches[0]);
   if (rows.length !== plan.length) return;
   const sets = [];
@@ -125,5 +149,90 @@ export function authoredProgressionEvidence(
     sets,
     unit,
     step: step === undefined || typeof step === 'number' ? step : [...step],
+  };
+}
+
+// Only suggest one available increment when every work set reached the ceiling.
+// Session effort is a veto, never an estimate of reps in reserve.
+export function progressionOffer(
+  session: WorkoutSession,
+  history: readonly WorkoutSession[],
+  enabledTemplateId: string | undefined,
+  index: number,
+  value: SetValues,
+  unit: WeightUnit,
+  step: WeightStep,
+  configured: boolean,
+  plates?: PlateSetup,
+) {
+  const exercise = session.exercises[session.currentExerciseIndex];
+  const row = exercise?.sets[index];
+  if (
+    !enabledTemplateId ||
+    !row ||
+    row.type === 'warmup' ||
+    row.entered ||
+    isSetComplete(row) ||
+    exercise.exerciseGroup ||
+    row.dropSegments ||
+    row.otherSideReps !== undefined ||
+    !entryIsValid(value, exercise.libraryId)
+  )
+    return;
+  const equipment = findExercise(exercise.libraryId)?.equipment;
+  if (!configured && equipment?.some(machine)) return;
+  const evidence = authoredProgressionEvidence(
+    session,
+    exercise.id,
+    history,
+    enabledTemplateId,
+    unit,
+  );
+  if (
+    !evidence ||
+    (evidence.sessionEffort !== undefined && evidence.sessionEffort >= 9)
+  )
+    return;
+  const min = exercise.target?.repMin ?? 8;
+  const max = exercise.target?.repMax ?? 12;
+  if (Number(value.reps) < min || Number(value.reps) > max) return;
+  const results = [];
+  for (const set of evidence.sets) {
+    if (
+      !set ||
+      set.performedToFailure ||
+      set.reps < max ||
+      Number(set.weightKg) !== Number(value.weight)
+    )
+      return;
+    results.push(set);
+  }
+  const base = displayWeight(value.weight, unit);
+  if (Number(storedWeight(base, unit)) !== Number(value.weight)) return;
+  if (
+    typeof step !== 'number' &&
+    !step.some((level) => level / 100 === Number(base))
+  )
+    return;
+  const next =
+    typeof step === 'number'
+      ? adjustEntry(base, 1, step, 0)
+      : adjacentLevel(step, base, 1);
+  const weight = storedWeight(next, unit);
+  if (
+    Number(next) <= Number(base) ||
+    !entryIsValid({ ...value, weight }, exercise.libraryId)
+  )
+    return;
+  if (plates) {
+    const load = calculatePlateLoad(next, plates, unit);
+    if (load?.kind !== 'load' || !load.exact) return;
+  }
+  return {
+    weight,
+    min,
+    max,
+    results,
+    increment: String(Number((Number(next) - Number(base)).toFixed(8))),
   };
 }

@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Умна прогресия',
+  'gym.try': 'Опитай {{load}}',
+  'gym.why': 'Защо {{load}}?',
+  'gym.reason':
+    'Във всички работни серии е достигната горната граница от {{range}} повторения.',
+  'gym.keep': 'Запази {{load}}',
+  'gym.changed': 'Тежестта е променена',
+  'gym.apply': 'Приложи за тази серия',
   'gym.settings': 'Настройки на сериите',
   'gym.reopen': 'Отвори серията отново',
   'gym.previous': 'Миналия път',

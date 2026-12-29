@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'ብልህ የክብደት ጭማሪ',
+  'gym.try': '{{load}} ይሞክሩ',
+  'gym.why': 'ለምን {{load}}?',
+  'gym.reason': 'በሁሉም ዋና ስብስቦች የ{{range}} ድግግሞሽ ከፍተኛ ገደብ ላይ ደርሰዋል።',
+  'gym.keep': '{{load}} ያቆዩ',
+  'gym.changed': 'ክብደቱ ተቀይሯል',
+  'gym.apply': 'ለዚህ ስብስብ ይጠቀሙ',
   'gym.settings': 'የሴት ቅንብሮች',
   'gym.reopen': 'ሴቱን እንደገና ክፈት',
   'gym.previous': 'ያለፈው ጊዜ',

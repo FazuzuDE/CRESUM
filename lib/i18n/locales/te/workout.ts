@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'స్మార్ట్ పురోగతి',
+  'gym.try': '{{load}} ప్రయత్నించండి',
+  'gym.why': '{{load}} ఎందుకు?',
+  'gym.reason': 'అన్ని ప్రధాన సెట్లలో {{range}} పునరావృతాల గరిష్ఠ పరిమితిని చేరుకున్నారు.',
+  'gym.keep': '{{load}} ఉంచండి',
+  'gym.changed': 'బరువు మారింది',
+  'gym.apply': 'ఈ సెట్‌కు వర్తింపజేయండి',
   'gym.settings': 'సెట్ సెట్టింగ్‌లు',
   'gym.reopen': 'సెట్‌ను మళ్లీ తెరవండి',
   'gym.previous': 'గతసారి',

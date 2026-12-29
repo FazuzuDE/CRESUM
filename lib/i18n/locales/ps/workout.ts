@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'ځیرک پرمختګ',
+  'gym.try': '{{load}} وازمویئ',
+  'gym.why': 'ولې {{load}}؟',
+  'gym.reason':
+    'په ټولو کاري سیټونو کې د {{range}} تکرارونو لوړې پولې ته ورسېدئ.',
+  'gym.keep': '{{load}} وساتئ',
+  'gym.changed': 'وزن بدل شو',
+  'gym.apply': 'په دې سیټ یې پلي کړئ',
   'gym.settings': 'د سیټونو امستنې',
   'gym.reopen': 'سېټ بیا پرانیزئ',
   'gym.previous': 'تېر ځل',

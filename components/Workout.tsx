@@ -150,6 +150,7 @@ import { spacing } from '@/lib/theme';
 export { successHaptic } from '@/lib/workout-feedback';
 export function Workout({
   gymMode = 'ordinal',
+  progressionPlans,
   selectedGymSet,
   selectGymSet,
   focusMode = false,
@@ -185,6 +186,7 @@ export function Workout({
   focusMode?: boolean;
   onFocusModeChange?: (enabled: boolean) => void;
   gymMode?: GymHistoryMode;
+  progressionPlans?: readonly string[];
   selectedGymSet?: string;
   selectGymSet?: (id: string) => void;
   weightSteps?: Record<string, WeightStep>;
@@ -2463,6 +2465,24 @@ export function Workout({
                 nextSet >= 0 ? setValues(nextSet) : { weight: '', reps: '' }
               }
               previous={historical}
+              guidanceHistory={
+                !assignmentId &&
+                progressionPlans?.includes(session.templateId) &&
+                templates.some(
+                  (plan) => plan.id === session.templateId && !plan.origin,
+                )
+                  ? history
+                  : undefined
+              }
+              configuredStep={
+                weightSteps?.[stepKey] !== undefined ||
+                gymStep(session.gym, exercise.libraryId, unit) !== undefined
+              }
+              guidancePlates={
+                plateSetups[
+                  JSON.stringify([session.id, exercise.libraryId, unit])
+                ] ?? gymPlates(session.gym, exercise.libraryId, unit)
+              }
               step={step}
               preference={exerciseRestPreference(
                 exerciseRestSeconds,

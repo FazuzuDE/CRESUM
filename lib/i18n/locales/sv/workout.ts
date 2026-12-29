@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'Smart viktökning',
+  'gym.try': 'Prova {{load}}',
+  'gym.why': 'Varför {{load}}?',
+  'gym.reason': 'Alla arbetsset nådde övre gränsen för {{range}} repetitioner.',
+  'gym.keep': 'Behåll {{load}}',
+  'gym.changed': 'Vikten ändrad',
+  'gym.apply': 'Använd för detta set',
   'gym.settings': 'Setinställningar',
   'gym.reopen': 'Öppna setet igen',
   'gym.previous': 'Förra gången',

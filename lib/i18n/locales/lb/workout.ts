@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Intelligente Fortschrëtt',
+  'gym.try': '{{load}} ausprobéieren',
+  'gym.why': 'Firwat {{load}}?',
+  'gym.reason':
+    'All Aarbechtssätz hunn déi iewescht Grenz vun {{range}} Widderhuelungen erreecht.',
+  'gym.keep': '{{load}} behalen',
+  'gym.changed': 'Gewiicht geännert',
+  'gym.apply': 'Fir dëse Saz uwenden',
   'gym.settings': 'Astellunge fir Sätz',
   'gym.reopen': 'Saz nees opmaachen',
   'gym.previous': 'Déi leschte Kéier',

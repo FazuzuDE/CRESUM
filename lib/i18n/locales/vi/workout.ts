@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Tăng tải thông minh',
+  'gym.try': 'Thử {{load}}',
+  'gym.why': 'Vì sao là {{load}}?',
+  'gym.reason':
+    'Bạn đã đạt mức cao nhất trong khoảng {{range}} lần lặp ở mọi hiệp chính.',
+  'gym.keep': 'Giữ {{load}}',
+  'gym.changed': 'Đã đổi mức tạ',
+  'gym.apply': 'Áp dụng cho hiệp này',
   'gym.settings': 'Cài đặt hiệp',
   'gym.reopen': 'Mở lại hiệp',
   'gym.previous': 'Lần trước',

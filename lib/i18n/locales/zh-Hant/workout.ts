@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': '智慧漸進加重',
+  'gym.try': '試試 {{load}}',
+  'gym.why': '為什麼是 {{load}}？',
+  'gym.reason': '所有正式組均已達到目標次數範圍（{{range}} 次）的上限。',
+  'gym.keep': '保留 {{load}}',
+  'gym.changed': '重量已變更',
+  'gym.apply': '套用至此組',
   'gym.settings': '組別設定',
   'gym.reopen': '將此組恢復為未完成',
   'gym.previous': '上次',

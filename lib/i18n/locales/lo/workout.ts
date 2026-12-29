@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'ເພີ່ມນ້ຳໜັກອັດສະລິຍະ',
+  'gym.try': 'ລອງ {{load}}',
+  'gym.why': 'ເປັນຫຍັງຈຶ່ງເປັນ {{load}}?',
+  'gym.reason': 'ທຸກເຊັດຫຼັກເຮັດໄດ້ເຖິງຂີດສູງສຸດຂອງຊ່ວງ {{range}} ຄັ້ງແລ້ວ.',
+  'gym.keep': 'ຮັກສາ {{load}}',
+  'gym.changed': 'ປ່ຽນນ້ຳໜັກແລ້ວ',
+  'gym.apply': 'ໃຊ້ກັບເຊັດນີ້',
   'gym.settings': 'ການຕັ້ງຄ່າເຊັດ',
   'gym.reopen': 'ເປີດເຊັດຄືນໃໝ່',
   'gym.previous': 'ຄັ້ງກ່ອນ',

@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Progression intelligente',
+  'gym.try': 'Essayer {{load}}',
+  'gym.why': 'Pourquoi {{load}} ?',
+  'gym.reason':
+    'Toutes les séries de travail ont atteint le haut de la plage de {{range}} répétitions.',
+  'gym.keep': 'Garder {{load}}',
+  'gym.changed': 'Charge modifiée',
+  'gym.apply': 'Appliquer à cette série',
   'gym.settings': 'Réglages des séries',
   'gym.reopen': 'Rouvrir la série',
   'gym.previous': 'Dernière séance',

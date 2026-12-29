@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Aqlli rivojlanish',
+  'gym.try': '{{load}} sinab ko‘ring',
+  'gym.why': 'Nega {{load}}?',
+  'gym.reason':
+    'Barcha ishchi setlarda {{range}} takror oralig‘ining yuqori chegarasiga yetdingiz.',
+  'gym.keep': '{{load}} qoldirish',
+  'gym.changed': 'Vazn o‘zgardi',
+  'gym.apply': 'Shu setga qo‘llash',
   'gym.settings': 'Set sozlamalari',
   'gym.reopen': 'Setni qayta ochish',
   'gym.previous': 'O‘tgan safar',

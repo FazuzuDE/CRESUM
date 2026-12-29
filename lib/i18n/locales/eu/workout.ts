@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Progresio adimenduna',
+  'gym.try': 'Probatu {{load}}',
+  'gym.why': 'Zergatik {{load}}?',
+  'gym.reason':
+    'Lan-serie guztietan {{range}} errepikapeneko tartearen goiko mugara iritsi zara.',
+  'gym.keep': 'Mantendu {{load}}',
+  'gym.changed': 'Pisua aldatu da',
+  'gym.apply': 'Aplikatu serie honi',
   'gym.settings': 'Serieen ezarpenak',
   'gym.reopen': 'Ireki seriea berriro',
   'gym.previous': 'Azken aldian',

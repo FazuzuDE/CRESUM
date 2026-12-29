@@ -1,5 +1,22 @@
 # CRESUM — Product Definition
 
+## 2026-12-29 — Smart progression in Raw Gym V11 (#690)
+
+In Profile → My workouts → Set settings, select individual plans and save.
+Guidance starts off. The selection is local to the device alongside the history
+display preference. Reset clears it. Neither sharing nor restoring workout data
+grants new consent. Generated programs, imported shared plans, ad hoc workouts
+and deloads do not get offers.
+
+Use the latest comparable session in the same gym and the same setup. Require
+all work sets at the current load to reach the authored upper repetition target
+(default 8–12 when absent). Suppress offers on missing results, failure, a
+recorded session effort of 9 or 10, or incompatible equipment. An unknown
+effort stays unknown. Only eligible single-counter Raw rows qualify.
+Show a single available step in the current unit. Apply edits only the active
+draft. Save set still records the result. Undo restores the previous draft while
+it matches. Dismissal leaves the weight untouched. No template edits.
+
 ## 2026-12-28 — Raw Gym V11 live set gestures and review (#678)
 
 In a live Raw strength workout, tap a checked row to review its recorded

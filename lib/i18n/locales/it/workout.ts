@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Progressione intelligente',
+  'gym.try': 'Prova {{load}}',
+  'gym.why': 'Perché {{load}}?',
+  'gym.reason':
+    'Hai raggiunto il limite superiore di {{range}} ripetizioni in tutte le serie allenanti.',
+  'gym.keep': 'Mantieni {{load}}',
+  'gym.changed': 'Peso modificato',
+  'gym.apply': 'Applica a questa serie',
   'gym.settings': 'Impostazioni serie',
   'gym.reopen': 'Riapri la serie',
   'gym.previous': 'Ultima volta',

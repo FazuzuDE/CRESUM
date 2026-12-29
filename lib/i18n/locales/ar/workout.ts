@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'التدرج الذكي',
+  'gym.try': 'جرّب {{load}}',
+  'gym.why': 'لماذا {{load}}؟',
+  'gym.reason': 'بلغت الحد الأعلى لنطاق {{range}} تكرارًا في كل مجموعات العمل.',
+  'gym.keep': 'الإبقاء على {{load}}',
+  'gym.changed': 'تم تغيير الوزن',
+  'gym.apply': 'تطبيق على هذه المجموعة',
   'gym.settings': 'إعدادات المجموعات',
   'gym.reopen': 'إعادة فتح المجموعة',
   'gym.previous': 'المرة الماضية',

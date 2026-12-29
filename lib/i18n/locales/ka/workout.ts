@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'გონივრული პროგრესი',
+  'gym.try': 'სცადე {{load}}',
+  'gym.why': 'რატომ {{load}}?',
+  'gym.reason':
+    'ყველა სამუშაო სერიაში მიაღწიე {{range}} გამეორების დიაპაზონის ზედა ზღვარს.',
+  'gym.keep': 'დატოვე {{load}}',
+  'gym.changed': 'წონა შეიცვალა',
+  'gym.apply': 'გამოიყენე ამ სერიაში',
   'gym.settings': 'სეტების პარამეტრები',
   'gym.reopen': 'სეტის ხელახლა გახსნა',
   'gym.previous': 'წინა ჯერზე',

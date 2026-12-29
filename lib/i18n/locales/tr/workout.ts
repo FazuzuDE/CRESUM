@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Akıllı ilerleme',
+  'gym.try': '{{load}} dene',
+  'gym.why': 'Neden {{load}}?',
+  'gym.reason':
+    'Tüm çalışma setlerinde {{range}} tekrar aralığının üst sınırına ulaştın.',
+  'gym.keep': '{{load}} olarak bırak',
+  'gym.changed': 'Ağırlık değişti',
+  'gym.apply': 'Bu sete uygula',
   'gym.settings': 'Set ayarları',
   'gym.reopen': 'Seti yeniden aç',
   'gym.previous': 'Geçen sefer',

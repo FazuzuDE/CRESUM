@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Viedā slodzes palielināšana',
+  'gym.try': 'Izmēģināt {{load}}',
+  'gym.why': 'Kāpēc {{load}}?',
+  'gym.reason':
+    'Visos darba piegājienos sasniegta {{range}} atkārtojumu augšējā robeža.',
+  'gym.keep': 'Atstāt {{load}}',
+  'gym.changed': 'Svars mainīts',
+  'gym.apply': 'Lietot šim piegājienam',
   'gym.settings': 'Piegājienu iestatījumi',
   'gym.reopen': 'Atkārtoti atvērt piegājienu',
   'gym.previous': 'Iepriekšējā reizē',

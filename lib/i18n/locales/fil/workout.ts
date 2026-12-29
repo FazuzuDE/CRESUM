@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Matalinong pagdagdag ng bigat',
+  'gym.try': 'Subukan ang {{load}}',
+  'gym.why': 'Bakit {{load}}?',
+  'gym.reason':
+    'Naabot sa lahat ng pangunahing set ang pinakamataas na bilang sa saklaw na {{range}} pag-ulit.',
+  'gym.keep': 'Panatilihin ang {{load}}',
+  'gym.changed': 'Nabago ang bigat',
+  'gym.apply': 'Ilapat sa set na ito',
   'gym.settings': 'Mga setting ng set',
   'gym.reopen': 'Buksan muli ang set',
   'gym.previous': 'Noong nakaraan',

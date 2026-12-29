@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Ağıllı irəliləyiş',
+  'gym.try': '{{load}} sına',
+  'gym.why': 'Niyə {{load}}?',
+  'gym.reason':
+    'Bütün iş setlərində {{range}} təkrar aralığının yuxarı həddinə çatdın.',
+  'gym.keep': '{{load}} saxla',
+  'gym.changed': 'Çəki dəyişdi',
+  'gym.apply': 'Bu setə tətbiq et',
   'gym.settings': 'Set parametrləri',
   'gym.reopen': 'Seti yenidən aç',
   'gym.previous': 'Keçən dəfə',

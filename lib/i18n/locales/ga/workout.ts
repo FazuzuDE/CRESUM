@@ -1,4 +1,12 @@
 export default {
+  'gym.progression': 'Dul chun cinn cliste',
+  'gym.try': 'Bain triail as {{load}}',
+  'gym.why': 'Cén fáth {{load}}?',
+  'gym.reason':
+    'Shroich gach sraith oibre uasteorainn an raoin {{range}} athrá.',
+  'gym.keep': 'Coinnigh {{load}}',
+  'gym.changed': 'Athraíodh an meáchan',
+  'gym.apply': 'Cuir i bhfeidhm ar an tsraith seo',
   'gym.settings': 'Socruithe tacair',
   'gym.reopen': 'Athoscail an tacar',
   'gym.previous': 'An uair dheireanach',

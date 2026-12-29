@@ -1,5 +1,13 @@
 # CRESUM shift status
 
+## 2026-12-29 — C28-03 · #690
+
+Agent B started `work/issue-690` from #689, `f188ea53700d90f21f935eb55304e15d965a9f63`
+(0.6.89). [Develop verification](https://github.com/FazuzuDE/CRESUM/actions/runs/52404533386)
+passed 13/13. [Task](https://github.com/FazuzuDE/CRESUM/issues/690) covers
+opt-in, one working set, explanation and undo. See the [visual comparison](VISUAL_GALLERY.md#gym-v11-progression).
+Parallel CI unchanged. No schema migration, native release or device sign-off.
+
 ## 2026-12-28 — C28-03 comparable working sets
 
 C28-06 [#687](https://github.com/FazuzuDE/CRESUM/pull/687) merged at `883de5d1c1c7e23ab876f9d67a62578273eb0295` (0.6.87), [develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52396132178) passed 13/13. Native acceptance is still open.

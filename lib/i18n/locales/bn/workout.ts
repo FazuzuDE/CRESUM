@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': 'স্মার্ট অগ্রগতি',
+  'gym.try': '{{load}} চেষ্টা করুন',
+  'gym.why': '{{load}} কেন?',
+  'gym.reason': 'সব মূল সেটে আপনি {{range}} পুনরাবৃত্তির সর্বোচ্চ সীমায় পৌঁছেছেন।',
+  'gym.keep': '{{load}} রাখুন',
+  'gym.changed': 'ওজন বদলেছে',
+  'gym.apply': 'এই সেটে প্রয়োগ করুন',
   'gym.settings': 'সেট সেটিংস',
   'gym.reopen': 'সেটটি আবার খুলুন',
   'gym.previous': 'গতবার',

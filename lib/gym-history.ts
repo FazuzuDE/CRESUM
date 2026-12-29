@@ -24,3 +24,26 @@ export function gymHistorySet(
   const match = previous.filter(sameKind)[ordinal];
   return match && comparable(match) ? match : undefined;
 }
+
+// Old installations store only a mode. Guidance always requires explicit opt-in.
+export function gymPreferences(raw: string | null): {
+  mode: GymHistoryMode;
+  plans: string[];
+} {
+  if (raw?.startsWith('{')) {
+    try {
+      const data = JSON.parse(raw);
+      if (
+        (data.mode === 'ordinal' || data.mode === 'last') &&
+        Array.isArray(data.plans) &&
+        data.plans.every(
+          (id: unknown) => typeof id === 'string' && id.length > 0,
+        )
+      )
+        return { mode: data.mode, plans: data.plans };
+    } catch {
+      /* Ignore incomplete local preferences. */
+    }
+  }
+  return { mode: raw === 'last' ? 'last' : 'ordinal', plans: [] };
+}

@@ -1,4 +1,11 @@
 export default {
+  'gym.progression': '智能递增',
+  'gym.try': '尝试 {{load}}',
+  'gym.why': '为什么是 {{load}}？',
+  'gym.reason': '所有正式组均已达到目标次数范围（{{range}} 次）的上限。',
+  'gym.keep': '保留 {{load}}',
+  'gym.changed': '重量已更改',
+  'gym.apply': '应用到本组',
   'gym.settings': '组设置',
   'gym.reopen': '将该组恢复为未完成',
   'gym.previous': '上次',

@@ -1,3 +1,5 @@
+import { GymProgression } from './GymProgression';
+import type { PlateSetup } from '@/lib/plate-calculator';
 import { useEffect, useRef, useState, type ComponentRef } from 'react';
 import { Animated, Pressable, View, useWindowDimensions } from 'react-native';
 import { findExercise } from '@/lib/exercise-library';
@@ -188,6 +190,9 @@ type Props = {
   active: number;
   value: SetValues;
   previous?: SetValues;
+  guidanceHistory?: readonly WorkoutSession[];
+  configuredStep?: boolean;
+  guidancePlates?: PlateSetup;
   step: WeightStep;
   preference?: number;
   busy: boolean;
@@ -208,6 +213,9 @@ export function RawGym({
   active,
   value,
   previous,
+  guidanceHistory,
+  configuredStep,
+  guidancePlates,
   step,
   preference,
   busy,
@@ -645,6 +653,21 @@ export function RawGym({
                       <Text style={s.muted}>{t('volume.noData')}</Text>
                     )}
                   </Pressable>
+                  {guidanceHistory ? (
+                    <GymProgression
+                      key={set.id}
+                      history={guidanceHistory}
+                      session={session}
+                      value={value}
+                      index={active}
+                      step={step}
+                      configured={!!configuredStep}
+                      plates={guidancePlates}
+                      busy={busy}
+                      update={update}
+                      allowTap={allowTap}
+                    />
+                  ) : null}
                 </View>
               ) : (
                 <View style={{ flexDirection: 'row', alignItems: 'center' }}>
