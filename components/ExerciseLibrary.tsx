@@ -82,6 +82,7 @@ type ExerciseLibraryProps = {
   onToggle?: (id: string) => void;
   history?: readonly WorkoutSession[];
   now?: number;
+  templateHeader?: ReactNode;
   overlay?: ReactNode;
   onCloseOverlay?: () => void;
 };
@@ -101,6 +102,7 @@ export function ExerciseLibrary({
   onToggle,
   history,
   now,
+  templateHeader,
   overlay,
   onCloseOverlay,
 }: ExerciseLibraryProps) {
@@ -397,43 +399,47 @@ export function ExerciseLibrary({
           windowSize={5}
           ListHeaderComponent={
             raw ? (
-              <RawLibraryHeader
-                title={t(
-                  alternatives
-                    ? 'workout.replaceExercise'
-                    : browsing
-                      ? 'library.shortTitle'
-                      : 'library.addTitle',
-                )}
-                scope={scope}
-                onScope={(next) => {
-                  setScope(next);
-                  sort(false);
-                }}
-                query={query}
-                search={setQuery}
-                openFilter={openFilter}
-                reset={reset}
-                filters={{
-                  muscle:
-                    muscle === 'chest'
-                      ? t('muscle.group.chest')
-                      : muscle
-                        ? filters.muscle[selectedRows.muscle]
-                        : undefined,
-                  equipment: equipment
-                    ? filters.equipment[selectedRows.equipment]
-                    : undefined,
-                }}
-                sorted={sorted}
-                sort={() => sort(!sorted)}
-                count={primaryCount}
-                selected={live ? selectedIds.length : undefined}
-                browse={browsing}
-                favorites={favorites}
-                feedback={inlineFeedback}
-                hasHistory={history !== undefined}
-              />
+              <>
+                {' '}
+                <RawLibraryHeader
+                  title={t(
+                    alternatives
+                      ? 'workout.replaceExercise'
+                      : browsing
+                        ? 'library.shortTitle'
+                        : 'library.addTitle',
+                  )}
+                  scope={scope}
+                  onScope={(next) => {
+                    setScope(next);
+                    sort(false);
+                  }}
+                  query={query}
+                  search={setQuery}
+                  openFilter={openFilter}
+                  reset={reset}
+                  filters={{
+                    muscle:
+                      muscle === 'chest'
+                        ? t('muscle.group.chest')
+                        : muscle
+                          ? filters.muscle[selectedRows.muscle]
+                          : undefined,
+                    equipment: equipment
+                      ? filters.equipment[selectedRows.equipment]
+                      : undefined,
+                  }}
+                  sorted={sorted}
+                  sort={() => sort(!sorted)}
+                  count={primaryCount}
+                  selected={live ? selectedIds.length : undefined}
+                  browse={browsing}
+                  favorites={favorites}
+                  feedback={inlineFeedback}
+                  hasHistory={history !== undefined}
+                />
+                {templateHeader}
+              </>
             ) : (
               <View style={s.listHeader}>
                 <View style={s.header}>

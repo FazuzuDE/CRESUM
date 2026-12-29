@@ -1,5 +1,14 @@
 # CRESUM — Product Definition
 
+## 2026-12-29 — Raw V11 · Workout details (#700)
+
+Open workout details from the composition cover or from the builder
+library. Change the cover, name and gym for the next workout. Back
+discards pending details. Save applies the name and cover to the editor
+draft and commits the selected gym through the existing next-gym setting.
+Only Save Workout writes the complete template and copies a local photo.
+Editing a template never starts or changes an active workout.
+
 ## Equipment and weight in Gym V11 (#696)
 
 Profile → My workouts → Set settings → Equipment and weight supplies the
