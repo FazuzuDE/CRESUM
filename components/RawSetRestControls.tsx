@@ -37,12 +37,14 @@ export function RawSetRestControls({
   busy,
   update,
   preference,
+  showDuration,
   compactType,
 }: {
   session: WorkoutSession;
   busy: boolean;
   update: (transform: (current: WorkoutSession) => WorkoutSession) => void;
   preference?: number;
+  showDuration?: boolean;
   compactType?: SetType;
 }) {
   const { t, locale } = useLocalization();
@@ -65,14 +67,24 @@ export function RawSetRestControls({
   const display = (value: number) => formatEntryNumber(locale, String(value));
   const row = (type: SetType) => {
     const original = session.setTypeRestSeconds?.[type];
+    const fallback = restSecondsForExercise(
+      session,
+      exercise,
+      preference,
+      type,
+    );
+    const effectiveRest =
+      original ??
+      (showDuration && type === 'warmup'
+        ? session.setTypeRestSeconds?.working
+        : undefined) ??
+      fallback;
     const open = () =>
       setDraft({
         type,
         original,
         manual: false,
-        options: restOptions(
-          original ?? restSecondsForExercise(session, exercise, preference),
-        ),
+        options: restOptions(effectiveRest),
         value: original === undefined ? '' : display(original),
       });
     if (compactType)
@@ -101,20 +113,30 @@ export function RawSetRestControls({
           >
             {t('workout.hiitRest')}{' '}
             <Text style={{ fontWeight: '700' }}>
-              {duration(
-                (original ??
-                  restSecondsForExercise(session, exercise, preference)) * 1000,
-              )}
+              {duration(effectiveRest * 1000)}
             </Text>
           </Text>
         </Pressable>
       );
     return (
       <AppButton
-        title={labels[type]}
+        title={
+          showDuration
+            ? [
+                t('workout.hiitRest'),
+                type === 'warmup' ? t('setPlan.warm') : t('setPlan.work'),
+              ].join(' · ')
+            : labels[type]
+        }
         presentation="settings"
         icon="timer-outline"
-        value={original === undefined ? '—' : formatNumber(locale, original)}
+        value={
+          showDuration
+            ? duration(effectiveRest * 1000)
+            : original === undefined
+              ? '—'
+              : formatNumber(locale, original)
+        }
         disabled={busy}
         onPress={open}
       />

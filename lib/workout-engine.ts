@@ -75,6 +75,9 @@ export const createExercise = (
     ...(!cardio && validRestSeconds(planned?.restSeconds)
       ? { plannedRestSeconds: planned.restSeconds }
       : {}),
+    ...(!cardio && validRestSeconds(planned?.warmupRestSeconds)
+      ? { plannedWarmupRestSeconds: planned.warmupRestSeconds }
+      : {}),
     ...(cardio ? { cardio } : {}),
     sets: cardio
       ? []
@@ -98,7 +101,10 @@ export const createExercise = (
               ...(row?.reps !== undefined
                 ? { plannedReps: true as const }
                 : {}),
-              ...(exercise.perSide ? { otherSideReps: '' } : {}),
+              ...(row?.type ? { type: row.type } : {}),
+              ...(exercise.perSide
+                ? { otherSideReps: row?.otherSideReps ?? '' }
+                : {}),
             };
           },
         ),
@@ -160,10 +166,12 @@ export function restSecondsForExercise(
   session: WorkoutSession,
   exercise: WorkoutExercise,
   preference?: number,
+  type?: WorkoutExercise['sets'][number]['type'],
 ): number {
   return (
     exercise.restOverrideSeconds ??
     session.restOverrideSeconds ??
+    (type === 'warmup' ? exercise.plannedWarmupRestSeconds : undefined) ??
     exercise.plannedRestSeconds ??
     exercise.target?.restMin ??
     preference ??
@@ -336,6 +344,7 @@ export const toggleSet = (
       next,
       next.exercises[exerciseIndex],
       exerciseDefaultRest,
+      set.type,
     );
   next.baseRestSeconds ??= session.restDurationSeconds;
   if (restSeconds > 0) next.restDurationSeconds = restSeconds;
@@ -593,11 +602,17 @@ export function replaceWorkoutExercise(
     ...(original.plannedRestSeconds === undefined
       ? {}
       : { plannedRestSeconds: original.plannedRestSeconds }),
+    ...(original.plannedWarmupRestSeconds === undefined
+      ? {}
+      : { plannedWarmupRestSeconds: original.plannedWarmupRestSeconds }),
     ...(original.restOverrideSeconds === undefined
       ? {}
       : { restOverrideSeconds: original.restOverrideSeconds }),
     sets: original.sets.map((row) => ({
       ...(row.plannedWeight ? { weight: row.weight } : {}),
+      ...(row.plannedReps && row.otherSideReps
+        ? { otherSideReps: row.otherSideReps }
+        : {}),
       ...(row.plannedReps ? { reps: row.reps } : {}),
     })),
   };
@@ -626,7 +641,9 @@ export function replaceWorkoutExercise(
         ((restore && prescription.target) || candidate.perSide ? '' : '10'),
       ...(planned?.weight === undefined ? {} : { plannedWeight: true }),
       ...(planned?.reps === undefined ? {} : { plannedReps: true }),
-      ...(candidate.perSide ? { otherSideReps: '' } : {}),
+      ...(candidate.perSide
+        ? { otherSideReps: planned?.otherSideReps ?? '' }
+        : {}),
       ...(original.sets[rowIndex]?.type
         ? { type: original.sets[rowIndex].type }
         : {}),
@@ -635,6 +652,8 @@ export function replaceWorkoutExercise(
   if (restore) {
     replacement.target = prescription.target;
     replacement.plannedRestSeconds = prescription.plannedRestSeconds;
+    replacement.plannedWarmupRestSeconds =
+      prescription.plannedWarmupRestSeconds;
     replacement.restOverrideSeconds = prescription.restOverrideSeconds;
   } else {
     replacement.alternativeTo = originalId;
@@ -926,6 +945,7 @@ export const finishWorkout = (
       const exercise = { ...item };
       delete exercise.originalPrescription;
       delete exercise.plannedRestSeconds;
+      delete exercise.plannedWarmupRestSeconds;
       delete exercise.restOverrideSeconds;
       if (exercise.cardio)
         return { ...exercise, cardio: pauseCardioTimer(exercise.cardio, now) };

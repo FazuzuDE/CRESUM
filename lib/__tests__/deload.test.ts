@@ -196,3 +196,24 @@ it('keeps a confirmed plan on write failure, restores an active deload, and reta
     clock.mockRestore();
   }
 });
+
+it('reduces working volume without changing warm-up rows', () => {
+  const original = template.plannedExercises![0];
+  const warmup = { id: 'w', weight: '20', reps: '12', type: 'warmup' as const };
+  const withWarmup = {
+    ...template,
+    plannedExercises: [
+      { ...original, sets: 4, plannedSets: [warmup, ...original.plannedSets!] },
+    ],
+  };
+  const reduced = projectDeload(withWarmup, context, plan);
+  expect(reduced.conflict).toBe(false);
+  expect(reduced.template.plannedExercises![0]).toMatchObject({
+    sets: 3,
+    plannedSets: [
+      warmup,
+      { weight: '45', reps: '8' },
+      { weight: '45', reps: '9' },
+    ],
+  });
+});

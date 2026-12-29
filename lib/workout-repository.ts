@@ -269,6 +269,8 @@ function session(
       !string(exercise.muscle) ||
       (!legacy && !string(exercise.libraryId)) ||
       (exercise.target !== undefined && !validPlannedTarget(exercise.target)) ||
+      (exercise.plannedWarmupRestSeconds !== undefined &&
+        !validRestSeconds(exercise.plannedWarmupRestSeconds)) ||
       (exercise.plannedRestSeconds !== undefined &&
         !validRestSeconds(exercise.plannedRestSeconds)) ||
       (exercise.restOverrideSeconds !== undefined &&
@@ -311,6 +313,8 @@ function session(
           !validPlannedTarget(originalPrescription.target)) ||
         (originalPrescription.plannedRestSeconds !== undefined &&
           !validRestSeconds(originalPrescription.plannedRestSeconds)) ||
+        (originalPrescription.plannedWarmupRestSeconds !== undefined &&
+          !validRestSeconds(originalPrescription.plannedWarmupRestSeconds)) ||
         (originalPrescription.restOverrideSeconds !== undefined &&
           !validRestSeconds(originalPrescription.restOverrideSeconds)) ||
         !Array.isArray(originalPrescription.sets) ||
@@ -358,6 +362,9 @@ function session(
       ...(exercise.target === undefined
         ? {}
         : { target: JSON.parse(JSON.stringify(exercise.target)) }),
+      ...(exercise.plannedWarmupRestSeconds === undefined
+        ? {}
+        : { plannedWarmupRestSeconds: exercise.plannedWarmupRestSeconds }),
       ...(exercise.plannedRestSeconds === undefined
         ? {}
         : { plannedRestSeconds: exercise.plannedRestSeconds }),

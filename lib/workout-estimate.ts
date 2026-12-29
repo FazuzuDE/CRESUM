@@ -181,6 +181,7 @@ export function workoutEstimatePlan(
         session,
         exercise,
         exerciseRestPreference(preferences, exercise.libraryId),
+        set.type,
       );
     const transition =
       next === index

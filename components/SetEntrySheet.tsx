@@ -119,6 +119,7 @@ export function SetEntrySheet({
   onQuickApply,
   plateSetup,
   onPlateSetup,
+  templatePlan,
   planHost,
   planWarmNumber,
 }: {
@@ -143,6 +144,7 @@ export function SetEntrySheet({
   onQuickApply?: (changes: QuickSetChange[]) => void;
   plateSetup?: PlateSetup;
   onPlateSetup?: (setup: PlateSetup) => void;
+  templatePlan?: boolean;
   planHost?: RefObject<(() => void) | null>;
   planWarmNumber?: number;
 }) {
@@ -840,7 +842,7 @@ export function SetEntrySheet({
               }}
             />
           ) : null}
-          {showDetails ? (
+          {showDetails && !templatePlan ? (
             <SegmentedControl
               accessibilityLabel={t('workout.setType')}
               options={[
@@ -1112,7 +1114,7 @@ export function SetEntrySheet({
           </View>
         ) : null}
         {directEntry ? plateTools : null}
-        {showDetails && repetitions ? (
+        {showDetails && !templatePlan && repetitions ? (
           <View style={s.extendedFields}>
             {drops.map((segment, index) => {
               const title = t('workout.dropStage', {

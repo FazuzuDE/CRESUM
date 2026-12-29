@@ -1,3 +1,4 @@
+import { MAX_PLANNED_SETS } from '@/lib/planned-exercise';
 import { withWorkoutSlots } from '@/lib/workout-slot';
 import { slotLabel } from '@/lib/i18n/slot-label';
 import { popupInset } from './popupLayout';
@@ -105,6 +106,7 @@ export function RawSetPlan({
   onEdit,
   onAdd,
   onRemove,
+  template,
   onStart,
   onPickSlot,
   exerciseRestSeconds,
@@ -123,6 +125,7 @@ export function RawSetPlan({
   onEdit: (id: string) => void;
   onAdd: () => void;
   onRemove?: (entries: WorkoutExercise[], name: string) => void;
+  template?: { details: ReactNode; title: string; apply?: () => void };
   onStart?: () => void;
   onPickSlot?: (slotId: string) => void;
   exerciseRestSeconds?: Readonly<Record<string, number>>;
@@ -138,6 +141,7 @@ export function RawSetPlan({
   const { t, locale } = useLocalization(),
     { entry, label, mass } = useWeightUnits();
   const { width, height, fontScale } = useWindowDimensions();
+  const compactBadge = !!template && width < 360;
   const pinExercise = width >= 375 && height >= 700 && fontScale <= 1.2;
   const blurTarget = useRef<ComponentRef<typeof BlurTargetView> | null>(null);
   const { solid } = useLiquidPolicy();
@@ -196,7 +200,10 @@ export function RawSetPlan({
       ],
     }),
   );
-  const addDisabled = blocked || (!!e?.exerciseGroup && e.sets.length >= 20);
+  const addDisabled =
+    blocked ||
+    (!!(template || e?.exerciseGroup) && e.sets.length >= MAX_PLANNED_SETS);
+  const action = !machines && !help ? template : undefined;
   const launch = !machines && !help && onStart;
   let warmCount = 0,
     workCount = 0;
@@ -232,7 +239,7 @@ export function RawSetPlan({
           >
             <Icon name="chevron-back" size={26} color={c.primary} />
           </Pressable>
-          {machines ? (
+          {machines && !template ? (
             <View>
               {[true, false].map((marked, i) => (
                 <View key={i} style={s.bar}>
@@ -253,7 +260,9 @@ export function RawSetPlan({
             adjustsFontSizeToFit
           >
             {machines
-              ? t('setPlan.choose')
+              ? template
+                ? t('library.equipment')
+                : t('setPlan.choose')
               : help
                 ? t('setPlan.title')
                 : t('equipment.configureSets')}
@@ -272,7 +281,9 @@ export function RawSetPlan({
               style={s.icon}
               onPress={() => showMachines(true)}
               accessibilityRole="button"
-              accessibilityLabel={t('setPlan.choose')}
+              accessibilityLabel={
+                template ? t('library.equipment') : t('setPlan.choose')
+              }
             >
               <Icon name="pencil-outline" size={26} color={c.primary} />
             </Pressable>
@@ -289,6 +300,8 @@ export function RawSetPlan({
       >
         {help ? (
           <Tips />
+        ) : machines && template ? (
+          template.details
         ) : machines ? (
           <>
             <Pressable
@@ -500,14 +513,30 @@ export function RawSetPlan({
                   onDelete={
                     !locked &&
                     e.sets.length > 1 &&
+                    (!template ||
+                      warm ||
+                      e.sets.some(
+                        (other) =>
+                          other.id !== set.id && other.type !== 'warmup',
+                      )) &&
                     session.restTrackingSetId !== set.id
                       ? () => apply({ kind: 'remove', index: i })
                       : undefined
                   }
-                  canMove={(to) => canMoveSet(e, i, to)}
+                  canMove={(to) =>
+                    canMoveSet(e, i, to) &&
+                    (!template || e.sets[to].type === set.type)
+                  }
                   onMove={(to) => apply({ kind: 'move', index: i, to })}
                 >
-                  <View style={[s.kind, s.badge]}>
+                  <View
+                    style={[
+                      s.kind,
+                      s.badge,
+                      compactBadge &&
+                        warm && { gap: 1, paddingStart: 5, paddingEnd: 15 },
+                    ]}
+                  >
                     <View style={[s.wedge, warm && s.hot]}>
                       {!warm
                         ? Array.from({ length: 6 }, (_, n) => (
@@ -519,7 +548,7 @@ export function RawSetPlan({
                     {warm ? (
                       <Icon
                         name="flame-outline"
-                        size={19}
+                        size={compactBadge ? 14 : 19}
                         color={c.background}
                       />
                     ) : null}
@@ -529,7 +558,11 @@ export function RawSetPlan({
                     <Text
                       numberOfLines={2}
                       adjustsFontSizeToFit
-                      style={[s.kindText, warm && s.ink]}
+                      style={[
+                        s.kindText,
+                        warm && s.ink,
+                        compactBadge && warm && { fontSize: 11 },
+                      ]}
                     >
                       {kind}
                     </Text>
@@ -567,6 +600,7 @@ export function RawSetPlan({
             </Pressable>
             {stepControls}
             <RawSetRestControls
+              showDuration={!!template}
               key={JSON.stringify([session.id, e.id])}
               preference={exerciseRestPreference(
                 exerciseRestSeconds,
@@ -620,9 +654,11 @@ export function RawSetPlan({
         </Pressable>
       ) : null}
       <AppButton
-        title={launch ? t('templates.start') : t('common.done')}
-        onPress={launch || close}
-        disabled={blocked}
+        title={
+          action?.title ?? (launch ? t('templates.start') : t('common.done'))
+        }
+        onPress={action?.apply ?? (launch || close)}
+        disabled={blocked || (!!action && !action.apply)}
       />
       {dialog}
     </SafeAreaView>

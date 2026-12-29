@@ -1,5 +1,18 @@
 # CRESUM — Product Definition
 
+## 2026-12-29 — Raw V11 · Exercise library and set planner (#704)
+
+In Raw, add strength exercises to the workout draft without leaving the
+filtered library. Done returns to the composition. Editing an existing
+exercise returns directly to the composition. Only Save Workout writes
+the template. The shared set planner edits an isolated exercise draft.
+It supports warm-ups, working rows, reps per side, optional weight and
+separate rest for each type. New sessions allocate fresh set IDs. Active
+session settings override prescribed rest. Deload only the working rows.
+Cardio, group composition and legacy scalar templates keep their paths.
+Public plan sharing still uses the existing payload and omits the new
+type, second-side reps and warm-up rest fields.
+
 ## 2026-12-29 — Raw V11 · Workout details (#700)
 
 Open workout details from the composition cover or from the builder

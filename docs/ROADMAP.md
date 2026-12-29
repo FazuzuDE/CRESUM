@@ -1,5 +1,11 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-29 — Raw V11 · Exercise library and set planner (#704)
+
+P1. Verify the library and strength set planner on physical iOS and Android
+devices, including the keyboard, native modal back gestures and restoring
+the selected gym. Next review the composition screen and reordering.
+
 ## 2026-12-29 — Hevy and Strong load confirmation (#702)
 
 P1. Confirm the basis of new Hevy and Strong loads before import.
