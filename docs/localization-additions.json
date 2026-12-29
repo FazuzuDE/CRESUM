@@ -15154,5 +15154,373 @@
     "context": "StringLiteral/CallExpression/ThrowStatement/IfStatement/Block",
     "kind": "internal",
     "reason": "Internal export validation error caught before plan sharing."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 45,
+    "text": "single",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 45,
+    "text": "pair",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 45,
+    "text": "split",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 46,
+    "text": "each",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 46,
+    "text": "total",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 96,
+    "text": "none",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:animationType/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 96,
+    "text": "slide",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:animationType/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 109,
+    "text": "top",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 109,
+    "text": "left",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 109,
+    "text": "right",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 109,
+    "text": "bottom",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 179,
+    "text": "radio-button-on",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 179,
+    "text": "radio-button-off",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 289,
+    "text": "plates",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:value/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 289,
+    "text": "total",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:value/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 446,
+    "text": "single",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 449,
+    "text": "pair",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 505,
+    "text": "load-link-right",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:id/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 505,
+    "text": "load-link-left",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:id/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 508,
+    "text": "entry.phRight",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 508,
+    "text": "entry.phLeft",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 520,
+    "text": "entry.phRight",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 520,
+    "text": "entry.phLeft",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 522,
+    "text": "plates.perSide",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 522,
+    "text": "plates.total",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 523,
+    "text": "load.each",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 523,
+    "text": "exerciseAction.weight",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 594,
+    "text": "exercise",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:value/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 594,
+    "text": "set",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:value/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 699,
+    "text": "equipment.save",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 699,
+    "text": "common.done",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 732,
+    "text": "plates.perSide",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:value",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/EquipmentControls.tsx",
+    "line": 732,
+    "text": "plates.total",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:value",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 419,
+    "text": "entry.phRight",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/BinaryExpression/BinaryExpression",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 419,
+    "text": "entry.phLeft",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/BinaryExpression/BinaryExpression",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 421,
+    "text": "plates.perSide",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/BinaryExpression/BinaryExpression",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 421,
+    "text": "plates.total",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/BinaryExpression/BinaryExpression",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 426,
+    "text": "load.each",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/BinaryExpression/BinaryExpression",
+    "kind": "internal",
+    "reason": "Translation key selected before localized rendering."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 432,
+    "text": "right",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ExpressionStatement/IfStatement",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 432,
+    "text": "left",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ExpressionStatement/IfStatement",
+    "kind": "internal",
+    "reason": "Internal load control state, test ID, native icon, animation or safe area edge."
+  },
+  {
+    "file": "lib/equipment-load.ts",
+    "line": 59,
+    "text": "bar",
+    "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/BinaryExpression/ReturnStatement",
+    "kind": "internal",
+    "reason": "Equipment discriminator or canonical exercise ID used to select the initial load configuration."
+  },
+  {
+    "file": "lib/equipment-load.ts",
+    "line": 59,
+    "text": "dumbbell",
+    "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/BinaryExpression/ReturnStatement",
+    "kind": "internal",
+    "reason": "Equipment discriminator or canonical exercise ID used to select the initial load configuration."
+  },
+  {
+    "file": "lib/equipment-load.ts",
+    "line": 90,
+    "text": "one-arm-dumbbell-row",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment discriminator or canonical exercise ID used to select the initial load configuration."
+  },
+  {
+    "file": "lib/equipment-load.ts",
+    "line": 91,
+    "text": "dumbbell-overhead-triceps-extension",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment discriminator or canonical exercise ID used to select the initial load configuration."
+  },
+  {
+    "file": "lib/equipment-load.ts",
+    "line": 92,
+    "text": "goblet-squat",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment discriminator or canonical exercise ID used to select the initial load configuration."
+  },
+  {
+    "file": "lib/equipment-load.ts",
+    "line": 93,
+    "text": "dumbbell-floor-glute-bridge",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment discriminator or canonical exercise ID used to select the initial load configuration."
   }
 ]

@@ -1,3 +1,4 @@
+import { readEquipment, type EquipmentDefaults } from './equipment-load';
 import { isSetComplete, type WorkoutSet } from './workout-model';
 
 export type GymHistoryMode = 'ordinal' | 'last';
@@ -29,6 +30,7 @@ export function gymHistorySet(
 export function gymPreferences(raw: string | null): {
   mode: GymHistoryMode;
   plans: string[];
+  equipment?: EquipmentDefaults;
 } {
   if (raw?.startsWith('{')) {
     try {
@@ -40,7 +42,13 @@ export function gymPreferences(raw: string | null): {
           (id: unknown) => typeof id === 'string' && id.length > 0,
         )
       )
-        return { mode: data.mode, plans: data.plans };
+        return {
+          mode: data.mode,
+          plans: data.plans,
+          ...(data.equipment
+            ? { equipment: readEquipment(data.equipment) }
+            : {}),
+        };
     } catch {
       /* Ignore incomplete local preferences. */
     }

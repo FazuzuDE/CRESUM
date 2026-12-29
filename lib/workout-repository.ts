@@ -1,4 +1,10 @@
 import {
+  readLoadSetup,
+  compatibleEquipment,
+  loadValid,
+  preferenceOnly,
+} from './equipment-load';
+import {
   structuredSlot,
   validSlot,
   validSlots,
@@ -323,7 +329,14 @@ function session(
         (kind === 'history' && cardio.startedAt !== undefined))
     )
       return invalid();
+    const loadDefault = readLoadSetup(exercise.loadDefault);
+    if (
+      exercise.loadDefault !== undefined &&
+      (!loadDefault || !compatibleEquipment(libraryId, loadDefault))
+    )
+      return invalid();
     return {
+      ...(loadDefault ? { loadDefault: preferenceOnly(loadDefault) } : {}),
       id: exercise.id,
       ...(cardio === undefined ? {} : { cardio: { ...cardio } }),
       libraryId,
@@ -374,6 +387,15 @@ function session(
             : set.done !== undefined)
         )
           return invalid();
+        const loadSetup = readLoadSetup(set.loadSetup);
+        if (
+          set.loadSetup !== undefined &&
+          (!loadSetup ||
+            set.otherSideReps !== undefined ||
+            !compatibleEquipment(libraryId, loadSetup) ||
+            !loadValid({ weight: set.weight, loadSetup }))
+        )
+          return invalid();
         const extension = readSetExtensions(
           set,
           catalogExercise,
@@ -393,6 +415,7 @@ function session(
         return {
           id: set.id,
           ...extension,
+          ...(loadSetup ? { loadSetup } : {}),
           ...(set.plannedRestAfterSeconds === undefined
             ? {}
             : { plannedRestAfterSeconds: set.plannedRestAfterSeconds }),

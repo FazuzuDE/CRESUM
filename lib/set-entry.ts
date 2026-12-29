@@ -1,3 +1,4 @@
+import { compatibleEquipment, loadValid, sameLoad } from './equipment-load';
 import { isWorkoutFragment } from './workout-fragment-id';
 import { findExercise } from './exercise-library';
 import { AppError } from './app-error';
@@ -12,7 +13,10 @@ import {
   type WorkoutSet,
   type WorkoutSetExtensions,
 } from './workout-model';
-export type SetValues = Pick<WorkoutSet, 'weight' | 'reps' | 'otherSideReps'>;
+export type SetValues = Pick<
+  WorkoutSet,
+  'loadSetup' | 'weight' | 'reps' | 'otherSideReps'
+>;
 export type SetEntryDetails = WorkoutSetExtensions & { type?: SetType };
 export function entryStep(id: string, unit: 'kg' | 'lb' = 'kg'): number {
   const equipment = findExercise(id)?.equipment ?? [];
@@ -25,6 +29,7 @@ export function entryStep(id: string, unit: 'kg' | 'lb' = 'kg'): number {
 }
 export function normalizedEntry(v: SetValues): SetValues {
   return {
+    ...(v.loadSetup ? { loadSetup: v.loadSetup } : {}),
     weight: normalizeDecimalInput(v.weight) ?? v.weight.trim(),
     reps: normalizeInputDigits(v.reps).trim(),
     ...(v.otherSideReps === undefined
@@ -34,6 +39,10 @@ export function normalizedEntry(v: SetValues): SetValues {
 }
 export function entryIsValid(v: SetValues, id: string): boolean {
   return (
+    loadValid(v) &&
+    (!v.loadSetup ||
+      (v.otherSideReps === undefined &&
+        compatibleEquipment(id, v.loadSetup))) &&
     setInputIsValid({ id: 'draft', ...v }) &&
     (id !== 'bodyweight-step-up' || Number(v.weight.replace(',', '.')) === 0)
   );
@@ -117,6 +126,10 @@ export function suggestSetValues(
   previous?: WorkoutSet,
 ): SetValues {
   if (set.entered || isSetComplete(set)) return normalizedEntry(set);
+  if (set.loadSetup && previous && !sameLoad(set.loadSetup, previous.loadSetup))
+    previous = undefined;
+  const setup =
+    set.loadSetup ?? (!set.weight ? previous?.loadSetup : undefined);
   const bilateral = set.otherSideReps !== undefined;
   const target =
     exercise.target && (!bilateral || exercise.target.perSide)
@@ -125,6 +138,16 @@ export function suggestSetValues(
   // Older snapshots have no source flag. Their built-in 10 is ambiguous.
   const explicitReps = set.plannedReps || (set.reps && set.reps !== '10');
   return {
+    ...(setup
+      ? {
+          loadSetup:
+            setup.kind === 'split' &&
+            !set.weight &&
+            previous?.loadSetup?.kind === 'split'
+              ? previous.loadSetup
+              : setup,
+        }
+      : {}),
     weight: set.weight || previous?.weight || '',
     reps: explicitReps ? set.reps : target || previous?.reps || set.reps,
     ...(bilateral
@@ -168,6 +191,8 @@ export function saveSetEntry(
   const saved = normalizedEntry(original);
   if (
     !details &&
+    (!draft.loadSetup ||
+      JSON.stringify(saved.loadSetup) === JSON.stringify(draft.loadSetup)) &&
     saved.weight === draft.weight &&
     saved.reps === draft.reps &&
     saved.otherSideReps === draft.otherSideReps &&
@@ -219,6 +244,7 @@ const repeatable = (set: WorkoutSet) =>
 
 function repeatRevision(set: WorkoutSet) {
   return JSON.stringify([
+    set.loadSetup,
     set.weight,
     set.reps,
     set.otherSideReps,
@@ -266,6 +292,8 @@ export function confirmSetRepeat(
     !set ||
     set.id !== setId ||
     !repeatable(set) ||
+    !sameLoad(set.loadSetup, values.loadSetup) ||
+    set.loadSetup?.kind === 'split' ||
     repeatRevision(set) !== expected ||
     (set.otherSideReps === undefined) !==
       (values.otherSideReps === undefined) ||

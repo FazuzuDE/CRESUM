@@ -1,3 +1,18 @@
+import {
+  EquipmentSheet,
+  BarPreview,
+  type EquipmentSettings,
+  type LoadPanel,
+} from './EquipmentControls';
+import {
+  changePart,
+  configureExercise,
+  configureLoad,
+  formatLoad,
+  loadPart,
+  preferenceOnly,
+  type LoadSetup,
+} from '@/lib/equipment-load';
 import { slotLabel } from '@/lib/i18n/slot-label';
 import { slotBoundary, withWorkoutSlots } from '@/lib/workout-slot';
 import { GymProgression } from './GymProgression';
@@ -191,6 +206,8 @@ function stepSummary(step: WeightStep) {
 }
 
 type Props = {
+  equipmentSettings?: EquipmentSettings;
+  defaultLoad?: LoadSetup;
   editingList: boolean;
   onLift: (held: boolean) => void;
   endEditing: () => void;
@@ -214,6 +231,8 @@ type Props = {
   technique?: () => void;
 };
 export function RawGym({
+  equipmentSettings,
+  defaultLoad,
   editingList,
   onLift,
   endEditing,
@@ -248,12 +267,67 @@ export function RawGym({
   const compact = height <= 740;
   const small = height <= 660;
   const equipment = findExercise(e.libraryId)?.equipment[0];
+  const [panel, setPanel] = useState<{ kind: LoadPanel; row: typeof row }>();
+  const [problem, setProblem] = useState<string>();
+  const currentSetup = value.loadSetup,
+    base = currentSetup ?? defaultLoad;
+  const openGear = (kind: LoadPanel) => {
+    if (!busy && row && allowTap()) {
+      setProblem(undefined);
+      setPanel({ kind, row });
+    }
+  };
+  const closeGear = () => setPanel(undefined);
+  const ratio = currentSetup?.kind === 'split';
+  const trigger =
+    base?.kind === 'bar'
+      ? t('load.bar') + ' ' + entry(base.bar) + ' ' + label
+      : currentSetup?.kind === 'single'
+        ? t('load.single')
+        : currentSetup?.kind === 'pair'
+          ? t('load.pair')
+          : currentSetup?.kind === 'split'
+            ? t('load.split')
+            : t('catalog.equipment.dumbbell');
+  const applyGear = async (next: LoadSetup, all: boolean, right = false) => {
+    if (!row || busy || panel?.row !== row) return;
+    const source =
+      base?.kind === 'bar' &&
+      !value.loadSetup &&
+      Number(value.weight) >= Number(base.bar)
+        ? { ...value, loadSetup: base }
+        : value;
+    const after = configureExercise(e, active, source, next, all, right);
+    if (!after) {
+      setProblem(t('plates.belowBar'));
+      return;
+    }
+    if (all && equipmentSettings?.equipment.remember) {
+      const settings = equipmentSettings.equipment;
+      if (
+        !(await equipmentSettings.saveEquipment({
+          ...settings,
+          overrides: {
+            ...settings.overrides,
+            [e.libraryId]: preferenceOnly(next),
+          },
+        }))
+      ) {
+        setProblem(t('equipment.saveError'));
+        return;
+      }
+    }
+    update((current) => commitPlan(current, session.id, e, after));
+    closeGear();
+  };
   const done = e.sets.filter(isSetComplete).length;
   const summary = stepSummary(step);
   function write(values: SetValues) {
     if (busy || !row) return;
     update((current) =>
-      saveSetEntry(current, session.id, e.id, row.id, values, 'always'),
+      current.exercises[i] && matchesPlan(current.exercises[i], e)
+        ? saveSetEntry(current, session.id, e.id, row.id, values, 'always')
+        : current,
     );
   }
   const [undo, setUndo] = useState<{
@@ -302,6 +376,19 @@ export function RawGym({
     if (busy) return;
     const after = changePlan(session, change);
     if (!after) return;
+    if (change.kind === 'add' && defaultLoad && !e.loadDefault) {
+      const added = after.sets.find(
+        (set) => !e.sets.some((old) => old.id === set.id),
+      );
+      if (added?.loadSetup && added.otherSideReps === undefined)
+        Object.assign(
+          added,
+          configureLoad(added, defaultLoad) ?? {
+            weight: '',
+            loadSetup: preferenceOnly(defaultLoad),
+          },
+        );
+    }
     setUndo({ before: e, after, selected: row?.id });
     update((current) => commitPlan(current, session.id, e, after));
     if (change.kind === 'add') {
@@ -328,29 +415,73 @@ export function RawGym({
     if (editingList) endEditing();
     apply({ kind: 'add', type });
   }
-  function card(field: 'weight' | 'reps') {
+  function card(field: 'weight' | 'reps', right = false) {
     const weight = field === 'weight',
       color = weight ? c.primary : c.textPrimary;
-    const current = weight ? displayWeight(value.weight, unit) : value.reps;
-    const name = weight
-      ? t('raw.weight').replace(label.toUpperCase(), label)
-      : t('entry.phReps');
+    const current = weight
+      ? displayWeight(loadPart(value, right), unit)
+      : value.reps;
+    const text =
+      weight && currentSetup?.kind === 'pair'
+        ? formatLoad(value, entry)
+        : current
+          ? formatEntryNumber(locale, current)
+          : '—';
+    const name = !weight
+      ? t('entry.phReps')
+      : ratio
+        ? t(right ? 'entry.phRight' : 'entry.phLeft') + ', ' + label
+        : currentSetup?.kind === 'bar'
+          ? t(currentSetup.perSide ? 'plates.perSide' : 'plates.total') +
+            ', ' +
+            label
+          : currentSetup?.kind === 'pair' && currentSetup.display !== 'pair'
+            ? t(
+                currentSetup.display === 'total' ? 'plates.total' : 'load.each',
+              ) +
+              ', ' +
+              label
+            : t('raw.weight').replace(label.toUpperCase(), label);
+    const precise = () => {
+      if (weight && currentSetup) openGear(right ? 'right' : 'left');
+      else if (allowTap()) edit(field);
+    };
+    const sub =
+      weight && value.weight
+        ? currentSetup?.kind === 'pair'
+          ? currentSetup.display === 'total'
+            ? t('load.each') + ' ' + entry(loadPart(value))
+            : t('plates.total') + ' ' + entry(value.weight)
+          : currentSetup?.kind === 'bar'
+            ? currentSetup.perSide
+              ? t('plates.total') + ' ' + entry(value.weight)
+              : entry(loadPart(value, false, true)) + ' × 2'
+            : undefined
+        : undefined;
     function nudge(sign: number) {
       const next =
         weight && typeof step !== 'number'
           ? adjacentLevel(step, current || '0', sign)
           : adjustEntry(
-              current || (weight ? '0' : '1'),
+              current ||
+                (weight
+                  ? currentSetup?.kind === 'bar' && !currentSetup.perSide
+                    ? displayWeight(currentSetup.bar, unit)
+                    : '0'
+                  : '1'),
               sign,
               weight && typeof step === 'number' ? step : 1,
               weight ? 0 : 1,
             );
-      const changed = {
-        ...value,
-        [field]: weight ? storedWeight(next, unit) : next,
-      };
+      const part = weight
+        ? changePart(value, storedWeight(next, unit), right)
+        : { reps: next };
+      const changed = { ...value, ...part };
       const disabled =
-        busy || next === current || !entryIsValid(changed, e.libraryId);
+        busy ||
+        !part ||
+        next === current ||
+        !entryIsValid(changed, e.libraryId);
       return (
         <Pressable
           accessibilityRole="button"
@@ -364,7 +495,10 @@ export function RawGym({
                 : 'entry.decreaseReps',
           )}
           disabled={disabled}
-          style={s.hit}
+          style={[
+            s.hit,
+            weight && currentSetup && { minWidth: width < 360 ? 29 : 34 },
+          ]}
           onPress={() => {
             if (allowTap()) write(changed);
           }}
@@ -378,13 +512,20 @@ export function RawGym({
       );
     }
     return (
-      <View style={[s.card, compact && { minHeight: 90 }, weight && s.load]}>
+      <View
+        style={[
+          s.card,
+          compact && { minHeight: 90 },
+          weight && s.load,
+          weight && !!currentSetup && !ratio && { flexGrow: 1.28 },
+        ]}
+      >
         <Pressable
           style={[s.row, { justifyContent: 'center' }]}
           accessibilityRole="button"
           accessibilityLabel={name}
           onPress={() => {
-            if (allowTap()) edit(field);
+            precise();
           }}
           disabled={busy}
         >
@@ -406,20 +547,39 @@ export function RawGym({
             disabled={busy}
             style={[s.fill, { minHeight: 44 }]}
             onPress={() => {
-              if (allowTap()) edit(field);
+              precise();
             }}
           >
             <Text
               testID="raw-set-value"
               numberOfLines={1}
               adjustsFontSizeToFit
-              style={[s.big, face, { color }]}
+              style={[
+                s.big,
+                face,
+                { color },
+                weight &&
+                  text.length > 4 && {
+                    fontSize: Math.min(
+                      31,
+                      Math.max(
+                        14,
+                        Math.floor((width < 360 ? 145 : 190) / text.length),
+                      ),
+                    ),
+                  },
+              ]}
             >
-              {current ? formatEntryNumber(locale, current) : '—'}
+              {text}
             </Text>
           </Pressable>
           {nudge(1)}
         </View>
+        {sub ? (
+          <Text style={[s.muted, { textAlign: 'center', paddingBottom: 7 }]}>
+            {sub} {label}
+          </Text>
+        ) : null}
       </View>
     );
   }
@@ -442,13 +602,29 @@ export function RawGym({
       : undefined;
   const summaryFor = (set: typeof row) =>
     t('entry.singleSummary', {
-      weight: entry(set.weight),
+      weight: formatLoad(set, entry),
       reps: formatEntryNumber(locale, set.reps),
     });
   let warm = 0,
     work = 0;
   return (
     <View testID="gym-live">
+      {base && row && panel?.row === row ? (
+        <EquipmentSheet
+          kind={panel.kind}
+          base={base}
+          step={step}
+          value={value}
+          busy={busy || !!equipmentSettings?.saving}
+          write={(part) => {
+            write({ ...value, ...part });
+            closeGear();
+          }}
+          close={closeGear}
+          apply={applyGear}
+          error={problem}
+        />
+      ) : null}
       <Pressable
         style={[s.row, s.hero, compact && { paddingVertical: small ? 1 : 4 }]}
         accessibilityRole="button"
@@ -623,43 +799,163 @@ export function RawGym({
                     });
                   }}
                 >
-                  <Pressable
-                    accessibilityRole="button"
-                    {...accessible}
-                    accessibilityLabel={t('entry.title', { index: index + 1 })}
-                    style={s.row}
-                    onPress={() => {
-                      if (allowTap()) edit();
-                    }}
-                    disabled={busy}
-                  >
-                    <View style={s.tag}>
-                      <Text style={[s.tagNumber, face]}>{n}</Text>
-                    </View>
-                    {isWarm ? (
-                      <Icon name="flame-outline" size={18} color={c.primary} />
+                  <View style={s.row}>
+                    <Pressable
+                      accessibilityRole="button"
+                      {...accessible}
+                      accessibilityLabel={t('entry.title', {
+                        index: index + 1,
+                      })}
+                      style={[s.row, s.fill]}
+                      onPress={() => {
+                        if (allowTap()) edit();
+                      }}
+                      disabled={busy}
+                    >
+                      <View style={s.tag}>
+                        <Text style={[s.tagNumber, face]}>{n}</Text>
+                      </View>
+                      {isWarm ? (
+                        <Icon
+                          name="flame-outline"
+                          size={18}
+                          color={c.primary}
+                        />
+                      ) : null}
+                      <Text
+                        style={[
+                          s.name,
+                          s.fill,
+                          { color: c.primary },
+                          base && width < 360 && { fontSize: 13 },
+                        ]}
+                      >
+                        {title}
+                      </Text>
+                    </Pressable>
+                    {base ? (
+                      <Pressable
+                        testID="load-config"
+                        accessibilityRole="button"
+                        style={[s.row, { maxWidth: '49%' }]}
+                        disabled={busy}
+                        onPress={() => openGear('choose')}
+                      >
+                        <View
+                          style={[
+                            s.row,
+                            {
+                              minHeight: 30,
+                              gap: width < 360 ? 0 : 3,
+                              backgroundColor: c.primaryTint,
+                              paddingHorizontal: width < 360 ? 3 : 7,
+                              borderRadius: 8,
+                            },
+                          ]}
+                        >
+                          <Text
+                            style={[
+                              s.link,
+                              {
+                                fontSize: width < 360 ? 12 : 14,
+                                flexShrink: 1,
+                              },
+                            ]}
+                          >
+                            {trigger}
+                          </Text>
+                          <Icon
+                            name="chevron-down"
+                            size={16}
+                            color={c.primary}
+                          />
+                        </View>
+                      </Pressable>
                     ) : null}
-                    <Text style={[s.name, s.fill, { color: c.primary }]}>
-                      {title}
-                    </Text>
-                    <Icon name="options-outline" size={21} color={c.primary} />
-                  </Pressable>
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel={t('gym.settings')}
+                      style={s.hit}
+                      disabled={busy}
+                      onPress={() => {
+                        if (allowTap()) edit();
+                      }}
+                    >
+                      <Icon
+                        name="options-outline"
+                        size={21}
+                        color={c.primary}
+                      />
+                    </Pressable>
+                  </View>
                   <View
                     style={{
                       flexDirection: fontScale > 1.3 ? 'column' : 'row',
-                      gap: 8,
+                      alignItems: 'stretch',
+                      gap: ratio ? 2 : 8,
                     }}
                   >
                     {card('weight')}
-                    {card('reps')}
+                    {ratio ? (
+                      <>
+                        <Pressable
+                          testID="load-link"
+                          accessibilityLabel={t('load.link')}
+                          accessibilityRole="button"
+                          style={s.hit}
+                          disabled={busy}
+                          onPress={() => openGear('link')}
+                        >
+                          <Icon
+                            name="unlink-outline"
+                            size={22}
+                            color={c.primary}
+                          />
+                        </Pressable>
+                        {card('weight', true)}
+                      </>
+                    ) : (
+                      card('reps')
+                    )}
                   </View>
+                  {ratio ? (
+                    <>
+                      <View style={s.row}>
+                        <Text style={[s.muted, s.fill]}>
+                          {t('plates.total')}
+                        </Text>
+                        <Text style={s.link}>
+                          {value.weight
+                            ? entry(value.weight) + ' ' + label
+                            : '—'}
+                        </Text>
+                      </View>
+                      {card('reps')}
+                    </>
+                  ) : null}
+                  {currentSetup?.kind === 'bar' ? (
+                    <Pressable
+                      disabled={busy}
+                      accessibilityRole="button"
+                      accessibilityLabel={t('plates.bar')}
+                      onPress={() => openGear('choose')}
+                    >
+                      <BarPreview value={value} />
+                    </Pressable>
+                  ) : null}
                   <Pressable
                     accessibilityRole="button"
                     disabled={!previous || busy}
                     testID="gym-copy"
                     onPress={() => {
                       if (previous && allowTap())
-                        write({ weight: previous.weight, reps: previous.reps });
+                        write({
+                          ...previous,
+                          loadSetup:
+                            previous.loadSetup?.kind === 'split'
+                              ? previous.loadSetup
+                              : (currentSetup ?? previous.loadSetup),
+                        });
                     }}
                     style={s.row}
                   >
@@ -668,7 +964,7 @@ export function RawGym({
                       <>
                         <Text style={s.link}>
                           {t('entry.singleSummary', {
-                            weight: entry(previous.weight),
+                            weight: formatLoad(previous, entry),
                             reps: formatEntryNumber(locale, previous.reps),
                           })}
                         </Text>
@@ -797,9 +1093,25 @@ export function RawGym({
                     <Text
                       numberOfLines={1}
                       adjustsFontSizeToFit
-                      style={[s.number, face, { color: textColor, flex: 1.55 }]}
+                      style={[
+                        s.number,
+                        face,
+                        { color: textColor, flex: 1.55 },
+                        shown.loadSetup && {
+                          fontSize: Math.min(
+                            22,
+                            Math.max(
+                              12,
+                              Math.floor(
+                                (width < 360 ? 118 : 160) /
+                                  formatLoad(shown, entry).length,
+                              ),
+                            ),
+                          ),
+                        },
+                      ]}
                     >
-                      {shown.weight ? entry(shown.weight) : '—'}
+                      {formatLoad(shown, entry)}
                     </Text>
                     <Text style={s.muted}>×</Text>
                     <Text

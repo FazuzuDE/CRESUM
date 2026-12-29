@@ -1,3 +1,10 @@
+import {
+  preferredLoad,
+  readyToLog,
+  initialEquipment,
+  sameLoad,
+} from '@/lib/equipment-load';
+import type { EquipmentSettings } from './EquipmentControls';
 import { SlotPicker } from './WorkoutSlots';
 import { slotBoundary } from '@/lib/workout-slot';
 import { slotLabel } from '@/lib/i18n/slot-label';
@@ -152,6 +159,7 @@ import { spacing } from '@/lib/theme';
 
 export { successHaptic } from '@/lib/workout-feedback';
 export function Workout({
+  equipmentSettings,
   gymMode = 'ordinal',
   progressionPlans,
   selectedGymSet,
@@ -188,6 +196,7 @@ export function Workout({
 }: {
   focusMode?: boolean;
   onFocusModeChange?: (enabled: boolean) => void;
+  equipmentSettings?: EquipmentSettings;
   gymMode?: GymHistoryMode;
   progressionPlans?: readonly string[];
   selectedGymSet?: string;
@@ -674,7 +683,26 @@ export function Workout({
     entryIsValid(candidate, exercise.libraryId)
       ? candidate
       : undefined;
-  const historical = usablePrior(historicalSet);
+  const defaultLoad = gym
+    ? (exercise.loadDefault ??
+      preferredLoad(
+        exercise.libraryId,
+        equipmentSettings?.equipment ?? initialEquipment,
+        gymPlates(session.gym, exercise.libraryId, unit)?.bar,
+        unit,
+      ))
+    : undefined;
+  const targetLoad = exercise?.sets[nextSet]?.loadSetup;
+  const priorRow = usablePrior(historicalSet);
+  const historical =
+    priorRow &&
+    gym &&
+    ((targetLoad && !sameLoad(targetLoad, priorRow.loadSetup)) ||
+      (!targetLoad &&
+        priorRow.loadSetup &&
+        !sameLoad(defaultLoad, priorRow.loadSetup)))
+      ? undefined
+      : priorRow;
   const currentRepeat =
     exercise && nextSet >= 0
       ? usablePrior(lastCompleted(exercise, nextSet))
@@ -687,11 +715,30 @@ export function Workout({
       exercise.sets[i],
       i === nextSet ? historical : undefined,
     );
-    if (gym)
+    if (gym) {
+      // History supplies the mass. A new row uses this exercise's current
+      // display and input mode, while saved evidence always wins.
+      const setup =
+        !exercise.sets[i].loadSetup &&
+        values.loadSetup &&
+        defaultLoad &&
+        defaultLoad.kind !== 'split' &&
+        sameLoad(defaultLoad, values.loadSetup)
+          ? defaultLoad
+          : (values.loadSetup ??
+            (values.otherSideReps === undefined &&
+            (!values.weight ||
+              (defaultLoad?.kind === 'bar' &&
+                exercise.sets[i].plannedWeight &&
+                Number(values.weight) >= Number(defaultLoad.bar)))
+              ? defaultLoad
+              : undefined));
       return {
         ...values,
+        ...(setup ? { loadSetup: setup } : {}),
         reps: values.reps || '8',
       };
+    }
     return values;
   };
   const repeatSummary = (values: SetValues) =>
@@ -738,7 +785,9 @@ export function Workout({
         currentSet?.id !== set.id ||
         currentSet.completedAt !== set.completedAt ||
         (values &&
-          (currentSet.weight !== set.weight ||
+          (JSON.stringify(currentSet.loadSetup) !==
+            JSON.stringify(set.loadSetup) ||
+            currentSet.weight !== set.weight ||
             currentSet.reps !== set.reps ||
             currentSet.otherSideReps !== set.otherSideReps ||
             currentSet.entered !== set.entered ||
@@ -1131,6 +1180,7 @@ export function Workout({
         disabled={
           dragging ||
           busy ||
+          !readyToLog(setValues(nextSet)) ||
           !entryIsValid(setValues(nextSet), exercise.libraryId)
         }
         onPress={() => toggle(nextSet, index, setValues(nextSet))}
@@ -2465,6 +2515,7 @@ export function Workout({
                 busy ||
                 !!pendingSet ||
                 nextSet < 0 ||
+                !readyToLog(setValues(nextSet)) ||
                 !entryIsValid(setValues(nextSet), exercise.libraryId)
               }
               save={() => {
@@ -2533,6 +2584,8 @@ export function Workout({
               value={
                 nextSet >= 0 ? setValues(nextSet) : { weight: '', reps: '' }
               }
+              equipmentSettings={equipmentSettings}
+              defaultLoad={defaultLoad}
               previous={historical}
               guidanceHistory={
                 !assignmentId &&

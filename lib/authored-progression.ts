@@ -1,3 +1,4 @@
+import { changePart, loadPart, sameLoad } from './equipment-load';
 import { findExercise } from './exercise-library';
 import { gymSetting, gymStep } from './gym-profiles';
 import { calculatePlateLoad, type PlateSetup } from './plate-calculator';
@@ -133,6 +134,7 @@ export function authoredProgressionEvidence(
       plannedSetId: plan[index].id,
       recordedSetId: row.id,
       weightKg: row.weight,
+      ...(row.loadSetup ? { loadSetup: row.loadSetup } : {}),
       reps: metrics.reps,
       otherSideReps: metrics.otherSideReps,
       performedToFailure: row.performedToFailure,
@@ -200,6 +202,8 @@ export function progressionOffer(
   for (const set of evidence.sets) {
     if (
       !set ||
+      !sameLoad(set.loadSetup, value.loadSetup) ||
+      value.loadSetup?.kind === 'split' ||
       set.performedToFailure ||
       set.reps < max ||
       Number(set.weightKg) !== Number(value.weight)
@@ -207,8 +211,9 @@ export function progressionOffer(
       return;
     results.push(set);
   }
-  const base = displayWeight(value.weight, unit);
-  if (Number(storedWeight(base, unit)) !== Number(value.weight)) return;
+  const part = loadPart(value);
+  const base = displayWeight(part, unit);
+  if (Number(storedWeight(base, unit)) !== Number(part)) return;
   if (
     typeof step !== 'number' &&
     !step.some((level) => level / 100 === Number(base))
@@ -218,14 +223,19 @@ export function progressionOffer(
     typeof step === 'number'
       ? adjustEntry(base, 1, step, 0)
       : adjacentLevel(step, base, 1);
-  const weight = storedWeight(next, unit);
+  const weight = changePart(value, storedWeight(next, unit))?.weight;
+  if (!weight) return;
   if (
     Number(next) <= Number(base) ||
     !entryIsValid({ ...value, weight }, exercise.libraryId)
   )
     return;
   if (plates) {
-    const load = calculatePlateLoad(next, plates, unit);
+    const setup =
+      value.loadSetup?.kind === 'bar'
+        ? { ...plates, bar: displayWeight(value.loadSetup.bar, unit) }
+        : plates;
+    const load = calculatePlateLoad(displayWeight(weight, unit), setup, unit);
     if (load?.kind !== 'load' || !load.exact) return;
   }
   return {

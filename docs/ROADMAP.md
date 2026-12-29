@@ -1,5 +1,20 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-29 — C22-03 · Equipment and weight (#696)
+
+Gym V11 and profile now cover single, matched and independent dumbbells
+and configurable bars. Verify on physical devices. Follow with explicit
+CSV basis confirmation and compatible relative strength comparisons
+(C28-05). Keep legacy scalar records unchanged.
+
+## 2026-12-29 — C28-05 · Paired weight approved
+
+P1. The metric and eight views are approved following #695. First preserve
+[C22-03 load evidence](PROGRESS_ANALYTICS.md#confirmed-equal-pairs) through
+entry, storage and import. Then connect Gym V11, profile display, CSV
+confirmation and Progress. Verify unchanged legacy results, recovery,
+unit conversion and visual parity before release. See #696 above for the first implementation.
+
 ## 2026-12-29 — Gym branch picker
 
 Local patch prepared for the approved gym notes flow. Verify the wheel,

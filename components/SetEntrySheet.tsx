@@ -155,6 +155,7 @@ export function SetEntrySheet({
     set.type ?? 'unclassified',
   );
   const [draft, setDraft] = useState<SetValues>(() => ({
+    ...(set.loadSetup ? { loadSetup: set.loadSetup } : {}),
     weight: displayWeight(set.weight, unit),
     reps: set.reps,
     ...(set.otherSideReps === undefined
@@ -196,7 +197,9 @@ export function SetEntrySheet({
           : storedWeight(draft.weight, unit),
     });
   const values = canonical(draft, sourceWeight);
-  const valid = entryIsValid(values, libraryId);
+  const valid =
+    entryIsValid(values, libraryId) &&
+    (set.loadSetup?.kind !== 'split' || values.weight === set.weight);
   const exercise = findExercise(libraryId);
   const repetitions =
     (exercise?.measurement ?? 'repetitions') === 'repetitions';
@@ -275,7 +278,7 @@ export function SetEntrySheet({
     setType === 'warmup' && planWarmNumber !== undefined
       ? [t('setPlan.warm'), formatNumber(locale, planWarmNumber)].join(' ')
       : t('entry.title', { index: setNumber });
-  const keys: (keyof SetValues)[] = bilateral
+  const keys: Exclude<keyof SetValues, 'loadSetup'>[] = bilateral
     ? ['weight', 'reps', 'otherSideReps']
     : ['weight', 'reps'];
   const labels = bilateral
@@ -331,7 +334,7 @@ export function SetEntrySheet({
   const selected = keys.map((k, i) =>
     Math.max(0, columns[i].indexOf(draft[k]!.trim().replace(',', '.'))),
   );
-  const change = (key: keyof SetValues, value: string) =>
+  const change = (key: Exclude<keyof SetValues, 'loadSetup'>, value: string) =>
     setDraft((d) => ({ ...d, [key]: value }));
   // Scrolling changes selection only. An explicit exact edit can add an option.
   const retainWheelValues = (values: Partial<SetValues>) =>
@@ -379,7 +382,7 @@ export function SetEntrySheet({
     setMode(next);
     setError(false);
   };
-  const adjust = (key: keyof SetValues, sign: number) => {
+  const adjust = (key: Exclude<keyof SetValues, 'loadSetup'>, sign: number) => {
     if (locked) return;
     const current = draft[key]!,
       next =

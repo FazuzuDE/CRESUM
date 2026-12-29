@@ -1,5 +1,39 @@
 # CRESUM Progress Analytics
 
+## Gym V11 load evidence (#696)
+
+New simultaneous sets store one total in kg plus optional setup metadata.
+For a pair, one hand is half of that total. For independent weights, save
+the left mass and derive the right from the total. At 12 + 10 kg × 8,
+volume is 176 kg. Do not infer a symmetric 1RM or auto-progress a split.
+A 15 kg bar and 30 kg on each side store 75 kg. Legacy sets have no
+such evidence. Workout entry does not add a CSV assumption or chart.
+
+## Confirmed equal pairs
+
+The owner approved the metric and eight views on 2026-12-29 following
+[research #695](https://github.com/FazuzuDE/CRESUM/pull/695). The chart
+and device acceptance remain pending. For this scope the following rules
+take precedence over the earlier proposal below.
+
+- Only explicit evidence of two equal dumbbells used simultaneously
+  supports both series from one set. Preserve the source quantity, unit
+  and basis. Normalize a confirmed combined value once. A scalar without
+  pair evidence never implies two implements. Never double a total or
+  multiply existing left/right rep counts again.
+- Compare working load divided by body mass within each basis at the
+  same exact reps, performed variant and equipment setup. Use the
+  selection and gap rules below, including a valid measurement no more
+  than 168 hours before workout start. Preserve the original point sources.
+- At 80 kg body mass, 24 + 24 kg × 8 gives 0.30× per dumbbell and 0.60×
+  combined. The 384 kg volume never enters either numerator. A confirmed
+  24 kg total gives 0.15× and 0.30× respectively. Unknown basis yields
+  neither point. Missing evidence leaves a gap.
+- Before enabling comparisons, verify load provenance through edit, undo,
+  recovery, history, sync and CSV round trips, including duplicate imports.
+  Retain legacy scalar behavior. The older checks below still apply when
+  evidence of an equal pair is absent.
+
 ## Relative strength research (C28-05)
 
 **Proposal for review · 2026-12-29 · [#694](https://github.com/FazuzuDE/CRESUM/issues/694).**

@@ -1,5 +1,16 @@
 # CRESUM shift status
 
+## 2026-12-29 — C22-03 · #696
+
+Agent B · `work/issue-696` from [#695](https://github.com/FazuzuDE/CRESUM/pull/695),
+develop `1769fd7d567bdb78c970487166da3d209813b807` (0.6.95).
+[Base CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52495485810) passed 13/13.
+[Equipment entry and defaults](https://github.com/FazuzuDE/CRESUM/issues/696)
+extend Gym V11 and preserve prior scalar records. See the
+[twelve-state review](VISUAL_GALLERY.md#gym-v11-equipment).
+Parallel checks unchanged. Physical device verification, CSV confirmation
+and C28-05 charts remain separate.
+
 ## 2026-12-29 — C28-05 · #694
 
 Agent B · `work/issue-694` from [#693](https://github.com/FazuzuDE/CRESUM/pull/693),

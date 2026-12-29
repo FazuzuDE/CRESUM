@@ -1,5 +1,27 @@
 # CRESUM Decision Log
 
+## 2026-12-29 — Equipment in Gym V11 (#696)
+
+The owner approved all twelve equipment views. The new selector extends
+the paired-weight decision below. Default to equal dumbbells displayed
+together and a 20 kg bar included in the total. Keep per-set evidence,
+let users opt out of remembering exercise choices and never adjust a
+completed row in bulk. Profile and workout entry are in scope. Relative
+strength charts and CSV confirmation remain separate work.
+
+The owner accepted the web comparison for #696. Equipment settings open
+over the profile and cover the tab bar. Keep the shared V11 ruler with
+free adjustment and Save.
+
+## 2026-12-29 — Equal dumbbells and relative strength (C28-05)
+
+The owner approved [all eight views](handoff/VISUAL_GALLERY.md#gym-v11-paired-weight)
+and the working-load to body-mass ratio. One control adjusts both equal
+dumbbells. Default to the pair view. Keep the two comparison series separate.
+An import choice belongs to that file and can vary by exercise. Never use a
+display preference to reinterpret saved weights. This approval covers design
+and behavior. Persistence, implementation and device acceptance remain pending.
+
 ## 2026-12-29 — Raw V11 gym branch notes
 
 Owner approved the CRESUM-Gym-Notes mockups. Keep the existing group,

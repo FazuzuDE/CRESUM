@@ -20,16 +20,17 @@ export function RawSetKeypad({
 }: {
   planCards?: boolean;
   draft: SetValues;
-  fields: (keyof SetValues)[];
+  fields: Exclude<keyof SetValues, 'loadSetup'>[];
   labels: string[];
-  change: (key: keyof SetValues, value: string) => void;
+  change: (key: Exclude<keyof SetValues, 'loadSetup'>, value: string) => void;
   busy: boolean;
 }) {
   const colors = useAppColors(),
     face = useRawFace(planCards);
   const s = useStyles(),
     { locale } = useLocalization();
-  const [field, select] = useState<keyof SetValues>('weight');
+  const [field, select] =
+    useState<Exclude<keyof SetValues, 'loadSetup'>>('weight');
   const [replace, setReplace] = useState(true);
   const decimal = field === 'weight';
   const digit = (key: string) => {
