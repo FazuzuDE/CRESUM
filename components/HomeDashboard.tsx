@@ -375,7 +375,7 @@ function TrainingWeekWidget({
   if (raw)
     return (
       <View style={{ gap: spacing.sm }}>
-        <View style={s.heroTop}>
+        <View style={[s.heroTop, { flexWrap: 'wrap', rowGap: spacing.xxs }]}>
           <Text
             accessibilityRole="header"
             numberOfLines={preview ? 1 : undefined}
@@ -399,7 +399,10 @@ function TrainingWeekWidget({
             />
           )}
         </View>
-        <View style={s.weekDays} testID="home-week-days">
+        <View
+          style={[s.weekDays, { alignSelf: 'stretch' }]}
+          testID="home-week-days"
+        >
           {week.days.map((day) => {
             const ink = day.isToday ? colors.background : colors.textPrimary;
             return (
@@ -423,7 +426,7 @@ function TrainingWeekWidget({
                 style={[
                   s.weekDay,
                   {
-                    paddingVertical: spacing.sm,
+                    paddingVertical: preview ? spacing.xxs : spacing.sm,
                     justifyContent: 'flex-start',
                     gap: spacing.xxs,
                     borderRadius: 10,

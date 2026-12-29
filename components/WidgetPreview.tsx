@@ -151,6 +151,16 @@ export function WidgetPreview<Id extends string>({
     () => previewGrid(layout, boardWidth, gap, raw),
     [layout, boardWidth, gap, raw],
   );
+  const pending = useRef<{
+    id: string;
+    x: number;
+    y: number;
+    timer: ReturnType<typeof setTimeout>;
+  } | null>(null);
+  const cancelHold = useCallback(() => {
+    if (pending.current) clearTimeout(pending.current.timer);
+    pending.current = null;
+  }, []);
   const drag = useRef<Drag | null>(null);
   const rects = useRef(new Map<string, LayoutRectangle>());
   const motion = useRef(new Map<string, TileMotion>());
@@ -184,12 +194,13 @@ export function WidgetPreview<Id extends string>({
       : definitions.find((def) => def.id === w.id)!.supportedSizes;
   };
   const finish = useCallback(() => {
+    cancelHold();
     if (!drag.current) return;
     drag.current = null;
     scroll?.stop();
     lock(false);
     setHint(undefined);
-  }, [lock, scroll]);
+  }, [cancelHold, lock, scroll]);
   useLayoutEffect(() => {
     finish();
   }, [layout, boardWidth, rtl, disabled, finish]);
@@ -199,13 +210,14 @@ export function WidgetPreview<Id extends string>({
     });
     return () => {
       subscription.remove();
+      cancelHold();
       if (drag.current) {
         drag.current = null;
         scroll?.stop();
         lock(false);
       }
     };
-  }, [finish, lock, scroll]);
+  }, [cancelHold, finish, lock, scroll]);
   function target(d: Drag) {
     const dx = d.finger.x - d.x,
       dy = d.finger.y - d.y + d.offset;
@@ -320,53 +332,79 @@ export function WidgetPreview<Id extends string>({
               ]
             : StyleSheet.absoluteFill
         }
-        onStartShouldSetResponder={() => !disabled && !drag.current}
+        onStartShouldSetResponder={() =>
+          !disabled && !drag.current && !pending.current
+        }
         onResponderGrant={(e) => {
-          if (disabled || drag.current) return;
-          // A reorder can change only x/y. Some renderers only emit
-          // onLayout for a size change. Freeze the actual grid at pickup.
-          const snapshot = new Map(rects.current);
-          if (raw)
-            grid.frames.forEach((f, i) => {
-              if (f)
-                snapshot.set(layout.widgets[i].id, {
-                  ...f,
-                  x: rtl ? boardWidth - f.width - f.x : f.x,
-                });
-            });
-          const rect = snapshot.get(item.id);
-          if (!rect) return;
-          const tile = motion.current.get(item.id);
-          if (!tile) return;
-          const initial = { index, resize, target: index };
-          drag.current = {
-            id: item.id,
-            index,
-            resize,
-            finger: { x: e.nativeEvent.pageX, y: e.nativeEvent.pageY },
-            offset: 0,
-            scrolling: false,
-            origin: tile.start(),
-            hint: initial,
-            rect,
-            rects: snapshot,
-            x: e.nativeEvent.pageX,
-            y: e.nativeEvent.pageY,
+          if (disabled || drag.current || pending.current) return;
+          const { pageX: x, pageY: y } = e.nativeEvent;
+          const begin = () => {
+            // A reorder can change only x/y. Some renderers only emit
+            // onLayout for a size change. Freeze the actual grid at pickup.
+            const snapshot = new Map(rects.current);
+            if (raw)
+              grid.frames.forEach((f, i) => {
+                if (f)
+                  snapshot.set(layout.widgets[i].id, {
+                    ...f,
+                    x: rtl ? boardWidth - f.width - f.x : f.x,
+                  });
+              });
+            const rect = snapshot.get(item.id);
+            if (!rect) return;
+            const tile = motion.current.get(item.id);
+            if (!tile) return;
+            const initial = { index, resize, target: index };
+            drag.current = {
+              id: item.id,
+              index,
+              resize,
+              finger: { x, y },
+              offset: 0,
+              scrolling: false,
+              origin: tile.start(),
+              hint: initial,
+              rect,
+              rects: snapshot,
+              x,
+              y,
+            };
+            if (raw) {
+              markResized(undefined);
+              void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(
+                () => {},
+              );
+            }
+            lock(true);
+            setHint(initial);
           };
-          if (raw) {
-            markResized(undefined);
-            void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(
-              () => {},
-            );
+          if (!raw || resize) {
+            begin();
+            return;
           }
-          lock(true);
-          setHint(initial);
+          const timer = setTimeout(() => {
+            if (pending.current?.timer !== timer) return;
+            pending.current = null;
+            begin();
+          }, 450);
+          pending.current = { id: item.id, x, y, timer };
         }}
-        onResponderTerminationRequest={() => false}
+        onResponderTerminationRequest={() => !drag.current}
         onResponderTerminate={() => {
-          if (drag.current?.id === item.id) finish();
+          if (pending.current?.id === item.id || drag.current?.id === item.id)
+            finish();
         }}
         onResponderMove={(e) => {
+          const hold = pending.current;
+          if (hold?.id === item.id) {
+            const { pageX, pageY, touches } = e.nativeEvent;
+            if (
+              touches?.length > 1 ||
+              Math.hypot(pageX - hold.x, pageY - hold.y) >= 8
+            )
+              cancelHold();
+            return;
+          }
           const d = drag.current;
           if (!d || d.id !== item.id || d.resize !== resize) return;
           d.finger = { x: e.nativeEvent.pageX, y: e.nativeEvent.pageY };
@@ -392,6 +430,19 @@ export function WidgetPreview<Id extends string>({
           follow(d);
         }}
         onResponderRelease={(e) => {
+          const hold = pending.current;
+          if (hold?.id === item.id) {
+            cancelHold();
+            if (
+              !disabled &&
+              Math.hypot(
+                e.nativeEvent.pageX - hold.x,
+                e.nativeEvent.pageY - hold.y,
+              ) < 8
+            )
+              select(item.id);
+            return;
+          }
           const d = drag.current;
           if (!d || d.id !== item.id || d.resize !== resize) return;
           d.finger = { x: e.nativeEvent.pageX, y: e.nativeEvent.pageY };

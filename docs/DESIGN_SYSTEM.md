@@ -3493,3 +3493,12 @@ the rule again after content or viewport changes. Profile's exercise character
 screen fits both full-height figures and both choices above the dock without
 vertical scrolling. Use one title and one brief explanation. Keep the chosen
 figure at full brightness and dim the other; do not draw a selection outline.
+
+## 2026-12-29 — Raw Home and tab motion
+
+Raw widget editing reserves a short tap for inspection. Allow scrolling before
+a 450 ms hold. Cancel pickup at 8 pt of movement. Haptics and scroll locking
+belong to pickup. Keep the explicit resize control separate. Full-width Home
+week and template content should scroll with the page. Preserve custom spacing.
+Raw tab surfaces share one horizontal translation timeline in both directions.
+Keep the dock geometry, RTL direction and reduced-motion behavior intact.

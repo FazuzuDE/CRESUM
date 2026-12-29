@@ -2031,3 +2031,12 @@ recurring weekday selection with no days initially selected. Confirm exactly
 three days or skip to accept the selected program without scheduled dates.
 Both paths return to Home with a dismissible welcome dialog. Workout 1 is scheduled on the first selected day on or after today.
 The existing manual route is available before picking a program.
+
+## 2026-12-29 — Approved workout and gym direction (pending implementation)
+
+Separate reusable templates, one-off preparation, machine settings and logged
+history. A template owns planned sets. A gym machine owns its weight choices.
+Reuse the same editor from the profile and exercise. Keep a no-gym option,
+stable identifiers across renames and an explicit save. The catalog should
+return to the same search and position after adding to a named template.
+Offer save or confirmed discard on a dirty exit. Preserve existing history.
