@@ -574,7 +574,11 @@ export class WorkoutStore {
       if (plan.setTypeRestSeconds)
         activeWorkout.setTypeRestSeconds = plan.setTypeRestSeconds;
     }
-    if (!allowEmpty && !activeWorkout.exercises.length)
+    if (
+      !allowEmpty &&
+      !activeWorkout.exercises.length &&
+      !activeWorkout.pendingSlots?.length
+    )
       throw new Error('This template has no available exercises.');
     const gym = data.gyms?.profiles.find(
       ({ id }) => id === data.gyms?.selectedId,

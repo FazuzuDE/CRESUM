@@ -1,3 +1,4 @@
+import type { WorkoutSlot } from './workout-slot';
 import type { WorkoutTimeContext } from './workout-time';
 import type { DeloadWeek } from './training-programs/deload';
 import type { ProgramPhaseSnapshot } from './training-programs/model';
@@ -75,6 +76,7 @@ export type ExerciseGroupSnapshot = {
 export type PlannedSet = { id: string; weight?: string; reps?: string };
 
 export type WorkoutExercise = {
+  plannedSlot?: WorkoutSlot;
   cardio?: CardioTimer;
   exerciseGroup?: ExerciseGroupSnapshot;
   id: string;
@@ -114,6 +116,8 @@ export const isSessionEffort = (value: unknown): value is number =>
   value <= 10;
 
 export type WorkoutSession = {
+  pendingSlots?: WorkoutSlot[];
+  slotInventory?: EquipmentId[];
   coverId?: string;
   gym?: GymProfile;
   deload?: DeloadWeek;
@@ -139,6 +143,7 @@ export type WorkoutSession = {
 
 export type PlanOrigin = { publicationId: string; version: number };
 export type WorkoutTemplate = {
+  slots?: WorkoutSlot[];
   coverId?: string;
   origin?: PlanOrigin;
   id: string;

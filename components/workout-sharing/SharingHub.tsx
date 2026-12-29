@@ -1,3 +1,5 @@
+import { withWorkoutSlots } from '@/lib/workout-slot';
+import { slotLabel } from '@/lib/i18n/slot-label';
 import {
   createThemedStyles,
   useAppColors,
@@ -154,7 +156,7 @@ export function SharingHub({
   let savedPlan: ReturnType<typeof exportSharedPlan> | undefined;
   if (template) {
     try {
-      savedPlan = exportSharedPlan(template, true);
+      savedPlan = exportSharedPlan({ ...template, slots: undefined }, true);
     } catch {
       /* Unsupported legacy catalog entries remain editable through existing management. */
     }
@@ -267,59 +269,52 @@ export function SharingHub({
               ? catalogLabel(locale, 'template', template.id, template.name)
               : template.name}
           </Text>
-          {savedPlan?.exercises.map((e) => (
-            <Swipeable
-              key={e.exerciseId}
-              block={
-                rtl || openSwipeId === e.exerciseId ? backGesture : undefined
-              }
-              simultaneousWith={
-                !rtl && openSwipeId !== e.exerciseId ? backGesture : undefined
-              }
-              onSwipeableWillOpen={() => setOpenSwipeId(e.exerciseId)}
-              onSwipeableClose={() =>
-                setOpenSwipeId((current) =>
-                  current === e.exerciseId ? undefined : current,
-                )
-              }
-              enabled={!!canEdit && !busy}
-              overshootRight={false}
-              renderRightActions={() => (
-                <AppButton
-                  title={t('templates.edit')}
-                  accessibilityLabel={t('templates.editNamed', {
-                    name: catalogLabel(
-                      locale,
-                      'exercise',
-                      e.exerciseId,
-                      findExercise(e.exerciseId)?.name ?? e.exerciseId,
-                    ),
-                  })}
-                  disabled={busy}
-                  onPress={() => {
-                    setAdding(false);
-                    setEditingExercise(e.exerciseId);
-                    setEditing(true);
-                  }}
-                />
-              )}
-            >
-              <View style={s.card}>
-                <View style={s.exerciseHeader}>
-                  <Text style={[s.name, s.start]}>
-                    {catalogLabel(
-                      locale,
-                      'exercise',
-                      e.exerciseId,
-                      findExercise(e.exerciseId)?.name ?? e.exerciseId,
-                    )}
-                  </Text>
-                  {canEdit ? (
-                    <Pressable
-                      style={s.more}
-                      accessibilityRole="button"
-                      accessibilityState={{ disabled: busy }}
-                      accessibilityLabel={t('templates.more', {
+          {canEdit ? (
+            <AppButton
+              title={t('editor.edit')}
+              secondary
+              disabled={busy}
+              onPress={() => {
+                setAdding(false);
+                setEditingExercise(undefined);
+                setEditing(true);
+              }}
+            />
+          ) : null}
+          {withWorkoutSlots(
+            template.slots,
+            savedPlan?.exercises.map((e) => ({
+              exerciseGroup: template.plannedExercises?.find(
+                (row) => row.exerciseId === e.exerciseId,
+              )?.exerciseGroup,
+            })) ?? [],
+            (index) => {
+              const e = savedPlan!.exercises[index];
+              return (
+                <Swipeable
+                  key={e.exerciseId}
+                  block={
+                    rtl || openSwipeId === e.exerciseId
+                      ? backGesture
+                      : undefined
+                  }
+                  simultaneousWith={
+                    !rtl && openSwipeId !== e.exerciseId
+                      ? backGesture
+                      : undefined
+                  }
+                  onSwipeableWillOpen={() => setOpenSwipeId(e.exerciseId)}
+                  onSwipeableClose={() =>
+                    setOpenSwipeId((current) =>
+                      current === e.exerciseId ? undefined : current,
+                    )
+                  }
+                  enabled={!!canEdit && !busy}
+                  overshootRight={false}
+                  renderRightActions={() => (
+                    <AppButton
+                      title={t('templates.edit')}
+                      accessibilityLabel={t('templates.editNamed', {
                         name: catalogLabel(
                           locale,
                           'exercise',
@@ -333,43 +328,83 @@ export function SharingHub({
                         setEditingExercise(e.exerciseId);
                         setEditing(true);
                       }}
-                    >
-                      <Ionicons
-                        name="ellipsis-horizontal"
-                        size={24}
-                        color={colors.primary}
-                        accessible={false}
-                      />
-                    </Pressable>
-                  ) : null}
-                </View>
-                <Text style={s.copy}>
-                  {t('sharing.sets', { count: e.sets })}
-                </Text>
-                {e.target ? (
-                  <Text style={s.copy}>
-                    {t('sharing.targetRange', {
-                      min: e.target.repMin,
-                      max: e.target.repMax,
-                      restMin: e.target.restMin,
-                      restMax: e.target.restMax,
-                    })}
-                  </Text>
-                ) : null}
-                {e.target?.perSide ? (
-                  <Text style={s.copy}>{t('sharing.perSide')}</Text>
-                ) : null}
-                {e.weightKg !== undefined ? (
-                  <Text style={s.copy}>
-                    {t('sharing.weight', {
-                      weight: formatEntryNumber(locale, e.weightKg),
-                    })}
-                  </Text>
-                ) : null}
-              </View>
-            </Swipeable>
-          ))}
-          {!savedPlan ? (
+                    />
+                  )}
+                >
+                  <View style={s.card}>
+                    <View style={s.exerciseHeader}>
+                      <Text style={[s.name, s.start]}>
+                        {catalogLabel(
+                          locale,
+                          'exercise',
+                          e.exerciseId,
+                          findExercise(e.exerciseId)?.name ?? e.exerciseId,
+                        )}
+                      </Text>
+                      {canEdit ? (
+                        <Pressable
+                          style={s.more}
+                          accessibilityRole="button"
+                          accessibilityState={{ disabled: busy }}
+                          accessibilityLabel={t('templates.more', {
+                            name: catalogLabel(
+                              locale,
+                              'exercise',
+                              e.exerciseId,
+                              findExercise(e.exerciseId)?.name ?? e.exerciseId,
+                            ),
+                          })}
+                          disabled={busy}
+                          onPress={() => {
+                            setAdding(false);
+                            setEditingExercise(e.exerciseId);
+                            setEditing(true);
+                          }}
+                        >
+                          <Ionicons
+                            name="ellipsis-horizontal"
+                            size={24}
+                            color={colors.primary}
+                            accessible={false}
+                          />
+                        </Pressable>
+                      ) : null}
+                    </View>
+                    <Text style={s.copy}>
+                      {t('sharing.sets', { count: e.sets })}
+                    </Text>
+                    {e.target ? (
+                      <Text style={s.copy}>
+                        {t('sharing.targetRange', {
+                          min: e.target.repMin,
+                          max: e.target.repMax,
+                          restMin: e.target.restMin,
+                          restMax: e.target.restMax,
+                        })}
+                      </Text>
+                    ) : null}
+                    {e.target?.perSide ? (
+                      <Text style={s.copy}>{t('sharing.perSide')}</Text>
+                    ) : null}
+                    {e.weightKg !== undefined ? (
+                      <Text style={s.copy}>
+                        {t('sharing.weight', {
+                          weight: formatEntryNumber(locale, e.weightKg),
+                        })}
+                      </Text>
+                    ) : null}
+                  </View>
+                </Swipeable>
+              );
+            },
+            (item) => (
+              <Text key={item.id} style={s.copy}>
+                {slotLabel(item.intent, locale, t)} · {t('slot.choose')} ·{' '}
+                {t('editor.setCount', { count: item.sets })}
+              </Text>
+            ),
+          )}
+          {!savedPlan && !template.slots?.length ? (
             <Text style={s.copy}>{t('sharing.unavailable')}</Text>
           ) : null}
           {canEdit ? (
@@ -394,7 +429,7 @@ export function SharingHub({
                 title={t(
                   hasActiveWorkout ? 'sharing.continue' : 'sharing.start',
                 )}
-                disabled={busy || !savedPlan}
+                disabled={busy || (!savedPlan && !template.slots?.length)}
                 onPress={() =>
                   hasActiveWorkout ? onContinue() : onStart(template)
                 }
@@ -403,7 +438,7 @@ export function SharingHub({
             <Pressable
               accessibilityRole="button"
               accessibilityLabel={t('sharing.share')}
-              disabled={busy || !savedPlan}
+              disabled={busy || !savedPlan || !!template.slots?.length}
               onPress={() => setScreen('share')}
               style={s.share}
             >

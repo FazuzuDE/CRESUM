@@ -1,3 +1,6 @@
+import { SlotEditor } from './WorkoutSlots';
+import { slotLabel } from '@/lib/i18n/slot-label';
+import { slotBoundary, type WorkoutSlot } from '@/lib/workout-slot';
 import { CoverPicker, storePhoto } from './WorkoutCover';
 import { WeightInput } from './WeightInput';
 import { useWeightUnits } from './WeightUnitsProvider';
@@ -105,6 +108,106 @@ export function TemplateEditor({
   const configurationCache = useRef<Record<string, Configuration>>({});
   const [photo, setPhoto] = useState<string>();
   const [draft, setDraft] = useState(() => createTemplateDraft(template));
+  const [editingSlot, editSlot] = useState<WorkoutSlot>();
+  const newSlot = () =>
+    editSlot({
+      id: '',
+      sets: 3,
+      before: draft.exerciseIds.length,
+      intent: { movement: 'vertical-push' },
+    });
+  const entries = draft.exerciseIds.map((id) => ({
+    exerciseGroup: draft.plannedExercises?.find((e) => e.exerciseId === id)
+      ?.exerciseGroup,
+  }));
+  const slotsAt = (position: number) =>
+    draft.slots
+      ?.filter((item) => slotBoundary(item, entries) === position)
+      .map((slot, ordinal, siblings) => {
+        const name = slotLabel(slot.intent, locale, t);
+        function move(offset: number) {
+          const slots = [...(draft.slots ?? [])];
+          const index = slots.indexOf(slot);
+          const adjacent = siblings[ordinal + offset];
+          if (adjacent) {
+            slots[slots.indexOf(adjacent)] = slot;
+            slots[index] = adjacent;
+          } else {
+            let before = position + offset;
+            while (
+              before >= 0 &&
+              before <= entries.length &&
+              slotBoundary({ ...slot, before }, entries) !== before
+            )
+              before += offset;
+            if (before < 0 || before > entries.length) return;
+            slots.splice(index, 1);
+            const moved = { ...slot, before };
+            // Crossing an exercise places this choice next to it.
+            if (offset > 0) slots.unshift(moved);
+            else slots.push(moved);
+          }
+          setDraft({ ...draft, slots });
+        }
+        return (
+          <View
+            style={[
+              s.exerciseRow,
+              {
+                borderWidth: 1,
+                borderColor: colors.primary,
+                backgroundColor: colors.primaryTint,
+                padding: 10,
+                borderRadius: 12,
+              },
+            ]}
+            key={slot.id}
+          >
+            <Pressable
+              accessibilityRole="button"
+              disabled={disabled}
+              onPress={() => editSlot(slot)}
+              style={s.exerciseCopy}
+            >
+              <Text style={s.exerciseName}>{name}</Text>
+              <Text style={{ color: colors.accentText }}>
+                ◷ {t('slot.choose')} ·{' '}
+                {t('editor.setCount', { count: slot.sets })}
+              </Text>
+            </Pressable>
+            <View style={{ flexDirection: 'row' }}>
+              <IconAction
+                icon="arrow-up"
+                label={t('editor.up', { name })}
+                disabled={disabled || (position === 0 && ordinal === 0)}
+                onPress={() => move(-1)}
+              />
+              <IconAction
+                icon="arrow-down"
+                label={t('editor.down', { name })}
+                disabled={
+                  disabled ||
+                  (position === entries.length &&
+                    ordinal === siblings.length - 1)
+                }
+                onPress={() => move(1)}
+              />
+              <IconAction
+                icon="close"
+                danger
+                label={t('editor.remove', { name })}
+                disabled={disabled}
+                onPress={() =>
+                  setDraft({
+                    ...draft,
+                    slots: draft.slots?.filter((x) => x.id !== slot.id),
+                  })
+                }
+              />
+            </View>
+          </View>
+        );
+      });
   const selectedExercise = draft.exerciseIds.includes(initialExerciseId ?? '')
     ? initialExerciseId
     : undefined;
@@ -193,7 +296,11 @@ export function TemplateEditor({
       return;
     }
     setError('');
-    setStep(draft.exerciseIds.length ? 'composition' : 'library');
+    setStep(
+      draft.exerciseIds.length || draft.slots?.length
+        ? 'composition'
+        : 'library',
+    );
   };
   const selectExercise = (exerciseId: string) => {
     const id = canonicalExerciseId(exerciseId) ?? exerciseId;
@@ -294,7 +401,11 @@ export function TemplateEditor({
     if (step === 'configure')
       setStep(configuration?.editing ? 'composition' : 'library');
     else if (step === 'library')
-      setStep(draft.exerciseIds.length ? 'composition' : 'name');
+      setStep(
+        draft.exerciseIds.length || draft.slots?.length
+          ? 'composition'
+          : 'name',
+      );
     else if (step === 'composition') setStep('name');
   };
   const save = async () => {
@@ -393,6 +504,19 @@ export function TemplateEditor({
               title={t('editor.next')}
               disabled={disabled}
               onPress={nextFromName}
+            />
+            <AppButton
+              secondary
+              title={t('slot.choose')}
+              disabled={disabled}
+              onPress={() => {
+                if (!draft.name.trim()) {
+                  setError('error.editorName');
+                  return;
+                }
+                setError('');
+                newSlot();
+              }}
             />
           </>
         ) : null}
@@ -615,16 +739,17 @@ export function TemplateEditor({
             <Text style={s.heading}>{draft.name.trim()}</Text>
             <Text style={s.secondary}>
               {t('editor.exercises', {
-                count: new Set(
-                  draft.exerciseIds.map(
-                    (id) =>
-                      draft.plannedExercises?.find((e) => e.exerciseId === id)
-                        ?.exerciseGroup?.id ?? id,
-                  ),
-                ).size,
+                count:
+                  new Set(
+                    draft.exerciseIds.map(
+                      (id) =>
+                        draft.plannedExercises?.find((e) => e.exerciseId === id)
+                          ?.exerciseGroup?.id ?? id,
+                    ),
+                  ).size + (draft.slots?.length ?? 0),
               })}
             </Text>
-            {draft.exerciseIds.map((id, index) => {
+            {draft.exerciseIds.flatMap((id, index) => {
               const exercise = findExercise(id);
               const label = exercise
                 ? catalogLabel(locale, 'exercise', id, exercise.name)
@@ -632,7 +757,8 @@ export function TemplateEditor({
               const planned = draft.plannedExercises?.find(
                 (item) => item.exerciseId === id,
               );
-              return (
+              return [
+                ...(slotsAt(index) ?? []),
                 <View key={`${id}-${index}`} style={s.exerciseRow}>
                   <View style={s.exerciseCopy}>
                     {planned?.exerciseGroup &&
@@ -733,9 +859,16 @@ export function TemplateEditor({
                       }}
                     />
                   </View>
-                </View>
-              );
+                </View>,
+              ];
             })}
+            {slotsAt(entries.length)}
+            <AppButton
+              title={t('slot.choose')}
+              secondary
+              disabled={disabled}
+              onPress={newSlot}
+            />
             {error ? (
               <Text accessibilityRole="alert" style={s.error}>
                 {t(error)}
@@ -807,6 +940,23 @@ export function TemplateEditor({
         }
       />
       {configuringFromLibrary ? null : editorContent}
+      {editingSlot ? (
+        <SlotEditor
+          slot={editingSlot}
+          close={() => editSlot(undefined)}
+          save={(slot) => {
+            setDraft((current) => ({
+              ...current,
+              slots: editingSlot.id
+                ? current.slots?.map((x) => (x.id === slot.id ? slot : x))
+                : [...(current.slots ?? []), slot],
+            }));
+            editSlot(undefined);
+            setError('');
+            setStep('composition');
+          }}
+        />
+      ) : null}
     </>
   );
 }

@@ -1,3 +1,5 @@
+import { slotLabel } from '@/lib/i18n/slot-label';
+import { slotBoundary, withWorkoutSlots } from '@/lib/workout-slot';
 import { GymProgression } from './GymProgression';
 import type { PlateSetup } from '@/lib/plate-calculator';
 import { useEffect, useRef, useState, type ComponentRef } from 'react';
@@ -51,18 +53,34 @@ export function GymHeader({
   session,
   elapsed,
   overview,
+  picking,
   exercises,
   focus,
 }: {
   session: WorkoutSession;
   elapsed: string;
   overview: () => void;
+  picking?: string;
   exercises: () => void;
   focus?: () => void;
 }) {
   const s = useStyles(),
     c = useAppColors(),
     { t } = useLocalization();
+  const segments = withWorkoutSlots(
+    session.pendingSlots,
+    session.exercises,
+    (i) => {
+      const e = session.exercises[i];
+      return {
+        id: e.id,
+        lit:
+          (!picking && i === session.currentExerciseIndex) ||
+          e.sets.some(isSetComplete),
+      };
+    },
+    (slot) => ({ id: 'slot-' + slot.id, lit: slot.id === picking }),
+  );
   return (
     <View style={s.header}>
       <View style={s.row}>
@@ -97,19 +115,10 @@ export function GymHeader({
         </Pressable>
       </View>
       <View style={{ flexDirection: 'row', gap: 4 }}>
-        {session.exercises.map((e, i) => (
+        {segments.map(({ id, lit }) => (
           <View
-            key={e.id}
-            style={[
-              s.line,
-              {
-                backgroundColor:
-                  i === session.currentExerciseIndex ||
-                  e.sets.some(isSetComplete)
-                    ? c.primary
-                    : c.separator,
-              },
-            ]}
+            key={id}
+            style={[s.line, { backgroundColor: lit ? c.primary : c.separator }]}
           />
         ))}
       </View>
@@ -449,8 +458,19 @@ export function RawGym({
         <View style={s.fill}>
           <Text style={s.small}>
             {t('raw.exercise').toLocaleUpperCase()}{' '}
-            {formatNumber(locale, i + 1)} /{' '}
-            {formatNumber(locale, session.exercises.length)}
+            {formatNumber(
+              locale,
+              i +
+                1 +
+                (session.pendingSlots?.filter(
+                  (q) => slotBoundary(q, session.exercises) <= i,
+                ).length ?? 0),
+            )}{' '}
+            /{' '}
+            {formatNumber(
+              locale,
+              session.exercises.length + (session.pendingSlots?.length ?? 0),
+            )}
           </Text>
           <Text
             style={[
@@ -462,6 +482,11 @@ export function RawGym({
           >
             {workoutExerciseLabel(locale, e)}
           </Text>
+          {e.plannedSlot ? (
+            <Text style={s.muted}>
+              {t('gym.plan')} · {slotLabel(e.plannedSlot.intent, locale, t)}
+            </Text>
+          ) : null}
           <Text style={s.muted}>
             {e.libraryId === 'machine-shoulder-press'
               ? t('muscle.group.shoulders')

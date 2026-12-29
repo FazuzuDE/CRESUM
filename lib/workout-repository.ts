@@ -1,3 +1,10 @@
+import {
+  structuredSlot,
+  validSlot,
+  validSlots,
+  copySlots,
+  validSlotInventory,
+} from './workout-slot';
 import { coverFields } from './workout-cover';
 import { isDeloadWeek } from './training-programs/deload';
 import { csvSourceWorkoutId } from './workout-snapshot-id';
@@ -101,6 +108,7 @@ function template(value: unknown): WorkoutTemplate {
     !object(value) ||
     !string(value.id) ||
     !string(value.name) ||
+    !validSlots(value.slots) ||
     !Array.isArray(value.exerciseIds) ||
     !value.exerciseIds.every(string)
   )
@@ -148,6 +156,7 @@ function template(value: unknown): WorkoutTemplate {
     name: value.name,
     ...(value.origin === undefined ? {} : { origin: { ...value.origin } }),
     exerciseIds,
+    ...copySlots(value.slots),
     ...(plannedExercises === undefined ? {} : { plannedExercises }),
   };
 }
@@ -235,6 +244,16 @@ function session(
         value.restEndsAt !== undefined))
   )
     return invalid();
+  const pending = value.pendingSlots,
+    inventory = value.slotInventory;
+  if (
+    !validSlots(pending) ||
+    (kind === 'history' &&
+      (pending !== undefined || inventory !== undefined)) ||
+    (inventory !== undefined && !validSlotInventory(inventory))
+  )
+    return invalid();
+  const slotIds = new Set(pending?.map((s) => s.id));
   const exercises = value.exercises.map((exercise) => {
     if (
       !object(exercise) ||
@@ -252,6 +271,18 @@ function session(
       !Array.isArray(exercise.sets)
     )
       return invalid();
+    const intent = exercise.plannedSlot;
+    if (intent !== undefined) {
+      if (
+        !validSlot(intent) ||
+        slotIds.has(intent.id) ||
+        exercise.cardio ||
+        exercise.exerciseGroup ||
+        exercise.alternativeTo
+      )
+        return invalid();
+      slotIds.add(intent.id);
+    }
     const { alternativeTo, originalPrescription, cardio } = exercise;
     const libraryId = string(exercise.libraryId)
       ? exercise.libraryId
@@ -296,6 +327,7 @@ function session(
       id: exercise.id,
       ...(cardio === undefined ? {} : { cardio: { ...cardio } }),
       libraryId,
+      ...(intent ? { plannedSlot: structuredSlot(intent) } : {}),
       name: exercise.name,
       muscle: exercise.muscle,
       ...(alternativeTo === undefined ? {} : { alternativeTo }),
@@ -414,6 +446,8 @@ function session(
   const slot = value.programSlot as ProgramSlotContext | undefined;
   return {
     id: value.id,
+    ...(pending?.length ? { pendingSlots: pending.map(structuredSlot) } : {}),
+    ...(inventory ? { slotInventory: inventory.slice() } : {}),
     ...(gym === undefined ? {} : { gym }),
     ...(deload === undefined ? {} : { deload }),
     ...(slot && {

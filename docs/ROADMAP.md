@@ -1,5 +1,13 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-29 — C28-04 · Choose at the gym (#692)
+
+[Smart progression](https://github.com/FazuzuDE/CRESUM/pull/691) reached develop.
+[Choose at the gym](https://github.com/FazuzuDE/CRESUM/issues/692) connects
+the template editor to explicit Library selection during training. Check
+[Gym V11](handoff/VISUAL_GALLERY.md#gym-v11-planned-choice) on iOS and Android,
+including recovery, small screens and accessible text. C28-05 remains research.
+
 ## 2026-12-29 — C28-03 Gym V11 progression (#690)
 
 The [evidence selector](https://github.com/FazuzuDE/CRESUM/pull/689) now

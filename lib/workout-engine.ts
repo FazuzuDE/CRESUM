@@ -1,3 +1,8 @@
+import {
+  confirmSlotChoice,
+  slotBoundary,
+  type WorkoutSlot,
+} from './workout-slot';
 import { coverFields } from './workout-cover';
 import { captureWorkoutTime } from './workout-time';
 import { workoutFragmentId } from './workout-fragment-id';
@@ -121,6 +126,7 @@ export const startWorkout = (
   id: idFactory(),
   ...coverFields(template.coverId),
   templateId: template.id,
+  ...(template.slots?.length ? { pendingSlots: clone(template.slots) } : {}),
   name: template.name,
   startedAt: now,
   startTimeContext: captureWorkoutTime(now),
@@ -327,7 +333,10 @@ export const toggleSet = (
     next.exercises[exerciseIndex].sets.every(isSetComplete);
   const followingIndex =
     supersetNext?.exerciseIndex ??
-    (exerciseComplete
+    (exerciseComplete &&
+    !next.pendingSlots?.some(
+      (slot) => slotBoundary(slot, next.exercises) === exerciseIndex + 1,
+    )
       ? nextIncompleteExerciseIndex(next, exerciseIndex)
       : undefined);
   if (followingIndex !== undefined) next.currentExerciseIndex = followingIndex;
@@ -436,6 +445,13 @@ export function removeWorkoutExercises(
     restEndsAt:
       current && ids.includes(current.id) ? undefined : session.restEndsAt,
   };
+  if (session.pendingSlots)
+    active.pendingSlots = session.pendingSlots.map((slot) => ({
+      ...slot,
+      before: session.exercises
+        .slice(0, slotBoundary(slot, session.exercises))
+        .filter((row) => !ids.includes(row.id)).length,
+    }));
   if (active.supersets) {
     const retained = active.supersets.filter(({ exerciseIds }) =>
       exerciseIds.every((id) => !ids.includes(id)),
@@ -501,6 +517,7 @@ export function canReplaceWorkoutExercise(
   return (
     session.finishedAt === undefined &&
     session.templateId !== 'ad-hoc' &&
+    !exercise.plannedSlot &&
     !exercise.exerciseGroup &&
     !exercise.cardio &&
     exercise.sets.some((set) => !isSetComplete(set)) &&
@@ -832,6 +849,7 @@ export const workoutIsComplete = (
   session: WorkoutSession,
   now = Date.now(),
 ): boolean =>
+  !session.pendingSlots?.length &&
   hasWorkoutResults(session, now) &&
   completedSetCount(session) === totalSetCount(session);
 
@@ -852,6 +870,8 @@ export const finishWorkout = (
     );
   }
   const completed = { ...session };
+  delete completed.pendingSlots;
+  delete completed.slotInventory;
   delete completed.baseRestSeconds;
   delete completed.setTypeRestSeconds;
   delete completed.restTrackingSetId;
@@ -908,3 +928,70 @@ export const finishWorkout = (
     }),
   };
 };
+
+export function resolveWorkoutSlot(
+  session: WorkoutSession,
+  selection: { sessionId: string; slot: WorkoutSlot; libraryId: string },
+  free?: readonly import('./exercise-taxonomy').EquipmentId[],
+  idFactory: IdFactory = defaultIdFactory,
+) {
+  const pending = session.pendingSlots ?? [];
+  const choice = confirmSlotChoice(session, pending, selection, []);
+  if (!choice) return session;
+  if (free) {
+    const inventory = session.slotInventory ?? session.gym?.equipment ?? [];
+    const available = inventory.filter((id) => free.includes(id));
+    if (
+      !confirmSlotChoice(
+        { ...session, slotInventory: available },
+        pending,
+        selection,
+        [],
+      )
+    )
+      return session;
+  }
+  const slotIndex = pending.findIndex((s) => s.id === choice.slot.id);
+  const index = slotBoundary(choice.slot, session.exercises);
+  const exercise = createExercise(
+    findExercise(choice.planned.exerciseId)!,
+    idFactory,
+    choice.planned,
+  );
+  // The Gym V11 draft starts at eight repetitions. Split-side entries
+  // stay blank until both sides are entered explicitly.
+  for (const set of exercise.sets)
+    if (set.otherSideReps === undefined) set.reps = '8';
+  exercise.plannedSlot = {
+    id: choice.slot.id,
+    sets: choice.slot.sets,
+    intent: choice.slot.intent,
+  };
+  const exercises = session.exercises.slice();
+  exercises.splice(index, 0, exercise);
+  const remaining = pending.flatMap((s, i) => {
+    if (i === slotIndex) return [];
+    const before = slotBoundary(s, session.exercises);
+    return [
+      {
+        ...s,
+        before:
+          before > index || (before === index && i > slotIndex)
+            ? before + 1
+            : before,
+      },
+    ];
+  });
+  const next = {
+    ...session,
+    exercises,
+    currentExerciseIndex: index,
+    restTrackingSetId: undefined,
+  };
+  if (remaining.length) next.pendingSlots = remaining;
+  else {
+    delete next.pendingSlots;
+    delete next.slotInventory;
+  }
+  return next;
+}

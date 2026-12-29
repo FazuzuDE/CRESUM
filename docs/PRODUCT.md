@@ -1,5 +1,25 @@
 # CRESUM — Product Definition
 
+## Choose at the gym (#692)
+
+In My workouts, enter a name or edit an existing plan. Choose a movement
+or a primary muscle, set the number of sets and place the row between
+exercises. A plan may consist entirely of these choices. It can be copied
+and edited locally. Sharing requires concrete exercises.
+
+In Gym, open the row in the plan or continue to it from the previous station.
+Check equipment edits this session's list only. Free equipment lets the
+user mark a subset for the open chooser. Reset removes the filter.
+Choose later leaves the row pending. There is no live occupancy feed.
+Show eligible options and open the Library with the same constraints.
+Start sets confirms the exact selected variant. Preserve the plan, history,
+and completed sets on other rows. A new single-counter draft starts at eight
+reps with no invented load. Split sides require explicit entry.
+
+Pending sets appear in finish review as work left. Only recorded results
+can be saved. A finished exercise retains its original intent and its
+performed Library ID. Discard temporary equipment data on completion.
+
 ## 2026-12-29 — Smart progression in Raw Gym V11 (#690)
 
 In Profile → My workouts → Set settings, select individual plans and save.

@@ -597,7 +597,8 @@ function WorkoutTemplatesWidget({
         const { template, availableCount } = details;
         const name = workoutTemplateLabel(t, locale, template, assignment);
         const { count, preview } = templatePresentation(details, t, locale);
-        const canStart = !activeWorkout && availableCount > 0;
+        const canStart =
+          !activeWorkout && (availableCount > 0 || !!template.slots?.length);
         return (
           <GlassCard key={template.id}>
             <View style={s.quick}>

@@ -1,5 +1,16 @@
 # CRESUM Design System v1.0
 
+## Choose at the gym · V11 (#692)
+
+The editor uses a dismissible bottom sheet with movement and muscle tabs,
+a selector and a set counter. Use the existing Gym header, plan position,
+Library artwork, three eligible radio rows and a dock-aware primary action.
+Selection alone never starts a set. Keep Free equipment adjacent to the
+gym row. Offer Check equipment and Choose later when no option qualifies.
+Show the original intent below the chosen exercise in V11. Retain the
+existing timer and whole-row tap to edit a recorded set.
+[Visual record](handoff/VISUAL_GALLERY.md#gym-v11-planned-choice).
+
 ## Smart progression · Raw V11 (#690)
 
 Keep the existing set grid, tap-to-reopen, gestures and footer. Place a single

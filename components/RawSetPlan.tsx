@@ -1,3 +1,5 @@
+import { withWorkoutSlots } from '@/lib/workout-slot';
+import { slotLabel } from '@/lib/i18n/slot-label';
 import { popupInset } from './popupLayout';
 import { useRef, useState, type ReactNode, type ComponentRef } from 'react';
 import {
@@ -104,6 +106,7 @@ export function RawSetPlan({
   onAdd,
   onRemove,
   onStart,
+  onPickSlot,
   exerciseRestSeconds,
   stepControls,
   dialog,
@@ -120,6 +123,7 @@ export function RawSetPlan({
   onAdd: () => void;
   onRemove?: (entries: WorkoutExercise[], name: string) => void;
   onStart?: () => void;
+  onPickSlot?: (slotId: string) => void;
   exerciseRestSeconds?: Readonly<Record<string, number>>;
   stepControls?: ReactNode;
   dialog: ReactNode;
@@ -295,75 +299,104 @@ export function RawSetPlan({
               <Icon name="add" size={22} color={c.primary} />
               <Text style={s.link}>{t('setPlan.add')}</Text>
             </Pressable>
-            {groups.map((g, i) => {
-              const items = g.indices.map((j) => session.exercises[j]),
-                first = items[0],
-                selected = g.indices.includes(session.currentExerciseIndex);
-              const name = first.exerciseGroup
-                ? g.name
-                : workoutExerciseLabel(locale, first);
-              return (
-                <WorkoutListRow
-                  key={first.id}
-                  {...row(first.id, i)}
-                  label={name}
-                  selected={selected}
-                  onPress={() => {
-                    if (!selected)
-                      update((current) => {
-                        const at = current.exercises.findIndex(
-                          (x) => x.id === first.id,
-                        );
-                        return current.id === session.id && at >= 0
-                          ? setCurrentExercise(current, at)
-                          : current;
-                      });
-                    if (first.cardio) onClose();
-                    else showMachines(false);
-                  }}
-                  canMove={(to) => to !== i && !!groups[to]}
-                  onMove={(to) =>
-                    update((current) =>
-                      moveWorkoutStation(current, {
-                        sessionId: session.id,
-                        exerciseId: first.id,
-                        order,
-                        targetIndex: to,
-                      }),
-                    )
+            {withWorkoutSlots<ReactNode>(
+              session.pendingSlots,
+              session.exercises,
+              (index) => {
+                const i = groups.findIndex((g) => g.indices[0] === index);
+                if (i < 0) return null;
+                const g = groups[i];
+                const items = g.indices.map((j) => session.exercises[j]),
+                  first = items[0],
+                  selected = g.indices.includes(session.currentExerciseIndex);
+                const name = first.exerciseGroup
+                  ? g.name
+                  : workoutExerciseLabel(locale, first);
+                return (
+                  <WorkoutListRow
+                    key={first.id}
+                    {...row(first.id, i)}
+                    label={name}
+                    selected={selected}
+                    onPress={() => {
+                      if (!selected)
+                        update((current) => {
+                          const at = current.exercises.findIndex(
+                            (x) => x.id === first.id,
+                          );
+                          return current.id === session.id && at >= 0
+                            ? setCurrentExercise(current, at)
+                            : current;
+                        });
+                      if (first.cardio) onClose();
+                      else showMachines(false);
+                    }}
+                    canMove={(to) => to !== i && !!groups[to]}
+                    onMove={(to) =>
+                      update((current) =>
+                        moveWorkoutStation(current, {
+                          sessionId: session.id,
+                          exerciseId: first.id,
+                          order,
+                          targetIndex: to,
+                        }),
+                      )
+                    }
+                    opensConfirmation={
+                      !!onRemove && !onStart && items.some(hasExerciseProgress)
+                    }
+                    onDelete={
+                      onRemove ? () => onRemove(items, name) : undefined
+                    }
+                  >
+                    <View style={s.art}>
+                      <PlanArtwork exercise={first.libraryId} size={56} />
+                    </View>
+                    <View style={s.fill}>
+                      <Text
+                        style={[s.machine, face, selected && s.accent]}
+                        numberOfLines={2}
+                        adjustsFontSizeToFit
+                      >
+                        {name}
+                      </Text>
+                      <Text style={s.small} numberOfLines={1}>
+                        {workoutMuscleLabel(locale, first.muscle)}
+                      </Text>
+                    </View>
+                    {selected ? (
+                      <Icon
+                        name="checkmark-circle"
+                        size={25}
+                        color={c.primary}
+                      />
+                    ) : (
+                      <Icon
+                        name="ellipse-outline"
+                        size={25}
+                        color={c.textSecondary}
+                      />
+                    )}
+                  </WorkoutListRow>
+                );
+              },
+              (slot) => (
+                <AppButton
+                  key={slot.id}
+                  presentation="settings"
+                  title={slotLabel(slot.intent, locale, t)}
+                  detail={
+                    t('slot.choose') +
+                    ' · ' +
+                    t('editor.setCount', { count: slot.sets })
                   }
-                  opensConfirmation={
-                    !!onRemove && !onStart && items.some(hasExerciseProgress)
-                  }
-                  onDelete={onRemove ? () => onRemove(items, name) : undefined}
-                >
-                  <View style={s.art}>
-                    <PlanArtwork exercise={first.libraryId} size={56} />
-                  </View>
-                  <View style={s.fill}>
-                    <Text
-                      style={[s.machine, face, selected && s.accent]}
-                      numberOfLines={2}
-                      adjustsFontSizeToFit
-                    >
-                      {name}
-                    </Text>
-                    <Text style={s.small} numberOfLines={1}>
-                      {workoutMuscleLabel(locale, first.muscle)}
-                    </Text>
-                  </View>
-                  {selected ? (
-                    <Icon name="checkmark-circle" size={25} color={c.primary} />
-                  ) : (
-                    <Icon
-                      name="ellipse-outline"
-                      size={25}
-                      color={c.textSecondary}
-                    />
-                  )}
-                </WorkoutListRow>
-              );
-            })}
+                  icon="time-outline"
+                  forward
+                  disabled={blocked || held || !onPickSlot}
+                  onPress={() => onPickSlot?.(slot.id)}
+                />
+              ),
+            )}
             {groups.length ? (
               <Text style={s.small}>{t('workout.dragHint')}</Text>
             ) : null}

@@ -10,6 +10,8 @@ export function exportSharedPlan(
   template: WorkoutTemplate,
   includeWeights: boolean,
 ): SharedPlan {
+  if (template.slots?.length)
+    throw Error('Sharing requires concrete exercises.');
   return parseSharedPlan({
     schemaVersion: template.plannedExercises?.some(
       (e) => e.exerciseGroup || e.plannedSets,

@@ -68,15 +68,25 @@ export function templateDetails(
   return {
     template,
     availableCount: available.length,
-    ...(stationCount === undefined ? {} : { stationCount }),
-    plannedSetCount: available.reduce((total, exercise) => {
-      const planned = template.plannedExercises?.find((item) =>
-        exerciseIdsMatch(item.exerciseId, exercise.id),
-      );
-      return (
-        total + (planned && validPlannedSets(planned.sets) ? planned.sets : 3)
-      );
-    }, 0),
+    ...(template.slots?.length
+      ? {
+          stationCount:
+            (stationCount ?? available.length) + template.slots.length,
+        }
+      : stationCount === undefined
+        ? {}
+        : { stationCount }),
+    plannedSetCount: available.reduce(
+      (total, exercise) => {
+        const planned = template.plannedExercises?.find((item) =>
+          exerciseIdsMatch(item.exerciseId, exercise.id),
+        );
+        return (
+          total + (planned && validPlannedSets(planned.sets) ? planned.sets : 3)
+        );
+      },
+      template.slots?.reduce((n, s) => n + s.sets, 0) ?? 0,
+    ),
     count: unavailable
       ? `${available.length} available · ${unavailable} unavailable`
       : `${available.length} exercise${available.length === 1 ? '' : 's'}`,
@@ -163,7 +173,7 @@ export function projectHomeDashboard(
   });
   const detailedTemplates = templates.map(templateDetails);
   const featuredIndex = detailedTemplates.findIndex(
-    (item) => item.availableCount > 0,
+    (item) => item.availableCount > 0 || !!item.template.slots?.length,
   );
   const latest = completed.reduce<WorkoutSession | undefined>(
     (last, session) =>

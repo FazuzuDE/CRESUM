@@ -15034,5 +15034,125 @@
     "context": "StringLiteral/ConditionalExpression/PropertyAssignment:mode/ObjectLiteralExpression/ReturnStatement",
     "kind": "internal",
     "reason": "Stored gym history mode identifier."
+  },
+  {
+    "file": "components/WorkoutSlots.tsx",
+    "line": 85,
+    "text": "none",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:animationType/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation, safe area edge or Ionicons name."
+  },
+  {
+    "file": "components/WorkoutSlots.tsx",
+    "line": 85,
+    "text": "slide",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:animationType/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation, safe area edge or Ionicons name."
+  },
+  {
+    "file": "components/WorkoutSlots.tsx",
+    "line": 96,
+    "text": "bottom",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:edges/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation, safe area edge or Ionicons name."
+  },
+  {
+    "file": "components/WorkoutSlots.tsx",
+    "line": 96,
+    "text": "left",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:edges/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation, safe area edge or Ionicons name."
+  },
+  {
+    "file": "components/WorkoutSlots.tsx",
+    "line": 96,
+    "text": "right",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:edges/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation, safe area edge or Ionicons name."
+  },
+  {
+    "file": "components/WorkoutSlots.tsx",
+    "line": 194,
+    "text": "chevron-up",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation, safe area edge or Ionicons name."
+  },
+  {
+    "file": "components/WorkoutSlots.tsx",
+    "line": 194,
+    "text": "chevron-down",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation, safe area edge or Ionicons name."
+  },
+  {
+    "file": "components/WorkoutSlots.tsx",
+    "line": 273,
+    "text": "dumbbell-shoulder-press",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable Library ID used to order workout options."
+  },
+  {
+    "file": "components/WorkoutSlots.tsx",
+    "line": 274,
+    "text": "machine-shoulder-press",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable Library ID used to order workout options."
+  },
+  {
+    "file": "components/WorkoutSlots.tsx",
+    "line": 275,
+    "text": "barbell-overhead-press",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable Library ID used to order workout options."
+  },
+  {
+    "file": "components/WorkoutSlots.tsx",
+    "line": 359,
+    "text": "checkbox",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation, safe area edge or Ionicons name."
+  },
+  {
+    "file": "components/WorkoutSlots.tsx",
+    "line": 359,
+    "text": "square-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation, safe area edge or Ionicons name."
+  },
+  {
+    "file": "components/WorkoutSlots.tsx",
+    "line": 443,
+    "text": "checkmark-circle",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation, safe area edge or Ionicons name."
+  },
+  {
+    "file": "components/WorkoutSlots.tsx",
+    "line": 443,
+    "text": "ellipse-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native modal animation, safe area edge or Ionicons name."
+  },
+  {
+    "file": "lib/workout-sharing/adapter.ts",
+    "line": 14,
+    "text": "Sharing requires concrete exercises.",
+    "context": "StringLiteral/CallExpression/ThrowStatement/IfStatement/Block",
+    "kind": "internal",
+    "reason": "Internal export validation error caught before plan sharing."
   }
 ]

@@ -1,5 +1,15 @@
 # CRESUM Decision Log
 
+## 2026-12-29 — Gym V11 planned choice (#692)
+
+The owner approved both mockups and the Free equipment filter. Keep plan
+intent separate until Start sets. Recheck eligibility at confirmation,
+including duplicate IDs, exclusions, all required equipment and the currently
+open filter. A mismatch cannot trigger substitution. Keep grouped stations
+intact. The filter uses manual marks scoped to the chooser. The active
+session holds the temporary equipment list and pending choices offline.
+Preserve existing V11 editing, progression preferences and rest behavior.
+
 ## 2026-12-29 — Opt-in smart progression (#690)
 
 The owner approved the three Gym V11 states, per-set confirmation and undo,
