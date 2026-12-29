@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'وزن مو څنګه ثبت کړی و؟',
+  'csv.loadExceptions': 'د هر تمرین لپاره تنظیم کړئ',
+  'csv.withBar': 'د میل په ګډون',
+  'csv.platesOnly': 'یوازې ډیسکونه',
+  'csv.unsure': 'زما په یاد نه دي',
   'csv.transferTitle': 'د تمرینونو لېږد',
   'csv.transferStep': 'له {{total}} څخه {{step}} ګام · سرچینه او دوتنه',
   'csv.transferPrompt': 'وټاکئ چې خپل تاریخ له کوم ځایه لېږدوئ.',

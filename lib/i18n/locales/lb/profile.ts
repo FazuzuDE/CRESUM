@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Wéi hues du d’Gewiicht erfaasst?',
+  'csv.loadExceptions': 'Pro Übung upassen',
+  'csv.withBar': 'Mat der Staang',
+  'csv.platesOnly': 'Nëmme Scheiwen',
+  'csv.unsure': 'Ech erënnere mech net',
   'csv.transferTitle': 'Trainingen iwwerdroen',
   'csv.transferStep': 'Schrëtt {{step}} vun {{total}} · Quell a Fichier',
   'csv.transferPrompt': "Wielt d'Quell vun Ärer Trainingsgeschicht.",

@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Салмақты қалай жаздыңыз?',
+  'csv.loadExceptions': 'Жаттығу бойынша нақтылау',
+  'csv.withBar': 'Грифті қоса алғанда',
+  'csv.platesOnly': 'Тек дискілер',
+  'csv.unsure': 'Есімде жоқ',
   'csv.transferTitle': 'Жаттығуларды тасымалдау',
   'csv.transferStep': '{{total}} қадамның {{step}}-қадамы · Дереккөз және файл',
   'csv.transferPrompt': 'Жаттығу тарихының дереккөзін таңдаңыз.',

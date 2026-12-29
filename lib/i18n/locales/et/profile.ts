@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Kuidas raskust märkisid?',
+  'csv.loadExceptions': 'Kohanda harjutuse kaupa',
+  'csv.withBar': 'Koos kangiga',
+  'csv.platesOnly': 'Ainult kettad',
+  'csv.unsure': 'Ei mäleta',
   'csv.transferTitle': 'Treeningute üleviimine',
   'csv.transferStep': 'Samm {{step}} / {{total}} · Allikas ja fail',
   'csv.transferPrompt': 'Vali oma ajaloo allikas.',

@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Paano mo itinala ang bigat?',
+  'csv.loadExceptions': 'Ayusin bawat ehersisyo',
+  'csv.withBar': 'Kasama ang bar',
+  'csv.platesOnly': 'Mga plate lang',
+  'csv.unsure': 'Hindi ko maalala',
   'csv.transferTitle': 'Ilipat ang mga workout',
   'csv.transferStep': 'Hakbang {{step}} ng {{total}} · Pinagmulan at file',
   'csv.transferPrompt': 'Piliin kung saan manggagaling ang iyong history.',

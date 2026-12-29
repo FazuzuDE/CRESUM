@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Com anotaves el pes?',
+  'csv.loadExceptions': 'Ajusta per exercici',
+  'csv.withBar': 'Barra inclosa',
+  'csv.platesOnly': 'Només discos',
+  'csv.unsure': 'No ho recordo',
   'csv.transferTitle': 'Transferir entrenaments',
   'csv.transferStep': 'Pas {{step}} de {{total}} · Origen i fitxer',
   'csv.transferPrompt': "Tria d'on prové el teu historial.",

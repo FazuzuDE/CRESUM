@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Hoe is die gewig aangeteken?',
+  'csv.loadExceptions': 'Stel per oefening in',
+  'csv.withBar': 'Staaf ingesluit',
+  'csv.platesOnly': 'Slegs skywe',
+  'csv.unsure': 'Ek onthou nie',
   'csv.transferTitle': 'Dra oefensessies oor',
   'csv.transferStep': 'Stap {{step}} van {{total}} · Bron en lêer',
   'csv.transferPrompt': 'Kies waar jou oefengeskiedenis vandaan kom.',

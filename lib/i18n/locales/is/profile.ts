@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Hvernig skráðir þú þyngdina?',
+  'csv.loadExceptions': 'Stilla fyrir hverja æfingu',
+  'csv.withBar': 'Með stöng',
+  'csv.platesOnly': 'Aðeins lóðaplötur',
+  'csv.unsure': 'Man ekki',
   'csv.transferTitle': 'Flytja æfingar',
   'csv.transferStep': 'Skref {{step}} af {{total}} · Uppruni og skrá',
   'csv.transferPrompt': 'Veldu hvaðan æfingasagan kemur.',

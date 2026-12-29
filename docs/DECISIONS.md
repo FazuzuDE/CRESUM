@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-29 — Hevy and Strong load confirmation (#702)
+
+The owner approved choosing per-dumbbell or combined weight and
+bar-inclusive or plates-only weight for new Hevy and Strong imports.
+An uncertain user can retain the scalar. Never infer the bar mass from
+a profile, change stored workouts or bypass the duplicate review.
+
 ## 2026-12-29 — Raw V11 · Workout details (#700)
 
 The owner approved Builder 04. Replace the cover text action with a

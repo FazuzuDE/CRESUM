@@ -61,6 +61,7 @@ export type WorkoutSet = WorkoutSetEntry &
   WorkoutSetExtensions & {
     id: string;
     completedAt?: number;
+    csvLoadOrigin?: import('./csv-load').CsvLoadOrigin;
     plannedRestAfterSeconds?: number;
     observedRestAfterMs?: number;
     entered?: true;

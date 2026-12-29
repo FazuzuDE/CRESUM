@@ -37,11 +37,15 @@ Profile → My workouts → Set settings → Equipment and weight offers per dum
 pair (default) and total. This preference only changes presentation. It
 cannot change history, personal records, volume or progression.
 
-Pending CSV work. Only ask about ambiguous dumbbell weights in the CSV import preview. Ask
+Hevy and Strong CSV review (#702). Ask about ambiguous dumbbell weights
 once per file and allow per-exercise exceptions. For 24 kg × 8, per dumbbell
 means 24 + 24 kg, combined means 12 + 12 kg. If the user cannot recall,
 keep the source value and exclude it from relative strength. Keep existing
-history intact. Apply decisions only after import confirmation.
+history intact. For barbell rows choose a total including the bar or the
+combined weight of all plates. For plates, enter the actual bar mass in kg
+or lb. Add it once, including for an empty bar. The same file and exercise
+scope and unknown option apply. Recheck duplicates after a change.
+Apply decisions only after import confirmation.
 [Comparison rules](PROGRESS_ANALYTICS.md#confirmed-equal-pairs).
 
 ## Gym branches and notes

@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Vaznni qanday qayd etdingiz?',
+  'csv.loadExceptions': 'Har bir mashq uchun sozlash',
+  'csv.withBar': 'Grif bilan',
+  'csv.platesOnly': 'Faqat disklar',
+  'csv.unsure': 'Eslolmayman',
   'csv.transferTitle': 'Mashg‘ulotlarni ko‘chirish',
   'csv.transferStep': '{{total}} qadamdan {{step}}-qadam · Manba va fayl',
   'csv.transferPrompt': 'Mashg‘ulot tarixingiz manbasini tanlang.',

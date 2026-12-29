@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Како ја запишувавте тежината?',
+  'csv.loadExceptions': 'Приспособи по вежба',
+  'csv.withBar': 'Со шипката',
+  'csv.platesOnly': 'Само плочите',
+  'csv.unsure': 'Не се сеќавам',
   'csv.transferTitle': 'Пренос на тренинзи',
   'csv.transferStep': 'Чекор {{step}} од {{total}} · Извор и датотека',
   'csv.transferPrompt': 'Изберете од каде ја пренесувате историјата.',

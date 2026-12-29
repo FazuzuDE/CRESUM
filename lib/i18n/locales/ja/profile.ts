@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': '重量をどう記録しましたか？',
+  'csv.loadExceptions': '種目ごとに調整',
+  'csv.withBar': 'バーを含む',
+  'csv.platesOnly': 'プレートのみ',
+  'csv.unsure': '覚えていない',
   'csv.transferTitle': 'ワークアウトを移行',
   'csv.transferStep': 'ステップ {{step}} / {{total}} · ソースとファイル',
   'csv.transferPrompt': 'トレーニング履歴の移行元を選んでください。',

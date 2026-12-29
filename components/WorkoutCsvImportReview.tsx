@@ -1,3 +1,5 @@
+import { CsvLoadPage } from './CsvLoadReview';
+import { type CsvLoadChoice, type CsvLoadKind, csvLoad } from '@/lib/csv-load';
 import { useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { catalogLabel, searchLocalizedExercises } from '@/lib/i18n/catalog';
@@ -57,6 +59,8 @@ export function WorkoutCsvImportReview({
   const colors = useAppColors();
   const s = useStyles();
   const [choices, setChoices] = useState(new Map<string, string | null>());
+  const [loadPage, setLoadPage] = useState<CsvLoadKind>();
+  const [loads, setLoads] = useState(new Map<string, CsvLoadChoice>());
   const [unit, setUnit] = useState<WeightUnit>();
   const [editing, setEditing] = useState<Review['exercises'][number]>();
   const [query, setQuery] = useState('');
@@ -79,16 +83,28 @@ export function WorkoutCsvImportReview({
   >();
   const committing = useRef(false);
   const rawReview = useMemo(
-    () => csvImportReview(preview, history, choices, unit),
-    [preview, history, choices, unit],
+    () => csvImportReview(preview, history, choices, unit, undefined, loads),
+    [preview, history, choices, unit, loads],
   );
   const review = useMemo(
     () =>
       resolutions.size
-        ? csvImportReview(preview, history, choices, unit, resolutions)
+        ? csvImportReview(preview, history, choices, unit, resolutions, loads)
         : rawReview,
-    [preview, history, choices, unit, resolutions, rawReview],
+    [preview, history, choices, unit, resolutions, rawReview, loads],
   );
+  const fileSamples = useMemo(() => {
+    const all = [...review.loadSamples.values()];
+    return all.filter(
+      (sample, i) => all.findIndex((other) => other.kind === sample.kind) === i,
+    );
+  }, [review]);
+  const needsLoad =
+    review.needsLoad ||
+    fileSamples.some((sample) => {
+      const choice = loads.get(sample.kind);
+      return !choice || !csvLoad(sample, choice);
+    });
   const currentReview = useRef(review);
   const currentDisabled = useRef(disabled);
   useLayoutEffect(() => {
@@ -150,6 +166,12 @@ export function WorkoutCsvImportReview({
   const select = (exerciseId: string | null) => {
     if (!editing) return;
     clearIdentity();
+    if (editing.exerciseId !== exerciseId)
+      setLoads((prev) => {
+        const next = new Map(prev);
+        next.delete('exercise:' + editing.key);
+        return next;
+      });
     setChoices((previous) => new Map(previous).set(editing.key, exerciseId));
     setEditing(undefined);
   };
@@ -159,6 +181,7 @@ export function WorkoutCsvImportReview({
       confirmation !== currentReview.current ||
       confirmation.identityConflicts.length ||
       confirmation.needsUnit ||
+      needsLoad ||
       confirmation.unresolved
     ) {
       setConfirmation(undefined);
@@ -240,6 +263,34 @@ export function WorkoutCsvImportReview({
         : []),
       [t('csv.skippedRows'), value.skippedRows],
     ] as const;
+  if (loadPage && fileSamples.some((sample) => sample.kind === loadPage))
+    return (
+      <CsvLoadPage
+        source={preview.source}
+        disabled={blocked}
+        samples={[...review.loadSamples.values()].filter(
+          (sample) => sample.kind === loadPage,
+        )}
+        names={
+          new Map(
+            review.exercises.map((item) => [
+              item.key,
+              item.exerciseId
+                ? catalogLabel(locale, 'exercise', item.exerciseId, item.name)
+                : item.name,
+            ]),
+          )
+        }
+        initial={loads}
+        onClose={() => setLoadPage(undefined)}
+        onSave={(next) => {
+          clearIdentity();
+          setError(undefined);
+          setLoads(next);
+          setLoadPage(undefined);
+        }}
+      />
+    );
   if (identityOpen)
     return (
       <CsvIdentityReview
@@ -378,6 +429,7 @@ export function WorkoutCsvImportReview({
                       onPress={() => {
                         if (unit !== value) {
                           clearIdentity();
+                          setLoads(new Map());
                           setUnit(value);
                         }
                       }}
@@ -386,6 +438,34 @@ export function WorkoutCsvImportReview({
                 </View>
               ) : null}
             </GlassCard>
+            {fileSamples.map((sample) => {
+              const equipment = sample.kind === 'bar' ? 'barbell' : 'dumbbell';
+              const choice = loads.get(sample.kind);
+              const label = {
+                each: t('load.each'),
+                combined: t('plates.total'),
+                unknown: t('csv.unsure'),
+                plates: t('csv.platesOnly'),
+                inclusive: t('csv.withBar'),
+              };
+              return (
+                <AppButton
+                  key={sample.kind}
+                  title={catalogLabel(
+                    locale,
+                    'equipment',
+                    equipment,
+                    equipment,
+                  )}
+                  detail={choice ? label[choice.basis] : t('csv.loadQuestion')}
+                  presentation="row"
+                  forward
+                  secondary
+                  disabled={blocked}
+                  onPress={() => setLoadPage(sample.kind)}
+                />
+              );
+            })}
             {rawReview.identityConflicts.length ? (
               <GlassCard style={s.conflictCard}>
                 <Text style={s.conflictHeading}>
@@ -401,7 +481,10 @@ export function WorkoutCsvImportReview({
                   })}
                   subtleOutline
                   disabled={
-                    blocked || review.unresolved > 0 || review.needsUnit
+                    blocked ||
+                    needsLoad ||
+                    review.unresolved > 0 ||
+                    review.needsUnit
                   }
                   onPress={() => {
                     setIdentityChoices(new Map(resolutions));
@@ -424,6 +507,7 @@ export function WorkoutCsvImportReview({
               mutedDisabledText={review.identityConflicts.length > 0}
               disabled={
                 blocked ||
+                needsLoad ||
                 review.unresolved > 0 ||
                 review.needsUnit ||
                 review.identityConflicts.length > 0 ||

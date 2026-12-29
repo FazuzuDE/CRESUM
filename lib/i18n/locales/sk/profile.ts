@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Ako ste zapisovali hmotnosť?',
+  'csv.loadExceptions': 'Upraviť podľa cviku',
+  'csv.withBar': 'Vrátane osi',
+  'csv.platesOnly': 'Iba kotúče',
+  'csv.unsure': 'Nepamätám si',
   'csv.transferTitle': 'Prenos tréningov',
   'csv.transferStep': 'Krok {{step}} z {{total}} · Zdroj a súbor',
   'csv.transferPrompt': 'Vyberte, odkiaľ prenášate históriu.',

@@ -1458,3 +1458,138 @@ it('separates a verified repeat, an explicitly skipped conflict and a new sessio
   );
   expect(JSON.stringify(history)).toBe(before);
 });
+
+it('applies file and exercise choices once, retains provenance after reload and leaves earlier history intact', async () => {
+  const csv = [
+    'title,start_time,end_time,exercise_title,set_index,set_type,weight_kg,reps',
+    ...[
+      'Bench Press (Dumbbell)',
+      'Shoulder Press (Dumbbell)',
+      'Bench Press (Barbell)',
+    ].map(
+      (name) =>
+        'Push,2026-07-16T09:52:00Z,2026-07-16T10:52:00Z,' +
+        name +
+        ',0,normal,24,8',
+    ),
+  ].join('\n');
+  const old = csv.replaceAll('07-16', '07-14');
+  const [{ workout: prior }] = await finalizeCsvHistory(
+    csvImportReview(await prepareWorkoutCsvPreview(old, []), [], new Map())
+      .entries,
+  );
+  const preview = await prepareWorkoutCsvPreview(csv, [prior]);
+  const original = JSON.stringify(preview);
+  const review = csvImportReview(preview, [prior], new Map());
+  expect(review.needsLoad).toBe(true);
+  const overrides = new Map<string, import('../csv-load').CsvLoadChoice>([
+    ['dumbbell', { basis: 'each' }],
+    ['exercise:' + review.exercises[1].key, { basis: 'combined' }],
+    ['bar', { basis: 'plates', bar: '15,5', unit: 'kg' }],
+  ]);
+  const done = csvImportReview(
+    preview,
+    [prior],
+    new Map(),
+    undefined,
+    undefined,
+    overrides,
+  );
+  expect(done.needsLoad).toBe(false);
+  const entries = await finalizeCsvHistory(done.entries);
+  let durable = JSON.stringify({ ...emptyWorkoutState(), history: [prior] });
+  const repository = new WorkoutRepository({
+    getItem: async () => durable,
+    setItem: async (_key, value) => {
+      durable = value;
+    },
+  });
+  const store = new WorkoutStore(repository);
+  await store.load();
+  const before = JSON.stringify(store.getSnapshot().data.history[0]);
+  expect((await store.appendCsvHistory(entries)).added).toBe(1);
+  const restored = new WorkoutStore(repository);
+  await restored.load();
+  const history = restored.getSnapshot().data.history;
+  expect(JSON.stringify(history.find((row) => row.id === prior.id))).toBe(
+    before,
+  );
+  const added = history.find((row) => row.id !== prior.id)!;
+  expect(added.exercises.map((e) => e.sets[0])).toMatchObject([
+    {
+      weight: '48',
+      reps: '8',
+      loadSetup: { kind: 'pair' },
+      csvLoadOrigin: { source: 'Hevy', value: '24', unit: 'kg', basis: 'each' },
+    },
+    {
+      weight: '24',
+      reps: '8',
+      loadSetup: { kind: 'pair' },
+      csvLoadOrigin: { basis: 'combined' },
+    },
+    {
+      weight: '39.5',
+      loadSetup: { kind: 'bar', bar: '15.5' },
+      csvLoadOrigin: { basis: 'plates' },
+    },
+  ]);
+  expect(volume(added)).toBe((48 + 24 + 39.5) * 8);
+  expect(JSON.stringify(preview)).toBe(original);
+  overrides.set('dumbbell', { basis: 'unknown' });
+  expect(
+    csvImportReview(
+      await prepareWorkoutCsvPreview(csv, history),
+      history,
+      new Map(),
+      undefined,
+      undefined,
+      overrides,
+    ),
+  ).toMatchObject({ entries: [], duplicates: 1 });
+});
+it('Strong handles decimal pounds, unknown basis, zero plates, and remapping without guessing', async () => {
+  const preview = previewWorkoutCsv(
+    [
+      'Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps',
+      '2026-07-15T09:52:00Z,Upper,45m,Bench Press (Dumbbell),1,12.5,8',
+      '2026-07-15T09:52:00Z,Upper,45m,Bench Press (Barbell),1,0,8',
+    ].join('\n'),
+    [],
+  );
+  const choices = new Map<string, import('../csv-load').CsvLoadChoice>([
+    ['dumbbell', { basis: 'each' }],
+    ['bar', { basis: 'plates', bar: '45', unit: 'lb' }],
+  ]);
+  const review = () =>
+    csvImportReview(preview, [], new Map(), 'lb', undefined, choices);
+  const [{ workout }] = await finalizeCsvHistory(review().entries);
+  expect(workout.exercises.map((e) => e.sets[0])).toMatchObject([
+    {
+      weight: '11.33980925',
+      csvLoadOrigin: { unit: 'lb', value: '12.5', source: 'Strong' },
+    },
+    { weight: '20.41165665', loadSetup: { bar: '20.41165665' } },
+  ]);
+  for (const bar of ['', '0', '-1', '201', 'x']) {
+    choices.set('bar', { basis: 'plates', bar, unit: 'kg' });
+    expect(review().needsLoad).toBe(true);
+  }
+  choices.set('bar', { basis: 'inclusive' });
+  choices.set('dumbbell', { basis: 'unknown' });
+  const unchanged = review();
+  expect(unchanged.needsLoad).toBe(false);
+  const row = unchanged.entries[0].session.exercises[0].sets[0];
+  expect(row.weight).toBe('5.669904625');
+  expect(row.loadSetup).toBeUndefined();
+  expect(row.csvLoadOrigin?.basis).toBe('unknown');
+  const mapped = csvImportReview(
+    preview,
+    [],
+    new Map([[unchanged.exercises[0].key, 'one-arm-dumbbell-row']]),
+    'lb',
+    undefined,
+    choices,
+  );
+  expect(mapped.loadSamples.size).toBe(1);
+});

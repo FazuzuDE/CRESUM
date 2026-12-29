@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Πώς κατέγραφες το βάρος;',
+  'csv.loadExceptions': 'Ρύθμιση ανά άσκηση',
+  'csv.withBar': 'Μαζί με την μπάρα',
+  'csv.platesOnly': 'Μόνο δίσκοι',
+  'csv.unsure': 'Δεν θυμάμαι',
   'csv.transferTitle': 'Μεταφορά προπονήσεων',
   'csv.transferStep': 'Βήμα {{step}} από {{total}} · Πηγή και αρχείο',
   'csv.transferPrompt': 'Επιλέξτε την πηγή του ιστορικού σας.',

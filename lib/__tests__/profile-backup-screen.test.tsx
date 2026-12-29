@@ -629,6 +629,22 @@ it('reports actual imported counts and the skipped rows from the confirmed CSV a
     await act(async () => button(view, 'Choose CSV').props.onPress());
     act(() => button(view, 'Match exercises').props.onPress());
     act(() => button(view, 'kg').props.onPress());
+    expect(button(view, 'Import 1 workout').props.disabled).toBe(true);
+    act(() => button(view, 'Barbell').props.onPress());
+    act(() => button(view, 'Plates only').props.onPress());
+    const enterBar = (value: string) =>
+      act(() =>
+        view.root
+          .findAllByType(TextInput)
+          .find((node: any) => node.props.keyboardType === 'decimal-pad')
+          .props.onChangeText(value),
+      );
+    enterBar('0');
+    expect(button(view, 'Continue').props.disabled).toBe(true);
+    enterBar('15,5');
+    expect(button(view, 'Continue').props.disabled).toBe(false);
+    act(() => button(view, 'Continue').props.onPress());
+    expect(button(view, 'Import 1 workout').props.disabled).toBe(false);
     act(() => button(view, 'Import 1 workout').props.onPress());
     const confirmation = view.root
       .findAllByType(Confirmation)
@@ -636,6 +652,17 @@ it('reports actual imported counts and the skipped rows from the confirmed CSV a
     expect(confirmation.props.message).toContain('Rows skipped · 1');
     expect(onCsvImport).not.toHaveBeenCalled();
     await act(async () => confirmation.props.onConfirm());
+    expect(onCsvImport).toHaveBeenCalledWith([
+      expect.objectContaining({
+        workout: expect.objectContaining({
+          exercises: [
+            expect.objectContaining({
+              sets: [expect.objectContaining({ weight: '40.5' })],
+            }),
+          ],
+        }),
+      }),
+    ]);
     expect(onCsvImport).toHaveBeenCalledTimes(1);
     const report = view.root
       .findAll((node: any) => node.props.accessibilityLiveRegion === 'polite')

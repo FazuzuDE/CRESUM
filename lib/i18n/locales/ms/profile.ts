@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Bagaimana anda merekodkan berat?',
+  'csv.loadExceptions': 'Laraskan mengikut latihan',
+  'csv.withBar': 'Termasuk batang barbel',
+  'csv.platesOnly': 'Plat sahaja',
+  'csv.unsure': 'Saya tidak ingat',
   'csv.transferTitle': 'Pindahkan latihan',
   'csv.transferStep': 'Langkah {{step}} daripada {{total}} · Sumber dan fail',
   'csv.transferPrompt': 'Pilih sumber sejarah latihan anda.',

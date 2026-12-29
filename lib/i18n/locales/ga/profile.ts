@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Conas a thaifead tú an meáchan?',
+  'csv.loadExceptions': 'Coigeartaigh de réir cleachtaidh',
+  'csv.withBar': 'An barra san áireamh',
+  'csv.platesOnly': 'Plátaí amháin',
+  'csv.unsure': 'Ní cuimhin liom',
   'csv.transferTitle': 'Aistrigh seisiúin aclaíochta',
   'csv.transferStep': 'Céim {{step}} as {{total}} · Foinse agus comhad',
   'csv.transferPrompt': 'Roghnaigh foinse do staire aclaíochta.',

@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Ağırlığı nasıl kaydettiniz?',
+  'csv.loadExceptions': 'Egzersize göre ayarla',
+  'csv.withBar': 'Bar dahil',
+  'csv.platesOnly': 'Yalnızca plakalar',
+  'csv.unsure': 'Hatırlamıyorum',
   'csv.transferTitle': 'Antrenmanları aktar',
   'csv.transferStep': '{{step}} / {{total}} adım · Kaynak ve dosya',
   'csv.transferPrompt': 'Geçmişinizi nereden aktaracağınızı seçin.',

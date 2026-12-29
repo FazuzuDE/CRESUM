@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Как вы записывали вес?',
+  'csv.loadExceptions': 'Уточнить по упражнениям',
+  'csv.withBar': 'Вместе с грифом',
+  'csv.platesOnly': 'Только блины',
+  'csv.unsure': 'Не помню',
   'csv.transferTitle': 'Перенос тренировок',
   'csv.transferStep': 'Шаг {{step}} из {{total}} · Источник и файл',
   'csv.transferPrompt': 'Выберите, откуда переносите историю.',

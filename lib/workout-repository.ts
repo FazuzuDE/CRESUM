@@ -1,3 +1,4 @@
+import { readCsvLoadOrigin } from './csv-load';
 import {
   readLoadSetup,
   compatibleEquipment,
@@ -402,6 +403,15 @@ function session(
           Boolean(cardio),
         );
         if (!extension) return invalid();
+        const csvLoadOrigin =
+          kind === 'history' && libraryId && set.csvLoadOrigin
+            ? readCsvLoadOrigin(
+                set.csvLoadOrigin,
+                libraryId,
+                set.weight,
+                loadSetup,
+              )
+            : undefined;
         const repeatUndo =
           kind === 'active' &&
           !legacy &&
@@ -416,6 +426,7 @@ function session(
           id: set.id,
           ...extension,
           ...(loadSetup ? { loadSetup } : {}),
+          ...(csvLoadOrigin ? { csvLoadOrigin } : {}),
           ...(set.plannedRestAfterSeconds === undefined
             ? {}
             : { plannedRestAfterSeconds: set.plannedRestAfterSeconds }),

@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Agramy nähili ýazdyňyz?',
+  'csv.loadExceptions': 'Her maşk üçin sazla',
+  'csv.withBar': 'Ştanganyň sapy bilen',
+  'csv.platesOnly': 'Diňe diskler',
+  'csv.unsure': 'Ýadyma düşenok',
   'csv.transferTitle': 'Türgenleşikleri geçirmek',
   'csv.transferStep': '{{step}} ädim / {{total}} · Çeşme we faýl',
   'csv.transferPrompt': 'Türgenleşik taryhyňyzyň çeşmesini saýlaň.',

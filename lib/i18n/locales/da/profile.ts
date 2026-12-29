@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Hvordan registrerede du vægten?',
+  'csv.loadExceptions': 'Tilpas pr. øvelse',
+  'csv.withBar': 'Inklusive stangen',
+  'csv.platesOnly': 'Kun skiver',
+  'csv.unsure': 'Det husker jeg ikke',
   'csv.transferTitle': 'Overfør træninger',
   'csv.transferStep': 'Trin {{step}} af {{total}} · Kilde og fil',
   'csv.transferPrompt': 'Vælg, hvor din historik kommer fra.',

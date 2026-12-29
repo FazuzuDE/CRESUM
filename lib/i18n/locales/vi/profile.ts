@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Bạn đã ghi mức tạ thế nào?',
+  'csv.loadExceptions': 'Điều chỉnh theo bài tập',
+  'csv.withBar': 'Tính cả thanh đòn',
+  'csv.platesOnly': 'Chỉ tính bánh tạ',
+  'csv.unsure': 'Không nhớ',
   'csv.transferTitle': 'Chuyển lịch sử tập luyện',
   'csv.transferStep': 'Bước {{step}} / {{total}} · Nguồn và tệp',
   'csv.transferPrompt': 'Chọn nguồn lịch sử tập luyện của bạn.',

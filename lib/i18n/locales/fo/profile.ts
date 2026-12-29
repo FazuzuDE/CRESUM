@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Hvussu skrásetti tú vektina?',
+  'csv.loadExceptions': 'Tillaga fyri hvørja venjing',
+  'csv.withBar': 'Við stongini',
+  'csv.platesOnly': 'Bert skivur',
+  'csv.unsure': 'Eg minnist ikki',
   'csv.transferTitle': 'Flyt venjingar',
   'csv.transferStep': 'Stig {{step}} av {{total}} · Kelda og fíla',
   'csv.transferPrompt': 'Vel, hvaðani venjingarsøgan kemur.',

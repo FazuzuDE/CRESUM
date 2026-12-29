@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Nola erregistratu zenuen pisua?',
+  'csv.loadExceptions': 'Doitu ariketaren arabera',
+  'csv.withBar': 'Barra barne',
+  'csv.platesOnly': 'Diskoak bakarrik',
+  'csv.unsure': 'Ez naiz gogoratzen',
   'csv.transferTitle': 'Entrenamenduak transferitu',
   'csv.transferStep': '{{step}}. urratsa / {{total}} · Iturria eta fitxategia',
   'csv.transferPrompt': 'Aukeratu zure historiaren iturria.',

@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Wie hast du das Gewicht erfasst?',
+  'csv.loadExceptions': 'Pro Übung anpassen',
+  'csv.withBar': 'Mit Stange',
+  'csv.platesOnly': 'Nur Scheiben',
+  'csv.unsure': 'Weiß ich nicht mehr',
   'csv.transferTitle': 'Training übertragen',
   'csv.transferStep': 'Schritt {{step}} von {{total}} · Quelle und Datei',
   'csv.transferPrompt': 'Wähle die Quelle deines Trainingsverlaufs.',

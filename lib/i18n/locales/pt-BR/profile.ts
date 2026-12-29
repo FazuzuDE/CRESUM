@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Como você registrava o peso?',
+  'csv.loadExceptions': 'Ajustar por exercício',
+  'csv.withBar': 'Com a barra',
+  'csv.platesOnly': 'Só anilhas',
+  'csv.unsure': 'Não me lembro',
   'csv.transferTitle': 'Transferir treinos',
   'csv.transferStep': 'Etapa {{step}} de {{total}} · Origem e arquivo',
   'csv.transferPrompt': 'Escolha de onde vem seu histórico.',

@@ -1,3 +1,10 @@
+import {
+  csvLoadKind,
+  csvLoadChoice,
+  csvLoad,
+  type CsvLoadSample,
+  type CsvLoadChoices,
+} from './csv-load';
 import { expandCsvDecimal } from './cresum-csv-format';
 import { csvSourceWorkoutId } from './workout-snapshot-id';
 import { DEFAULT_REST_SECONDS } from './planned-exercise';
@@ -163,6 +170,8 @@ function workoutDraft(
   workout: CsvWorkout,
   groups: Map<string, CsvWorkoutSet[]>,
   choices: CsvExerciseChoices,
+  loadSamples: Map<string, CsvLoadSample>,
+  loads: CsvLoadChoices,
   fallbackUnit?: WeightUnit,
 ) {
   const { epoch: startedAt, context: startTimeContext } = timestamp(
@@ -209,18 +218,53 @@ function workoutDraft(
     if (exercise.measurement && exercise.measurement !== 'repetitions')
       continue;
     const sets: WorkoutSet[] = [];
+    const kind = source !== 'CRESUM' ? csvLoadKind(exercise.id) : undefined;
     for (const row of rows) {
       if (!row.reps || (exercise.id === 'bodyweight-step-up' && row.weight))
         continue;
       const unit = row.weightUnit ?? fallbackUnit;
-      if (row.weight && !unit) {
+      if ((row.weight || (kind === 'bar' && row.weight === 0)) && !unit) {
         needsUnit = true;
         continue;
+      }
+      const sample =
+        kind &&
+        row.weight !== undefined &&
+        row.weight >= 0 &&
+        (kind === 'bar' || row.weight > 0) &&
+        unit
+          ? {
+              kind,
+              key,
+              value: expandCsvDecimal(row.weight),
+              unit,
+              reps: row.reps,
+            }
+          : undefined;
+
+      const choice = sample && csvLoadChoice(sample, loads);
+      const adjusted = sample && choice && csvLoad(sample, choice);
+      if (sample) {
+        const prior = loadSamples.get(key);
+        if (!prior || (choice && !adjusted))
+          loadSamples.set(key, { ...sample, count: (prior?.count ?? 0) + 1 });
+        else prior.count = (prior.count ?? 0) + 1;
       }
       sets.push({
         id: String(row.line),
         weight:
           row.weight === undefined ? '' : csvWeight(row.weight, unit ?? 'kg'),
+        ...(adjusted && sample && choice && source !== 'CRESUM'
+          ? {
+              ...adjusted,
+              csvLoadOrigin: {
+                source,
+                value: sample.value,
+                unit: sample.unit,
+                basis: choice.basis,
+              },
+            }
+          : {}),
         reps: String(row.reps),
         completedAt: finishedAt,
         type: row.type === 'warmup' ? 'warmup' : 'working',
@@ -379,7 +423,9 @@ export function csvImportReview(
   overrides: CsvExerciseChoices,
   fallbackUnit?: WeightUnit,
   identityResolutions: ReadonlyMap<string, CsvIdentityResolution> = new Map(),
+  loads: CsvLoadChoices = new Map(),
 ) {
+  const loadSamples = new Map<string, CsvLoadSample>();
   const index = csvHistoryIndex(history, preview.source !== 'CRESUM');
   const choices = new Map(overrides);
   const names = new Map<string, string>();
@@ -492,6 +538,8 @@ export function csvImportReview(
       workout,
       groups,
       choices,
+      loadSamples,
+      loads,
       fallbackUnit,
     );
     const ready =
@@ -669,6 +717,11 @@ export function csvImportReview(
   }));
   return {
     exercises,
+    loadSamples,
+    needsLoad: [...loadSamples.values()].some((sample) => {
+      const choice = csvLoadChoice(sample, loads);
+      return !choice || !csvLoad(sample, choice);
+    }),
     unresolved: exercises.filter(
       (exercise) => exercise.exerciseId === undefined,
     ).length,

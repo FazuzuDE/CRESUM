@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'តើអ្នកបានកត់ត្រាទម្ងន់យ៉ាងដូចម្តេច?',
+  'csv.loadExceptions': 'កែតម្រូវតាមលំហាត់',
+  'csv.withBar': 'រួមទាំងដងដែក',
+  'csv.platesOnly': 'តែបន្ទះទម្ងន់',
+  'csv.unsure': 'ខ្ញុំមិនចាំទេ',
   'csv.transferTitle': 'ផ្ទេរការហាត់ប្រាណ',
   'csv.transferStep': 'ជំហាន {{step}} នៃ {{total}} · ប្រភព និងឯកសារ',
   'csv.transferPrompt': 'ជ្រើសប្រភពប្រវត្តិការហាត់ប្រាណរបស់អ្នក។',

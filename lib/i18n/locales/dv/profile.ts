@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'ބުރުދަން ރެކޯޑުކުރީ ކިހިނެއް؟',
+  'csv.loadExceptions': 'އެކި ތަމްރީނަކަށް ވަކިން ހަދާ',
+  'csv.withBar': 'ބާރުގެ ބުރުދަނާއެކު',
+  'csv.platesOnly': 'ޕްލޭޓްތައް އެކަނި',
+  'csv.unsure': 'ހަނދާނެއް ނެތް',
   'csv.transferTitle': 'ވޯކްއައުޓް ބަދަލުކުރުން',
   'csv.transferStep': 'ފިޔަވަޅު {{step}} / {{total}} · މަސްދަރު އަދި ފައިލު',
   'csv.transferPrompt': 'ވޯކްއައުޓް ހިސްޓްރީގެ މަސްދަރު ހޮވާ.',

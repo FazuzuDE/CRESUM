@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Çəkini necə qeyd etmisiniz?',
+  'csv.loadExceptions': 'Hərəkət üzrə dəqiqləşdir',
+  'csv.withBar': 'Ştanq mili daxil',
+  'csv.platesOnly': 'Yalnız disklər',
+  'csv.unsure': 'Xatırlamıram',
   'csv.transferTitle': 'Məşqləri köçür',
   'csv.transferStep': 'Addım {{step}} / {{total}} · Mənbə və fayl',
   'csv.transferPrompt': 'Məşq tarixçənizin mənbəyini seçin.',

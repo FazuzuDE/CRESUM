@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': '무게를 어떻게 기록했나요?',
+  'csv.loadExceptions': '운동별로 설정',
+  'csv.withBar': '봉 무게 포함',
+  'csv.platesOnly': '원판만',
+  'csv.unsure': '기억나지 않아요',
   'csv.transferTitle': '운동 기록 이전',
   'csv.transferStep': '{{total}}단계 중 {{step}}단계 · 출처 및 파일',
   'csv.transferPrompt': '운동 기록을 가져올 출처를 선택하세요.',

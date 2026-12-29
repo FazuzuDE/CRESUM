@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Kako ste beležili težinu?',
+  'csv.loadExceptions': 'Podesi po vežbi',
+  'csv.withBar': 'Sa šipkom',
+  'csv.platesOnly': 'Samo ploče',
+  'csv.unsure': 'Ne sećam se',
   'csv.transferTitle': 'Prenos treninga',
   'csv.transferStep': 'Korak {{step}} od {{total}} · Izvor i datoteka',
   'csv.transferPrompt': 'Izaberite izvor svoje istorije.',

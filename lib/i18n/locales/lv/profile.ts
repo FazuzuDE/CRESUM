@@ -1,4 +1,9 @@
 export default {
+  'csv.loadQuestion': 'Kā pierakstījāt svaru?',
+  'csv.loadExceptions': 'Pielāgot katram vingrinājumam',
+  'csv.withBar': 'Kopā ar stieni',
+  'csv.platesOnly': 'Tikai diski',
+  'csv.unsure': 'Neatceros',
   'csv.transferTitle': 'Treniņu pārsūtīšana',
   'csv.transferStep': '{{step}}. solis no {{total}} · Avots un fails',
   'csv.transferPrompt': 'Izvēlies savas vēstures avotu.',
