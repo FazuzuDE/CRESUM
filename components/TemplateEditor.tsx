@@ -784,6 +784,7 @@ export function TemplateEditor({
             <Text style={s.heading}>{draft.name.trim()}</Text>
             {raw ? (
               <EditableCover
+                testID="template-edit-details"
                 compact
                 value={draft.coverId}
                 preview={photo}

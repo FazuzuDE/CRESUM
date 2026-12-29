@@ -135,6 +135,7 @@ export function EditableCover({
   label,
   disabled,
   expanded,
+  testID,
   compact = false,
 }: {
   value?: string;
@@ -143,6 +144,7 @@ export function EditableCover({
   label: string;
   disabled: boolean;
   expanded?: boolean;
+  testID?: string;
   compact?: boolean;
 }) {
   const c = useAppColors();
@@ -151,11 +153,7 @@ export function EditableCover({
       accessibilityRole="button"
       accessibilityLabel={label}
       accessibilityState={{ expanded, disabled }}
-      testID={
-        expanded === undefined
-          ? 'template-edit-details'
-          : 'template-cover-picker'
-      }
+      testID={testID}
       disabled={disabled}
       onPress={onPress}
       corner={radius.md}
@@ -182,11 +180,21 @@ export function EditableCover({
           margin: spacing.xs,
           alignItems: 'center',
           justifyContent: 'center',
-          backgroundColor: c.background + 'CC',
+
           borderColor: c.separator,
           borderWidth: 1,
         }}
       >
+        <View
+          style={{
+            position: 'absolute',
+            width: '100%',
+            height: '100%',
+            borderRadius: 17,
+            backgroundColor: c.background,
+            opacity: 0.8,
+          }}
+        />
         <DirectionalIcon
           accessible={false}
           name="pencil-outline"
@@ -319,6 +327,7 @@ export function CoverPicker({
     return (
       <>
         <EditableCover
+          testID="template-cover-picker"
           value={value}
           preview={preview}
           disabled={disabled || loading}

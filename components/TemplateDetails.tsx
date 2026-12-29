@@ -182,7 +182,7 @@ export function TemplateDetails({
         </AppScrollView>
         <View style={{ padding: spacing.md }}>
           <AppButton
-            title={t(saving ? 'editor.saving' : 'equipment.save')}
+            title={saving ? t('editor.saving') : t('equipment.save')}
             disabled={blocked || !value.name.trim()}
             onPress={() => void apply()}
           />
