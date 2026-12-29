@@ -1,5 +1,32 @@
 # CRESUM Design System v1.0
 
+## Equipment controls in Gym V11 (#696)
+
+Use [the twelve states](handoff/VISUAL_GALLERY.md#gym-v11-equipment)
+for the active row and profile. Place the mode beside the set label.
+Keep one shared control for a pair. For independent sides, place the
+link action between both weights, the sum below and repetitions on a
+separate line. Linking previews both choices. Show the bar between
+matching plate stacks, with the weight per side. Offer 5, 7.5, 10, 15,
+20 and 25 kg and a custom ruler. Keep Apply and the scope selector in
+the sheet. Profile edits stay local until Save.
+
+## Gym V11 paired weight
+
+Keep the V11 set grid, timer, progression, gestures and footer. Show
+24 + 24 in one weight control with the total below. The step buttons
+and the precision ruler adjust one common value per dumbbell. Tapping
+anywhere on a completed row opens the existing edit confirmation and
+retains weight and reps. Keep the profile example in sync with the
+selected radio row. Show 24 kg, 24 + 24 kg or 48 kg for the same pair.
+
+In Progress, keep Working weight available and add Relative strength
+with selectable per-dumbbell and combined values, a fixed repetition
+count, 4/8 weeks, gaps and point details. In the import preview, show
+the source row and resulting pair beside each interpretation. Require
+a choice, including the option to preserve an unknown weight basis.
+[Eight approved views](handoff/VISUAL_GALLERY.md#gym-v11-paired-weight).
+
 ## Choose at the gym · V11 (#692)
 
 The editor uses a dismissible bottom sheet with movement and muscle tabs,

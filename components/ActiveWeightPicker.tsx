@@ -69,12 +69,16 @@ export function ActiveWeightPicker({
   initial,
   step: configured,
   busy,
+  preview,
+  heading,
   onCommit,
   onStep,
 }: {
   initial: ActiveWeightDraft;
   step: WeightStep;
   busy: boolean;
+  preview?: (kg: string) => import('react').ReactNode;
+  heading?: string;
   onCommit: (value: ActiveWeightDraft) => void;
   onStep?: (value: ActiveWeightDraft) => void;
 }) {
@@ -199,7 +203,7 @@ export function ActiveWeightPicker({
         maximum={rows.length - 1}
         position={position}
         values={labels}
-        accessibilityLabel={t('entry.weightHeading')}
+        accessibilityLabel={heading ?? t('entry.weightHeading')}
         accessibilityValue={{
           min: 0,
           max: rows.length - 1,
@@ -211,6 +215,7 @@ export function ActiveWeightPicker({
         }}
         onActive={setMoving}
       />
+      {preview?.(value.kilograms)}
       <View style={s.bottom}>
         <StepAction
           step={step}

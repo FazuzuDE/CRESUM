@@ -1,3 +1,4 @@
+import { formatLoad } from '@/lib/equipment-load';
 import { useMemo, useState } from 'react';
 import { Pressable, View, StyleSheet, PanResponder } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -61,7 +62,7 @@ export function GymProgression({
   const direction = useLayoutDirection();
   const numeric = (text: string) =>
     direction === 'rtl' ? '\u2066' + text + '\u2069' : text;
-  const { weight, reps } = value;
+  const { weight, reps, loadSetup } = value;
   const offer = useMemo(
     () =>
       progressionOffer(
@@ -69,13 +70,24 @@ export function GymProgression({
         history,
         session.templateId,
         index,
-        { weight, reps },
+        { weight, reps, loadSetup },
         unit,
         step,
         configured,
         plates,
       ),
-    [session, history, index, weight, reps, unit, step, configured, plates],
+    [
+      session,
+      history,
+      index,
+      weight,
+      reps,
+      loadSetup,
+      unit,
+      step,
+      configured,
+      plates,
+    ],
   );
   const drag = useMemo(
     () =>
@@ -111,7 +123,8 @@ export function GymProgression({
     );
   if (!offer || dismissed) return null;
   const n = (v: number | string) => formatEntryNumber(locale, String(v));
-  const mass = (v: string) => entry(v) + ' ' + label;
+  const mass = (v: string) =>
+    formatLoad({ weight: v, loadSetup }, entry) + ' ' + label;
   const load = mass(offer.weight);
   const close = () => setOpen(false);
   function apply() {
@@ -121,7 +134,7 @@ export function GymProgression({
       session.id,
       e.id,
       e.sets[index].id,
-      { weight: offer.weight, reps },
+      { weight: offer.weight, reps, loadSetup },
       'always',
     ).exercises[session.currentExerciseIndex];
     close();
@@ -184,7 +197,14 @@ export function GymProgression({
                         {t('entry.title', { index: n(i + 1) })}
                       </Text>
                       <Text style={[s.heading, face]}>
-                        {numeric(entry(set.weightKg) + ' × ' + n(set.reps))}
+                        {numeric(
+                          formatLoad(
+                            { weight: set.weightKg, loadSetup },
+                            entry,
+                          ) +
+                            ' × ' +
+                            n(set.reps),
+                        )}
                       </Text>
                     </View>
                   ))}

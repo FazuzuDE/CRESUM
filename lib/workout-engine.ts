@@ -1,3 +1,4 @@
+import { configureLoad, loadValid, readyToLog } from './equipment-load';
 import {
   confirmSlotChoice,
   slotBoundary,
@@ -204,13 +205,21 @@ export const updateSet = (
   const set = exercise.sets[setIndex];
   if (isSetComplete(set)) return session;
   delete set.repeatUndo;
+  // The generic scalar editor cannot infer an independent left/right split.
+  if (
+    !values.loadSetup &&
+    values.weight !== undefined &&
+    values.weight !== set.weight &&
+    set.loadSetup?.kind === 'split'
+  )
+    throw new AppError('invalid_set_values', 'Invalid set values.');
   Object.assign(set, values, markEntered ? { entered: true } : {});
   const extension = readSetExtensions(
     set,
     findExercise(exercise.libraryId),
     Boolean(exercise.cardio),
   );
-  if (!extension)
+  if (!extension || !loadValid(set))
     throw new AppError('invalid_set_values', 'Invalid set values.');
   Object.assign(set, extension);
   return next;
@@ -305,7 +314,10 @@ export const toggleSet = (
     return { session: next, startedRest: false, advancedExercise: false };
   }
 
-  if (!setIsValidForExercise(set, next.exercises[exerciseIndex])) {
+  if (
+    !readyToLog(set) ||
+    !setIsValidForExercise(set, next.exercises[exerciseIndex])
+  ) {
     throw new AppError(
       'invalid_set_values',
       'Enter a valid weight and a whole number of reps.',
@@ -367,10 +379,15 @@ export const addSet = (
   const next = clone(session);
   const exercise = next.exercises[exerciseIndex];
   const previous = exercise.sets.at(-1);
+  const added = exercise.loadDefault
+    ? configureLoad(previous ?? { weight: '' }, exercise.loadDefault)
+    : undefined;
   exercise.originalPrescription?.sets.push({});
   exercise.sets.push({
     id: idFactory(),
     weight: previous?.weight ?? '',
+    ...(added ??
+      (previous?.loadSetup ? { loadSetup: previous.loadSetup } : {})),
     ...(previous?.plannedWeight ? { plannedWeight: true as const } : {}),
     ...(previous?.plannedReps ? { plannedReps: true as const } : {}),
     reps: previous?.reps ?? (next.exercises[exerciseIndex].target ? '' : '10'),

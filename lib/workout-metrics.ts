@@ -1,3 +1,4 @@
+import type { LoadSetup } from './equipment-load';
 import type { DropSetSegment, SetType } from './workout-model';
 import { readDropSet, readSetNumbers } from './workout-set-extensions';
 
@@ -5,6 +6,7 @@ type VolumeSession = {
   exercises: {
     sets: {
       weight: string;
+      loadSetup?: LoadSetup;
       reps: string;
       otherSideReps?: string;
       completedAt?: number;
@@ -67,7 +69,7 @@ export const completedSetMetrics = (
     reps,
     volume: setVolume,
     ...(otherSideReps === undefined
-      ? weight > 0 && set.type !== 'warmup'
+      ? weight > 0 && set.type !== 'warmup' && set.loadSetup?.kind !== 'split'
         ? { estimatedOneRepMax }
         : {}
       : { otherSideReps }),

@@ -1,3 +1,5 @@
+import { initialEquipment, type EquipmentDefaults } from '@/lib/equipment-load';
+import { EquipmentProfile } from './EquipmentControls';
 import { LiquidSwitch } from './LiquidFeedback';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useEffect, useRef, useState } from 'react';
@@ -30,6 +32,7 @@ import { ContentScrollView } from './ContentScrollView';
 export function useGymHistory() {
   const pending = useRef<Promise<void> | undefined>(undefined);
   const [mode, setMode] = useState<GymHistoryMode>();
+  const [equipment, setEquipment] = useState<EquipmentDefaults>();
   const [plans, setPlans] = useState<string[]>([]);
   const [saving, setSaving] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -41,6 +44,7 @@ export function useGymHistory() {
           const prefs = gymPreferences(value);
           setMode(prefs.mode);
           setPlans(prefs.plans);
+          setEquipment(prefs.equipment);
         }
       },
       () => {
@@ -54,19 +58,28 @@ export function useGymHistory() {
       alive = false;
     };
   }, []);
-  async function save(next: GymHistoryMode, selectedPlans = plans) {
+  async function save(
+    next: GymHistoryMode,
+    selectedPlans = plans,
+    gear = equipment,
+  ) {
     if (!mode || saving || pending.current) return false;
     setSaving(true);
     try {
       pending.current = AsyncStorage.setItem(
         gymHistoryKey,
-        selectedPlans.length
-          ? JSON.stringify({ mode: next, plans: selectedPlans })
+        selectedPlans.length || gear
+          ? JSON.stringify({
+              mode: next,
+              plans: selectedPlans,
+              equipment: gear,
+            })
           : next,
       );
       await pending.current;
       setMode(next);
       setPlans(selectedPlans);
+      setEquipment(gear);
       setFailed(false);
       return true;
     } catch {
@@ -83,9 +96,13 @@ export function useGymHistory() {
     save,
     failed,
     saving,
+    equipment: equipment ?? initialEquipment,
+    saveEquipment: (gear: EquipmentDefaults) =>
+      mode ? save(mode, plans, gear) : Promise.resolve(false),
     flush: () => pending.current,
     reset: () => {
       setPlans([]);
+      setEquipment(undefined);
       setMode('ordinal');
       setFailed(false);
     },
@@ -183,6 +200,7 @@ export function GymSettings({
         <GlassDialog opaque onClose={close}>
           <ContentScrollView contentContainerStyle={{ gap: 10 }}>
             <Text style={s.title}>{t('gym.settings')}</Text>
+            <EquipmentProfile settings={settings} />
             <Text style={[s.caption, { fontSize: 16 }]}>
               {t('gym.previous')} ·{' '}
               {showActual

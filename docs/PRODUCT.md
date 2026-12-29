@@ -1,5 +1,40 @@
 # CRESUM — Product Definition
 
+## Equipment and weight in Gym V11 (#696)
+
+Profile → My workouts → Set settings → Equipment and weight supplies the
+defaults for new sets. Choose one dumbbell, a matched pair or independent
+weights. Choose total barbell weight or plates per side, starting with a
+20 kg bar. A saved exercise choice takes precedence over gym bar settings
+and profile defaults. Turning off memory clears saved exercise overrides.
+
+The chip on the active set edits just that set by default. Exercise scope
+covers it and subsequent eligible unfinished rows. Preserve completed
+sets, bilateral counts, drop segments and failure details. Change the
+format of equal weights without changing the logged mass. Link unequal
+dumbbells by choosing which side to keep. With a different bar, keep
+either the total or the plates fixed according to the selected input.
+Never infer a pair from a scalar in history.
+
+## Paired dumbbell weight (C28-05)
+
+Approved 2026-12-29. Gym and profile entry included in #696. For a confirmed pair of equal
+dumbbells, enter the weight of one once. A change moves both equally. At
+24 kg each and eight simultaneous repetitions the total is 48 kg and the
+set volume is 384 kg. A single dumbbell remains a single load. Separate
+left and right repetition counts retain their own semantics.
+
+Profile → My workouts → Set settings → Equipment and weight offers per dumbbell,
+pair (default) and total. This preference only changes presentation. It
+cannot change history, personal records, volume or progression.
+
+Pending CSV work. Only ask about ambiguous dumbbell weights in the CSV import preview. Ask
+once per file and allow per-exercise exceptions. For 24 kg × 8, per dumbbell
+means 24 + 24 kg, combined means 12 + 12 kg. If the user cannot recall,
+keep the source value and exclude it from relative strength. Keep existing
+history intact. Apply decisions only after import confirmation.
+[Comparison rules](PROGRESS_ANALYTICS.md#confirmed-equal-pairs).
+
 ## Choose at the gym (#692)
 
 In My workouts, enter a name or edit an existing plan. Choose a movement

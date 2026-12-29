@@ -1,3 +1,4 @@
+import type { LoadSetup } from './equipment-load';
 import type { WorkoutSlot } from './workout-slot';
 import type { WorkoutTimeContext } from './workout-time';
 import type { DeloadWeek } from './training-programs/deload';
@@ -37,6 +38,7 @@ export const isSetType = (value: unknown): value is SetType =>
   value === 'warmup' || value === 'working';
 
 export type WorkoutSetEntry = {
+  loadSetup?: LoadSetup;
   weight: string;
   reps: string;
   otherSideReps?: string;
@@ -76,6 +78,7 @@ export type ExerciseGroupSnapshot = {
 export type PlannedSet = { id: string; weight?: string; reps?: string };
 
 export type WorkoutExercise = {
+  loadDefault?: LoadSetup;
   plannedSlot?: WorkoutSlot;
   cardio?: CardioTimer;
   exerciseGroup?: ExerciseGroupSnapshot;

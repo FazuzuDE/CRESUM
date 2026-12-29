@@ -106,6 +106,7 @@ export function changePlan(
         if (!targets.has(set)) return set;
         const updated = { ...set, ...values, entered: true as const };
         delete updated.repeatUndo;
+        if (!values.loadSetup) delete updated.loadSetup;
         return updated;
       }),
     };
@@ -125,6 +126,8 @@ export function matchesPlan(
   return (
     current.id === expected.id &&
     current.libraryId === expected.libraryId &&
+    JSON.stringify(current.loadDefault) ===
+      JSON.stringify(expected.loadDefault) &&
     JSON.stringify(current.sets) === JSON.stringify(expected.sets) &&
     JSON.stringify(current.originalPrescription) ===
       JSON.stringify(expected.originalPrescription)
@@ -149,6 +152,7 @@ export function commitPlan(
   exercises[i] = {
     ...current,
     sets: after.sets,
+    ...(after.loadDefault ? { loadDefault: after.loadDefault } : {}),
     ...(after.originalPrescription
       ? { originalPrescription: after.originalPrescription }
       : {}),

@@ -335,3 +335,18 @@ it('rejects opt-out, warmups, mismatched setup and an unavailable barbell load',
   now.gym!.settings[bench] = 'other';
   expect(offer()).toBeUndefined();
 });
+
+it('uses one increment per dumbbell only for compatible confirmed pairs', () => {
+  const { now, prior, offer } = scenario();
+  for (const session of [now, prior]) {
+    session.exercises[0].libraryId = 'dumbbell-bench-press';
+    for (const row of session.exercises[0].sets.slice(1))
+      row.loadSetup = {
+        kind: 'pair',
+        display: session === now ? 'total' : 'pair',
+      };
+  }
+  expect(offer(1)?.weight).toBe('62');
+  delete prior.exercises[0].sets[1].loadSetup;
+  expect(offer(1)).toBeUndefined();
+});

@@ -2233,6 +2233,7 @@ function AppContent({
                 {...scenes}
               >
                 <Workout
+                  equipmentSettings={gymHistory}
                   gymMode={gymHistory.mode}
                   progressionPlans={gymHistory.plans}
                   selectedGymSet={gymSet}
