@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-29 — Raw V11 gym branch notes
+
+Owner approved the CRESUM-Gym-Notes mockups. Keep the existing group,
+reordering and confirmed removal controls in Manage gyms. Use ID for
+settings and name plus note for display and duplicate checks. See
+[verification notes](handoff/GYM-BRANCH-NOTES.md).
+
 ## 2026-12-29 — Gym V11 planned choice (#692)
 
 The owner approved both mockups and the Free equipment filter. Keep plan

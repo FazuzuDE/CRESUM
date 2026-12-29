@@ -1,3 +1,4 @@
+import { NextGymPicker } from './ExerciseGym';
 import { SlotEditor } from './WorkoutSlots';
 import { slotLabel } from '@/lib/i18n/slot-label';
 import { slotBoundary, type WorkoutSlot } from '@/lib/workout-slot';
@@ -486,6 +487,7 @@ export function TemplateEditor({
               onSubmitEditing={nextFromName}
               style={s.input}
             />
+            {raw ? <NextGymPicker disabled={disabled} /> : null}
             <CoverPicker
               disabled={disabled}
               value={draft.coverId}
