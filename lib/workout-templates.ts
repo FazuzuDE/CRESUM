@@ -1,3 +1,4 @@
+import { validSlots, copySlots } from './workout-slot';
 import { coverFields } from './workout-cover';
 import { defaultTemplates } from './workout-catalog';
 import {
@@ -15,7 +16,7 @@ import {
 
 export type TemplateDraft = Pick<
   WorkoutTemplate,
-  'name' | 'exerciseIds' | 'plannedExercises' | 'coverId'
+  'name' | 'exerciseIds' | 'plannedExercises' | 'coverId' | 'slots'
 >;
 
 export type TemplateValidation =
@@ -42,6 +43,7 @@ export const createTemplateDraft = (
   template?: WorkoutTemplate,
 ): TemplateDraft => ({
   ...coverFields(template?.coverId),
+  ...copySlots(template?.slots),
   name: template?.name ?? '',
   exerciseIds: (template?.exerciseIds ?? []).map(normalizeExerciseId),
   ...(template?.plannedExercises === undefined
@@ -62,7 +64,10 @@ export const validateTemplateDraft = (
 ): TemplateValidation => {
   const name = draft.name.trim();
   if (!name) return { ok: false, error: 'Enter a template name.' };
-  if (!draft.exerciseIds.length)
+  if (
+    (!draft.exerciseIds.length && !draft.slots?.length) ||
+    !validSlots(draft.slots)
+  )
     return { ok: false, error: 'Choose at least one exercise.' };
 
   const exerciseIds = draft.exerciseIds.map(normalizeExerciseId);
@@ -139,6 +144,7 @@ export const validateTemplateDraft = (
     ok: true,
     draft: {
       ...coverFields(draft.coverId),
+      ...copySlots(draft.slots),
       name,
       exerciseIds,
       ...(plannedExercises === undefined ? {} : { plannedExercises }),
@@ -203,6 +209,15 @@ export const removeDraftExercise = (
   if (index < 0 || index >= draft.exerciseIds.length) return draft;
   return {
     ...draft,
+    ...(draft.slots
+      ? {
+          slots: draft.slots.map((slot) =>
+            slot.before !== undefined && slot.before > index
+              ? { ...slot, before: slot.before - 1 }
+              : slot,
+          ),
+        }
+      : {}),
     exerciseIds: draft.exerciseIds.filter(
       (_exerciseId, exerciseIndex) => exerciseIndex !== index,
     ),
@@ -268,7 +283,12 @@ export const updateTemplate = (
   const normalized = validDraft(draft);
   return templates.map((template) =>
     template.id === templateId
-      ? { ...template, coverId: normalized.coverId, ...normalized }
+      ? {
+          ...template,
+          ...(template.slots ? { slots: undefined } : {}),
+          coverId: normalized.coverId,
+          ...normalized,
+        }
       : template,
   );
 };
@@ -299,6 +319,7 @@ export const duplicateTemplate = (
   const original = matches[0];
   const template: WorkoutTemplate = {
     ...original,
+    ...copySlots(original.slots),
     id: uniqueTemplateId(templates, idFactory),
     name: `${original.name} Copy`,
     exerciseIds: [...original.exerciseIds],

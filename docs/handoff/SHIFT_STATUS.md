@@ -1,5 +1,15 @@
 # CRESUM shift status
 
+## 2026-12-29 — C28-04 · #692
+
+Agent B · `work/issue-692` from [#691](https://github.com/FazuzuDE/CRESUM/pull/691),
+develop `60cddef6de2c61be515a8334cf566997b1d1780a`, version 0.6.91.
+[Base CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52415059292) passed 13/13.
+[Task](https://github.com/FazuzuDE/CRESUM/issues/692) includes both approved
+states, manual free equipment, persistence and finish review. See
+[comparison](VISUAL_GALLERY.md#gym-v11-planned-choice). Parallel CI unchanged.
+Device acceptance and store release are separate.
+
 ## 2026-12-29 — C28-03 · #690
 
 Agent B started `work/issue-690` from #689, `f188ea53700d90f21f935eb55304e15d965a9f63`

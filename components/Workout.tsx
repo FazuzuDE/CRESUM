@@ -1,3 +1,6 @@
+import { SlotPicker } from './WorkoutSlots';
+import { slotBoundary } from '@/lib/workout-slot';
+import { slotLabel } from '@/lib/i18n/slot-label';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { reopenGymSet } from '@/lib/raw-set-plan';
 import { GymHeader, GymFooter, RawGym } from './RawGym';
@@ -258,6 +261,10 @@ export function Workout({
     held: boolean;
   }>();
   const [stackFor, openStack] = useState<string>();
+  const [slotView, setSlotView] = useState<{
+    sessionId: string;
+    id?: string;
+  }>();
   const [showOverview, setShowOverview] = useState(false);
   const [now, setNow] = useState(Date.now());
   const startedAt = session?.startedAt;
@@ -537,8 +544,55 @@ export function Workout({
     onFocusModeChange?.(!focus);
   };
   const nextStation = (station?.indices.at(-1) ?? index) + 1;
+  const pending = session.pendingSlots ?? [];
+  const requested =
+    slotView?.sessionId === session.id
+      ? pending.find((item) => item.id === slotView.id)
+      : !hasWorkoutResults(session) && index === 0
+        ? pending.find((item) => !slotBoundary(item, session.exercises))
+        : undefined;
+  const upcoming = pending.find(
+    (item) => slotBoundary(item, session.exercises) === nextStation,
+  );
+  const later = () => {
+    setSlotView({ sessionId: session.id });
+    if (exercise && raw) {
+      setShowOverview(false);
+      setPlanPanel({ sessionId: session.id, machines: true });
+    } else setShowOverview(true);
+  };
+  const nextAction = () => {
+    if (upcoming) setSlotView({ sessionId: session.id, id: upcoming.id });
+    else update((current) => setCurrentExercise(current, nextStation));
+  };
   const rest = remainingRestSeconds(session, now);
   const elapsed = duration(now - session.startedAt);
+  if (requested)
+    return (
+      <>
+        <SafeAreaView edges={['top']}>
+          <GymHeader
+            session={session}
+            elapsed={elapsed}
+            picking={requested.id}
+            overview={later}
+            exercises={later}
+          />
+        </SafeAreaView>
+        <SlotPicker
+          key={session.id + ':' + requested.id}
+          slot={requested}
+          session={session}
+          busy={busy || !!pendingSet}
+          later={later}
+          update={update}
+          accepted={() => {
+            setShowOverview(false);
+            setSlotView({ sessionId: session.id });
+          }}
+        />
+      </>
+    );
   const estimate =
     estimatePlan && remainingWorkoutEstimate(session, estimatePlan, now);
   const estimateCaption =
@@ -2280,17 +2334,13 @@ export function Workout({
                   onPress={() => setPicker(true)}
                 />
               </View>
-              {nextStation < session.exercises.length && (
+              {(!!upcoming || nextStation < session.exercises.length) && (
                 <View style={s.action}>
                   <AppButton
                     title={t('workout.nextExercise')}
                     secondary
                     disabled={busy}
-                    onPress={() =>
-                      update((current) =>
-                        setCurrentExercise(current, nextStation),
-                      )
-                    }
+                    onPress={nextAction}
                   />
                 </View>
               )}
@@ -2440,6 +2490,25 @@ export function Workout({
           focus && s.focusContent,
         ]}
       >
+        {!gym &&
+          pending.map((item) => (
+            <AppButton
+              key={item.id}
+              presentation="settings"
+              title={slotLabel(item.intent, locale, t)}
+              detail={
+                t('slot.choose') +
+                ' · ' +
+                t('editor.setCount', { count: item.sets })
+              }
+              icon="time-outline"
+              forward
+              disabled={busy || !!pendingSet}
+              onPress={() =>
+                setSlotView({ sessionId: session.id, id: item.id })
+              }
+            />
+          ))}
         {gym ? (
           <>
             {inputError ? (
@@ -2514,15 +2583,11 @@ export function Workout({
               }
             />
             {nextSet < 0 ? (
-              nextStation < session.exercises.length ? (
+              !!upcoming || nextStation < session.exercises.length ? (
                 <AppButton
                   title={t('workout.nextExercise')}
                   disabled={busy}
-                  onPress={() =>
-                    update((current) =>
-                      setCurrentExercise(current, nextStation),
-                    )
-                  }
+                  onPress={nextAction}
                 />
               ) : (
                 <AppButton
@@ -2554,6 +2619,10 @@ export function Workout({
           setMachines={(machines) =>
             setPlanPanel({ sessionId: session.id, machines })
           }
+          onPickSlot={(id) => {
+            setPlanPanel(undefined);
+            setSlotView({ sessionId: session.id, id });
+          }}
           onClose={() => setPlanPanel(undefined)}
           onEdit={(setId) =>
             setEditing({

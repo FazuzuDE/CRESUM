@@ -1,3 +1,4 @@
+import { slotLabel } from '@/lib/i18n/slot-label';
 import { useState, useEffect } from 'react';
 import { Pressable, View, StyleSheet } from 'react-native';
 import { LocalizedText as Text, DirectionalIcon } from './LayoutDirection';
@@ -126,9 +127,17 @@ export function FinishReview({ session }: { session: WorkoutSession }) {
           ) : null}
         </>
       ) : null}
-      {pending.length ? (
+      {pending.length || session.pendingSlots?.length ? (
         <Text style={s.label}>{t('workout.reviewPending')}</Text>
       ) : null}
+      {session.pendingSlots?.map((item) => (
+        <View key={item.id} style={s.row}>
+          <Text style={s.name}>{slotLabel(item.intent, locale, t)}</Text>
+          <Text style={s.count}>
+            {t('editor.setCount', { count: item.sets })}
+          </Text>
+        </View>
+      ))}
       {pending.map((row) => (
         <View
           key={row.exercise.id}
