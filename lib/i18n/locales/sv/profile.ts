@@ -102,7 +102,7 @@ export default {
   'gym.add': 'Lägg till gym',
   'gym.edit': 'Redigera gym',
   'gym.manage': 'Hantera gym',
-  'gym.single': 'Gym',
+  'gym.single': 'Träningslokal',
   'gym.note': 'Anteckning',
   'gym.name': 'Gymmets namn',
   'gym.setup': 'Maskininställningar',

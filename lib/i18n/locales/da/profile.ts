@@ -100,7 +100,7 @@ export default {
   'gym.edit': 'Rediger træningscenter',
   'gym.manage': 'Administrer fitnesscentre',
   'gym.single': 'Fitnesscenter',
-  'gym.note': 'Note',
+  'gym.note': 'Bemærkning',
   'gym.name': 'Centrets navn',
   'gym.setup': 'Maskinindstillinger',
   'gym.setupHint': 'Fx sæde 4, ryglæn 2',

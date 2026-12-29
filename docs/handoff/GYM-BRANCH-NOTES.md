@@ -25,3 +25,8 @@ two FitX branches and a long note. The centered row has no horizontal rules.
 The subtitle truncates without widening the screen. The new gym form fits.
 Compared with CRESUM-Gym-Notes. Static visible rows, simulated modal, material,
 icons and input state. Physical keyboard, glass and momentum remain unverified.
+
+PR #698, 0.6.98. Follow-up to Quality core on 6c0586f. Reviewed the three
+new profile entries across 75 variants and refreshed only the English profile
+source reference in 49 tracked snapshots. Adjusted Danish, Filipino and Swedish
+labels. Separated translated labels from control state and pointer settings.

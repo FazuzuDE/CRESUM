@@ -104,7 +104,7 @@ export default {
   'gym.add': 'Magdagdag ng gym',
   'gym.edit': 'I-edit ang gym',
   'gym.manage': 'Pamahalaan ang mga gym',
-  'gym.single': 'Gym',
+  'gym.single': 'Lugar ng pagsasanay',
   'gym.note': 'Tala',
   'gym.name': 'Pangalan ng gym',
   'gym.setup': 'Mga setting ng makina',

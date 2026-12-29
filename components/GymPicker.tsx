@@ -59,7 +59,8 @@ export function GymPicker({
     Keyboard.dismiss();
     fail(false);
     move(false);
-    setMode(mode === 'new' ? 'choose' : undefined);
+    if (mode === 'new') setMode('choose');
+    else setMode(undefined);
   }
   async function commit(change: GymChange) {
     if (writing.current || blocked || moving) return;
@@ -131,7 +132,7 @@ export function GymPicker({
                   flexShrink: 1,
                   minHeight: 64,
                 }}
-                pointerEvents={blocked ? 'none' : 'auto'}
+                {...(blocked ? { pointerEvents: 'none' as const } : {})}
               >
                 <AppPicker
                   flexible

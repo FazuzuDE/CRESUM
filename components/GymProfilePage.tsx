@@ -238,7 +238,7 @@ export function GymProfilePage({
       }
     >
       <Text style={s.title} accessibilityRole="header">
-        {t(raw ? 'gym.manage' : 'gym.title')}
+        {raw ? t('gym.manage') : t('gym.title')}
       </Text>
 
       {error && !draft && !removing && (
