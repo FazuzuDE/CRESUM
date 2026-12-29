@@ -35,6 +35,17 @@ keep the source value and exclude it from relative strength. Keep existing
 history intact. Apply decisions only after import confirmation.
 [Comparison rules](PROGRESS_ANALYTICS.md#confirmed-equal-pairs).
 
+## Gym branches and notes
+
+A gym is identified by its stable ID. A note is optional free text up to 500
+characters. Reject duplicate name and note pairs after whitespace, NFC and case
+normalization. A missing note stays valid in older data. An omitted field in an
+older edit preserves an existing note. Clearing it explicitly removes it.
+Gym creation from the wheel selects the new branch after verified persistence.
+Profile, exercise setup, template editor and pre-workout preparation share the
+next-gym preference. This does not assign a permanent gym to a template.
+Use separate step overrides for each gym in the preparation draft.
+
 ## Choose at the gym (#692)
 
 In My workouts, enter a name or edit an existing plan. Choose a movement
@@ -2066,3 +2077,12 @@ recurring weekday selection with no days initially selected. Confirm exactly
 three days or skip to accept the selected program without scheduled dates.
 Both paths return to Home with a dismissible welcome dialog. Workout 1 is scheduled on the first selected day on or after today.
 The existing manual route is available before picking a program.
+
+## 2026-12-29 — Approved workout and gym direction (pending implementation)
+
+Separate reusable templates, one-off preparation, machine settings and logged
+history. A template owns planned sets. A gym machine owns its weight choices.
+Reuse the same editor from the profile and exercise. Keep a no-gym option,
+stable identifiers across renames and an explicit save. The catalog should
+return to the same search and position after adding to a named template.
+Offer save or confirmed discard on a dirty exit. Preserve existing history.

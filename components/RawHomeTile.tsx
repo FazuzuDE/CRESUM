@@ -66,7 +66,7 @@ export function RawHomeTile({
         overflow: 'hidden',
       }}
     >
-      <Edge radius={radius.lg} />{' '}
+      <Edge radius={radius.lg} />
       <Icon
         name={symbols[item.id as keyof typeof symbols] ?? 'grid-outline'}
         size={24}

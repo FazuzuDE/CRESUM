@@ -23,13 +23,14 @@ import {
 } from 'react-native';
 import { requireNativeView, requireOptionalNativeModule } from 'expo';
 import * as Haptics from 'expo-haptics';
-import { spacing, typography } from '@/lib/theme';
+import { radius, spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 import { entryCard } from './RawEntryCard';
 import { useRawFace } from './RawPerformance';
 import { useWheelClick } from './useWheelClick';
 
 type Props = {
+  subtitles?: readonly string[];
   planCard?: boolean;
   flexible?: boolean;
   emphasized?: boolean;
@@ -75,6 +76,7 @@ const NativePicker: ComponentType<NativeProps> | null =
 /** All app wheels share this seam: native Apple wheels on iOS, accessible fallback elsewhere. */
 export function AppPicker({
   columns,
+  subtitles,
   columnFlexes,
   selected,
   labels,
@@ -105,16 +107,18 @@ export function AppPicker({
     refreshSelection();
   };
   const { fontScale } = useWindowDimensions();
-  const height = planCard
-    ? 44
-    : Math.max(
-        44,
-        Math.ceil(
-          (emphasized ? typography.statistic : typography.title2).lineHeight *
-            fontScale +
-            spacing.sm,
-        ),
-      );
+  const height = subtitles
+    ? Math.max(64, Math.ceil(48 * fontScale + 12))
+    : planCard
+      ? 44
+      : Math.max(
+          44,
+          Math.ceil(
+            (emphasized ? typography.statistic : typography.title2).lineHeight *
+              fontScale +
+              spacing.sm,
+          ),
+        );
   const rowsHeight = height * (emphasized ? 3 : 5);
   const viewport = flexible
     ? Math.max(height, available ?? rowsHeight)
@@ -128,7 +132,11 @@ export function AppPicker({
       style={[s.columns, geometry]}
       onLayout={({ nativeEvent }) => setAvailable(nativeEvent.layout.height)}
     >
-      {NativePicker && !cyclic && !emphasized && !commitOnSettle ? (
+      {NativePicker &&
+      !subtitles &&
+      !cyclic &&
+      !emphasized &&
+      !commitOnSettle ? (
         <NativePicker
           columns={columns}
           selected={selected}
@@ -146,6 +154,7 @@ export function AppPicker({
           <WheelColumn
             key={component}
             options={options}
+            subtitles={subtitles}
             columnFlex={columnFlexes?.[component]}
             inline={inline && !cyclic}
             cyclic={cyclic}
@@ -169,18 +178,20 @@ export function AppPicker({
         pointerEvents="none"
         style={[
           s.selectionLines,
+          subtitles && s.lens,
           emphasized && s.accentLines,
           planCard && s.cardLines,
           { height, marginTop: -height / 2 },
         ]}
       >
-        <Edge radius={6} band active={moving} />
+        {!subtitles ? <Edge radius={6} band active={moving} /> : null}
       </View>
     </View>
   );
 }
 function WheelColumn({
   options,
+  subtitles,
   columnFlex,
   inline,
   planCard,
@@ -198,6 +209,7 @@ function WheelColumn({
   onSettled,
 }: {
   options: string[];
+  subtitles?: readonly string[];
   columnFlex?: number;
   planCard: boolean;
   inline: boolean;
@@ -357,6 +369,9 @@ function WheelColumn({
       },
     },
   );
+  const spoken = [options[selected], subtitles?.[selected]]
+    .filter(Boolean)
+    .join(' · ');
   const wheelProps: ScrollViewProps = {
     accessible: true,
     accessibilityRole: 'adjustable',
@@ -366,14 +381,14 @@ function WheelColumn({
       min: 0,
       max: Math.max(0, options.length - 1),
       now: selected,
-      text: options[selected],
+      text: spoken,
     },
     ...(commitOnSettle
       ? {
           'aria-valuemin': 0,
           'aria-valuemax': Math.max(0, options.length - 1),
           'aria-valuenow': selected,
-          'aria-valuetext': options[selected],
+          'aria-valuetext': spoken,
         }
       : {}),
     accessibilityActions: [{ name: 'increment' }, { name: 'decrement' }],
@@ -482,28 +497,52 @@ function WheelColumn({
           onSettled?.();
         }}
       >
-        <Animated.Text
-          numberOfLines={1}
-          adjustsFontSizeToFit
-          style={[
-            s.text,
-            emphasized && index % options.length === selected && s.emphasized,
-            planCard &&
-              (index % options.length === selected
-                ? [entryCard.number, face, s.cardNumber]
-                : s.neighbor),
-            {
-              opacity,
-              transform: [
-                { translateY: inset },
-                { perspective: 480 },
-                { rotateX: tilt },
-              ],
-            },
-          ]}
-        >
-          {item}
-        </Animated.Text>
+        {subtitles ? (
+          <Animated.View
+            style={[
+              s.branch,
+              { opacity, transform: [{ perspective: 480 }, { rotateX: tilt }] },
+            ]}
+          >
+            <Animated.Text
+              numberOfLines={1}
+              style={[
+                s.text,
+                index % options.length === selected && s.highlight,
+              ]}
+            >
+              {item}
+            </Animated.Text>
+            {subtitles[index % options.length] ? (
+              <Animated.Text style={s.subtitle} numberOfLines={1}>
+                {subtitles[index % options.length]}
+              </Animated.Text>
+            ) : null}
+          </Animated.View>
+        ) : (
+          <Animated.Text
+            numberOfLines={1}
+            adjustsFontSizeToFit
+            style={[
+              s.text,
+              emphasized && index % options.length === selected && s.emphasized,
+              planCard &&
+                (index % options.length === selected
+                  ? [entryCard.number, face, s.cardNumber]
+                  : s.neighbor),
+              {
+                opacity,
+                transform: [
+                  { translateY: inset },
+                  { perspective: 480 },
+                  { rotateX: tilt },
+                ],
+              },
+            ]}
+          >
+            {item}
+          </Animated.Text>
+        )}
       </Pressable>
     );
   };
@@ -554,6 +593,19 @@ const useStyles = createThemedStyles((colors) => ({
   nativePicker: { flex: 1, alignSelf: 'stretch' },
   cardNumber: { color: colors.textPrimary },
   neighbor: { ...typography.subheadline },
+  lens: {
+    borderTopWidth: 0,
+    borderBottomWidth: 0,
+    borderRadius: radius.md,
+    backgroundColor: 'rgba(128,128,128,0.17)',
+  },
+  subtitle: {
+    ...typography.footnote,
+    color: colors.textSecondary,
+    textAlign: 'center',
+  },
+  branch: { alignItems: 'center', width: '100%' },
+  highlight: { color: colors.primary, fontWeight: '700' },
   cardLines: {
     borderColor: colors.separator,
     left: spacing.xs,

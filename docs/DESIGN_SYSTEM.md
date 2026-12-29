@@ -27,6 +27,14 @@ the source row and resulting pair beside each interpretation. Require
 a choice, including the option to preserve an unknown weight basis.
 [Eight approved views](handoff/VISUAL_GALLERY.md#gym-v11-paired-weight).
 
+## Raw V11 · Gym branch picker
+
+The full gym row opens the shared wheel. Center the short name above a smaller
+single-line note. If no note exists, center the name vertically. Use a frosted
+selection surface without horizontal rules only for the two-line variant.
+Expose both strings to screen readers. New gym opens a name and optional
+multiline note form. The full note remains available in the profile editor.
+
 ## Choose at the gym · V11 (#692)
 
 The editor uses a dismissible bottom sheet with movement and muscle tabs,
@@ -3520,3 +3528,12 @@ the rule again after content or viewport changes. Profile's exercise character
 screen fits both full-height figures and both choices above the dock without
 vertical scrolling. Use one title and one brief explanation. Keep the chosen
 figure at full brightness and dim the other; do not draw a selection outline.
+
+## 2026-12-29 — Raw Home and tab motion
+
+Raw widget editing reserves a short tap for inspection. Allow scrolling before
+a 450 ms hold. Cancel pickup at 8 pt of movement. Haptics and scroll locking
+belong to pickup. Keep the explicit resize control separate. Full-width Home
+week and template content should scroll with the page. Preserve custom spacing.
+Raw tab surfaces share one horizontal translation timeline in both directions.
+Keep the dock geometry, RTL direction and reduced-motion behavior intact.

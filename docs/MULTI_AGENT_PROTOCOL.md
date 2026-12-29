@@ -234,3 +234,14 @@ outgoing agent leaves the exact SHA, checks and one next action; incoming
 agent verifies and resumes that exact task. For the first parallel trial,
 choose one implementation task and one independent QA/recovery task.
 No change to the application's runtime or release policy is required.
+
+## Approved blocks across CRESUM (2026-12-29)
+
+One larger task can contain multiple approved delivery blocks. The implementer
+publishes each completed approved block immediately, opens its draft into
+develop at the first free slot and follows it through merge and post-merge
+verification. No separate instruction to publish or merge is needed. Keep
+the section 4 queue, version, visual and exact SHA checks. When waiting,
+checkpoint completed subsequent work on an unversioned remote branch.
+Record any blocker and resume from the recorded SHA. Do not accumulate a
+day of approved changes locally or defer them to the end of the larger task.

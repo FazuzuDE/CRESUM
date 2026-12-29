@@ -18,11 +18,17 @@ import {
 } from './LayoutDirection';
 import { useLocalization } from './LocalizationProvider';
 import { useWeightUnits } from './WeightUnitsProvider';
-import { createThemedStyles, useAppColors } from './AppThemeProvider';
+import { GymPicker } from './GymPicker';
+import {
+  createThemedStyles,
+  useAppTheme,
+  useAppColors,
+} from './AppThemeProvider';
 import { SegmentedControl } from './SegmentedControl';
 import { radius, spacing, typography } from '@/lib/theme';
 import {
   gymNameLimit,
+  gymSettingLimit,
   gymNameTaken,
   gymWeight,
   type GymProfile,
@@ -282,7 +288,9 @@ export function GymRow(props: RowProps) {
               disabled={disabled}
               accessibilityRole="button"
               accessibilityState={{ selected }}
-              accessibilityLabel={gym.name}
+              accessibilityLabel={[gym.name, gym.note]
+                .filter(Boolean)
+                .join(' · ')}
               accessibilityActions={actions.map(({ label }) => ({
                 name: label,
                 label,
@@ -309,6 +317,11 @@ export function GymRow(props: RowProps) {
                 >
                   {gym.name}
                 </Text>
+                {gym.note ? (
+                  <Text style={s.sub} numberOfLines={1}>
+                    {gym.note}
+                  </Text>
+                ) : null}
                 {(profile || gym.group) && (
                   <Text numberOfLines={1} style={s.sub}>
                     {gym.group ??
@@ -328,7 +341,9 @@ export function GymRow(props: RowProps) {
               <Pressable
                 disabled={disabled}
                 accessibilityRole="button"
-                accessibilityLabel={t('gym.edit') + ' · ' + gym.name}
+                accessibilityLabel={[t('gym.edit'), gym.name, gym.note]
+                  .filter(Boolean)
+                  .join(' · ')}
                 onPress={props.onEdit}
                 style={s.cross}
               >
@@ -339,7 +354,9 @@ export function GymRow(props: RowProps) {
               <Pressable
                 disabled={disabled}
                 accessibilityRole="button"
-                accessibilityLabel={t('gym.remove') + ' · ' + gym.name}
+                accessibilityLabel={[t('gym.remove'), gym.name, gym.note]
+                  .filter(Boolean)
+                  .join(' · ')}
                 onPress={props.remove}
                 style={s.cross}
               >
@@ -365,6 +382,12 @@ export function GymRow(props: RowProps) {
     </View>
   );
 }
+export function NextGymPicker({ disabled }: { disabled?: boolean }) {
+  const controls = useContext(ExerciseGyms);
+  return controls ? (
+    <GymPicker controls={controls} disabled={disabled} />
+  ) : null;
+}
 export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
   const controls = useContext(ExerciseGyms),
     gym = useNextGym();
@@ -372,10 +395,12 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
     { t } = useLocalization(),
     s = useStyles(),
     c = useAppColors();
+  const raw = useAppTheme().palette === 'raw';
   const [open, setOpen] = useState(!gym),
     [adding, add] = useState(false),
     [rename, setRename] = useState<string>(),
     [editingTray, setEditingTray] = useState<string>(),
+    [note, setNote] = useState(''),
     [name, setName] = useState('');
   const [editing, edit] = useState(false),
     [swiped, reveal] = useState<string>(),
@@ -384,6 +409,7 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
   const profiles = controls?.value?.profiles ?? [];
   const disabled = !controls || controls.disabled;
   const clearForm = () => {
+    setNote('');
     setName('');
     setRename(undefined);
     add(false);
@@ -414,199 +440,236 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
     reveal(undefined);
     return true;
   };
-  const duplicate = gymNameTaken(profiles, name, rename);
+  const duplicate = gymNameTaken(profiles, name, rename, note);
   return (
     <View style={s.card}>
       <Text style={s.head}>{t('gym.setup')}</Text>
-      <Pressable
-        accessibilityRole="button"
-        accessibilityLabel={
-          t('gym.next') + ' · ' + (gym?.name ?? t('gym.none'))
-        }
-        accessibilityState={{ expanded: open }}
-        style={s.picker}
-        onPress={() => {
-          setOpen(!open);
-          edit(false);
-          reveal(undefined);
-          remove(undefined);
-          setEditingTray(undefined);
-          clearForm();
-        }}
-      >
-        <Edge radius={radius.md} active={open} rest={false} />
-        <Icon name="location-outline" color={c.accentText} size={20} />
-        <Text numberOfLines={1} style={[s.body, { flex: 1 }]}>
-          {gym?.name ?? t('gym.none')}
-        </Text>
-        <Icon
-          name={open ? 'chevron-up' : 'chevron-down'}
-          size={18}
-          color={c.textSecondary}
-        />
-      </Pressable>
-      {open && (
-        <View style={s.group}>
-          <Edge radius={radius.md} enter />
-          {removing ? (
-            <>
-              <Text style={[s.head, { padding: spacing.sm }]}>
-                {t('gym.removeQuestion')}
+      {raw && controls ? (
+        <GymPicker controls={controls} />
+      ) : (
+        <>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={
+              t('gym.next') + ' · ' + (gym?.name ?? t('gym.none'))
+            }
+            accessibilityState={{ expanded: open }}
+            style={s.picker}
+            onPress={() => {
+              setOpen(!open);
+              edit(false);
+              reveal(undefined);
+              remove(undefined);
+              setEditingTray(undefined);
+              clearForm();
+            }}
+          >
+            <Edge radius={radius.md} active={open} rest={false} />
+            <Icon name="location-outline" color={c.accentText} size={20} />
+            <Text numberOfLines={1} style={[s.body, { flex: 1 }]}>
+              {gym?.name ?? t('gym.none')}
+            </Text>
+            {gym?.note ? (
+              <Text numberOfLines={1} style={[s.sub, s.fill]}>
+                {gym.note}
               </Text>
-              <Text
-                style={[
-                  s.body,
-                  { paddingHorizontal: spacing.sm, marginBottom: spacing.sm },
-                ]}
-              >
-                {removing.name}
-              </Text>
-              <SlideConfirm
-                title={t('gym.remove')}
-                disabled={disabled}
-                onConfirm={() => void change({ remove: removing.id })}
-              />
-              <Pressable
-                style={s.btn}
-                accessibilityRole="button"
-                disabled={disabled}
-                onPress={() => remove(undefined)}
-              >
-                <Text style={s.link}>{t('common.cancel')}</Text>
-              </Pressable>
-            </>
-          ) : adding || rename ? (
-            <>
-              <Input
-                accessibilityLabel={t('gym.name')}
-                autoFocus
-                style={s.input}
-                placeholder={t('gym.name')}
-                placeholderTextColor={c.textSecondary}
-                value={name}
-                onChangeText={setName}
-                maxLength={gymNameLimit}
-              />
-              {duplicate && (
-                <Text style={s.hint}>
-                  {t('library.alreadyAddedName', { name: name.trim() })}
-                </Text>
-              )}
-              <View style={s.line}>
-                <Pressable
-                  style={s.btn}
-                  accessibilityRole="button"
-                  disabled={disabled}
-                  onPress={clearForm}
-                >
-                  <Text style={s.link}>{t('common.cancel')}</Text>
-                </Pressable>
-                <Pressable
-                  style={[s.btn, (!name.trim() || duplicate) && s.off]}
-                  accessibilityRole="button"
-                  disabled={disabled || duplicate || !name.trim()}
-                  onPress={() =>
-                    void change(rename ? { rename, name } : { create: name })
-                  }
-                >
-                  <Text style={s.link}>
-                    {rename ? t('stack.save') : t('library.add')}
-                  </Text>
-                </Pressable>
-              </View>
-            </>
-          ) : (
-            <>
-              {profiles.length > 0 && (
+            ) : null}
+            <Icon
+              name={open ? 'chevron-up' : 'chevron-down'}
+              size={18}
+              color={c.textSecondary}
+            />
+          </Pressable>
+          {open && (
+            <View style={s.group}>
+              <Edge radius={radius.md} enter />
+              {removing ? (
                 <>
-                  <View style={s.pickerTitle}>
-                    <Text numberOfLines={1} style={[s.hint, s.fill]}>
-                      {t('gym.title')}
+                  <Text style={[s.head, { padding: spacing.sm }]}>
+                    {t('gym.removeQuestion')}
+                  </Text>
+                  <Text
+                    style={[
+                      s.body,
+                      {
+                        paddingHorizontal: spacing.sm,
+                        marginBottom: spacing.sm,
+                      },
+                    ]}
+                  >
+                    {[removing.name, removing.note].filter(Boolean).join(' · ')}
+                  </Text>
+                  <SlideConfirm
+                    title={t('gym.remove')}
+                    disabled={disabled}
+                    onConfirm={() => void change({ remove: removing.id })}
+                  />
+                  <Pressable
+                    style={s.btn}
+                    accessibilityRole="button"
+                    disabled={disabled}
+                    onPress={() => remove(undefined)}
+                  >
+                    <Text style={s.link}>{t('common.cancel')}</Text>
+                  </Pressable>
+                </>
+              ) : adding || rename ? (
+                <>
+                  <Input
+                    accessibilityLabel={t('gym.name')}
+                    autoFocus
+                    style={s.input}
+                    placeholder={t('gym.name')}
+                    placeholderTextColor={c.textSecondary}
+                    value={name}
+                    onChangeText={setName}
+                    maxLength={gymNameLimit}
+                  />
+                  <Input
+                    value={note}
+                    onChangeText={setNote}
+                    style={s.input}
+                    accessibilityLabel={t('gym.note')}
+                    placeholder={t('gym.note')}
+                    placeholderTextColor={c.textSecondary}
+                    multiline
+                    maxLength={gymSettingLimit}
+                    editable={!disabled}
+                  />
+                  {duplicate && (
+                    <Text style={s.hint}>
+                      {t('library.alreadyAddedName', { name: name.trim() })}
                     </Text>
+                  )}
+                  <View style={s.line}>
                     <Pressable
-                      style={s.done}
+                      style={s.btn}
                       accessibilityRole="button"
                       disabled={disabled}
-                      onPress={() => {
-                        edit(false);
-                        setEditingTray(undefined);
-                        reveal(undefined);
-                        if (!editing) setOpen(false);
-                      }}
+                      onPress={clearForm}
                     >
-                      <Text style={[s.link, s.gymName]}>
-                        {t('common.done')}
+                      <Text style={s.link}>{t('common.cancel')}</Text>
+                    </Pressable>
+                    <Pressable
+                      style={[s.btn, (!name.trim() || duplicate) && s.off]}
+                      accessibilityRole="button"
+                      disabled={disabled || duplicate || !name.trim()}
+                      onPress={() =>
+                        void change(
+                          rename
+                            ? {
+                                rename,
+                                name,
+                                ...(note ||
+                                profiles.find((g) => g.id === rename)?.note
+                                  ? { note }
+                                  : {}),
+                              }
+                            : { create: name, ...(note ? { note } : {}) },
+                        )
+                      }
+                    >
+                      <Text style={s.link}>
+                        {rename ? t('stack.save') : t('library.add')}
                       </Text>
                     </Pressable>
                   </View>
+                </>
+              ) : (
+                <>
+                  {profiles.length > 0 && (
+                    <>
+                      <View style={s.pickerTitle}>
+                        <Text numberOfLines={1} style={[s.hint, s.fill]}>
+                          {t('gym.title')}
+                        </Text>
+                        <Pressable
+                          style={s.done}
+                          accessibilityRole="button"
+                          disabled={disabled}
+                          onPress={() => {
+                            edit(false);
+                            setEditingTray(undefined);
+                            reveal(undefined);
+                            if (!editing) setOpen(false);
+                          }}
+                        >
+                          <Text style={[s.link, s.gymName]}>
+                            {t('common.done')}
+                          </Text>
+                        </Pressable>
+                      </View>
+                      <Pressable
+                        style={s.none}
+                        accessibilityRole="button"
+                        disabled={disabled}
+                        onPress={() => {
+                          edit(false);
+                          void change({ select: undefined });
+                        }}
+                      >
+                        <Text style={s.hint}>{t('gym.none')}</Text>
+                      </Pressable>
+                    </>
+                  )}
+                  {profiles.map((g, index) => (
+                    <GymRow
+                      key={g.id}
+                      gym={g}
+                      index={index}
+                      count={profiles.length}
+                      disabled={disabled}
+                      selected={gym?.id === g.id}
+                      editing={editing}
+                      revealed={swiped === g.id}
+                      editRevealed={editingTray === g.id}
+                      onShowEdit={() => {
+                        reveal(undefined);
+                        setEditingTray(g.id);
+                      }}
+                      onEdit={() => {
+                        setNote(g.note ?? '');
+                        setName(g.name);
+                        setRename(g.id);
+                        setError(false);
+                        setEditingTray(undefined);
+                        reveal(undefined);
+                      }}
+                      onHold={() => {
+                        setEditingTray(undefined);
+                        edit(true);
+                        reveal(undefined);
+                      }}
+                      onReveal={(show) => {
+                        setEditingTray(undefined);
+                        reveal(show ? g.id : undefined);
+                      }}
+                      select={() => void change({ select: g.id })}
+                      remove={() => {
+                        reveal(undefined);
+                        remove(g);
+                      }}
+                      move={(to) => void change({ move: g.id, to })}
+                    />
+                  ))}
                   <Pressable
-                    style={s.none}
-                    accessibilityRole="button"
                     disabled={disabled}
+                    style={[s.item, { justifyContent: 'flex-start' }]}
+                    accessibilityRole="button"
                     onPress={() => {
-                      edit(false);
-                      void change({ select: undefined });
+                      reveal(undefined);
+                      setEditingTray(undefined);
+                      add(true);
                     }}
                   >
-                    <Text style={s.hint}>{t('gym.none')}</Text>
+                    <Icon name="add" size={22} color={c.accentText} />
+                    <Text style={[s.link, s.gymName]}>{t('gym.new')}</Text>
                   </Pressable>
                 </>
               )}
-              {profiles.map((g, index) => (
-                <GymRow
-                  key={g.id}
-                  gym={g}
-                  index={index}
-                  count={profiles.length}
-                  disabled={disabled}
-                  selected={gym?.id === g.id}
-                  editing={editing}
-                  revealed={swiped === g.id}
-                  editRevealed={editingTray === g.id}
-                  onShowEdit={() => {
-                    reveal(undefined);
-                    setEditingTray(g.id);
-                  }}
-                  onEdit={() => {
-                    setName(g.name);
-                    setRename(g.id);
-                    setError(false);
-                    setEditingTray(undefined);
-                    reveal(undefined);
-                  }}
-                  onHold={() => {
-                    setEditingTray(undefined);
-                    edit(true);
-                    reveal(undefined);
-                  }}
-                  onReveal={(show) => {
-                    setEditingTray(undefined);
-                    reveal(show ? g.id : undefined);
-                  }}
-                  select={() => void change({ select: g.id })}
-                  remove={() => {
-                    reveal(undefined);
-                    remove(g);
-                  }}
-                  move={(to) => void change({ move: g.id, to })}
-                />
-              ))}
-              <Pressable
-                disabled={disabled}
-                style={[s.item, { justifyContent: 'flex-start' }]}
-                accessibilityRole="button"
-                onPress={() => {
-                  reveal(undefined);
-                  setEditingTray(undefined);
-                  add(true);
-                }}
-              >
-                <Icon name="add" size={22} color={c.accentText} />
-                <Text style={[s.link, s.gymName]}>{t('gym.new')}</Text>
-              </Pressable>
-            </>
+            </View>
           )}
-        </View>
+        </>
       )}
       {error && (
         <Text accessibilityRole="alert" style={s.danger}>
@@ -614,7 +677,7 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
         </Text>
       )}
       {gym && (
-        <View style={open ? s.hidden : undefined}>
+        <View style={!raw && open ? s.hidden : undefined}>
           <WeightForm
             key={JSON.stringify([gym.id, exercise.id, unit])}
             gym={gym}
@@ -628,7 +691,7 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
           />
         </View>
       )}
-      {!gym && !open && (
+      {!raw && !gym && !open && (
         <Pressable
           style={[s.item, { justifyContent: 'flex-start' }]}
           accessibilityRole="button"

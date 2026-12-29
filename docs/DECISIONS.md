@@ -9,6 +9,10 @@ let users opt out of remembering exercise choices and never adjust a
 completed row in bulk. Profile and workout entry are in scope. Relative
 strength charts and CSV confirmation remain separate work.
 
+The owner accepted the web comparison for #696. Equipment settings open
+over the profile and cover the tab bar. Keep the shared V11 ruler with
+free adjustment and Save.
+
 ## 2026-12-29 — Equal dumbbells and relative strength (C28-05)
 
 The owner approved [all eight views](handoff/VISUAL_GALLERY.md#gym-v11-paired-weight)
@@ -17,6 +21,13 @@ dumbbells. Default to the pair view. Keep the two comparison series separate.
 An import choice belongs to that file and can vary by exercise. Never use a
 display preference to reinterpret saved weights. This approval covers design
 and behavior. Persistence, implementation and device acceptance remain pending.
+
+## 2026-12-29 — Raw V11 gym branch notes
+
+Owner approved the CRESUM-Gym-Notes mockups. Keep the existing group,
+reordering and confirmed removal controls in Manage gyms. Use ID for
+settings and name plus note for display and duplicate checks. See
+[verification notes](handoff/GYM-BRANCH-NOTES.md).
 
 ## 2026-12-29 — Gym V11 planned choice (#692)
 
@@ -5515,3 +5526,16 @@ next publication. Count distinct languages separately from regional picker
 variants and visibly labeled previews; independent linguistic and device
 acceptance stays separate from integration. The target after both is 70
 non-preview languages, not a store release claim.
+
+## 2026-12-29 — Home gestures and workout planning
+
+Owner approved the sequence in the [roadmap](ROADMAP.md). See the
+[interaction rules](DESIGN_SYSTEM.md) and [data boundaries](PRODUCT.md).
+Local patch only. Native verification, CI and mockup review remain open.
+
+## 2026-12-29 — Owner approval triggers delivery by block
+
+Project-wide decision. Publish each completed approved block immediately.
+The implementer owns the PR, verification, corrections, merge and post-merge
+checks without another routine approval prompt. Preserve waiting work on a
+remote branch. See [delivery protocol](MULTI_AGENT_PROTOCOL.md) and AGENTS.md.

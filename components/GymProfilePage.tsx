@@ -7,7 +7,16 @@ import { Keyboard, View, Pressable } from 'react-native';
 import type { GymProfile, GymProfiles } from '@/lib/gym-profiles';
 import type { WorkoutStore } from '@/lib/workout-store';
 import { radius, spacing, typography } from '@/lib/theme';
-import { createThemedStyles, useAppColors } from './AppThemeProvider';
+import { GymPicker } from './GymPicker';
+import { exerciseLibrary } from '@/lib/workout-catalog';
+import { catalogLabel } from '@/lib/i18n/catalog';
+import { ExerciseArtwork } from './ExerciseArtwork';
+import type { LibraryExercise } from '@/lib/workout-model';
+import {
+  createThemedStyles,
+  useAppTheme,
+  useAppColors,
+} from './AppThemeProvider';
 import { AppButton } from './AppButton';
 import { AppScrollView } from './AppScrollView';
 
@@ -29,7 +38,10 @@ export function GymProfilePage({
   disabled,
   onClose,
 }: GymProfileControls & { onClose: () => void }) {
-  const { t } = useLocalization();
+  const { t, locale } = useLocalization();
+  const raw = useAppTheme().palette === 'raw';
+  const [manage, setManage] = useState(false);
+  const [target, setTarget] = useState<LibraryExercise>();
   const s = useStyles(),
     c = useAppColors();
   const [draft, setDraft] = useState<GymProfile>();
@@ -46,6 +58,7 @@ export function GymProfilePage({
     : all;
   const [error, setError] = useState(false);
   const closeEditor = () => {
+    setTarget(undefined);
     setDraft(undefined);
     setRemoving(undefined);
     reveal(undefined);
@@ -78,7 +91,9 @@ export function GymProfilePage({
           }}
         >
           <Text style={s.heading}>{t('gym.removeQuestion')}</Text>
-          <Text style={s.name}>{removing.name}</Text>
+          <Text style={s.name}>
+            {[removing.name, removing.note].filter(Boolean).join(' · ')}
+          </Text>
           {error && (
             <Text style={s.error} accessibilityRole="alert">
               {t('error.workoutOperation')}
@@ -105,6 +120,7 @@ export function GymProfilePage({
       <>
         <GymEditor
           initial={draft}
+          target={target}
           profiles={all}
           disabled={disabled}
           error={error && !removing}
@@ -126,6 +142,81 @@ export function GymProfilePage({
       settings: {},
     });
   };
+  if (raw && !manage) {
+    const gym = all.find((g) => g.id === value?.selectedId);
+    const list = gym
+      ? exerciseLibrary.filter(
+          (e) =>
+            gym.settings[e.id] ||
+            Object.keys(gym.weights?.[e.id] ?? {}).length > 0,
+        )
+      : [];
+    return (
+      <AppScrollView
+        branded
+        dockAware
+        back={{ onPress: onClose }}
+        contentContainerStyle={s.content}
+      >
+        <Text style={s.title} accessibilityRole="header">
+          {t('gym.title')}
+        </Text>
+        <GymPicker controls={{ value, change, disabled }} />
+        <Pressable
+          accessibilityRole="button"
+          disabled={disabled}
+          style={s.none}
+          onPress={() => setManage(true)}
+        >
+          <Text style={[s.heading, { flex: 1 }]}>{t('gym.manage')}</Text>
+          <Icon name="chevron-forward" color={c.accentText} size={18} />
+        </Pressable>
+        {gym ? (
+          <>
+            <Text style={s.heading}>
+              {t('gym.inventory')} · {list.length}
+            </Text>
+            {list.map((e) => (
+              <Pressable
+                key={e.id}
+                accessibilityRole="button"
+                style={s.none}
+                disabled={disabled}
+                onPress={() => {
+                  setTarget(e);
+                  setDraft(gym);
+                }}
+              >
+                <ExerciseArtwork startOnly imageKey={e.imageKey} size={60} />
+                <View style={{ flex: 1 }}>
+                  <Text style={s.heading}>
+                    {catalogLabel(locale, 'exercise', e.id, e.name)}
+                  </Text>
+                  <Text numberOfLines={1} style={s.hint}>
+                    {gym.settings[e.id] || t('gym.configured')}
+                  </Text>
+                </View>
+                <Icon name="chevron-forward" color={c.accentText} size={18} />
+              </Pressable>
+            ))}
+            <AppButton
+              title={'+ ' + t('setPlan.add')}
+              disabled={disabled}
+              onPress={() => setDraft(gym)}
+            />
+          </>
+        ) : null}
+      </AppScrollView>
+    );
+  }
+  const exit = () => {
+    if (raw) {
+      setManage(false);
+      edit(false);
+      setFilter(undefined);
+      closeEditor();
+    } else onClose();
+  };
   return (
     <AppScrollView
       dockAware
@@ -134,20 +225,20 @@ export function GymProfilePage({
       contentContainerStyle={s.content}
       fixedHeader={
         <GymToolbar
-          cancel={onClose}
+          cancel={exit}
           disabled={disabled}
           valid
           add={add}
           save={() => {
             reveal(undefined);
             if (editing) edit(false);
-            else onClose();
+            else exit();
           }}
         />
       }
     >
       <Text style={s.title} accessibilityRole="header">
-        {t('gym.title')}
+        {raw ? t('gym.manage') : t('gym.title')}
       </Text>
 
       {error && !draft && !removing && (

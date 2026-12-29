@@ -15,6 +15,12 @@ entry, storage and import. Then connect Gym V11, profile display, CSV
 confirmation and Progress. Verify unchanged legacy results, recovery,
 unit conversion and visual parity before release. See #696 above for the first implementation.
 
+## 2026-12-29 — Gym branch picker
+
+Local patch prepared for the approved gym notes flow. Verify the wheel,
+keyboard, group editing, confirmed removal, template selection and stored
+weight isolation on mobile before release. See [handoff](handoff/GYM-BRANCH-NOTES.md).
+
 ## 2026-12-29 — C28-05 · Relative strength research (#694)
 
 [Choose at the gym](https://github.com/FazuzuDE/CRESUM/pull/693) reached
@@ -1262,3 +1268,10 @@ and a recurring weekday calendar. Check both themes on a phone, including
 month rollover, switching locales and returning to Home after saving.
 Standalone treadmill and cycling catalog records and artwork remain separate
 from program guidance.
+
+## 2026-12-29 — Raw V11 follow-up
+
+Verify Home scrolling, calendar, widget pickup and tab transitions on devices.
+Then align shared editors, gym-specific machines and the template builder.
+Check cardio eligibility, equipment coverage and START/FINISH in both models.
+The new screens are proposals pending visual acceptance.
