@@ -1,5 +1,15 @@
 # CRESUM Design System v1.0
 
+## 2026-12-29 — Raw V11 · Exercise library and set planner (#704)
+
+Use the existing Raw library, workout thumbnail, pencil, gym branch,
+search, recents and favorites. Keep the results mounted while editing
+a set plan. Show Done with the selected count below the list.
+Reuse the diagonal Raw set rows, warm-up flame, gym-specific step,
+rest controls and volume footer. In a template the upper pencil opens
+technique and equipment. The primary action adds or updates an exercise.
+See the [visual checks](handoff/VISUAL_GALLERY.md#raw-v11-builder).
+
 ## 2026-12-29 — Hevy and Strong load confirmation (#702)
 
 Use the CSV mapping screen to open a separate weight review per equipment

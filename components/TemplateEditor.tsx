@@ -1,3 +1,5 @@
+import { PreWorkoutPlan } from './PreWorkoutPlan';
+import { useNextGym } from './ExerciseGym';
 import { TemplateFields, TemplateDetails } from './TemplateDetails';
 import { SlotEditor } from './WorkoutSlots';
 import { slotLabel } from '@/lib/i18n/slot-label';
@@ -248,6 +250,41 @@ export function TemplateEditor({
     Extract<MessageKey, `error.editor${string}`> | ''
   >('');
   const disabled = busy || saving;
+  const gym = useNextGym();
+  const gymLink =
+    raw && gym ? (
+      <Pressable
+        accessibilityRole="button"
+        disabled={disabled}
+        accessibilityLabel={[t('gym.single'), gym.name, gym.note]
+          .filter(Boolean)
+          .join(' · ')}
+        onPress={() => openDetails(true)}
+        style={{
+          flexDirection: 'row',
+          alignItems: 'center',
+          maxWidth: '47%',
+          minHeight: 48,
+          gap: spacing.xs,
+        }}
+      >
+        <View style={{ flexShrink: 1, alignItems: 'flex-end' }}>
+          <Text
+            numberOfLines={1}
+            style={{ color: colors.accentText, fontWeight: '700' }}
+          >
+            {gym.name}
+          </Text>
+          {gym.note ? (
+            <Text style={s.secondary} numberOfLines={1}>
+              {gym.note}
+            </Text>
+          ) : null}
+        </View>
+        <Ionicons name="chevron-forward" size={16} color={colors.accentText} />
+      </Pressable>
+    ) : null;
+
   const equipmentPolicy = configuration
     ? equipmentPolicyFor(configuration.exerciseId)
     : null;
@@ -401,7 +438,7 @@ export function TemplateEditor({
     }));
     setConfiguration(undefined);
     setError('');
-    setStep('composition');
+    setStep(raw && !configuration.editing ? 'library' : 'composition');
   };
   const goBack = () => {
     setError('');
@@ -460,6 +497,51 @@ export function TemplateEditor({
 
   const configuringFromLibrary =
     step === 'configure' && !configuration?.editing;
+  const item = configuration && findExercise(configuration.exerciseId);
+  const strengthPlan =
+    raw &&
+    step === 'configure' &&
+    configuration &&
+    item &&
+    !isCardioExerciseId(item.id) &&
+    (item.measurement ?? 'repetitions') === 'repetitions' &&
+    !equipmentPolicy?.supportsSetGroups &&
+    !configuredEntry?.exerciseGroup ? (
+      <PreWorkoutPlan
+        key={item.id}
+        busy={disabled}
+        history={history ?? []}
+        close={goBack}
+        template={{
+          initial: configuredEntry ?? { exerciseId: item.id, sets: 3 },
+          editing: configuration.editing,
+          existing: draft.exerciseIds.filter(
+            (id) => id !== configuration.exerciseId,
+          ),
+          apply: (plan) => {
+            if (disabled) return;
+            const old = configuration.exerciseId;
+            setDraft((current) => ({
+              ...current,
+              exerciseIds: configuration.editing
+                ? current.exerciseIds.map((id) =>
+                    id === old ? plan.exerciseId : id,
+                  )
+                : [...current.exerciseIds, plan.exerciseId],
+              plannedExercises: [
+                ...(current.plannedExercises ?? []).filter(
+                  (p) => p.exerciseId !== old,
+                ),
+                plan,
+              ],
+            }));
+            setConfiguration(undefined);
+            setError('');
+            setStep(configuration.editing ? 'composition' : 'library');
+          },
+        }}
+      />
+    ) : null;
   const details = { name: draft.name, coverId: draft.coverId, photo };
   const detailsPage = detailsOpen ? (
     <TemplateDetails
@@ -646,7 +728,9 @@ export function TemplateEditor({
                 });
                 setConfiguration(undefined);
                 setError('');
-                setStep('composition');
+                setStep(
+                  raw && !configuration.editing ? 'library' : 'composition',
+                );
                 return true;
               } catch {
                 setError('error.editorDuplicate');
@@ -793,18 +877,29 @@ export function TemplateEditor({
                 onPress={() => openDetails(true)}
               />
             ) : null}
-            <Text style={s.secondary}>
-              {t('editor.exercises', {
-                count:
-                  new Set(
-                    draft.exerciseIds.map(
-                      (id) =>
-                        draft.plannedExercises?.find((e) => e.exerciseId === id)
-                          ?.exerciseGroup?.id ?? id,
-                    ),
-                  ).size + (draft.slots?.length ?? 0),
-              })}
-            </Text>
+            <View
+              style={{
+                flexDirection: 'row',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: spacing.xs,
+              }}
+            >
+              <Text style={[s.secondary, { flexShrink: 1 }]}>
+                {t('editor.exercises', {
+                  count:
+                    new Set(
+                      draft.exerciseIds.map(
+                        (id) =>
+                          draft.plannedExercises?.find(
+                            (e) => e.exerciseId === id,
+                          )?.exerciseGroup?.id ?? id,
+                      ),
+                    ).size + (draft.slots?.length ?? 0),
+                })}
+              </Text>
+              {gymLink}
+            </View>
             {draft.exerciseIds.flatMap((id, index) => {
               const exercise = findExercise(id);
               const label = exercise
@@ -833,7 +928,9 @@ export function TemplateEditor({
                     <Text style={s.exerciseName}>
                       {exercise ? label : t('editor.unavailable')}
                     </Text>
-                    {planned?.plannedSets ? (
+                    {raw && planned?.plannedSets ? (
+                      <PlanSummary rows={planned.plannedSets} />
+                    ) : planned?.plannedSets ? (
                       <View>
                         {planned.plannedSets.map((row, i) => (
                           <Text key={row.id} style={s.secondary}>
@@ -982,34 +1079,44 @@ export function TemplateEditor({
     <>
       <ExerciseLibrary
         templateHeader={
-          raw && step === 'library' ? (
-            <Pressable
-              testID="template-edit-details"
-              accessibilityRole="button"
-              accessibilityLabel={t('editor.edit')}
-              disabled={disabled}
-              onPress={() => openDetails(true)}
+          raw && (step === 'library' || configuringFromLibrary) ? (
+            <View
               style={{
                 flexDirection: 'row',
                 alignItems: 'center',
                 gap: spacing.xs,
-                minHeight: 52,
               }}
             >
-              <WorkoutCover
-                coverId={draft.coverId}
-                preview={photo}
-                style={{ width: 36, height: 36, borderRadius: radius.sm }}
-              />
-              <Text numberOfLines={1} style={[s.heading, { flexShrink: 1 }]}>
-                {draft.name}
-              </Text>
-              <Ionicons
-                name="pencil-outline"
-                size={18}
-                color={colors.accentText}
-              />
-            </Pressable>
+              <Pressable
+                testID="template-edit-details"
+                accessibilityRole="button"
+                accessibilityLabel={t('editor.edit')}
+                disabled={disabled}
+                onPress={() => openDetails(true)}
+                style={{
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  gap: spacing.xs,
+                  minHeight: 52,
+                  flex: 1,
+                }}
+              >
+                <WorkoutCover
+                  coverId={draft.coverId}
+                  preview={photo}
+                  style={{ width: 36, height: 36, borderRadius: radius.sm }}
+                />
+                <Text numberOfLines={1} style={[s.heading, { flexShrink: 1 }]}>
+                  {draft.name}
+                </Text>
+                <Ionicons
+                  name="pencil-outline"
+                  size={18}
+                  color={colors.accentText}
+                />
+              </Pressable>
+              {gymLink}
+            </View>
           ) : undefined
         }
         history={raw ? history : undefined}
@@ -1019,17 +1126,19 @@ export function TemplateEditor({
         selectedIds={draft.exerciseIds}
         onCloseOverlay={goBack}
         overlay={
-          configuringFromLibrary ? (
-            <AppScrollView keyboardShouldPersistTaps="handled">
-              {editorContent}
-            </AppScrollView>
-          ) : step === 'library' ? (
-            detailsPage
-          ) : undefined
+          configuringFromLibrary
+            ? (strengthPlan ?? (
+                <AppScrollView keyboardShouldPersistTaps="handled">
+                  {editorContent}
+                </AppScrollView>
+              ))
+            : step === 'library'
+              ? detailsPage
+              : undefined
         }
       />
       {step === 'composition' ? detailsPage : null}
-      {configuringFromLibrary ? null : editorContent}
+      {configuringFromLibrary ? null : (strengthPlan ?? editorContent)}
       {editingSlot ? (
         <SlotEditor
           slot={editingSlot}
@@ -1133,3 +1242,42 @@ const useStyles = createThemedStyles((colors) => ({
   },
   dimmed: { opacity: 0.5 },
 }));
+
+function PlanSummary({ rows }: { rows: PlannedSet[] }) {
+  const { t, locale } = useLocalization();
+  const { label: weightLabel, entry: weightText } = useWeightUnits();
+  const s = useStyles();
+  return (
+    <Text style={s.secondary}>
+      {rows
+        .reduce<{ row: PlannedSet; count: number }[]>((groups, row) => {
+          const last = groups[groups.length - 1];
+          if (
+            last &&
+            last.row.weight === row.weight &&
+            last.row.reps === row.reps &&
+            last.row.type === row.type &&
+            last.row.otherSideReps === row.otherSideReps
+          )
+            last.count++;
+          else groups.push({ row, count: 1 });
+          return groups;
+        }, [])
+        .map(({ row, count }) =>
+          [
+            row.type === 'warmup' ? t('setPlan.warm') : null,
+            formatEntryNumber(locale, String(count)) +
+              ' × ' +
+              [row.reps, row.otherSideReps]
+                .filter((v, i) => !i || v !== undefined)
+                .map((v) => (v ? formatEntryNumber(locale, v) : '—'))
+                .join(' / '),
+            row.weight ? weightText(row.weight) + ' ' + weightLabel : null,
+          ]
+            .filter(Boolean)
+            .join(' · '),
+        )
+        .join('  /  ')}
+    </Text>
+  );
+}

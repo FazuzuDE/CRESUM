@@ -114,6 +114,9 @@ export const validateTemplateDraft = (
       plannedExercises.push({
         exerciseId,
         sets: item.sets,
+        ...(item.warmupRestSeconds === undefined
+          ? {}
+          : { warmupRestSeconds: item.warmupRestSeconds }),
         ...(item.restSeconds === undefined
           ? {}
           : { restSeconds: item.restSeconds }),

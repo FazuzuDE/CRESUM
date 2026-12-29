@@ -17,6 +17,7 @@ import {
   DirectionalIcon as Ionicons,
 } from '@/components/LayoutDirection';
 import { ScreenModal } from './ScreenModal';
+import { AppButton } from './AppButton';
 import { AppFlatList } from './AppFlatList';
 import { RawLibraryBar, RawLibraryHeader, RawLibraryRow } from './RawLibrary';
 import { useLibraryFavorites } from './useLibraryFavorites';
@@ -26,7 +27,7 @@ import {
   recentExerciseIds,
   type LibraryScope,
 } from '@/lib/library-discovery';
-import { formatLocaleTag } from '@/lib/i18n/format';
+import { formatLocaleTag, formatNumber } from '@/lib/i18n/format';
 import { BrandHeader } from './BrandHeader';
 import { AppPicker } from './AppPicker';
 import { WheelPickerSheet } from './WheelPickerSheet';
@@ -618,6 +619,25 @@ export function ExerciseLibrary({
             );
           }}
         />
+        {raw && templateHeader && selectedIds.length > 0 ? (
+          <SafeAreaView
+            edges={['bottom', 'left', 'right']}
+            style={{
+              paddingHorizontal: spacing.md,
+              paddingVertical: spacing.sm,
+            }}
+          >
+            <AppButton
+              title={
+                t('common.done') +
+                ' · ' +
+                formatNumber(locale, selectedIds.length)
+              }
+              disabled={!!overlay}
+              onPress={close}
+            />
+          </SafeAreaView>
+        ) : null}
       </View>
       {overlay ? <View style={s.overlay}>{overlay}</View> : null}
       {visible && filterDraft ? (

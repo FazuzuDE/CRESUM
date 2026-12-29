@@ -110,7 +110,9 @@ export function deloadTargets(template: WorkoutTemplate): DeloadTarget[] {
     )
       return [];
 
-    const rows = item.plannedSets;
+    const rows = item.plannedSets?.filter((row) => row.type !== 'warmup');
+    const baselineSets = rows?.length ?? item.sets;
+    if (!baselineSets) return [];
     const first = rows ? rows[0]?.weight : item.weight;
     const baselineWeight = normalizePlannedWeight(first ?? '');
     const uniform =
@@ -123,11 +125,11 @@ export function deloadTargets(template: WorkoutTemplate): DeloadTarget[] {
         rows.every(
           (row) => normalizePlannedWeight(row.weight ?? '') === baselineWeight,
         ));
-    if (!uniform && item.sets === 1) return [];
+    if (!uniform && baselineSets === 1) return [];
     return [
       {
         exerciseId: item.exerciseId,
-        baselineSets: item.sets,
+        baselineSets,
         ...(uniform ? { baselineWeight } : {}),
       },
     ];
@@ -135,20 +137,20 @@ export function deloadTargets(template: WorkoutTemplate): DeloadTarget[] {
 }
 
 function reducePrescription(item: PlannedExercise, change: DeloadChange) {
-  const sets = change.sets ?? item.sets;
+  let remaining = change.sets ?? item.sets;
+  const plannedSets = item.plannedSets
+    ?.filter((row) => row.type === 'warmup' || remaining-- > 0)
+    .map((row) =>
+      change.weight === undefined || row.type === 'warmup'
+        ? row
+        : { ...row, weight: change.weight },
+    );
+
   return {
     ...item,
-    sets,
-    ...(item.plannedSets
-      ? {
-          plannedSets: item.plannedSets
-            .slice(0, sets)
-            .map((row) =>
-              change.weight === undefined
-                ? row
-                : { ...row, weight: change.weight },
-            ),
-        }
+    sets: plannedSets?.length ?? change.sets ?? item.sets,
+    ...(plannedSets
+      ? { plannedSets }
       : change.weight === undefined
         ? {}
         : { weight: change.weight }),
