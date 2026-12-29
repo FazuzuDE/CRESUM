@@ -1,6 +1,7 @@
 import { useState, useMemo } from 'react';
 import {
   Image,
+  ScrollView,
   Platform,
   Pressable,
   View,
@@ -13,6 +14,8 @@ import { spacing, radius, typography } from '@/lib/theme';
 import { useAppColors } from './AppThemeProvider';
 import { DirectionalIcon, LocalizedText as Text } from './LayoutDirection';
 import { useLocalization } from './LocalizationProvider';
+import { GlassDialog } from './GlassDialog';
+import { LiquidPressable } from './LiquidFeedback';
 import { AppButton } from './AppButton';
 
 const images = [
@@ -125,7 +128,93 @@ export function CoverThumbnail({ coverId }: { coverId?: string }) {
   );
 }
 
+export function EditableCover({
+  value,
+  preview,
+  onPress,
+  label,
+  disabled,
+  expanded,
+  testID,
+  compact = false,
+}: {
+  value?: string;
+  preview?: string;
+  onPress: () => void;
+  label: string;
+  disabled: boolean;
+  expanded?: boolean;
+  testID?: string;
+  compact?: boolean;
+}) {
+  const c = useAppColors();
+  return (
+    <LiquidPressable
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      accessibilityState={{ expanded, disabled }}
+      testID={testID}
+      disabled={disabled}
+      onPress={onPress}
+      corner={radius.md}
+      style={{
+        width: '100%',
+        height: compact ? 128 : 196,
+        borderRadius: radius.md,
+        overflow: 'hidden',
+        alignItems: 'flex-end',
+        justifyContent: 'flex-end',
+      }}
+    >
+      <WorkoutCover
+        coverId={value}
+        preview={preview}
+        style={{ width: '100%', height: '100%', position: 'absolute' }}
+      />
+      <View
+        pointerEvents="none"
+        style={{
+          width: 34,
+          height: 34,
+          borderRadius: 17,
+          margin: spacing.xs,
+          alignItems: 'center',
+          justifyContent: 'center',
+
+          borderColor: c.separator,
+          borderWidth: 1,
+        }}
+      >
+        <View
+          style={{
+            position: 'absolute',
+            width: '100%',
+            height: '100%',
+            borderRadius: 17,
+            backgroundColor: c.background,
+            opacity: 0.8,
+          }}
+        />
+        <DirectionalIcon
+          accessible={false}
+          name="pencil-outline"
+          size={18}
+          color={c.accentText}
+          style={{
+            width: 20,
+            height: 20,
+            lineHeight: 20,
+            textAlign: 'center',
+            includeFontPadding: false,
+          }}
+        />
+      </View>
+    </LiquidPressable>
+  );
+}
+
 export function CoverPicker({
+  hero = false,
   value,
   preview,
   onChange,
@@ -133,6 +222,7 @@ export function CoverPicker({
 }: {
   value?: string;
   preview?: string;
+  hero?: boolean;
   onChange: (value?: string, preview?: string) => void;
   disabled: boolean;
 }) {
@@ -155,13 +245,123 @@ export function CoverPicker({
         quality: 0.82,
         exif: false,
       });
-      if (!result.canceled) onChange(undefined, result.assets[0].uri);
+      if (!result.canceled) {
+        onChange(undefined, result.assets[0].uri);
+        if (hero) setOpen(false);
+      }
     } catch {
       setError(true);
     } finally {
       setLoading(false);
     }
   }
+  const options = open ? (
+    <View style={{ gap: spacing.sm }}>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
+        {coverIds.map((id) => {
+          const selected = value === id && !preview;
+          return (
+            <Pressable
+              key={id}
+              accessibilityRole="button"
+              accessibilityLabel={t('raw.cover') + ' ' + id}
+              accessibilityState={{ selected }}
+              disabled={disabled || loading}
+              onPress={() => {
+                setError(false);
+                onChange(selected && !hero ? undefined : id);
+                if (hero) setOpen(false);
+              }}
+              style={{
+                width: hero ? '33.333%' : '25%',
+                minHeight: 48,
+                aspectRatio: 1,
+                padding: 2,
+              }}
+            >
+              <WorkoutCover
+                coverId={id}
+                style={{
+                  width: '100%',
+                  height: '100%',
+                  borderRadius: radius.sm,
+                  borderWidth: selected ? 3 : 0,
+                  borderColor: colors.primary,
+                }}
+              />
+              {selected ? (
+                <View
+                  style={{
+                    position: 'absolute',
+                    right: 4,
+                    top: 4,
+                    borderRadius: 12,
+                    backgroundColor: colors.primary,
+                  }}
+                >
+                  <DirectionalIcon
+                    name="checkmark"
+                    size={20}
+                    color={colors.surface}
+                  />
+                </View>
+              ) : null}
+            </Pressable>
+          );
+        })}
+      </View>
+      <AppButton
+        secondary
+        title={t(loading ? 'common.loading' : 'raw.photo')}
+        disabled={disabled || loading}
+        onPress={() => void pick()}
+      />
+      {error ? (
+        <Text accessibilityRole="alert" style={{ color: colors.dangerText }}>
+          {t('error.editorSave')}
+        </Text>
+      ) : null}
+    </View>
+  ) : null;
+  if (hero)
+    return (
+      <>
+        <EditableCover
+          testID="template-cover-picker"
+          value={value}
+          preview={preview}
+          disabled={disabled || loading}
+          expanded={open}
+          label={t('raw.cover')}
+          onPress={() => setOpen(true)}
+        />
+        {open ? (
+          <GlassDialog
+            onClose={() => {
+              if (!loading) setOpen(false);
+            }}
+          >
+            <View
+              style={{ flexShrink: 1, gap: spacing.sm, padding: spacing.md }}
+            >
+              <Text
+                accessibilityRole="header"
+                style={{ ...typography.headline, color: colors.textPrimary }}
+              >
+                {t('raw.cover')}
+              </Text>
+              <ScrollView style={{ flexShrink: 1 }}>{options}</ScrollView>
+              <AppButton
+                title={t('editor.cancel')}
+                secondary
+                disabled={loading}
+                onPress={() => setOpen(false)}
+              />
+            </View>
+          </GlassDialog>
+        ) : null}
+      </>
+    );
   return (
     <View style={{ gap: spacing.sm }}>
       <Pressable
@@ -187,76 +387,7 @@ export function CoverPicker({
           color={colors.accentText}
         />
       </Pressable>
-      {open ? (
-        <>
-          <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
-            {coverIds.map((id) => {
-              const selected = value === id && !preview;
-              return (
-                <Pressable
-                  key={id}
-                  accessibilityRole="button"
-                  accessibilityLabel={t('raw.cover') + ' ' + id}
-                  accessibilityState={{ selected }}
-                  disabled={disabled || loading}
-                  onPress={() => {
-                    setError(false);
-                    onChange(selected ? undefined : id);
-                  }}
-                  style={{
-                    width: '25%',
-                    minHeight: 48,
-                    aspectRatio: 1,
-                    padding: 2,
-                  }}
-                >
-                  <WorkoutCover
-                    coverId={id}
-                    style={{
-                      width: '100%',
-                      height: '100%',
-                      borderRadius: radius.sm,
-                      borderWidth: selected ? 3 : 0,
-                      borderColor: colors.primary,
-                    }}
-                  />
-                  {selected ? (
-                    <View
-                      style={{
-                        position: 'absolute',
-                        right: 4,
-                        top: 4,
-                        borderRadius: 12,
-                        backgroundColor: colors.primary,
-                      }}
-                    >
-                      <DirectionalIcon
-                        name="checkmark"
-                        size={20}
-                        color={colors.surface}
-                      />
-                    </View>
-                  ) : null}
-                </Pressable>
-              );
-            })}
-          </View>
-          <AppButton
-            secondary
-            title={t(loading ? 'common.loading' : 'raw.photo')}
-            disabled={disabled || loading}
-            onPress={() => void pick()}
-          />
-          {error ? (
-            <Text
-              accessibilityRole="alert"
-              style={{ color: colors.dangerText }}
-            >
-              {t('error.editorSave')}
-            </Text>
-          ) : null}
-        </>
-      ) : null}
+      {options}
     </View>
   );
 }

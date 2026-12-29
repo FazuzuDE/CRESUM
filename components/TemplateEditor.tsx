@@ -1,8 +1,13 @@
-import { NextGymPicker } from './ExerciseGym';
+import { TemplateFields, TemplateDetails } from './TemplateDetails';
 import { SlotEditor } from './WorkoutSlots';
 import { slotLabel } from '@/lib/i18n/slot-label';
 import { slotBoundary, type WorkoutSlot } from '@/lib/workout-slot';
-import { CoverPicker, storePhoto } from './WorkoutCover';
+import {
+  EditableCover,
+  WorkoutCover,
+  CoverPicker,
+  storePhoto,
+} from './WorkoutCover';
 import { WeightInput } from './WeightInput';
 import { useWeightUnits } from './WeightUnitsProvider';
 import {
@@ -107,6 +112,7 @@ export function TemplateEditor({
   >({});
   const [groupDirty, setGroupDirty] = useState(false);
   const configurationCache = useRef<Record<string, Configuration>>({});
+  const [detailsOpen, openDetails] = useState(false);
   const [photo, setPhoto] = useState<string>();
   const [draft, setDraft] = useState(() => createTemplateDraft(template));
   const [editingSlot, editSlot] = useState<WorkoutSlot>();
@@ -454,6 +460,24 @@ export function TemplateEditor({
 
   const configuringFromLibrary =
     step === 'configure' && !configuration?.editing;
+  const details = { name: draft.name, coverId: draft.coverId, photo };
+  const detailsPage = detailsOpen ? (
+    <TemplateDetails
+      initial={details}
+      disabled={disabled}
+      onCancel={() => openDetails(false)}
+      onApply={(next) => {
+        setDraft((current) => ({
+          ...current,
+          name: next.name,
+          coverId: next.coverId,
+        }));
+        setPhoto(next.photo);
+        setError('');
+        openDetails(false);
+      }}
+    />
+  ) : null;
   const editorContent = (
     <>
       <Confirmation
@@ -472,31 +496,50 @@ export function TemplateEditor({
         </Text>
         {step === 'name' ? (
           <>
-            <Text style={s.heading}>{t('editor.name')}</Text>
-            <TextInput
-              accessibilityLabel={t('editor.name')}
-              value={draft.name}
-              onChangeText={(name) => {
-                setDraft((current) => ({ ...current, name }));
-                setError('');
-              }}
-              editable={!disabled}
-              placeholder={t('editor.name')}
-              placeholderTextColor={colors.textSecondary}
-              returnKeyType="next"
-              onSubmitEditing={nextFromName}
-              style={s.input}
-            />
-            {raw ? <NextGymPicker disabled={disabled} /> : null}
-            <CoverPicker
-              disabled={disabled}
-              value={draft.coverId}
-              preview={photo}
-              onChange={(coverId, uri) => {
-                setPhoto(uri);
-                setDraft((current) => ({ ...current, coverId }));
-              }}
-            />
+            {raw ? (
+              <TemplateFields
+                value={details}
+                disabled={disabled}
+                submit={nextFromName}
+                change={(next) => {
+                  setDraft((current) => ({
+                    ...current,
+                    name: next.name,
+                    coverId: next.coverId,
+                  }));
+                  setPhoto(next.photo);
+                  setError('');
+                }}
+              />
+            ) : (
+              <>
+                <Text style={s.heading}>{t('editor.name')}</Text>
+                <TextInput
+                  accessibilityLabel={t('editor.name')}
+                  value={draft.name}
+                  onChangeText={(name) => {
+                    setDraft((current) => ({ ...current, name }));
+                    setError('');
+                  }}
+                  editable={!disabled}
+                  placeholder={t('editor.name')}
+                  placeholderTextColor={colors.textSecondary}
+                  returnKeyType="next"
+                  onSubmitEditing={nextFromName}
+                  style={s.input}
+                />
+
+                <CoverPicker
+                  disabled={disabled}
+                  value={draft.coverId}
+                  preview={photo}
+                  onChange={(coverId, uri) => {
+                    setPhoto(uri);
+                    setDraft((current) => ({ ...current, coverId }));
+                  }}
+                />
+              </>
+            )}
             {error ? (
               <Text accessibilityRole="alert" style={s.error}>
                 {t(error)}
@@ -739,6 +782,17 @@ export function TemplateEditor({
         {step === 'composition' ? (
           <>
             <Text style={s.heading}>{draft.name.trim()}</Text>
+            {raw ? (
+              <EditableCover
+                testID="template-edit-details"
+                compact
+                value={draft.coverId}
+                preview={photo}
+                label={t('editor.edit')}
+                disabled={disabled}
+                onPress={() => openDetails(true)}
+              />
+            ) : null}
             <Text style={s.secondary}>
               {t('editor.exercises', {
                 count:
@@ -927,6 +981,37 @@ export function TemplateEditor({
   return (
     <>
       <ExerciseLibrary
+        templateHeader={
+          raw && step === 'library' ? (
+            <Pressable
+              testID="template-edit-details"
+              accessibilityRole="button"
+              accessibilityLabel={t('editor.edit')}
+              disabled={disabled}
+              onPress={() => openDetails(true)}
+              style={{
+                flexDirection: 'row',
+                alignItems: 'center',
+                gap: spacing.xs,
+                minHeight: 52,
+              }}
+            >
+              <WorkoutCover
+                coverId={draft.coverId}
+                preview={photo}
+                style={{ width: 36, height: 36, borderRadius: radius.sm }}
+              />
+              <Text numberOfLines={1} style={[s.heading, { flexShrink: 1 }]}>
+                {draft.name}
+              </Text>
+              <Ionicons
+                name="pencil-outline"
+                size={18}
+                color={colors.accentText}
+              />
+            </Pressable>
+          ) : undefined
+        }
         history={raw ? history : undefined}
         visible={step === 'library' || configuringFromLibrary}
         onClose={goBack}
@@ -938,9 +1023,12 @@ export function TemplateEditor({
             <AppScrollView keyboardShouldPersistTaps="handled">
               {editorContent}
             </AppScrollView>
+          ) : step === 'library' ? (
+            detailsPage
           ) : undefined
         }
       />
+      {step === 'composition' ? detailsPage : null}
       {configuringFromLibrary ? null : editorContent}
       {editingSlot ? (
         <SlotEditor

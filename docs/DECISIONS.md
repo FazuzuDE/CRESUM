@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-29 — Raw V11 · Workout details (#700)
+
+The owner approved Builder 04. Replace the cover text action with a
+centered pencil and reuse the first step for details. Keep both callers
+mounted while editing so returning does not reset local navigation.
+Continue using the existing template save boundary and gym identities.
+
 ## 2026-12-29 — Equipment in Gym V11 (#696)
 
 The owner approved all twelve equipment views. The new selector extends

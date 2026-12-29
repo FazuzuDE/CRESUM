@@ -1,5 +1,11 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-29 — Raw V11 · Workout details (#700)
+
+First approved builder block covers details editing and return to the
+caller. Verify photo selection and navigation on iOS and Android. Follow
+with the remaining catalog and reusable strength set plan work.
+
 ## 2026-12-29 — C22-03 · Equipment and weight (#696)
 
 Gym V11 and profile now cover single, matched and independent dumbbells

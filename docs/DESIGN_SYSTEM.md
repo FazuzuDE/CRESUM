@@ -1,5 +1,14 @@
 # CRESUM Design System v1.0
 
+## 2026-12-29 — Raw V11 · Workout details (#700)
+
+In the Raw template builder, the full cover is the edit target. Keep the
+pencil centered at 18 pt inside a 34 pt circle at the bottom trailing
+corner. Use the same treatment on the first step to choose a photo or one
+of the 20 bundled covers. In the library use the compact thumbnail, name
+and pencil. Preserve the underlying scroll position, filters and search.
+The owner-approved Builder 04 reference stays private.
+
 ## Equipment controls in Gym V11 (#696)
 
 Use [the twelve states](handoff/VISUAL_GALLERY.md#gym-v11-equipment)
