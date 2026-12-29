@@ -1,5 +1,126 @@
 # CRESUM Progress Analytics
 
+## Relative strength research (C28-05)
+
+**Proposal for review · 2026-12-29 · [#694](https://github.com/FazuzuDE/CRESUM/issues/694).**
+The [approved research scope](COMPETITIVE_ACCEPTANCE_DEC28.md#c28-05--relative-strength-analytics)
+requires separate approval of the metric and its presentation. Nothing here
+enables a metric, changes recorded weights, or adds an input to Gym V11.
+
+### What the user can compare
+
+For one exercise at a fixed repetition count, how much external weight did
+I lift relative to my body mass at that time? The candidate is **working
+weight ÷ body mass**, both in kg. Show the unitless multiple, repetition
+count, load basis and both source values. For example, 24 kg per dumbbell
+for 8 repetitions at 80 kg is **0.30× per dumbbell**. A change from 0.25×
+to 0.30× is +0.05×. At a constant 24 kg, going from 80 to 75 kg also changes
+the ratio, to 0.32×. The load itself stayed constant. Avoid a strength gain
+claim or a green/red judgement about body mass.
+
+Alternatives considered:
+
+- **Estimated 1RM ÷ body mass** would compare rep ranges via a prediction.
+  The existing Epley series already labels estimates and rejects paired
+  repetitions. Preserve that series separately. A study of chest and leg
+  presses found prediction accuracy varied by repetition count and exercise
+  ([Reynolds et al.](https://pubmed.ncbi.nlm.nih.gov/16937972/)). It does
+  not validate a universal dumbbell conversion or a new estimate here.
+- **Volume ÷ body mass** mixes load, repetition count and number of sets.
+  Leave volume in the existing analysis.
+- A simple ratio cannot remove all effects of body size across individuals.
+  [Jaric et al.](https://pubmed.ncbi.nlm.nih.gov/12032408/) found that
+  scaling depends on the assessment task. Their force tests do not establish
+  a conversion for these exercises. Restrict this proposal to personal
+  comparisons. No norms, demographic scores, exercise equivalents or
+  muscle-balance rankings.
+
+### Evidence needed before implementation
+
+At [0.6.93](https://github.com/FazuzuDE/CRESUM/tree/d608be9b93b6416877f9b0cd66a5189c9ed7479d)
+`WorkoutSetEntry` holds one weight, reps and optional other-side reps.
+`BodyWeightRepository` holds dated kg measurements separately. The current
+CSV weight and repetition fields cannot establish per-hand or combined
+load. A workout template, image, gym name or equipment category cannot
+supply that fact. See the [C22-03 audit](COMPETITIVE_ACCEPTANCE_DEC22.md#c22-03--existing-load-semantics-audit).
+
+A future implementation needs evidence linked to the saved workout,
+exercise snapshot and set. Record load basis, side and source (explicit
+entry, user confirmation or a trusted import with explicit semantics).
+Retain original units and value when available. Resolve the saved
+measurement ID, time and kg for each point and expose both sources in
+detail. Any correction must invalidate affected projections. Keep missing
+sources unknown. Before enabling entry, review edit/undo, restore,
+deduplication, deletion, privacy, CSV and sync round trips. Do not write
+assumptions into legacy history.
+
+| Recorded basis                                        | Candidate interpretation                                                                                                                        |
+| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Total external mass                                   | Use the confirmed total including the bar where applicable. A confirmed combined dumbbell total stays combined.                                 |
+| Per dumbbell                                          | Use the confirmed mass of one dumbbell. Never double it or mix it with a combined series.                                                       |
+| One side                                              | Require explicit side and load. Compare the same side and matched reps only. No side inference from field order.                                |
+| Paired counts                                         | Keep both counters on the existing card. Only separately evidenced side samples can enter side series. No combined estimate or synthetic sum.   |
+| Additional load                                       | A separately labelled added-load ratio is possible for the same variant. Keep it separate pending review. Never add the whole body mass.        |
+| Assistance, unloaded movement, cable stack or machine | Keep logged facts only in this first proposal. Assistance has reversed meaning and an equipment reading may not represent the resistance moved. |
+| Unknown or ambiguous                                  | Show why the point is missing. Do not infer the basis from the current profile, import provider, unit, exercise name or another set.            |
+
+### Candidate selection and presentation
+
+1. Reuse the selected Progress window and completed workout boundaries.
+   Raw's 4/8-week exercise trend uses its own calendar window. Keep
+   measurement lookup independent of the visible window. Use the actual
+   performed canonical ID via `stableExerciseIdentity`, never the planned
+   movement. Require the same variant, load basis, equipment setup, side
+   and exact reps. Unknown identity or incompatible setup leaves a gap.
+2. Use `completedSetTimestamp` and `completedSetMetrics` on actual completed
+   sets. Require valid positive finite external mass and working-set evidence.
+   Exclude warm-ups, incomplete sets, drop sequences, timed work and any
+   explicit analytics exclusion. Keep History and existing records intact.
+   A proposed default is the latest eligible working set's repetition count.
+   Show that count and keep it fixed when switching periods.
+3. Select the most recent valid measurement at or before workout start.
+   Proposed maximum age is seven elapsed days inclusive, a product choice
+   to review, not a physiological rule. Reject future values, conflicting
+   measurements at the same latest timestamp and missing or stale weights.
+   Never substitute today's profile weight or silently interpolate.
+4. Choose the largest eligible load per workout in each matching series.
+   Tie-break by later completion, then smaller encoded source key and saved
+   indices as in exercise performance. Keep the winning set ID. Order points
+   by workout finish and stable workout ID. Convert lb once with
+   `storedWeight` (1 lb = 0.45359237 kg). Divide before display rounding.
+   Reject non-finite results. An incompatible newer workout must not relabel
+   an older value as current.
+5. Offer the comparison inside the selected exercise in Progress. Preserve
+   the current chart as default, the 4/8-week control and existing widgets.
+   Show the latest dated eligible point and first-to-last difference in
+   multiples. Break the line at missing evidence. One point has no change.
+   Zero points show a specific reason and a route to the relevant record.
+   Tapping a point reveals its working set, body measurement, dates, source
+   and calculation. Accessible text must convey the same information.
+   No blocking prompt during set logging or effect on progression advice.
+
+### Worked checks for review
+
+Synthetic examples below use one setup and 8 reps unless specified.
+These are acceptance vectors for the proposal, not automated tests of a
+shipped feature.
+
+| Case                                                                       | Expected result                                                           |
+| -------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| 60 kg total, 80 kg body mass                                               | 0.75× total                                                               |
+| 24 kg per dumbbell, 80 kg body mass                                        | 0.30× per dumbbell                                                        |
+| 48 kg combined, 80 kg body mass                                            | 0.60× combined, separate series from 24 kg per dumbbell                   |
+| 60 lb total, 200 lb body mass                                              | 27.2155422 ÷ 90.718474 = 0.30× in either display unit                     |
+| 20 kg left at 8 reps, 20 kg right at 6 reps, 80 kg body mass               | 0.25× left for 8 reps with confirmed side data. No right point for 8 reps |
+| 20 kg and 8/6 legacy paired reps, no basis                                 | Retain 280 kg volume and both counts. No ratio or estimated 1RM           |
+| Strong or Hevy scalar 20 kg × 10 with no basis                             | Retain 200 kg volume. No ratio even when mapped to a dumbbell exercise    |
+| 10 kg added, 20 kg assisted or body weight only                            | No ordinary working-weight ratio for any of the three                     |
+| Measurement exactly 168 h old, then 168 h + 1 ms                           | First eligible, second missing. A later weigh-in cannot fill either gap   |
+| Same start and conflicting latest masses, no mass, zero or non-finite mass | No point, no zero placeholder                                             |
+| Work 20 and 24 kg × 8, warm-up 30 × 8, work 26 × 6, 80 kg body mass        | Use 24 ÷ 80 = 0.30× at 8 reps. The six-rep set belongs elsewhere          |
+| Same exercise on two days at 20 and 24 kg per hand, both at 80 kg          | 0.25× → 0.30×, +0.05×. Missing middle observation stays a gap             |
+| One qualifying session or another exercise with a similar name             | No change figure or cross-exercise comparison                             |
+
 ## Approved follow-up — reversible atypical-set exclusion (2026-12-16)
 
 The planned P1 exclusion is an explicit user choice independent of completion

@@ -1,5 +1,12 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-29 — C28-05 · Relative strength research (#694)
+
+[Choose at the gym](https://github.com/FazuzuDE/CRESUM/pull/693) reached
+develop. Review the [candidate metric and examples](PROGRESS_ANALYTICS.md#relative-strength-research-c28-05)
+and its presentation before implementation. Resolve C22-03 load provenance
+before enabling comparisons. Incomplete-set review remains C28-06.
+
 ## 2026-12-29 — C28-04 · Choose at the gym (#692)
 
 [Smart progression](https://github.com/FazuzuDE/CRESUM/pull/691) reached develop.

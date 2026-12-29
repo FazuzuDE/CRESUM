@@ -1,5 +1,15 @@
 # CRESUM shift status
 
+## 2026-12-29 — C28-05 · #694
+
+Agent B · `work/issue-694` from [#693](https://github.com/FazuzuDE/CRESUM/pull/693),
+develop `d608be9b93b6416877f9b0cd66a5189c9ed7479d` (0.6.93).
+[Base CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52422161732) passed 13/13.
+[Research task](https://github.com/FazuzuDE/CRESUM/issues/694) documents
+[comparison rules and test cases](../PROGRESS_ANALYTICS.md#relative-strength-research-c28-05).
+Metric, design and storage remain proposals for owner review. No runtime
+or parallel CI change. Native testing belongs to a later implementation.
+
 ## 2026-12-29 — C28-04 · #692
 
 Agent B · `work/issue-692` from [#691](https://github.com/FazuzuDE/CRESUM/pull/691),
