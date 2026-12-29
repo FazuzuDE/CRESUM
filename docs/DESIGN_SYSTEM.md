@@ -1,5 +1,13 @@
 # CRESUM Design System v1.0
 
+## Raw V11 · Gym branch picker
+
+The full gym row opens the shared wheel. Center the short name above a smaller
+single-line note. If no note exists, center the name vertically. Use a frosted
+selection surface without horizontal rules only for the two-line variant.
+Expose both strings to screen readers. New gym opens a name and optional
+multiline note form. The full note remains available in the profile editor.
+
 ## Choose at the gym · V11 (#692)
 
 The editor uses a dismissible bottom sheet with movement and muscle tabs,

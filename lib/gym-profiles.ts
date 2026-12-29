@@ -7,6 +7,7 @@ import { equipmentTaxonomy, type EquipmentId } from './exercise-taxonomy';
 export type GymProfile = {
   id: string;
   name: string;
+  note?: string;
   group?: string;
   equipment: EquipmentId[];
   settings: Record<string, string>;
@@ -35,6 +36,7 @@ export function isGymProfile(value: unknown): value is GymProfile {
     record(value) &&
     textWithin(value.id, 160) &&
     textWithin(value.name, gymNameLimit) &&
+    (value.note === undefined || textWithin(value.note, gymSettingLimit)) &&
     (value.group === undefined || textWithin(value.group, gymNameLimit)) &&
     Array.isArray(value.equipment) &&
     value.equipment.every(
@@ -95,8 +97,8 @@ export type GymChange =
       weightEdits?: GymWeightEdit[];
     }
   | { remove: string }
-  | { create: string }
-  | { rename: string; name: string }
+  | { create: string; note?: string }
+  | { rename: string; name: string; note?: string }
   | { move: string; to: number }
   | { weight: GymWeightEdit & { id: string } };
 
@@ -150,9 +152,16 @@ export function gymNameTaken(
   profiles: GymProfile[],
   name: string,
   exceptId?: string,
+  note = '',
 ) {
-  const key = (s: string) => s.trim().normalize('NFC').toLowerCase();
-  return profiles.some((g) => g.id !== exceptId && key(g.name) === key(name));
+  const key = (s: string) =>
+    s.trim().replace(/\s+/g, ' ').normalize('NFC').toLowerCase();
+  return profiles.some(
+    (g) =>
+      g.id !== exceptId &&
+      key(g.name) === key(name) &&
+      key(g.note ?? '') === key(note),
+  );
 }
 
 // Merge into the latest verified profile, never a captured workout or a stale form.
@@ -194,32 +203,46 @@ export function editGyms(
     );
   } else if ('rename' in change) {
     const name = change.name.trim();
-    if (
-      !name ||
-      !profiles.some((g) => g.id === change.rename) ||
-      gymNameTaken(profiles, name, change.rename)
-    )
+    const old = profiles.find((g) => g.id === change.rename);
+    const note = 'note' in change ? change.note?.trim() : old?.note;
+    if (!name || !old || gymNameTaken(profiles, name, change.rename, note))
       return;
-    profiles = profiles.map((g) =>
-      g.id === change.rename ? { ...g, name } : g,
-    );
+    profiles = profiles.map((g) => {
+      if (g.id !== change.rename) return g;
+      const next = { ...g, name };
+      if (note) next.note = note;
+      else delete next.note;
+      return next;
+    });
   } else if ('create' in change) {
     const name = change.create.trim();
-    if (!name || gymNameTaken(profiles, name)) return;
+    const note = change.note?.trim();
+    if (!name || gymNameTaken(profiles, name, undefined, note)) return;
     selectedId = newId();
     profiles = [
       ...profiles,
-      { id: selectedId, name, equipment: [], settings: {} },
+      {
+        id: selectedId,
+        name,
+        ...(note ? { note } : {}),
+        equipment: [],
+        settings: {},
+      },
     ];
   } else {
     const id = change.id ?? newId();
     if (change.id && !profiles.some((g) => g.id === id)) return;
     const name = change.save.name.trim();
+    const previous = profiles.find((g) => g.id === id);
+    const note =
+      'note' in change.save
+        ? change.save.note?.trim() || undefined
+        : previous?.note;
     const key = (value: string) => value.trim().normalize('NFC').toLowerCase();
     if (
       !name ||
-      (profiles.find((g) => g.id === id)?.name !== name &&
-        gymNameTaken(profiles, name, id))
+      ((previous?.name !== name || previous?.note !== note) &&
+        gymNameTaken(profiles, name, id, note))
     )
       return;
     const requested = change.save.group?.trim();
@@ -237,6 +260,7 @@ export function editGyms(
     const gym = {
       id,
       name,
+      ...(note ? { note } : {}),
       ...('group' in change.save ? { group } : {}),
       ...(edits.length ? { weights } : {}),
       equipment: change.save.equipment,
@@ -246,6 +270,7 @@ export function editGyms(
       ? profiles.map((g) => {
           if (g.id !== id) return g;
           const next = { ...g, ...gym };
+          if (!note) delete next.note;
           if (!next.group) delete next.group;
           return next;
         })

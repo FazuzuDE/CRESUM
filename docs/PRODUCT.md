@@ -1,5 +1,16 @@
 # CRESUM — Product Definition
 
+## Gym branches and notes
+
+A gym is identified by its stable ID. A note is optional free text up to 500
+characters. Reject duplicate name and note pairs after whitespace, NFC and case
+normalization. A missing note stays valid in older data. An omitted field in an
+older edit preserves an existing note. Clearing it explicitly removes it.
+Gym creation from the wheel selects the new branch after verified persistence.
+Profile, exercise setup, template editor and pre-workout preparation share the
+next-gym preference. This does not assign a permanent gym to a template.
+Use separate step overrides for each gym in the preparation draft.
+
 ## Choose at the gym (#692)
 
 In My workouts, enter a name or edit an existing plan. Choose a movement

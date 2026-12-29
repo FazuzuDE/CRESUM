@@ -108,6 +108,7 @@ export function RawSetPlan({
   onStart,
   onPickSlot,
   exerciseRestSeconds,
+  gymControls,
   stepControls,
   dialog,
   entryOverlay,
@@ -125,6 +126,7 @@ export function RawSetPlan({
   onStart?: () => void;
   onPickSlot?: (slotId: string) => void;
   exerciseRestSeconds?: Readonly<Record<string, number>>;
+  gymControls?: ReactNode;
   stepControls?: ReactNode;
   dialog: ReactNode;
   entryOverlay?: ReactNode;
@@ -404,6 +406,7 @@ export function RawSetPlan({
         ) : (
           <>
             {pinExercise ? null : exercise}
+            {gymControls}
             {onStart && e.exerciseGroup
               ? session.exercises.map((member, i) =>
                   member.exerciseGroup?.id === e.exerciseGroup?.id &&

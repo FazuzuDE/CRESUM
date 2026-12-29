@@ -1,4 +1,4 @@
-import { useNextGym } from './ExerciseGym';
+import { NextGymPicker, useNextGym } from './ExerciseGym';
 import { gymStep, gymPlates } from '@/lib/gym-profiles';
 import { useRef, useState } from 'react';
 import { AppButton } from './AppButton';
@@ -76,7 +76,9 @@ function PreWorkoutPlan({
       createWorkoutSnapshotId,
     ),
   );
-  const [steps, setSteps] = useState<Record<string, WeightStep>>({});
+  const [byGym, setByGym] = useState<
+    Record<string, Record<string, WeightStep>>
+  >({});
   const [machines, setMachines] = useState(true),
     [discard, setDiscard] = useState(false);
   const [picker, setPicker] = useState(false),
@@ -86,6 +88,8 @@ function PreWorkoutPlan({
   const entryBack = useRef<(() => void) | null>(null);
   const exercise = draft.exercises[draft.currentExerciseIndex];
   const gym = useNextGym();
+  const scope = JSON.stringify(gym?.id ?? null);
+  const steps = byGym[scope] ?? {};
   const key = JSON.stringify([exercise?.id, unit]);
   const step =
     steps[key] ??
@@ -94,7 +98,10 @@ function PreWorkoutPlan({
         entryStep(exercise.libraryId, unit))
       : 1);
   const change = (amount: WeightStep) =>
-    setSteps((current) => ({ ...current, [key]: amount }));
+    setByGym((current) => ({
+      ...current,
+      [scope]: { ...current[scope], [key]: amount },
+    }));
   const added = (next: WorkoutSession) => {
     update(setCurrentExercise(next, draft.exercises.length));
     setComposition(undefined);
@@ -231,6 +238,7 @@ function PreWorkoutPlan({
           (current) => removeWorkoutExercises(current, ids, false, '').active,
         );
       }}
+      gymControls={<NextGymPicker disabled={busy} />}
       stepControls={
         exercise &&
         !exercise.exerciseGroup &&

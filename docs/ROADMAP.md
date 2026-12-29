@@ -1,5 +1,11 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-29 — Gym branch picker
+
+Local patch prepared for the approved gym notes flow. Verify the wheel,
+keyboard, group editing, confirmed removal, template selection and stored
+weight isolation on mobile before release. See [handoff](handoff/GYM-BRANCH-NOTES.md).
+
 ## 2026-12-29 — C28-05 · Relative strength research (#694)
 
 [Choose at the gym](https://github.com/FazuzuDE/CRESUM/pull/693) reached

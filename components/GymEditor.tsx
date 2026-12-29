@@ -58,6 +58,7 @@ const inventory = equipmentTaxonomy.filter(
 );
 type Props = {
   initial: GymProfile;
+  target?: LibraryExercise;
   profiles: GymProfile[];
   disabled: boolean;
   error: boolean;
@@ -144,6 +145,7 @@ export function GymToolbar({
 }
 export function GymEditor({
   initial,
+  target,
   profiles,
   disabled,
   error,
@@ -158,11 +160,22 @@ export function GymEditor({
   const [group, setGroup] = useState<string>();
   const { unit } = useWeightUnits();
   const [edits, setEdits] = useState<GymWeightEdit[]>([]);
-  const [note, setNote] = useState<{
-    exercise: LibraryExercise;
-    name: string;
-    text: string;
-  }>();
+  const [note, setNote] = useState<
+    | {
+        exercise: LibraryExercise;
+        name: string;
+        text: string;
+      }
+    | undefined
+  >(() =>
+    target
+      ? {
+          exercise: target,
+          name: catalogLabel(locale, 'exercise', target.id, target.name),
+          text: gymSetting(initial, target.id) ?? '',
+        }
+      : undefined,
+  );
   const [tab, setTab] = useState<'exercise' | 'equipment'>('exercise');
   const [query, setQuery] = useState('');
   const [filters, setFilters] = useState({ muscle: 0, equipment: 0 });
@@ -173,7 +186,8 @@ export function GymEditor({
   ];
   const name = draft.name.trim(),
     duplicate =
-      name !== initial.name && gymNameTaken(profiles, name, initial.id);
+      (name !== initial.name || draft.note !== initial.note) &&
+      gymNameTaken(profiles, name, initial.id, draft.note);
   const options = useMemo(
     () => ({
       muscle: [
@@ -222,6 +236,7 @@ export function GymEditor({
       draft.settings === initial.settings &&
       draft.equipment === initial.equipment &&
       draft.group === initial.group &&
+      draft.note === initial.note &&
       initial.name !== name
     ) {
       save({ rename: initial.id, name });
@@ -232,6 +247,7 @@ export function GymEditor({
       ...(edits.length ? { weightEdits: edits } : {}),
       save: {
         name,
+        ...(draft.note !== initial.note ? { note: draft.note?.trim() } : {}),
         group: draft.group?.trim() || undefined,
         equipment: draft.equipment,
         settings: draft.settings,
@@ -277,6 +293,20 @@ export function GymEditor({
         style={[s.input, s.nameField]}
       />
 
+      <Text style={s.secondary}>{t('gym.note')}</Text>
+      <Input
+        accessibilityLabel={t('gym.note')}
+        editable={!disabled}
+        value={draft.note ?? ''}
+        onChangeText={(note) => setDraft({ ...draft, note })}
+        multiline
+        maxLength={gymSettingLimit}
+        style={[
+          s.input,
+          s.nameField,
+          { minHeight: 70, maxHeight: 124, textAlignVertical: 'top' },
+        ]}
+      />
       {duplicate && (
         <Text accessibilityRole="alert" style={s.error}>
           {t('library.alreadyAddedName', { name })}
