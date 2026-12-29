@@ -17,3 +17,11 @@ long notes, failed writes, change of gym during planning, active session snapsho
 history, backup restore, group filters, swipe and drag in the profile. Compare
 320 × 640, 374 × 700 and 398 × 918 with RTL and text scaling. Run project CI
 before publishing. No physical device testing is implied by these checks.
+
+Pre-publication check on 8ccbe01 with a width cap on the selected name and
+note. Isolated React Native Web rendering of GymPicker, GlassDialog, AppButton
+and AppPicker in Raw, Russian, 320 × 640, 374 × 700 and 398 × 918. Ten gyms,
+two FitX branches and a long note. The centered row has no horizontal rules.
+The subtitle truncates without widening the screen. The new gym form fits.
+Compared with CRESUM-Gym-Notes. Static visible rows, simulated modal, material,
+icons and input state. Physical keyboard, glass and momentum remain unverified.

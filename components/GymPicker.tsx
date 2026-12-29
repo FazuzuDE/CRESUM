@@ -248,8 +248,8 @@ const useStyles = createThemedStyles((c) => ({
   },
   label: { ...typography.body, color: c.textPrimary, flexShrink: 1 },
   value: { flex: 1, alignItems: 'flex-end', minWidth: 0 },
-  name: { ...typography.headline, color: c.primary },
-  note: { ...typography.caption, color: c.textSecondary },
+  name: { ...typography.headline, color: c.primary, maxWidth: '100%' },
+  note: { ...typography.caption, color: c.textSecondary, maxWidth: '100%' },
   title: { ...typography.title2, color: c.textPrimary },
   field: {
     ...typography.body,
