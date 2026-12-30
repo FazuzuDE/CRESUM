@@ -31,6 +31,18 @@ export function GymAvatar({
   const badge =
     gym.avatar ??
     gymChains.find((n) => gym.name.toLowerCase().startsWith(n.toLowerCase()));
+  const compact = size < 50;
+  // Long chain names have a full label next to the badge in the picker.
+  const mark =
+    compact && badge && badge.length > 5
+      ? badge
+          .split(/[ ./-]+/)
+          .filter(Boolean)
+          .map((part) => part[0])
+          .join('')
+          .slice(0, 3)
+          .toUpperCase()
+      : badge;
   return (
     <View
       style={[
@@ -46,15 +58,21 @@ export function GymAvatar({
       {badge ? (
         <Text
           adjustsFontSizeToFit
-          numberOfLines={2}
+          numberOfLines={compact ? 1 : 2}
           style={{
             ...typography.headline,
             color: c.accentText,
             textAlign: 'center',
-            fontSize: size > 65 ? 20 : 14,
+            fontSize: compact
+              ? mark && mark.length >= 5
+                ? 10
+                : 12
+              : size > 65
+                ? 20
+                : 14,
           }}
         >
-          {badge}
+          {mark}
         </Text>
       ) : (
         <Icon name="barbell-outline" size={size / 2} color={c.accentText} />
