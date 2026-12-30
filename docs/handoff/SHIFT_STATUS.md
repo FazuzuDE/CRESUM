@@ -1,5 +1,17 @@
 # CRESUM shift status
 
+## 2026-12-30 — P0 · Raw Gym (#710)
+
+Agent B · [#710](https://github.com/FazuzuDE/CRESUM/issues/710) · `work/issue-710`
+from [#709](https://github.com/FazuzuDE/CRESUM/pull/709),
+develop `f694f4545dd8cee477abc99fea3126eb2493c857` (0.7.09).
+[Base CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52719958158) passed 13/13.
+Reproduced the invalid header string and missing Gym confirmation before
+the fix. Verify [the one-off and active routes](VISUAL_GALLERY.md#gym-builder-710)
+alongside new and edited templates. Check the linked issue for the exact
+head, merge and both CI runs. No schema, history or CI policy changes.
+Physical iPhone and Android walkthroughs remain open.
+
 ## 2026-12-29 — C22-03 · #696
 
 Agent B · `work/issue-696` from [#695](https://github.com/FazuzuDE/CRESUM/pull/695),

@@ -1,5 +1,15 @@
 # CRESUM Decision Log
 
+## 2026-12-30 — Raw Gym route parity (#710)
+
+The owner reproduced the old Gym path on 0.7.09. The previous changes
+used a template-only catalogue footer and exercised composition through
+My Workouts. Gym immediately appended each choice and unmounted the
+catalogue. Share the exercise editor and composition, with separate
+commit actions for planning, template saving and live additions.
+Use a mounted catalogue and reject raw text children in its header.
+Keep all parallel gates and separate physical-device acceptance.
+
 ## 2026-12-30 — Raw V11 · Workout composition (#707)
 
 The owner approved the Raw V11 composition and drag-to-reorder step.

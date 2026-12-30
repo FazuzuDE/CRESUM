@@ -514,7 +514,6 @@ export function TemplateEditor({
       <PreWorkoutPlan
         key={item.id}
         busy={disabled}
-        history={history ?? []}
         close={goBack}
         template={{
           initial: configuredEntry ?? { exerciseId: item.id, sets: 3 },

@@ -1,5 +1,20 @@
 # CRESUM — Product Definition
 
+## 2026-12-30 — Gym and Raw workout builder (#710)
+
+Set plan opens a one-off composition. Select the gym, add equipment,
+configure working sets, warm-ups and rest, then confirm each exercise.
+Return to the filtered catalogue after each addition. Done opens the
+composition. Tap a row to edit, or use its handle to move or remove it.
+Start Workout creates the session with the selected gym and unlogged
+targets. Back or Cancel inside the exercise discards just that edit.
+
+Empty workout starts immediately. Confirming a new strength exercise
+appends to that session, using its gym snapshot. Existing results and
+session overrides remain authoritative. Template changes still require
+Save Workout. Neither Gym path writes a saved template or recalculates
+history. Cardio and grouped equipment keep their specialized selectors.
+
 ## 2026-12-30 — Raw V11 · Workout composition (#707)
 
 In Raw, tap an exercise to edit its plan. Hold the handle to reorder,

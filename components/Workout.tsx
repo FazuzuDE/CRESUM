@@ -15,7 +15,13 @@ import { gymHistorySet, type GymHistoryMode } from '@/lib/gym-history';
 import { LiquidPressable } from '@/components/LiquidFeedback';
 import { SlideConfirm } from './SlideConfirm';
 import { gymStep, gymPlates, gymSetting } from '@/lib/gym-profiles';
-import { PlanLauncher, type StartPrepared } from './PreWorkoutPlan';
+import { NextGymPicker } from './ExerciseGym';
+import { createWorkoutSnapshotId } from '@/lib/workout-snapshot-id';
+import {
+  PlanLauncher,
+  PreWorkoutPlan,
+  type StartPrepared,
+} from './PreWorkoutPlan';
 import { WeightStepControls } from './WeightStepControls';
 import { PlateChainSheet } from './PlateChainSheet';
 import { adjacentLevel, type WeightStep } from '@/lib/plate-chain';
@@ -133,6 +139,7 @@ import { useProgramScroll } from './useProgramScroll';
 import {
   addSet,
   appendExercise,
+  createExercise,
   completedSetCount,
   canReplaceWorkoutExercise,
   isWorkoutAlternative,
@@ -325,6 +332,10 @@ export function Workout({
     sessionId: string;
     machines: boolean;
   }>();
+  const [addition, configureAddition] = useState<{
+    sessionId: string;
+    item: WorkoutExercise;
+  }>();
   const [picker, setPicker] = useState(false);
   const [alternativePicker, setAlternativePicker] = useState<{
     sessionId: string;
@@ -445,6 +456,7 @@ export function Workout({
               busy={busy}
             />
           ) : null}
+          {raw && onStartEmpty ? <NextGymPicker disabled={busy} /> : null}
           {onStartEmpty ? (
             <AppButton
               title={t('workout.emptyStart')}
@@ -847,6 +859,17 @@ export function Workout({
       setTechnique(null);
       setPicker(true);
       setComposition({ sessionId: session.id, exerciseId: item.id });
+      return;
+    }
+    if (raw && !isCardioExerciseId(item.id)) {
+      if (session.exercises.some((e) => exerciseIdsMatch(e.libraryId, item.id)))
+        return;
+      setTechnique(null);
+      setPicker(true);
+      configureAddition({
+        sessionId: session.id,
+        item: createExercise(item, createWorkoutSnapshotId),
+      });
       return;
     }
     update((current) =>
@@ -2708,13 +2731,62 @@ export function Workout({
             exercise.id,
         )}
         onClose={() => setPicker(false)}
+        onDone={
+          raw
+            ? () => {
+                setPicker(false);
+                setPlanPanel({ sessionId: session.id, machines: true });
+              }
+            : undefined
+        }
         onAdd={addFromLibrary}
         allowCardio
         onRemove={removeExercises ? requestRemoval : undefined}
         actionDialog={picker ? removalDialog : undefined}
-        onCloseOverlay={() => setComposition(null)}
+        onCloseOverlay={() => {
+          setComposition(null);
+          configureAddition(undefined);
+        }}
         overlay={
-          composition && composition.sessionId === session.id ? (
+          picker && addition?.sessionId === session.id ? (
+            <PreWorkoutPlan
+              key={addition.item.id}
+              busy={busy}
+              exerciseRestSeconds={exerciseRestSeconds}
+              close={() => configureAddition(undefined)}
+              station={{
+                initial: addition.item,
+                editing: false,
+                active: session,
+                existing: session.exercises.map((e) => e.libraryId),
+                apply: ([entry], steps) => {
+                  if (
+                    busy ||
+                    session.exercises.some((e) =>
+                      exerciseIdsMatch(e.libraryId, entry.libraryId),
+                    )
+                  )
+                    return;
+                  update((current) =>
+                    current.id !== addition.sessionId ||
+                    current.exercises.some((e) =>
+                      exerciseIdsMatch(e.libraryId, entry.libraryId),
+                    )
+                      ? current
+                      : {
+                          ...current,
+                          exercises: [...current.exercises, entry],
+                        },
+                  );
+                  for (const [key, step] of Object.entries(
+                    steps[JSON.stringify(session.gym?.id ?? null)] ?? {},
+                  ))
+                    onWeightStepChange?.(key, step);
+                  configureAddition(undefined);
+                },
+              }}
+            />
+          ) : composition && composition.sessionId === session.id ? (
             <AppScrollView contentContainerStyle={s.content}>
               <ExerciseGroupComposer
                 initialExerciseId={composition.exerciseId}

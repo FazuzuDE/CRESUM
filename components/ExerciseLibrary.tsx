@@ -32,7 +32,7 @@ import { BrandHeader } from './BrandHeader';
 import { AppPicker } from './AppPicker';
 import { WheelPickerSheet } from './WheelPickerSheet';
 import { GlassMaterial } from './GlassMaterial';
-import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Pressable, Keyboard, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { ExerciseEquipmentRow } from './ExerciseEquipmentRow';
@@ -67,7 +67,8 @@ const equipmentFilterOptions = equipmentTaxonomy.filter(
 type ExerciseLibraryProps = {
   related?: RelatedContext;
   visible: boolean;
-  presentation?: 'sheet' | 'page';
+  presentation?: 'sheet' | 'page' | 'embedded';
+  onDone?: () => void;
   onClose: () => void;
   onRemove?: (exercise: LibraryExercise) => void;
   actionDialog?: ReactNode;
@@ -93,6 +94,7 @@ export function ExerciseLibrary({
   related,
   presentation = 'sheet',
   onClose,
+  onDone,
   onAdd,
   allowCardio = false,
   onRemove,
@@ -344,6 +346,29 @@ export function ExerciseLibrary({
   };
 
   const live = !!onAdd && allowCardio;
+  const builder = raw && !!(templateHeader || onDone);
+  const previous = useRef(selectedIds);
+  const [notice, notify] = useState<string>();
+  useEffect(() => {
+    const before = previous.current;
+    previous.current = selectedIds;
+    if (
+      !builder ||
+      !visible ||
+      overlayOpen ||
+      selectedIds.length < before.length
+    ) {
+      notify(undefined);
+    } else if (selectedIds.length > before.length) {
+      notify(selectedIds.find((id) => !before.includes(id)));
+    }
+  }, [builder, visible, overlayOpen, selectedIds]);
+  useEffect(() => {
+    if (!notice) return;
+    const timeout = setTimeout(() => notify(undefined), 1800);
+    return () => clearTimeout(timeout);
+  }, [notice]);
+  const added = notice && findExercise(notice);
   const libraryBack = overlay ? (onCloseOverlay ?? close) : close;
   const content = (
     <SafeAreaView edges={[]} style={s.sheet}>
@@ -401,7 +426,6 @@ export function ExerciseLibrary({
           ListHeaderComponent={
             raw ? (
               <>
-                {' '}
                 <RawLibraryHeader
                   title={t(
                     alternatives
@@ -619,7 +643,7 @@ export function ExerciseLibrary({
             );
           }}
         />
-        {raw && templateHeader && selectedIds.length > 0 ? (
+        {builder && selectedIds.length > 0 ? (
           <SafeAreaView
             edges={['bottom', 'left', 'right']}
             style={{
@@ -627,6 +651,17 @@ export function ExerciseLibrary({
               paddingVertical: spacing.sm,
             }}
           >
+            {added ? (
+              <Text
+                accessibilityLiveRegion="polite"
+                numberOfLines={1}
+                style={s.notice}
+              >
+                {t('library.added') +
+                  ' · ' +
+                  catalogLabel(locale, 'exercise', added.id, added.name)}
+              </Text>
+            ) : null}
             <AppButton
               title={
                 t('common.done') +
@@ -634,7 +669,7 @@ export function ExerciseLibrary({
                 formatNumber(locale, selectedIds.length)
               }
               disabled={!!overlay}
-              onPress={close}
+              onPress={onDone ?? close}
             />
           </SafeAreaView>
         ) : null}
@@ -707,7 +742,8 @@ export function ExerciseLibrary({
       ) : null}
     </SafeAreaView>
   );
-  if (presentation === 'page' && !raw) return visible ? content : null;
+  if (presentation === 'embedded' || (presentation === 'page' && !raw))
+    return visible ? content : null;
   return (
     <ScreenModal
       visible={visible}
@@ -771,6 +807,17 @@ const useStyles = createThemedStyles((colors) => ({
     backgroundColor: colors.background,
   },
   libraryContent: { flex: 1 },
+  notice: {
+    ...typography.footnote,
+    color: colors.libraryAddedText,
+    backgroundColor: colors.background,
+    textAlign: 'center',
+    position: 'absolute',
+    bottom: '100%',
+    left: 0,
+    right: 0,
+    padding: spacing.sm,
+  },
   overlay: {
     position: 'absolute',
     top: 0,

@@ -30,8 +30,7 @@ import { PlanArtwork } from './MetricWidget';
 import { useProgramScroll } from './useProgramScroll';
 import { ReorderableProgram } from './WorkoutProgram';
 import { useWeightUnits } from './WeightUnitsProvider';
-import type { PlannedSet } from '@/lib/workout-model';
-import { formatEntryNumber } from '@/lib/i18n/format';
+import { PlanSummary } from './PlanSummary';
 
 type Props = {
   draft: TemplateDraft;
@@ -41,9 +40,10 @@ type Props = {
   disabled: boolean;
   error?: string;
   back: () => void;
-  details: () => void;
+  details?: () => void;
   add: () => void;
-  newSlot: () => void;
+  newSlot?: () => void;
+  oneOff?: boolean;
   edit: (row: CompositionRow) => void;
   remove: (row: CompositionRow) => void;
   move: (request: WorkoutOrderMove) => void;
@@ -62,6 +62,7 @@ export function TemplateComposition({
   details,
   add,
   newSlot,
+  oneOff,
   edit,
   remove,
   move,
@@ -160,38 +161,33 @@ export function TemplateComposition({
       exerciseId: current.id,
       targetIndex: index + delta,
     });
-  return (
-    <ScreenModal
-      visible
-      animationType="slide"
-      presentationStyle="fullScreen"
-      onRequestClose={close}
-    >
-      <SafeAreaView style={s.screen}>
-        <RawLibraryBar
-          browse={false}
-          close={close}
-          backLabel={t('editor.back')}
-          openFilter={() => {}}
-        />
-        <AppScrollView
-          ref={attachRef}
-          workoutFooter={
-            <View style={s.totals}>
-              <Text style={s.secondary}>{count}</Text>
-              <Text style={s.total}>{total}</Text>
-            </View>
-          }
-          scrollEnabled={!dragging}
-          onLayout={onLayout}
-          onScroll={onScroll}
-          onContentSizeChange={onContentSizeChange}
-          safeAreaEdges={[]}
-          contentContainerStyle={{ paddingHorizontal }}
-        >
-          <Text accessibilityRole="header" style={[s.title, face]}>
-            {draft.name.trim()}
-          </Text>
+  const screen = (
+    <SafeAreaView style={s.screen}>
+      <RawLibraryBar
+        browse={false}
+        close={close}
+        backLabel={t('editor.back')}
+        openFilter={() => {}}
+      />
+      <AppScrollView
+        ref={attachRef}
+        workoutFooter={
+          <View style={s.totals}>
+            <Text style={s.secondary}>{count}</Text>
+            <Text style={s.total}>{total}</Text>
+          </View>
+        }
+        scrollEnabled={!dragging}
+        onLayout={onLayout}
+        onScroll={onScroll}
+        onContentSizeChange={onContentSizeChange}
+        safeAreaEdges={[]}
+        contentContainerStyle={{ paddingHorizontal }}
+      >
+        <Text accessibilityRole="header" style={[s.title, face]}>
+          {oneOff && !rows.length ? t('setPlan.choose') : draft.name.trim()}
+        </Text>
+        {details ? (
           <EditableCover
             testID="template-edit-details"
             compact
@@ -201,95 +197,121 @@ export function TemplateComposition({
             disabled={blocked}
             onPress={details}
           />
+        ) : null}
+        {oneOff ? (
+          gym
+        ) : (
           <View style={s.info}>
             <Text style={s.count}>{count}</Text>
             {gym}
           </View>
-          <ReorderableProgram
-            scope={draft.name}
-            scroll={control}
-            suppressTapRef={suppressTapRef}
-            busy={disabled || !!current}
-            items={items}
-            onMove={requestMove}
-            onMenu={open}
-            onSelect={(id) => {
-              const row = rows.find((r) => r.id === id);
-              if (!row) return;
-              if (!row.slot && !findExercise(row.exerciseIds[0])) open(id);
-              else edit(row);
-            }}
+        )}
+        <ReorderableProgram
+          scope={draft.name}
+          scroll={control}
+          suppressTapRef={suppressTapRef}
+          busy={disabled || !!current}
+          items={items}
+          onMove={requestMove}
+          onMenu={open}
+          onSelect={(id) => {
+            const row = rows.find((r) => r.id === id);
+            if (!row) return;
+            if (!row.slot && !findExercise(row.exerciseIds[0])) open(id);
+            else edit(row);
+          }}
+        />
+        <View style={s.add}>
+          <AppButton
+            secondary={!oneOff || !!rows.length}
+            highlighted={!oneOff || !!rows.length}
+            title={oneOff ? t('setPlan.add') : '＋ ' + t('library.addTitle')}
+            disabled={blocked}
+            onPress={add}
           />
-          <View style={s.add}>
-            <AppButton
-              secondary
-              highlighted
-              title={'＋ ' + t('library.addTitle')}
-              disabled={blocked}
-              onPress={add}
-            />
+          {newSlot ? (
             <AppButton
               presentation="text"
               title={t('slot.choose')}
               disabled={blocked}
               onPress={newSlot}
             />
-          </View>
-        </AppScrollView>
-        <View style={[s.footer, { paddingHorizontal }]}>
-          {error ? (
-            <Text accessibilityRole="alert" style={s.error}>
-              {error}
-            </Text>
           ) : null}
-          <AppButton
-            title={saving ? t('editor.saving') : t('editor.save')}
-            disabled={blocked || !rows.length}
-            onPress={save}
-          />
         </View>
-        {current ? (
-          <GlassDialog onClose={() => open(undefined)}>
-            <ContentScrollView contentContainerStyle={s.options}>
-              <Text accessibilityRole="header" style={[s.exercise, face]}>
-                {items[index].name}
-              </Text>
-              {index > 0 ? (
-                <AppButton
-                  title={t('workout.moveUp')}
-                  secondary
-                  onPress={() => shift(-1)}
-                  disabled={disabled}
-                />
-              ) : null}
-              {index < items.length - 1 ? (
-                <AppButton
-                  title={t('workout.moveDown')}
-                  secondary
-                  onPress={() => shift(1)}
-                  disabled={disabled}
-                />
-              ) : null}
+      </AppScrollView>
+      <View style={[s.footer, { paddingHorizontal }]}>
+        {error ? (
+          <Text accessibilityRole="alert" style={s.error}>
+            {error}
+          </Text>
+        ) : null}
+        <AppButton
+          secondary={oneOff && !rows.length}
+          title={
+            oneOff
+              ? rows.length
+                ? t('templates.start')
+                : t('common.cancel')
+              : saving
+                ? t('editor.saving')
+                : t('editor.save')
+          }
+          disabled={blocked || (!oneOff && !rows.length)}
+          onPress={oneOff && !rows.length ? close : save}
+        />
+      </View>
+      {current ? (
+        <GlassDialog onClose={() => open(undefined)}>
+          <ContentScrollView contentContainerStyle={s.options}>
+            <Text accessibilityRole="header" style={[s.exercise, face]}>
+              {items[index].name}
+            </Text>
+            {index > 0 ? (
               <AppButton
-                title={t('templates.delete')}
-                destructive
-                onPress={() => {
-                  open(undefined);
-                  remove(current);
-                }}
+                title={t('workout.moveUp')}
+                secondary
+                onPress={() => shift(-1)}
                 disabled={disabled}
               />
+            ) : null}
+            {index < items.length - 1 ? (
               <AppButton
-                title={t('common.cancel')}
+                title={t('workout.moveDown')}
                 secondary
-                swipeBack
-                onPress={() => open(undefined)}
+                onPress={() => shift(1)}
+                disabled={disabled}
               />
-            </ContentScrollView>
-          </GlassDialog>
-        ) : null}
-        {children}
-      </SafeAreaView>
+            ) : null}
+            <AppButton
+              title={t('templates.delete')}
+              destructive
+              onPress={() => {
+                open(undefined);
+                remove(current);
+              }}
+              disabled={disabled}
+            />
+            <AppButton
+              title={t('common.cancel')}
+              secondary
+              swipeBack
+              onPress={() => open(undefined)}
+            />
+          </ContentScrollView>
+        </GlassDialog>
+      ) : null}
+      {children}
+    </SafeAreaView>
+  );
+  if (oneOff) return screen;
+  return (
+    <ScreenModal
+      visible
+      animationType="slide"
+      presentationStyle="fullScreen"
+      onRequestClose={close}
+    >
+      {screen}
     </ScreenModal>
   );
 }
@@ -340,47 +362,3 @@ const useStyles = createThemedStyles((c) => ({
   },
   error: { ...typography.footnote, color: c.dangerText },
 }));
-function PlanSummary({ rows }: { rows: PlannedSet[] }) {
-  const { t, locale } = useLocalization();
-  const { label: weightLabel, entry: weightText } = useWeightUnits();
-  const s = useStyles();
-  return (
-    <Text style={s.secondary}>
-      {rows
-        .reduce<{ row: PlannedSet; count: number }[]>((groups, row) => {
-          const last = groups[groups.length - 1];
-          if (
-            last &&
-            last.row.type === row.type &&
-            (row.type === 'warmup' ||
-              (last.row.weight === row.weight &&
-                last.row.reps === row.reps &&
-                last.row.otherSideReps === row.otherSideReps))
-          )
-            last.count++;
-          else groups.push({ row, count: 1 });
-          return groups;
-        }, [])
-        .map(({ row, count }) =>
-          row.type === 'warmup'
-            ? t('setPlan.warm') +
-              '\u00a0×\u00a0' +
-              formatEntryNumber(locale, String(count))
-            : [
-                formatEntryNumber(locale, String(count)) +
-                  '\u00a0×\u00a0' +
-                  [row.reps, row.otherSideReps]
-                    .filter((v, i) => !i || v !== undefined)
-                    .map((v) => (v ? formatEntryNumber(locale, v) : '—'))
-                    .join(' / '),
-                row.weight
-                  ? weightText(row.weight) + '\u00a0' + weightLabel
-                  : null,
-              ]
-                .filter(Boolean)
-                .join(' · '),
-        )
-        .join(' · ')}
-    </Text>
-  );
-}
