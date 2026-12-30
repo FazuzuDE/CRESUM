@@ -1,5 +1,6 @@
 import { RawSetPlan } from '../../components/RawSetPlan';
-import { TextInput } from 'react-native';
+import { ReorderableProgram } from '../../components/WorkoutProgram';
+import { TextInput, View } from 'react-native';
 import { TemplateEditor } from '../../components/TemplateEditor';
 import { ExerciseLibrary } from '../../components/ExerciseLibrary';
 import { ExerciseGyms } from '../../components/ExerciseGym';
@@ -9,6 +10,15 @@ import { AppButton } from '../../components/AppButton';
 import { LocalizationProvider } from '../../components/LocalizationProvider';
 import { LocaleStore } from '../i18n/preference-store';
 const { act, create } = jest.requireActual('react-test-renderer');
+jest.mock('react-native-gesture-handler', () => ({
+  ...jest.requireActual('react-native-gesture-handler'),
+  GestureDetector: jest.requireActual('react-native').View,
+}));
+jest.mock('expo-haptics', () => ({
+  impactAsync: jest.fn(async () => {}),
+  ImpactFeedbackStyle: { Light: 'light' },
+  selectionAsync: jest.fn(async () => {}),
+}));
 jest.mock('@expo/vector-icons', () => ({
   Ionicons: jest.requireActual('react-native').View,
 }));
@@ -189,15 +199,48 @@ it('stays in the same library for multiple additions, cancels cleanly and saves 
   }
   expect(save).not.toHaveBeenCalled();
   await act(async () => library.props.onClose());
+  const list = () => root.findByType(ReorderableProgram).props.items;
+  const before = list().map((row: { id: string }) => row.id);
+  const pan = () =>
+    root
+      .findAllByType(View)
+      .find(
+        (v: {
+          props: { gesture?: { config: { activateAfterLongPress?: number } } };
+        }) => v.props.gesture?.config.activateAfterLongPress === 450,
+      ).props.gesture.handlers;
+  await act(async () =>
+    before.forEach((id: string, i: number) =>
+      root.findByProps({ testID: 'program-row-' + id }).props.onLayout({
+        nativeEvent: { layout: { y: i * 80, height: 72, width: 320 } },
+      }),
+    ),
+  );
+  for (const success of [false, true]) {
+    const gesture = pan();
+    await act(async () => gesture.onStart({ absoluteY: 125 }));
+    await act(async () =>
+      gesture.onUpdate({ translationY: 180, absoluteY: 305 }),
+    );
+    expect(list().map((r: { id: string }) => r.id)).toEqual(before);
+    await act(async () => {
+      gesture.onEnd({}, success);
+      gesture.onFinalize({}, success);
+    });
+    expect(list().map((r: { id: string }) => r.id)).toEqual(
+      success ? [before[1], before[2], before[0]] : before,
+    );
+    expect(save).not.toHaveBeenCalled();
+  }
   await act(async () => {
     await root.findByProps({ title: 'Save Workout' }).props.onPress();
   });
   expect(save).toHaveBeenCalledWith(
     expect.objectContaining({
       exerciseIds: [
-        'barbell-bench-press',
         'seated-cable-row',
         'dumbbell-shoulder-press',
+        'barbell-bench-press',
       ],
       plannedExercises: expect.arrayContaining([
         expect.objectContaining({

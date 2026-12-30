@@ -1,5 +1,12 @@
 # CRESUM — Product Definition
 
+## 2026-12-30 — Raw V11 · Workout composition (#707)
+
+In Raw, tap an exercise to edit its plan. Hold the handle to reorder,
+or tap it for move and delete actions. Keep the gym and workout details
+accessible from the composition. The workout count, set total and save
+action stay visible. Edits to the order remain in the draft until Save Workout.
+
 ## 2026-12-29 — Raw V11 · Exercise library and set planner (#704)
 
 In Raw, add strength exercises to the workout draft without leaving the

@@ -1,15 +1,15 @@
+import { TemplateComposition } from './TemplateComposition';
+import {
+  moveCompositionRow,
+  removeCompositionRow,
+} from '@/lib/template-composition';
 import { PreWorkoutPlan } from './PreWorkoutPlan';
 import { useNextGym } from './ExerciseGym';
 import { TemplateFields, TemplateDetails } from './TemplateDetails';
 import { SlotEditor } from './WorkoutSlots';
 import { slotLabel } from '@/lib/i18n/slot-label';
 import { slotBoundary, type WorkoutSlot } from '@/lib/workout-slot';
-import {
-  EditableCover,
-  WorkoutCover,
-  CoverPicker,
-  storePhoto,
-} from './WorkoutCover';
+import { WorkoutCover, CoverPicker, storePhoto } from './WorkoutCover';
 import { WeightInput } from './WeightInput';
 import { useWeightUnits } from './WeightUnitsProvider';
 import {
@@ -114,6 +114,7 @@ export function TemplateEditor({
   >({});
   const [groupDirty, setGroupDirty] = useState(false);
   const configurationCache = useRef<Record<string, Configuration>>({});
+  const [keepComposition, keepOpen] = useState(false);
   const [detailsOpen, openDetails] = useState(false);
   const [photo, setPhoto] = useState<string>();
   const [draft, setDraft] = useState(() => createTemplateDraft(template));
@@ -450,7 +451,10 @@ export function TemplateEditor({
           ? 'composition'
           : 'name',
       );
-    else if (step === 'composition') setStep('name');
+    else if (step === 'composition') {
+      keepOpen(false);
+      setStep('name');
+    }
   };
   const save = async () => {
     const validation = validateTemplateDraft(draft);
@@ -863,20 +867,9 @@ export function TemplateEditor({
             />
           </>
         ) : null}
-        {step === 'composition' ? (
+        {step === 'composition' && !raw ? (
           <>
             <Text style={s.heading}>{draft.name.trim()}</Text>
-            {raw ? (
-              <EditableCover
-                testID="template-edit-details"
-                compact
-                value={draft.coverId}
-                preview={photo}
-                label={t('editor.edit')}
-                disabled={disabled}
-                onPress={() => openDetails(true)}
-              />
-            ) : null}
             <View
               style={{
                 flexDirection: 'row',
@@ -928,9 +921,7 @@ export function TemplateEditor({
                     <Text style={s.exerciseName}>
                       {exercise ? label : t('editor.unavailable')}
                     </Text>
-                    {raw && planned?.plannedSets ? (
-                      <PlanSummary rows={planned.plannedSets} />
-                    ) : planned?.plannedSets ? (
+                    {planned?.plannedSets ? (
                       <View>
                         {planned.plannedSets.map((row, i) => (
                           <Text key={row.id} style={s.secondary}>
@@ -1075,7 +1066,7 @@ export function TemplateEditor({
       ) : null}
     </>
   );
-  return (
+  const overlays = (
     <>
       <ExerciseLibrary
         templateHeader={
@@ -1138,7 +1129,7 @@ export function TemplateEditor({
         }
       />
       {step === 'composition' ? detailsPage : null}
-      {configuringFromLibrary ? null : (strengthPlan ?? editorContent)}
+
       {editingSlot ? (
         <SlotEditor
           slot={editingSlot}
@@ -1156,6 +1147,59 @@ export function TemplateEditor({
           }}
         />
       ) : null}
+    </>
+  );
+  if (
+    raw &&
+    (step === 'composition' ||
+      (keepComposition &&
+        (step === 'library' || configuringFromLibrary || strengthPlan)))
+  ) {
+    return (
+      <TemplateComposition
+        draft={draft}
+        photo={photo}
+        gym={gymLink}
+        saving={saving}
+        disabled={
+          disabled || step !== 'composition' || detailsOpen || !!editingSlot
+        }
+        error={error ? t(error) : undefined}
+        back={goBack}
+        details={() => openDetails(true)}
+        newSlot={newSlot}
+        add={() => {
+          setError('');
+          keepOpen(true);
+          setStep('library');
+        }}
+        edit={(row) => {
+          if (row.slot) editSlot(row.slot);
+          else {
+            keepOpen(true);
+            editExercise(row.exerciseIds[0]);
+          }
+        }}
+        move={(request) => {
+          setDraft((current) => moveCompositionRow(current, request));
+          setError('');
+        }}
+        remove={(row) => {
+          row.exerciseIds.forEach(invalidateGroupCache);
+          setDraft((current) => removeCompositionRow(current, row.id));
+          setError('');
+        }}
+        save={() => void save()}
+      >
+        {overlays}
+        {configuringFromLibrary ? null : strengthPlan}
+      </TemplateComposition>
+    );
+  }
+  return (
+    <>
+      {overlays}
+      {configuringFromLibrary ? null : (strengthPlan ?? editorContent)}
     </>
   );
 }
@@ -1242,42 +1286,3 @@ const useStyles = createThemedStyles((colors) => ({
   },
   dimmed: { opacity: 0.5 },
 }));
-
-function PlanSummary({ rows }: { rows: PlannedSet[] }) {
-  const { t, locale } = useLocalization();
-  const { label: weightLabel, entry: weightText } = useWeightUnits();
-  const s = useStyles();
-  return (
-    <Text style={s.secondary}>
-      {rows
-        .reduce<{ row: PlannedSet; count: number }[]>((groups, row) => {
-          const last = groups[groups.length - 1];
-          if (
-            last &&
-            last.row.weight === row.weight &&
-            last.row.reps === row.reps &&
-            last.row.type === row.type &&
-            last.row.otherSideReps === row.otherSideReps
-          )
-            last.count++;
-          else groups.push({ row, count: 1 });
-          return groups;
-        }, [])
-        .map(({ row, count }) =>
-          [
-            row.type === 'warmup' ? t('setPlan.warm') : null,
-            formatEntryNumber(locale, String(count)) +
-              ' × ' +
-              [row.reps, row.otherSideReps]
-                .filter((v, i) => !i || v !== undefined)
-                .map((v) => (v ? formatEntryNumber(locale, v) : '—'))
-                .join(' / '),
-            row.weight ? weightText(row.weight) + ' ' + weightLabel : null,
-          ]
-            .filter(Boolean)
-            .join(' · '),
-        )
-        .join('  /  ')}
-    </Text>
-  );
-}

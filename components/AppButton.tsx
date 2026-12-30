@@ -164,6 +164,7 @@ export function AppButton({
             (forward || confirmMark) && { textAlign: 'left' },
             prominent && typography.title3,
             secondary && s.secondaryText,
+            secondary && highlighted && presentation === 'button' && s.linkText,
             (outlined || subtleOutline) && s.linkText,
             destructive && s.destructiveText,
             (presentation === 'row' || settings) && s.rowText,
