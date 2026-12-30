@@ -148,6 +148,8 @@ export default {
   'workout.cardioPause': 'Pausar',
   'workout.cardioResume': 'Retomar',
   'workout.cardioPrevious': 'Sesión anterior',
+  'gym.any': 'Calquera ximnasio',
+  'workout.planSettings': 'Axustes do plan',
   'workout.startFromPlan': 'Comezar desde un plan',
   'workout.emptyStart': 'Adestramento baleiro',
   'workout.savedTemplates': 'Adestramentos gardados',

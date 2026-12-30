@@ -149,6 +149,8 @@ export default {
   'workout.cardioPause': 'Fasilə ver',
   'workout.cardioResume': 'Davam et',
   'workout.cardioPrevious': 'Əvvəlki məşq',
+  'gym.any': 'İstənilən zal',
+  'workout.planSettings': 'Plan ayarları',
   'workout.startFromPlan': 'Plandan başla',
   'workout.emptyStart': 'Boş məşq',
   'workout.savedTemplates': 'Saxlanmış məşqlər',

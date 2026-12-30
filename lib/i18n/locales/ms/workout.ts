@@ -146,6 +146,8 @@ export default {
   'workout.cardioPause': 'Jeda',
   'workout.cardioResume': 'Sambung',
   'workout.cardioPrevious': 'Sesi sebelumnya',
+  'gym.any': 'Mana-mana gim',
+  'workout.planSettings': 'Tetapan pelan',
   'workout.startFromPlan': 'Mula daripada pelan',
   'workout.emptyStart': 'Sesi latihan kosong',
   'workout.savedTemplates': 'Senaman disimpan',

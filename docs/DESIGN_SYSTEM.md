@@ -1,5 +1,13 @@
 # CRESUM Design System v1.0
 
+## 2026-12-30 — Gym return and plan controls (#714)
+
+Keep the Raw wordmark on the left across Gym, composition and catalogue.
+Pair the Gym title with the selected local chain badge or photo, with a
+barbell for Any gym. Pair Start from plan with Plan settings. Keep the
+photo action outside the scrolling cover grid and give Cancel and confirm
+equal widths in the set plan. Undo uses an accessible curved arrow.
+
 ## 2026-12-30 — Gym V12 (#712)
 
 Use the Raw V11 controls for the new Gym routes. Keep the existing cover

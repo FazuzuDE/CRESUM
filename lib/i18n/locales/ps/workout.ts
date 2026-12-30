@@ -146,6 +146,8 @@ export default {
   'workout.cardioPause': 'ځنډول',
   'workout.cardioResume': 'دوام ورکول',
   'workout.cardioPrevious': 'مخکینۍ روزنه',
+  'gym.any': 'هر ورزشي کلب',
+  'workout.planSettings': 'د پلان تنظیمات',
   'workout.startFromPlan': 'له پلان څخه پیل کړئ',
   'workout.emptyStart': 'تشه روزنه',
   'workout.savedTemplates': 'خوندي شوي تمرینونه',

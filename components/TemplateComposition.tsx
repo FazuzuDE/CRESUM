@@ -7,6 +7,7 @@ import {
 } from '@/lib/template-composition';
 import type { TemplateDraft } from '@/lib/workout-templates';
 import type { WorkoutOrderMove } from '@/lib/training-programs/exercise-order';
+import { isCardioExerciseId } from '@/lib/cardio-timer';
 import { findExercise } from '@/lib/exercise-library';
 import { catalogLabel } from '@/lib/i18n/catalog';
 import { slotLabel } from '@/lib/i18n/slot-label';
@@ -44,6 +45,7 @@ type Props = {
   add: () => void;
   newSlot?: () => void;
   oneOff?: boolean;
+  libraryBack?: () => void;
   edit: (row: CompositionRow) => void;
   remove: (row: CompositionRow) => void;
   move: (request: WorkoutOrderMove) => void;
@@ -63,6 +65,7 @@ export function TemplateComposition({
   add,
   newSlot,
   oneOff,
+  libraryBack,
   edit,
   remove,
   move,
@@ -126,7 +129,9 @@ export function TemplateComposition({
           </View>
           <View style={s.copy}>
             <Text style={[s.exercise, face]}>{name}</Text>
-            {plan?.plannedSets && !row.groupName ? (
+            {isCardioExerciseId(id) ? (
+              <Text style={s.secondary}>{t('equipment.cardioGroup')}</Text>
+            ) : plan?.plannedSets && !row.groupName ? (
               <PlanSummary rows={plan.plannedSets} />
             ) : (
               <Text style={s.secondary}>
@@ -221,7 +226,12 @@ export function TemplateComposition({
           onSelect={(id) => {
             const row = rows.find((r) => r.id === id);
             if (!row) return;
-            if (!row.slot && !findExercise(row.exerciseIds[0])) open(id);
+            if (
+              !row.slot &&
+              (!findExercise(row.exerciseIds[0]) ||
+                isCardioExerciseId(row.exerciseIds[0]))
+            )
+              open(id);
             else edit(row);
           }}
         />
@@ -313,9 +323,11 @@ export function TemplateComposition({
       visible
       animationType="slide"
       presentationStyle="fullScreen"
-      onRequestClose={close}
+      onRequestClose={libraryBack ?? close}
     >
-      {screen}
+      {/* Keep one native presenter for both pages. Confirming a plan
+          then dismisses only RawSetPlan, even on a direct return. */}
+      {libraryBack ? children : screen}
     </ScreenModal>
   );
 }

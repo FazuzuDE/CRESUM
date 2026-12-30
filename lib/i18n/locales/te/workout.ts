@@ -145,6 +145,8 @@ export default {
   'workout.cardioPause': 'పాజ్ చేయండి',
   'workout.cardioResume': 'కొనసాగించండి',
   'workout.cardioPrevious': 'మునుపటి సెషన్',
+  'gym.any': 'ఏ జిమ్ అయినా',
+  'workout.planSettings': 'ప్లాన్ సెట్టింగ్‌లు',
   'workout.startFromPlan': 'ప్లాన్ నుంచి ప్రారంభించండి',
   'workout.emptyStart': 'ఖాళీ వర్కౌట్',
   'workout.savedTemplates': 'సేవ్ చేసిన వ్యాయామాలు',

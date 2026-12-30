@@ -145,6 +145,8 @@ export default {
   'workout.cardioPause': 'השהיה',
   'workout.cardioResume': 'המשך',
   'workout.cardioPrevious': 'האימון הקודם',
+  'gym.any': 'כל חדר כושר',
+  'workout.planSettings': 'הגדרות התוכנית',
   'workout.startFromPlan': 'התחלה מתוכנית',
   'workout.emptyStart': 'אימון ריק',
   'workout.savedTemplates': 'אימונים שמורים',

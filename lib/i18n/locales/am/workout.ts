@@ -144,6 +144,8 @@ export default {
   'workout.cardioPause': 'ለጊዜው አቁም',
   'workout.cardioResume': 'ቀጥል',
   'workout.cardioPrevious': 'የቀደመው ልምምድ',
+  'gym.any': 'ማንኛውም ጂም',
+  'workout.planSettings': 'የዕቅድ ቅንብሮች',
   'workout.startFromPlan': 'ከዕቅድ ጀምር',
   'workout.emptyStart': 'ባዶ ልምምድ',
   'workout.savedTemplates': 'የተቀመጡ ልምምዶች',

@@ -79,6 +79,7 @@ type ExerciseLibraryProps = {
     onSelect: (exercise: LibraryExercise) => void;
   };
   onAdd?: (exercise: LibraryExercise) => void;
+  onEdit?: (exercise: LibraryExercise) => void;
   allowCardio?: boolean;
   selectedIds?: readonly string[];
   onToggle?: (id: string) => void;
@@ -96,6 +97,7 @@ export function ExerciseLibrary({
   onClose,
   onDone,
   onAdd,
+  onEdit,
   allowCardio = false,
   onRemove,
   actionDialog,
@@ -308,6 +310,7 @@ export function ExerciseLibrary({
       );
     const selected = selectedIds.includes(exercise.id);
     const removable = selected && Boolean(onRemove);
+    const editable = selected && !!onEdit && !isCardioExerciseId(exercise.id);
     const unavailable = !removable && !canAdd(exercise);
     const programOnly =
       unavailable &&
@@ -315,6 +318,7 @@ export function ExerciseLibrary({
     return (
       <ExerciseLibraryAction
         selected={selected}
+        editable={editable}
         techniqueAdd={inGuide && !selectionMode}
         toggle={selectionMode || removable}
         unavailable={unavailable}
@@ -327,17 +331,20 @@ export function ExerciseLibrary({
         accessibilityLabel={t(
           selectionMode
             ? 'library.selectName'
-            : selected
-              ? removable
-                ? 'library.removeName'
-                : 'library.alreadyAddedName'
-              : 'library.addName',
+            : editable
+              ? 'editor.editNamed'
+              : selected
+                ? removable
+                  ? 'library.removeName'
+                  : 'library.alreadyAddedName'
+                : 'library.addName',
           { name },
         )}
         onPress={() => {
           if (unavailable) return;
           if (inGuide && !selected) setDetailAddition(exercise.id);
-          if (removable) onRemove?.(exercise);
+          if (editable) onEdit?.(exercise);
+          else if (removable) onRemove?.(exercise);
           else if (onToggle) onToggle(exercise.id);
           else onAdd?.(exercise);
         }}
@@ -345,7 +352,12 @@ export function ExerciseLibrary({
     );
   };
 
-  const live = !!onAdd && allowCardio;
+  const live =
+    !!onAdd &&
+    allowCardio &&
+    !templateHeader &&
+    !onEdit &&
+    presentation !== 'embedded';
   const builder = raw && !!(templateHeader || onDone);
   const previous = useRef(selectedIds);
   const [notice, notify] = useState<string>();

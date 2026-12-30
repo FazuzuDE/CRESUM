@@ -150,6 +150,8 @@ export default {
   'workout.cardioPause': 'Pauzë',
   'workout.cardioResume': 'Vazhdo',
   'workout.cardioPrevious': 'Seanca e mëparshme',
+  'gym.any': 'Çdo palestër',
+  'workout.planSettings': 'Cilësimet e planit',
   'workout.startFromPlan': 'Fillo nga një plan',
   'workout.emptyStart': 'Stërvitje bosh',
   'workout.savedTemplates': 'Stërvitjet e ruajtura',

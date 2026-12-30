@@ -146,6 +146,8 @@ export default {
   'workout.cardioPause': 'Peata',
   'workout.cardioResume': 'Jätka',
   'workout.cardioPrevious': 'Eelmine treening',
+  'gym.any': 'Mis tahes jõusaal',
+  'workout.planSettings': 'Kava seaded',
   'workout.startFromPlan': 'Alusta kava järgi',
   'workout.emptyStart': 'Tühi treening',
   'workout.savedTemplates': 'Salvestatud treeningud',

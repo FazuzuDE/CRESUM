@@ -297,6 +297,21 @@ export function CoverPicker({
       setLoading(false);
     }
   }
+  const photoAction = (
+    <>
+      <AppButton
+        secondary
+        title={t(loading ? 'common.loading' : 'raw.photo')}
+        disabled={disabled || loading}
+        onPress={() => void pick()}
+      />
+      {error ? (
+        <Text accessibilityRole="alert" style={{ color: colors.dangerText }}>
+          {t('error.editorSave')}
+        </Text>
+      ) : null}
+    </>
+  );
   const options = open ? (
     <View style={{ gap: spacing.sm }}>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
@@ -352,17 +367,7 @@ export function CoverPicker({
           );
         })}
       </View>
-      <AppButton
-        secondary
-        title={t(loading ? 'common.loading' : 'raw.photo')}
-        disabled={disabled || loading}
-        onPress={() => void pick()}
-      />
-      {error ? (
-        <Text accessibilityRole="alert" style={{ color: colors.dangerText }}>
-          {t('error.editorSave')}
-        </Text>
-      ) : null}
+      {hero ? null : photoAction}
     </View>
   ) : null;
   if (hero)
@@ -395,6 +400,7 @@ export function CoverPicker({
                 {t('raw.cover')}
               </Text>
               <ScrollView style={{ flexShrink: 1 }}>{options}</ScrollView>
+              {photoAction}
               <AppButton
                 title={t('editor.cancel')}
                 secondary

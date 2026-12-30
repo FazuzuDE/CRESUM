@@ -1714,8 +1714,8 @@ it.each(['plan', 'empty'])(
       await act(async () =>
         view.root.findByType(Dock).props.onChange('workout'),
       );
-      await press(draft ? 'Set plan' : 'Empty workout');
-      if (draft) await press('One-off workout');
+      await press('Set plan');
+      await press(draft ? 'One-off workout' : 'Empty workout');
       await press(draft ? 'Add equipment' : 'Add exercise');
       const original = catalog();
       const header = () => catalog().findByType(RawLibraryHeader).props;

@@ -145,6 +145,8 @@ export default {
   'workout.cardioPause': 'مکث',
   'workout.cardioResume': 'ادامه',
   'workout.cardioPrevious': 'جلسهٔ قبلی',
+  'gym.any': 'هر باشگاه',
+  'workout.planSettings': 'تنظیمات پلان',
   'workout.startFromPlan': 'شروع از روی برنامه',
   'workout.emptyStart': 'تمرین خالی',
   'workout.savedTemplates': 'تمرین‌های ذخیره‌شده',

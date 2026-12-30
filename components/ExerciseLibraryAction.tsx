@@ -8,6 +8,7 @@ type Props = {
   label: string;
   accessibilityLabel: string;
   selected: boolean;
+  editable?: boolean;
   techniqueAdd?: boolean;
   toggle: boolean;
   onPress: () => void;
@@ -20,6 +21,7 @@ export function ExerciseLibraryAction({
   label,
   accessibilityLabel,
   selected,
+  editable,
   toggle,
   onPress,
   unavailable = false,
@@ -29,7 +31,7 @@ export function ExerciseLibraryAction({
 }: Props) {
   const colors = useAppColors();
   const duration = useReducedMotion() ? 0 : 500;
-  const disabled = unavailable || (selected && !toggle);
+  const disabled = unavailable || (selected && !toggle && !editable);
   const ink = selected
     ? colors.libraryAddedText
     : unavailable

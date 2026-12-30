@@ -551,10 +551,13 @@ export class WorkoutStore {
       if (
         prepared.finishedAt !== undefined ||
         plan.exercises.some(
+          // readActiveWorkout already checks timer identity and empty sets.
+          // Only a fresh, paused timer is a prescription.
           (e) =>
-            e.cardio ||
-            !e.sets.length ||
-            e.sets.some((set) => set.completedAt !== undefined),
+            e.cardio
+              ? e.cardio.startedAt !== undefined || e.cardio.elapsedMs !== 0
+              : !e.sets.length ||
+                e.sets.some((set) => set.completedAt !== undefined),
         )
       )
         throw new AppError(

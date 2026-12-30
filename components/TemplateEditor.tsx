@@ -89,6 +89,7 @@ type Configuration = {
   weight: string;
   rest?: string;
   editing: boolean;
+  fromLibrary?: boolean;
   plannedSets?: PlannedSet[];
 };
 
@@ -395,6 +396,20 @@ function EditorBody({
       setError('error.editorDuplicate');
       return;
     }
+    if (isCardioExerciseId(id)) {
+      setDraft((current) =>
+        current.exerciseIds.includes(id)
+          ? current
+          : {
+              ...current,
+              exerciseIds: [...current.exerciseIds, id],
+            },
+      );
+      setError('');
+      setConfiguration(undefined);
+      if (composeFirst || !raw) setStep('composition');
+      return;
+    }
     setConfiguration((current) =>
       current?.exerciseId === id && !current.editing
         ? current
@@ -403,12 +418,14 @@ function EditorBody({
     setError('');
     setStep('configure');
   };
-  const editExercise = (exerciseId: string) => {
+  const editExercise = (exerciseId: string, fromLibrary = false) => {
     const planned = draft.plannedExercises?.find(
       (item) => item.exerciseId === exerciseId,
     );
     setConfiguration((current) =>
-      current?.exerciseId === exerciseId && current.editing
+      current?.exerciseId === exerciseId &&
+      current.editing &&
+      !!current.fromLibrary === fromLibrary
         ? current
         : {
             exerciseId,
@@ -419,6 +436,7 @@ function EditorBody({
                 ? undefined
                 : formatEntryNumber(locale, String(planned.restSeconds)),
             editing: true,
+            fromLibrary,
             plannedSets: planned?.plannedSets?.map((row) => ({ ...row })),
           },
     );
@@ -482,7 +500,9 @@ function EditorBody({
     setConfiguration(undefined);
     setError('');
     setStep(
-      raw && !composeFirst && !configuration.editing
+      raw &&
+        !composeFirst &&
+        (!configuration.editing || configuration.fromLibrary)
         ? 'library'
         : 'composition',
     );
@@ -490,7 +510,11 @@ function EditorBody({
   const goBack = () => {
     setError('');
     if (step === 'configure')
-      setStep(configuration?.editing ? 'composition' : 'library');
+      setStep(
+        configuration?.editing && !configuration.fromLibrary
+          ? 'composition'
+          : 'library',
+      );
     else if (step === 'library')
       setStep(
         (raw && composeFirst) || draft.exerciseIds.length || draft.slots?.length
@@ -546,7 +570,10 @@ function EditorBody({
   };
 
   const configuringFromLibrary =
-    step === 'configure' && !configuration?.editing;
+    step === 'configure' &&
+    (!configuration?.editing || !!configuration.fromLibrary);
+  const embeddedLibrary =
+    raw && keepComposition && (step === 'library' || configuringFromLibrary);
   const item = configuration && findExercise(configuration.exerciseId);
   const strengthPlan =
     raw &&
@@ -587,7 +614,10 @@ function EditorBody({
             setConfiguration(undefined);
             setError('');
             setStep(
-              configuration.editing || composeFirst ? 'composition' : 'library',
+              (configuration.editing && !configuration.fromLibrary) ||
+                composeFirst
+                ? 'composition'
+                : 'library',
             );
           },
         }}
@@ -787,7 +817,9 @@ function EditorBody({
                 setConfiguration(undefined);
                 setError('');
                 setStep(
-                  raw && !composeFirst && !configuration.editing
+                  raw &&
+                    !composeFirst &&
+                    (!configuration.editing || configuration.fromLibrary)
                     ? 'library'
                     : 'composition',
                 );
@@ -1125,6 +1157,9 @@ function EditorBody({
   const overlays = (
     <>
       <ExerciseLibrary
+        allowCardio
+        presentation={embeddedLibrary ? 'embedded' : 'sheet'}
+        onEdit={raw ? (exercise) => editExercise(exercise.id, true) : undefined}
         templateHeader={
           raw && (step === 'library' || configuringFromLibrary) ? (
             <View
@@ -1213,6 +1248,7 @@ function EditorBody({
   ) {
     return (
       <TemplateComposition
+        libraryBack={embeddedLibrary ? goBack : undefined}
         draft={draft}
         photo={photo}
         gym={

@@ -147,6 +147,8 @@ export default {
   'workout.cardioPause': 'Gera hlé',
   'workout.cardioResume': 'Halda áfram',
   'workout.cardioPrevious': 'Fyrri lota',
+  'gym.any': 'Hvaða líkamsræktarstöð sem er',
+  'workout.planSettings': 'Stillingar áætlunar',
   'workout.startFromPlan': 'Byrja með áætlun',
   'workout.emptyStart': 'Tóm æfingalota',
   'workout.savedTemplates': 'Vistaðar æfingar',

@@ -150,6 +150,8 @@ export default {
   'workout.cardioPause': 'Դադար տալ',
   'workout.cardioResume': 'Շարունակել',
   'workout.cardioPrevious': 'Նախորդ մարզումը',
+  'gym.any': 'Ցանկացած մարզասրահ',
+  'workout.planSettings': 'Ծրագրի կարգավորումներ',
   'workout.startFromPlan': 'Սկսել պլանից',
   'workout.emptyStart': 'Դատարկ մարզում',
   'workout.savedTemplates': 'Պահված մարզումներ',

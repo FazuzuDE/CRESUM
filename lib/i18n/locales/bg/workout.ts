@@ -147,6 +147,8 @@ export default {
   'workout.cardioPause': 'Пауза',
   'workout.cardioResume': 'Продължи',
   'workout.cardioPrevious': 'Предишна тренировка',
+  'gym.any': 'Всяка зала',
+  'workout.planSettings': 'Настройки на плана',
   'workout.startFromPlan': 'Започни по план',
   'workout.emptyStart': 'Празна тренировка',
   'workout.savedTemplates': 'Запазени тренировки',

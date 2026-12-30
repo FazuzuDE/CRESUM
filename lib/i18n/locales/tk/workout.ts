@@ -148,6 +148,8 @@ export default {
   'workout.cardioPause': 'Sägin',
   'workout.cardioResume': 'Dowam et',
   'workout.cardioPrevious': 'Öňki türgenleşik',
+  'gym.any': 'Islendik zal',
+  'workout.planSettings': 'Meýilnama sazlamalary',
   'workout.startFromPlan': 'Meýilnama boýunça başla',
   'workout.emptyStart': 'Boş türgenleşik',
   'workout.savedTemplates': 'Ýatda saklanan türgenleşikler',

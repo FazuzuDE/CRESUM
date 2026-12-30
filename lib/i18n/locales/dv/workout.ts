@@ -144,6 +144,8 @@ export default {
   'workout.cardioPause': 'މަޑުޖައްސާލާށެވެ',
   'workout.cardioResume': 'ރިޒުޔޫ ކުރާށެވެ',
   'workout.cardioPrevious': 'ކުރީ ސެޝަން',
+  'gym.any': 'ކޮންމެ ޖިމެއް',
+  'workout.planSettings': 'ޕްލޭނުގެ ސެޓިންގްސް',
   'workout.startFromPlan': 'ޕްލޭނުން ފެށުން',
   'workout.emptyStart': 'ހުސް ވޯކްއައުޓް',
   'workout.savedTemplates': 'ރައްކާކުރެވިފައިވާ ވަރުޒިޝްތައް',

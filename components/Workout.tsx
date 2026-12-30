@@ -191,6 +191,7 @@ export function Workout({
   templateActions,
   onStartTemplate,
   onStartPlan,
+  onPlanSettings,
   onStartEmpty,
   onHome,
   timedActivities,
@@ -234,6 +235,7 @@ export function Workout({
   templateActions?: GymTemplates;
   onStartTemplate?: (template: WorkoutTemplate) => void;
   onStartPlan?: () => void;
+  onPlanSettings?: () => void;
   onStartEmpty?: () => void;
   onHome?: () => void;
   removeExercises?: (
@@ -425,6 +427,7 @@ export function Workout({
           templates,
           onStartEmpty,
           onStartPlan,
+          onPlanSettings,
           onStartPrepared,
           onStartTemplate,
           exerciseRestSeconds,

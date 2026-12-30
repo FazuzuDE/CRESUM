@@ -616,6 +616,10 @@ it('opens plan selection and starts a durable empty workout with no saved templa
   act(() => view.root.findByType(Dock).props.onChange('workout'));
   act(() => button(view, 'Start from plan').props.onPress());
   act(() => view.root.findByType(SharingHub).props.onClose());
+  act(() => button(view, 'Plan settings').props.onPress());
+  expect(view.root.findByType(SharingHub)).toBeDefined();
+  act(() => view.root.findByType(SharingHub).props.onClose());
+  act(() => button(view, 'Set plan').props.onPress());
   await act(async () => button(view, 'Empty workout').props.onPress());
   expect(button(view, 'Add exercise')).toBeDefined();
   expect(button(view, 'Finish workout').props.disabled).toBe(true);

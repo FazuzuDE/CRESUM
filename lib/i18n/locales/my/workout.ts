@@ -144,6 +144,8 @@ export default {
   'workout.cardioPause': 'ခေတ္တရပ်ရန်',
   'workout.cardioResume': 'ဆက်လုပ်ရန်',
   'workout.cardioPrevious': 'ယခင် လေ့ကျင့်မှု',
+  'gym.any': 'မည်သည့်အားကစားရုံမဆို',
+  'workout.planSettings': 'အစီအစဉ် ဆက်တင်များ',
   'workout.startFromPlan': 'အစီအစဉ်ဖြင့် စတင်ရန်',
   'workout.emptyStart': 'လေ့ကျင့်ခန်းမပါဘဲ စတင်ရန်',
   'workout.savedTemplates': 'သိမ်းထားသော လေ့ကျင့်ခန်းများ',

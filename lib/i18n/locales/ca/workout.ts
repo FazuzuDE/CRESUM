@@ -148,6 +148,8 @@ export default {
   'workout.cardioPause': 'Pausa',
   'workout.cardioResume': 'Reprèn',
   'workout.cardioPrevious': 'Sessió anterior',
+  'gym.any': 'Qualsevol gimnàs',
+  'workout.planSettings': 'Configuració del pla',
   'workout.startFromPlan': 'Comença des d’un pla',
   'workout.emptyStart': 'Entrenament buit',
   'workout.savedTemplates': 'Entrenaments desats',

@@ -438,7 +438,7 @@ export function ProfileSettings({
             value={
               gyms.value?.profiles.find(
                 ({ id }) => id === gyms.value?.selectedId,
-              )?.name ?? t('gym.none')
+              )?.name ?? t('gym.any')
             }
             presentation="settings"
             onPress={() => setGymsOpen(true)}

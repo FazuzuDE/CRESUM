@@ -151,6 +151,8 @@ export default {
   'workout.cardioPause': 'Cuir ar sos',
   'workout.cardioResume': 'Lean ar aghaidh',
   'workout.cardioPrevious': 'Seisiún roimhe seo',
+  'gym.any': 'Aon seomra aclaíochta',
+  'workout.planSettings': 'Socruithe an phlean',
   'workout.startFromPlan': 'Tosaigh le plean',
   'workout.emptyStart': 'Seisiún folamh',
   'workout.savedTemplates': 'Cleachtaí sábháilte',

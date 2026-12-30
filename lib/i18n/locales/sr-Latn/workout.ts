@@ -146,6 +146,8 @@ export default {
   'workout.cardioPause': 'Pauziraj',
   'workout.cardioResume': 'Nastavi',
   'workout.cardioPrevious': 'Prethodni trening',
+  'gym.any': 'Bilo koja teretana',
+  'workout.planSettings': 'Podešavanja plana',
   'workout.startFromPlan': 'Započni po planu',
   'workout.emptyStart': 'Prazan trening',
   'workout.savedTemplates': 'Sačuvani treninzi',

@@ -150,6 +150,8 @@ export default {
   'workout.cardioPause': 'Paus',
   'workout.cardioResume': 'Weiderfueren',
   'workout.cardioPrevious': 'Viregt Training',
+  'gym.any': 'All Fitnessstudio',
+  'workout.planSettings': 'Plangastellungen',
   'workout.startFromPlan': 'Mam Plang starten',
   'workout.emptyStart': 'Eidel Trainingseenheet',
   'workout.savedTemplates': 'Gespäichert Trainingen',

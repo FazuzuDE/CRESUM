@@ -150,6 +150,8 @@ export default {
   'workout.cardioPause': 'Pauzēt',
   'workout.cardioResume': 'Turpināt',
   'workout.cardioPrevious': 'Iepriekšējais treniņš',
+  'gym.any': 'Jebkura zāle',
+  'workout.planSettings': 'Plāna iestatījumi',
   'workout.startFromPlan': 'Sākt pēc plāna',
   'workout.emptyStart': 'Tukšs treniņš',
   'workout.savedTemplates': 'Saglabātie treniņi',

@@ -145,6 +145,8 @@ export default {
   'workout.cardioPause': 'Pausa',
   'workout.cardioResume': 'Fortsätt',
   'workout.cardioPrevious': 'Föregående konditionspass',
+  'gym.any': 'Valfritt gym',
+  'workout.planSettings': 'Planinställningar',
   'workout.startFromPlan': 'Börja från en träningsplan',
   'workout.emptyStart': 'Tomt träningspass',
   'workout.savedTemplates': 'Sparade träningspass',

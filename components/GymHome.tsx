@@ -42,6 +42,7 @@ type Props = {
   exerciseRestSeconds?: Readonly<Record<string, number>>;
   onStartTemplate?: (template: WorkoutTemplate) => void;
   onStartPlan?: () => void;
+  onPlanSettings?: () => void;
   onStartEmpty?: () => void;
   onStartPrepared?: StartPrepared;
 };
@@ -53,6 +54,7 @@ export function GymHome({
   history,
   onStartTemplate,
   onStartPlan,
+  onPlanSettings,
   onStartEmpty,
   onStartPrepared,
   exerciseRestSeconds,
@@ -96,15 +98,25 @@ export function GymHome({
         directory
         onClose={() => open(false)}
         extra={
-          raw && onStartPrepared ? (
-            <PlanLauncher
-              start={onStartPrepared}
-              history={history}
-              busy={busy}
-              exerciseRestSeconds={exerciseRestSeconds}
-              onClose={() => open(false)}
-            />
-          ) : null
+          <>
+            {raw && onStartPrepared ? (
+              <PlanLauncher
+                start={onStartPrepared}
+                history={history}
+                busy={busy}
+                exerciseRestSeconds={exerciseRestSeconds}
+                onClose={() => open(false)}
+              />
+            ) : null}
+            {onStartEmpty ? (
+              <AppButton
+                title={t('workout.emptyStart')}
+                secondary
+                disabled={busy}
+                onPress={onStartEmpty}
+              />
+            ) : null}
+          </>
         }
       />
     );
@@ -144,19 +156,19 @@ export function GymHome({
       hideScrollReturn
       contentContainerStyle={s.body}
     >
-      {controls ? (
-        <View style={s.line}>
-          {raw ? <RawWordmark /> : null}
-          <View style={{ flex: 1 }}>
-            <GymPicker controls={controls} compact={raw} disabled={busy} />
-          </View>
-        </View>
-      ) : null}
+      <View style={s.line}>
+        {raw ? <RawWordmark /> : null}
+        <Text style={[s.hint, { flexShrink: 1 }]}>{t('workout.noActive')}</Text>
+      </View>
       <View style={s.line}>
         <Text accessibilityRole="header" style={[s.title, face]}>
           {raw ? t('raw.gym') : t('nav.workout')}
         </Text>
-        <Text style={[s.hint, { flexShrink: 1 }]}>{t('workout.noActive')}</Text>
+        {controls ? (
+          <View style={{ flex: 1, alignItems: 'flex-end' }}>
+            <GymPicker controls={controls} compact disabled={busy} />
+          </View>
+        ) : null}
       </View>
       {actions ? (
         <AppButton
@@ -191,13 +203,13 @@ export function GymHome({
             />
           </View>
         ) : null}
-        {onStartEmpty ? (
+        {onPlanSettings ? (
           <View style={{ flex: narrow ? undefined : 1 }}>
             <AppButton
-              title={t('workout.emptyStart')}
+              title={t('workout.planSettings')}
               secondary
               disabled={busy}
-              onPress={onStartEmpty}
+              onPress={onPlanSettings}
             />
           </View>
         ) : null}
@@ -272,7 +284,7 @@ export function GymHome({
         <Confirmation
           visible
           title={t('templates.start') + '?'}
-          message={gym?.name ?? t('gym.none')}
+          message={gym?.name ?? t('gym.any')}
           review={
             <View style={{ gap: spacing.xs }}>
               <WorkoutCover

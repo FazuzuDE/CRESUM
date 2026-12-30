@@ -146,6 +146,8 @@ export default {
   'workout.cardioPause': 'Паузирај',
   'workout.cardioResume': 'Настави',
   'workout.cardioPrevious': 'Претходни тренинг',
+  'gym.any': 'Било која теретана',
+  'workout.planSettings': 'Подешавања плана',
   'workout.startFromPlan': 'Започни по плану',
   'workout.emptyStart': 'Празан тренинг',
   'workout.savedTemplates': 'Сачувани тренинзи',

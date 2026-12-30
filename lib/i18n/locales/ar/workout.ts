@@ -144,6 +144,8 @@ export default {
   'workout.cardioPause': 'إيقاف مؤقت',
   'workout.cardioResume': 'متابعة',
   'workout.cardioPrevious': 'الجلسة السابقة',
+  'gym.any': 'أي صالة رياضية',
+  'workout.planSettings': 'إعدادات الخطة',
   'workout.startFromPlan': 'ابدأ حسب الخطة',
   'workout.emptyStart': 'تمرين فارغ',
   'workout.savedTemplates': 'التمارين المحفوظة',

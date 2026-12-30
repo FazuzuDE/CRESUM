@@ -458,7 +458,7 @@ export function GymProfilePage({
           }}
         >
           <Icon name="location-outline" color={c.textSecondary} size={20} />
-          <Text style={[s.heading, { flex: 1 }]}>{t('gym.none')}</Text>
+          <Text style={[s.heading, { flex: 1 }]}>{t('gym.any')}</Text>
           <Icon
             name={value?.selectedId ? 'ellipse-outline' : 'checkmark-circle'}
             color={value?.selectedId ? c.textSecondary : c.accentText}

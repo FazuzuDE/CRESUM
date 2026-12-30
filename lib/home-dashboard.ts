@@ -1,3 +1,4 @@
+import { isCardioExerciseId } from './cardio-timer';
 import { findExercise } from './exercise-library';
 import { volume } from './workout-metrics';
 import { localCalendarDay, workoutCompletionDay } from './workout-time';
@@ -78,6 +79,7 @@ export function templateDetails(
         : { stationCount }),
     plannedSetCount: available.reduce(
       (total, exercise) => {
+        if (isCardioExerciseId(exercise.id)) return total;
         const planned = template.plannedExercises?.find((item) =>
           exerciseIdsMatch(item.exerciseId, exercise.id),
         );

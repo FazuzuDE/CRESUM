@@ -149,6 +149,8 @@ export default {
   'workout.cardioPause': 'Szünet',
   'workout.cardioResume': 'Folytatás',
   'workout.cardioPrevious': 'Előző alkalom',
+  'gym.any': 'Bármelyik terem',
+  'workout.planSettings': 'Terv beállításai',
   'workout.startFromPlan': 'Indítás tervből',
   'workout.emptyStart': 'Üres edzés',
   'workout.savedTemplates': 'Mentett edzések',

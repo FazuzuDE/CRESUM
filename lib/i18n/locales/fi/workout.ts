@@ -149,6 +149,8 @@ export default {
   'workout.cardioPause': 'Tauko',
   'workout.cardioResume': 'Jatka',
   'workout.cardioPrevious': 'Edellinen treeni',
+  'gym.any': 'Mikä tahansa sali',
+  'workout.planSettings': 'Ohjelman asetukset',
   'workout.startFromPlan': 'Aloita ohjelmasta',
   'workout.emptyStart': 'Tyhjä treeni',
   'workout.savedTemplates': 'Tallennetut harjoitukset',
