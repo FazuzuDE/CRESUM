@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Työpaino',
+  'strength.relative': 'Suhteellinen voima',
+  'strength.missing': 'Ei kelvollista punnitusta edeltäviltä 7 päivältä',
+  'strength.unmatched': 'Ei vertailukelpoista sarjaa',
+  'strength.calculation': 'Laskutapa',
   'stats.sidePeaks': 'Enimmäistoistot kummallakin puolella',
   'stats.unpairedReps': 'Joitakin sarjoja ei kirjattu puolittain erikseen.',
   'wrapped.asOf': 'Tilanne {{date}}',

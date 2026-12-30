@@ -1,4 +1,9 @@
 export default {
+  'strength.working': '운동 중량',
+  'strength.relative': '상대 근력',
+  'strength.missing': '이전 7일간 유효한 체중 기록 없음',
+  'strength.unmatched': '비교 가능한 세트 없음',
+  'strength.calculation': '계산 방법',
   'stats.sidePeaks': '좌우 각각의 최대 반복 횟수',
   'stats.unpairedReps': '일부 세트는 좌우를 구분하여 기록하지 않았습니다.',
   'wrapped.asOf': '{{date}} 기준',

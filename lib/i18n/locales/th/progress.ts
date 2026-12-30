@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'น้ำหนักที่ใช้',
+  'strength.relative': 'ความแข็งแรงสัมพัทธ์',
+  'strength.missing': 'ไม่มีข้อมูลชั่งน้ำหนักที่ใช้ได้ใน 7 วันก่อนหน้า',
+  'strength.unmatched': 'ไม่มีเซตที่เปรียบเทียบได้',
+  'strength.calculation': 'วิธีคำนวณ',
   'stats.sidePeaks': 'จำนวนครั้งสูงสุดของแต่ละข้าง',
   'stats.unpairedReps': 'บางเซตไม่ได้บันทึกแยกตามข้าง',
   'wrapped.asOf': 'ข้อมูล ณ {{date}}',

@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Ciężar roboczy',
+  'strength.relative': 'Siła względna',
+  'strength.missing': 'Brak prawidłowego ważenia w poprzednich 7 dniach',
+  'strength.unmatched': 'Brak porównywalnej serii',
+  'strength.calculation': 'Sposób obliczania',
   'stats.sidePeaks': 'Maksymalna liczba powtórzeń na stronę',
   'stats.unpairedReps':
     'Niektóre serie nie zostały zapisane oddzielnie dla każdej strony.',

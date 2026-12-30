@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'وزنه تمرین',
+  'strength.relative': 'قدرت نسبی',
+  'strength.missing': 'در ۷ روز گذشته وزن معتبر ثبت نشده است',
+  'strength.unmatched': 'ست قابل مقایسه نیست',
+  'strength.calculation': 'روش محاسبه',
   'stats.sidePeaks': 'بیشترین تعداد تکرار در هر سمت',
   'stats.unpairedReps': 'برخی ست‌ها برای هر سمت جداگانه ثبت نشده‌اند.',
   'wrapped.asOf': 'تا {{date}}',

@@ -9,7 +9,12 @@ import {
   useState,
   type ComponentProps,
 } from 'react';
-import { AppState, View, type AccessibilityValue } from 'react-native';
+import {
+  AppState,
+  Platform,
+  View,
+  type AccessibilityValue,
+} from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useReducedMotion } from 'react-native-reanimated';
 import * as Haptics from 'expo-haptics';
@@ -305,7 +310,7 @@ const useStyles = createThemedStyles((c) => ({
     height: 81,
     overflow: 'hidden',
     alignItems: 'center',
-    direction: 'ltr',
+    ...(Platform.OS === 'web' ? {} : { direction: 'ltr' as const }),
   },
   division: {
     position: 'absolute',

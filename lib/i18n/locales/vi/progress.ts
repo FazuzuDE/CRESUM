@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Mức tạ tập',
+  'strength.relative': 'Sức mạnh tương đối',
+  'strength.missing': 'Không có lần cân hợp lệ trong 7 ngày trước đó',
+  'strength.unmatched': 'Không có hiệp tương đương',
+  'strength.calculation': 'Cách tính',
   'stats.sidePeaks': 'Số lần lặp tối đa mỗi bên',
   'stats.unpairedReps': 'Một số hiệp không được ghi riêng cho từng bên.',
   'wrapped.asOf': 'Tính đến {{date}}',

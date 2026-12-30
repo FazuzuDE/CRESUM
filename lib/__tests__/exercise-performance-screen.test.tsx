@@ -552,3 +552,43 @@ it('explains why paired left/right logs have no estimated 1RM', () => {
   ).toContain('1RM is unavailable for paired left/right sets');
   act(() => view.unmount());
 });
+
+it('keeps working weight by default and opens the measurement and both calculations from relative strength', () => {
+  const saved = workout(
+    'recorded',
+    22,
+    'dumbbell-bench-press',
+    'Dumbbell Bench Press',
+    '48',
+  );
+  saved.exercises[0].sets[0].loadSetup = { kind: 'pair', display: 'each' };
+  const show = (kg?: number) => (
+    <ExercisePerformance
+      history={[saved]}
+      period="ALL"
+      now={now}
+      measurements={
+        kg ? [{ id: 'measure', recordedAt: saved.startedAt, kg }] : []
+      }
+    />
+  );
+  const view = render(show(80));
+  press(view, 'Choose exercise for logged performance');
+  press(view, 'View Dumbbell Bench Press performance');
+  expect(visibleText(view)).not.toContain('0.30×');
+  press(view, 'Relative strength');
+  expect(visibleText(view)).toEqual(
+    expect.arrayContaining(['0.30×', '0.60×', '24 + 24 kg × 8']),
+  );
+  const tap = (title: string) =>
+    act(() => view.root.findByProps({ title }).props.onPress());
+  tap('How it’s calculated');
+  expect(visibleText(view)).toEqual(
+    expect.arrayContaining(['24 kg ÷ 80 kg = 0.30×', '48 kg ÷ 80 kg = 0.60×']),
+  );
+  tap('Done');
+  act(() => view.update(show()));
+  expect(visibleText(view).join(' ')).toContain('No valid weigh-in');
+  expect(visibleText(view)).not.toContain('0.30×');
+  act(() => view.unmount());
+});

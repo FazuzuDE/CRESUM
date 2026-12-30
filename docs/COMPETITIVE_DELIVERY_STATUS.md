@@ -97,7 +97,7 @@ C28-06 Grid merged in [#687](https://github.com/FazuzuDE/CRESUM/pull/687) at `88
 | C28-02 | Extend Library discovery and C24-03/C26-04 alternatives. Group by verified movement/muscle/equipment; no silent replacement or invented equivalence. Integrated #685, device acceptance pending.                                  |
 | C28-03 | P1.1/C22-04 authored plans. #689 merged. #690 adds per-plan opt-in and explainable single-set progression with dismissal and undo. Native acceptance pending.                                                                     |
 | C28-04 | #692 adds planned movement or primary-muscle choices, manual free equipment, explicit Library confirmation, offline recovery and finish review. Native acceptance pending.                                                        |
-| C28-05 | [Metric and eight views approved](PROGRESS_ANALYTICS.md#confirmed-equal-pairs) after #695. #696 covers local entry. CSV, charts and device checks pending.                                                                        |
+| C28-05 | [Metric and eight views approved](PROGRESS_ANALYTICS.md#confirmed-equal-pairs) after #695. #696 covers local entry. #703 covers CSV. #705 adds the chart and History v6. Deployment and device checks pending.                    |
 | C28-06 | Extend Core Finish: review incomplete sets, preserve valid actual results, draft and single history completion. Grid #687 merged, native acceptance pending.                                                                      |
 
 ## P2 — Integrations, privacy and commercial boundaries

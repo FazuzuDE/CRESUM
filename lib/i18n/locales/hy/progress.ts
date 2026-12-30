@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Աշխատանքային քաշ',
+  'strength.relative': 'Հարաբերական ուժ',
+  'strength.missing': 'Նախորդ 7 օրում քաշի վավեր չափում չկա',
+  'strength.unmatched': 'Համեմատելի մոտեցում չկա',
+  'strength.calculation': 'Հաշվարկ',
   'stats.sidePeaks':
     'Կրկնությունների առավելագույն քանակը յուրաքանչյուր կողմի համար',
   'stats.unpairedReps': 'Որոշ մոտեցումներ առանձին չեն գրանցվել ըստ կողմի։',

@@ -1,3 +1,7 @@
+import { RelativeStrength } from './RelativeStrength';
+import { ExerciseArtwork } from './ExerciseArtwork';
+import { SegmentedControl } from './SegmentedControl';
+import type { BodyWeightEntry } from '@/lib/body-weight';
 import { useSheetInset } from './popupLayout';
 import { useRawFace } from './RawPerformance';
 import { RawLoadTrend } from './RawLoadTrend';
@@ -40,12 +44,18 @@ import type { WorkoutSession } from '@/lib/workout-model';
 import { progressTypography, radius, spacing, typography } from '@/lib/theme';
 
 type Props = {
+  measurements?: readonly BodyWeightEntry[];
   history: readonly WorkoutSession[];
   period: ProgressPeriodId;
   now: number;
 };
 
-export function ExercisePerformance({ history, period, now }: Props) {
+export function ExercisePerformance({
+  history,
+  period,
+  now,
+  measurements = [],
+}: Props) {
   const colors = useAppColors();
   const paddingHorizontal = useSheetInset();
   const s = useStyles();
@@ -53,6 +63,11 @@ export function ExercisePerformance({ history, period, now }: Props) {
   const { recordedWeight } = useWeightUnits();
   const raw = useAppTheme().palette === 'raw';
   const face = useRawFace(raw);
+  const [metric, setMetric] = useState<'working' | 'relative'>('working');
+  const metrics = [
+    { value: 'working' as const, label: t('strength.working') },
+    { value: 'relative' as const, label: t('strength.relative') },
+  ];
   const [picked, setIdentityKey] = useState<string>();
   const [selectorOpen, setSelectorOpen] = useState(false);
   const [setsOpen, setSetsOpen] = useState(false);
@@ -97,6 +112,7 @@ export function ExercisePerformance({ history, period, now }: Props) {
         : entries;
     return window.filter((item) => item.finishedAt >= start);
   }, [history, now, weeks, identityKey, raw, period, entries]);
+  const logged = raw && trendSource ? weeklyEntries : entries;
   const estimates = useMemo(
     () =>
       identityKey
@@ -153,6 +169,9 @@ export function ExercisePerformance({ history, period, now }: Props) {
               pressed && s.pressed,
             ]}
           >
+            {raw && selected ? (
+              <ExerciseArtwork size={48} imageKey={selected.sourceId} />
+            ) : null}
             <Text
               style={[
                 s.chooseText,
@@ -172,49 +191,109 @@ export function ExercisePerformance({ history, period, now }: Props) {
           </Pressable>
           {selected ? (
             <>
-              {raw && identityKey ? (
-                <RawLoadTrend
-                  entries={weeklyEntries}
+              {raw ? (
+                <View style={s.tabs}>
+                  {metrics.map(({ value, label }) => {
+                    const active = value === metric;
+                    return (
+                      <Pressable
+                        key={value}
+                        accessibilityRole="button"
+                        accessibilityState={{ selected: active }}
+                        accessibilityLabel={label}
+                        onPress={() => setMetric(value)}
+                        style={[
+                          s.tab,
+                          active && { borderBottomColor: colors.primary },
+                        ]}
+                      >
+                        <Text
+                          style={[
+                            s.tabText,
+                            face,
+                            active && { color: colors.accentText },
+                          ]}
+                        >
+                          {label}
+                        </Text>
+                      </Pressable>
+                    );
+                  })}
+                </View>
+              ) : (
+                <SegmentedControl
+                  value={metric}
+                  onChange={setMetric}
+                  options={metrics}
+                />
+              )}
+              {metric === 'relative' ? (
+                <RelativeStrength
+                  key={selected.identityKey}
+                  history={history}
+                  identity={selected.identityKey}
+                  measurements={measurements}
                   now={now}
+                  period={period}
                   weeks={weeks}
-                  onChange={setWeeks}
-                  onOpen={() => {
-                    setTrendSource(true);
+                  onWeeks={setWeeks}
+                  name={selected.name}
+                  onSets={() => {
+                    setTrendSource(raw);
                     setSetsOpen(true);
                   }}
                 />
-              ) : null}
-              {entries.some((entry) =>
-                entry.sets.some((set) => set.otherSideReps !== undefined),
-              ) ? (
-                <Text style={s.empty}>{t('performance.paired')}</Text>
-              ) : null}
-              {entries.some((entry) =>
-                entry.sets.some((set) => set.weight === 0),
-              ) ? (
-                <Text style={s.empty}>{t('performance.zero')}</Text>
-              ) : null}
-              <EstimatedOneRepMaxSeries
-                points={estimates}
-                period={period}
-                now={now}
-              />
-              {entries.length === 0 ? (
-                <Text style={s.empty}>
-                  {t('performance.noSets', { period: periodLabel(t, period) })}
-                </Text>
               ) : (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={t('performance.viewSets')}
-                  style={s.close}
-                  onPress={() => {
-                    setTrendSource(false);
-                    setSetsOpen(true);
-                  }}
-                >
-                  <Text style={s.closeText}>{t('performance.viewSets')}</Text>
-                </Pressable>
+                <>
+                  {raw && identityKey ? (
+                    <RawLoadTrend
+                      entries={weeklyEntries}
+                      now={now}
+                      weeks={weeks}
+                      onChange={setWeeks}
+                      onOpen={() => {
+                        setTrendSource(true);
+                        setSetsOpen(true);
+                      }}
+                    />
+                  ) : null}
+                  {entries.some((entry) =>
+                    entry.sets.some((set) => set.otherSideReps !== undefined),
+                  ) ? (
+                    <Text style={s.empty}>{t('performance.paired')}</Text>
+                  ) : null}
+                  {entries.some((entry) =>
+                    entry.sets.some((set) => set.weight === 0),
+                  ) ? (
+                    <Text style={s.empty}>{t('performance.zero')}</Text>
+                  ) : null}
+                  <EstimatedOneRepMaxSeries
+                    points={estimates}
+                    period={period}
+                    now={now}
+                  />
+                  {entries.length === 0 ? (
+                    <Text style={s.empty}>
+                      {t('performance.noSets', {
+                        period: periodLabel(t, period),
+                      })}
+                    </Text>
+                  ) : (
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel={t('performance.viewSets')}
+                      style={s.close}
+                      onPress={() => {
+                        setTrendSource(false);
+                        setSetsOpen(true);
+                      }}
+                    >
+                      <Text style={s.closeText}>
+                        {t('performance.viewSets')}
+                      </Text>
+                    </Pressable>
+                  )}
+                </>
               )}
             </>
           ) : null}
@@ -253,7 +332,10 @@ export function ExercisePerformance({ history, period, now }: Props) {
             contentContainerStyle={s.results}
           >
             <View style={s.entries}>
-              {(raw && trendSource ? weeklyEntries : entries).map((entry) => (
+              {!logged.length ? (
+                <Text style={s.empty}>{t('volume.noData')}</Text>
+              ) : null}
+              {logged.map((entry) => (
                 <View
                   key={`${entry.workoutId}:${entry.exerciseSnapshotId}`}
                   style={s.entry}
@@ -355,6 +437,25 @@ export function ExercisePerformance({ history, period, now }: Props) {
 }
 
 const useStyles = createThemedStyles((colors) => ({
+  tabs: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: spacing.md,
+    borderBottomWidth: 1,
+    borderColor: colors.separator,
+    marginBottom: spacing.sm,
+  },
+  tab: {
+    minHeight: 44,
+    justifyContent: 'center',
+    borderBottomWidth: 2,
+    borderBottomColor: colors.background,
+  },
+  tabText: {
+    ...typography.title3,
+    lineHeight: 28,
+    color: colors.textSecondary,
+  },
   flat: {
     padding: 0,
     paddingHorizontal: 0,

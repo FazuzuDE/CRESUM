@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'وزن التمرين',
+  'strength.relative': 'القوة النسبية',
+  'strength.missing': 'لا يوجد قياس صالح لوزن الجسم خلال الأيام السبعة السابقة',
+  'strength.unmatched': 'لا توجد مجموعة قابلة للمقارنة',
+  'strength.calculation': 'طريقة الحساب',
   'stats.sidePeaks': 'أقصى عدد تكرارات لكل جانب',
   'stats.unpairedReps': 'بعض المجموعات لم تُسجّل لكل جانب على حدة.',
   'wrapped.asOf': 'حتى {{date}}',

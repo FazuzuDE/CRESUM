@@ -59,6 +59,11 @@ combined weight of all plates. For plates, enter the actual bar mass in kg
 or lb. Add it once, including for an empty bar. The same file and exercise
 scope and unknown option apply. Recheck duplicates after a change.
 Apply decisions only after import confirmation.
+In Progress, select an exercise and switch from Working weight to Relative
+strength. Compare the same number of reps at a time. Tap a point to check
+the working set, measurement and calculation. Missing or incompatible
+evidence breaks the line. A change in body mass can change the ratio even
+if the external weight stays constant.
 [Comparison rules](PROGRESS_ANALYTICS.md#confirmed-equal-pairs).
 
 ## Gym branches and notes

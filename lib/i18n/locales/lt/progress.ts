@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Darbinis svoris',
+  'strength.relative': 'Santykinė jėga',
+  'strength.missing': 'Nėra tinkamo svėrimo per ankstesnes 7 dienas',
+  'strength.unmatched': 'Nėra palyginamos serijos',
+  'strength.calculation': 'Skaičiavimas',
   'stats.sidePeaks': 'Didžiausias pakartojimų skaičius kiekvienai pusei',
   'stats.unpairedReps':
     'Kai kurios serijos neįrašytos atskirai kiekvienai pusei.',

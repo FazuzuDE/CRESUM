@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Βάρος άσκησης',
+  'strength.relative': 'Σχετική δύναμη',
+  'strength.missing': 'Δεν υπάρχει έγκυρη ζύγιση τις προηγούμενες 7 ημέρες',
+  'strength.unmatched': 'Δεν υπάρχει συγκρίσιμο σετ',
+  'strength.calculation': 'Υπολογισμός',
   'stats.sidePeaks': 'Μέγιστες επαναλήψεις ανά πλευρά',
   'stats.unpairedReps':
     'Ορισμένα σετ δεν καταγράφηκαν ξεχωριστά για κάθε πλευρά.',

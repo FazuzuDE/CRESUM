@@ -119,6 +119,12 @@ const historyEndpoints = {
     publish: 'publish_completed_workout_v4',
     pull: 'pull_completed_workouts_v4',
   },
+  6: {
+    get: 'get_completed_workout_v6',
+    resolve: 'resolve_completed_workout_v6',
+    publish: 'publish_completed_workout_v6',
+    pull: 'pull_completed_workouts_v6',
+  },
   5: {
     get: 'get_completed_workout_v5',
     resolve: 'resolve_completed_workout_v5',
@@ -173,6 +179,18 @@ export class HistoryRpc {
       !typed
     )
       throw new HistoryProtocolError('unsupported');
+    if (
+      extended &&
+      object(capabilities) &&
+      capabilities.historyLoadEvidence === 1
+    )
+      return 6;
+    if (
+      payload?.exercises.some((e) =>
+        e.sets.some((s) => s.load_evidence !== undefined),
+      )
+    )
+      throw new HistoryProtocolError('unsupported');
     if (extended) return 5;
     return timed ? 4 : typed ? 3 : supported ? 2 : 1;
   }
@@ -183,7 +201,7 @@ export class HistoryRpc {
     return (await this.historyProtocol()) >= 4;
   }
   async supportsSetExtensions(): Promise<boolean> {
-    return (await this.historyProtocol()) === 5;
+    return (await this.historyProtocol()) >= 5;
   }
   private async call(
     name: string,

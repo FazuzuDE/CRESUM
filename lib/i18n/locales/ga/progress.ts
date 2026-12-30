@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Meáchan oibre',
+  'strength.relative': 'Neart coibhneasta',
+  'strength.missing': 'Gan mheá bailí sna 7 lá roimhe sin',
+  'strength.unmatched': 'Gan tacar inchomparáide',
+  'strength.calculation': 'Ríomh',
   'stats.sidePeaks': 'Uasmhéid athrá ar gach taobh',
   'stats.unpairedReps':
     'Níor taifeadadh roinnt tacair ar leithligh do gach taobh.',

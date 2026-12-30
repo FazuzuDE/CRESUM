@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'ទម្ងន់ហាត់',
+  'strength.relative': 'កម្លាំងធៀប',
+  'strength.missing': 'គ្មានការថ្លឹងទម្ងន់ត្រឹមត្រូវក្នុង ៧ ថ្ងៃមុន',
+  'strength.unmatched': 'គ្មានសិតអាចប្រៀបធៀបបាន',
+  'strength.calculation': 'របៀបគណនា',
   'stats.sidePeaks': 'ចំនួនដងធ្វើឡើងវិញអតិបរមាក្នុងមួយចំហៀង',
   'stats.unpairedReps': 'សិតខ្លះមិនត្រូវបានកត់ត្រាដាច់ដោយឡែកតាមចំហៀងទេ។',
   'wrapped.asOf': 'គិតត្រឹម {{date}}',

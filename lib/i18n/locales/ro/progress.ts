@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Greutate de lucru',
+  'strength.relative': 'Forță relativă',
+  'strength.missing': 'Nicio cântărire validă în cele 7 zile anterioare',
+  'strength.unmatched': 'Nicio serie comparabilă',
+  'strength.calculation': 'Mod de calcul',
   'stats.sidePeaks': 'Număr maxim de repetări pe fiecare parte',
   'stats.unpairedReps':
     'Unele serii nu au fost înregistrate separat pe fiecare parte.',

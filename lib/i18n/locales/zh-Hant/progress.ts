@@ -1,4 +1,9 @@
 export default {
+  'strength.working': '訓練重量',
+  'strength.relative': '相對肌力',
+  'strength.missing': '前 7 天內沒有有效的體重紀錄',
+  'strength.unmatched': '沒有可比較的組別',
+  'strength.calculation': '計算方式',
   'stats.sidePeaks': '每側最大重複次數',
   'stats.unpairedReps': '部分訓練組未按左右側分別記錄。',
   'wrapped.asOf': '截至 {{date}}',

@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Arbeiðsvekt',
+  'strength.relative': 'Lutfalslig styrki',
+  'strength.missing': 'Eingin gild vigan undanfarnu 7 dagarnar',
+  'strength.unmatched': 'Einki sambæriligt sett',
+  'strength.calculation': 'Útrokning',
   'stats.sidePeaks': 'Mesta tal av endurtøkum á hvørjari síðu',
   'stats.unpairedReps':
     'Summir settir eru ikki skrásettir fyri hvørja síðu sær.',

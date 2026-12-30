@@ -1,5 +1,6 @@
 import { useEffect, useId, useState, type ReactNode } from 'react';
 import {
+  Platform,
   Pressable,
   StyleSheet,
   Switch,
@@ -103,7 +104,11 @@ function Light({
 function Lens() {
   const id = 'lens' + useId().replace(/[^a-zA-Z0-9]/g, '');
   return (
-    <Svg width="100%" height="100%" accessible={false}>
+    <Svg
+      width="100%"
+      height="100%"
+      accessible={Platform.OS === 'web' ? undefined : false}
+    >
       <Defs>
         <LinearGradient id={id} x1="0%" y1="0%" x2="0%" y2="100%">
           <Stop offset="0" stopColor="#fff" stopOpacity={0.13} />

@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Werkgewicht',
+  'strength.relative': 'Relatieve kracht',
+  'strength.missing': 'Geen geldige weging in de 7 dagen ervoor',
+  'strength.unmatched': 'Geen vergelijkbare set',
+  'strength.calculation': 'Berekening',
   'stats.sidePeaks': 'Maximaal aantal herhalingen per kant',
   'stats.unpairedReps':
     'Sommige sets zijn niet afzonderlijk per kant vastgelegd.',

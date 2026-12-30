@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Arbeidsvekt',
+  'strength.relative': 'Relativ styrke',
+  'strength.missing': 'Ingen gyldig veiing de foregående 7 dagene',
+  'strength.unmatched': 'Ingen sammenlignbare sett',
+  'strength.calculation': 'Beregning',
   'stats.sidePeaks': 'Maksimalt antall repetisjoner per side',
   'stats.unpairedReps': 'Noen sett er ikke registrert separat for hver side.',
   'wrapped.asOf': 'Per {{date}}',

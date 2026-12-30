@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Робоча вага',
+  'strength.relative': 'Відносна сила',
+  'strength.missing': 'Немає відповідного зважування за попередні 7 днів',
+  'strength.unmatched': 'Немає зіставного підходу',
+  'strength.calculation': 'Як розраховано показник',
   'stats.sidePeaks': 'Максимум повторень кожної сторони',
   'stats.unpairedReps': 'Деякі підходи записано без поділу за сторонами.',
   'wrapped.asOf': 'Станом на {{date}}',

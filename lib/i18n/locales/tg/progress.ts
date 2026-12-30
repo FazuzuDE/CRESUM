@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Вазни корӣ',
+  'strength.relative': 'Қувваи нисбӣ',
+  'strength.missing': 'Дар 7 рӯзи пеш ченаки дурусти вазн нест',
+  'strength.unmatched': 'Даври муқоисашаванда нест',
+  'strength.calculation': 'Ҳисоб',
   'stats.sidePeaks': 'Шумораи бештарини такрорҳо барои ҳар тараф',
   'stats.unpairedReps': 'Баъзе сетҳо барои ҳар тараф алоҳида сабт нашудаанд.',
   'wrapped.asOf': 'То {{date}}',

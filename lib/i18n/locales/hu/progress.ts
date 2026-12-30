@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Munkasúly',
+  'strength.relative': 'Relatív erő',
+  'strength.missing': 'Nincs érvényes testsúlymérés az előző 7 napban',
+  'strength.unmatched': 'Nincs összehasonlítható sorozat',
+  'strength.calculation': 'Számítás',
   'stats.sidePeaks': 'Ismétlések maximuma oldalanként',
   'stats.unpairedReps': 'Néhány sorozatot nem oldalanként külön rögzítettek.',
   'wrapped.asOf': 'Adatok ekkor: {{date}}',

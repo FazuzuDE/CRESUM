@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Bigat na binuhat',
+  'strength.relative': 'Relatibong lakas',
+  'strength.missing': 'Walang wastong timbang sa nakaraang 7 araw',
+  'strength.unmatched': 'Walang maihahambing na set',
+  'strength.calculation': 'Pagkalkula',
   'stats.sidePeaks': 'Pinakamaraming pag-uulit sa bawat panig',
   'stats.unpairedReps':
     'Hindi naitala nang hiwalay ayon sa panig ang ilang set.',

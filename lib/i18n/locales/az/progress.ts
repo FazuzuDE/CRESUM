@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'İş çəkisi',
+  'strength.relative': 'Nisbi güc',
+  'strength.missing': 'Əvvəlki 7 gündə uyğun çəki ölçüsü yoxdur',
+  'strength.unmatched': 'Müqayisə edilə bilən set yoxdur',
+  'strength.calculation': 'Hesablama',
   'stats.sidePeaks': 'Hər tərəf üzrə maksimum təkrar sayı',
   'stats.unpairedReps': 'Bəzi setlər tərəflər üzrə ayrıca qeyd edilməyib.',
   'wrapped.asOf': '{{date}} tarixinə',

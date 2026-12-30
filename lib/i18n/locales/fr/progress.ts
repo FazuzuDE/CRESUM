@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Charge de travail',
+  'strength.relative': 'Force relative',
+  'strength.missing': 'Aucune pesée valide dans les 7 jours précédents',
+  'strength.unmatched': 'Aucune série comparable',
+  'strength.calculation': 'Mode de calcul',
   'stats.sidePeaks': 'Maximum de répétitions par côté',
   'stats.unpairedReps':
     "Certaines séries n'ont pas été enregistrées séparément par côté.",
