@@ -1,3 +1,4 @@
+import { PlanSummary } from './PlanSummary';
 import { MAX_PLANNED_SETS } from '@/lib/planned-exercise';
 import { withWorkoutSlots } from '@/lib/workout-slot';
 import { slotLabel } from '@/lib/i18n/slot-label';
@@ -375,9 +376,13 @@ export function RawSetPlan({
                       >
                         {name}
                       </Text>
-                      <Text style={s.small} numberOfLines={1}>
-                        {workoutMuscleLabel(locale, first.muscle)}
-                      </Text>
+                      {first.cardio || first.exerciseGroup ? (
+                        <Text style={s.small} numberOfLines={1}>
+                          {workoutMuscleLabel(locale, first.muscle)}
+                        </Text>
+                      ) : (
+                        <PlanSummary rows={first.sets} />
+                      )}
                     </View>
                     {selected ? (
                       <Icon
@@ -652,6 +657,14 @@ export function RawSetPlan({
           <Icon name="add" size={22} color={c.primary} />
           <Text style={s.link}>{t('setPlan.add')}</Text>
         </Pressable>
+      ) : null}
+      {action ? (
+        <AppButton
+          secondary
+          title={t('common.cancel')}
+          disabled={blocked}
+          onPress={close}
+        />
       ) : null}
       <AppButton
         title={

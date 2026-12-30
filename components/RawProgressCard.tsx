@@ -115,7 +115,7 @@ export function RawProgressCard({
         gap: spacing.xxs,
       }}
     >
-      <Edge radius={radius.md} />{' '}
+      <Edge radius={radius.md} />
       {icon ? (
         <Icon
           name={symbols[item.id as keyof typeof symbols] ?? 'grid-outline'}

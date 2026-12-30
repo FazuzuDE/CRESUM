@@ -1,3 +1,5 @@
+import { TemplateComposition } from './TemplateComposition';
+import { moveCompositionRow } from '@/lib/template-composition';
 import { openTemplatePlan, readTemplatePlan } from '@/lib/template-set-plan';
 import { TemplatePlanEquipment } from './TemplatePlanEquipment';
 import { NextGymPicker, useNextGym } from './ExerciseGym';
@@ -22,14 +24,20 @@ import type { WeightStep } from '@/lib/plate-chain';
 import { entryStep, saveSetEntry } from '@/lib/set-entry';
 import { setNumberInGroup } from '@/lib/exercise-groups';
 import {
-  appendExercise,
+  createExercise,
   appendExerciseGroup,
   exerciseIdsMatch,
   setCurrentExercise,
   startWorkout,
   removeWorkoutExercises,
 } from '@/lib/workout-engine';
-import type { WorkoutSession, PlannedExercise } from '@/lib/workout-model';
+import { ScreenModal } from './ScreenModal';
+import { LocalizedText as Text } from './LayoutDirection';
+import type {
+  WorkoutSession,
+  WorkoutExercise,
+  PlannedExercise,
+} from '@/lib/workout-model';
 import { createWorkoutSnapshotId } from '@/lib/workout-snapshot-id';
 
 export type StartPrepared = (
@@ -54,25 +62,281 @@ export function PlanLauncher(props: Props) {
         disabled={props.busy}
         onPress={() => setOpen(true)}
       />
-      {open ? <PreWorkoutPlan {...props} close={() => setOpen(false)} /> : null}
+      {open ? <WorkoutDraft {...props} close={() => setOpen(false)} /> : null}
     </>
   );
 }
 
-export function PreWorkoutPlan({
-  template,
+type StepsByGym = Record<string, Record<string, WeightStep>>;
+
+function emptyPlan(name: string) {
+  return startWorkout(
+    { id: 'ad-hoc', name, exerciseIds: [] },
+    exerciseLibrary,
+    0,
+    createWorkoutSnapshotId,
+  );
+}
+
+// Keep the same native presentation while switching between stations and the
+// catalogue. A set editor is a transaction on top of that mounted catalogue.
+function WorkoutDraft({
   start,
-  exerciseRestSeconds,
   history,
   busy,
   close,
-}: Omit<Props, 'start' | 'history'> & {
-  close: () => void;
-  history: readonly WorkoutSession[];
-} & (
-    | { start: StartPrepared; template?: undefined }
+  exerciseRestSeconds,
+}: Props & { close: () => void }) {
+  const { t } = useLocalization();
+  const s = useWorkoutStyles();
+  const gym = useNextGym();
+  const [draft, update] = useState(() => emptyPlan(t('setPlan.title')));
+  const [steps, setSteps] = useState<StepsByGym>({});
+  const [picker, setPicker] = useState(false);
+  const [item, configure] = useState<WorkoutExercise>();
+  const [group, compose] = useState<string>();
+  const [discard, setDiscard] = useState(false);
+  const selected = draft.exercises.map((e) => e.libraryId);
+  // The composition uses library IDs for dragging. Only project the rows for
+  // display; always reorder the original instances with their stable set IDs.
+  const composition = {
+    name: draft.name,
+    exerciseIds: selected,
+    plannedExercises: draft.exercises.map((e) => ({
+      exerciseId: e.libraryId,
+      sets: e.sets.length,
+      plannedSets: e.sets,
+      exerciseGroup: e.exerciseGroup,
+    })),
+  };
+  const cancel = () => {
+    configure(undefined);
+    compose(undefined);
+  };
+  const back = () => {
+    if (item || group) cancel();
+    else if (picker) setPicker(false);
+    else if (selected.length) setDiscard(true);
+    else close();
+  };
+  const editor = item ? (
+    <PreWorkoutPlan
+      key={item.id}
+      busy={busy}
+      exerciseRestSeconds={exerciseRestSeconds}
+      close={cancel}
+      station={{
+        initial: item,
+        editing: !picker,
+        existing: draft.exercises
+          .filter((x) => x.id !== item.id)
+          .map((x) => x.libraryId),
+        steps,
+        members: item.exerciseGroup
+          ? draft.exercises.filter(
+              (x) => x.exerciseGroup?.id === item.exerciseGroup?.id,
+            )
+          : undefined,
+        apply: (entries, settings) => {
+          if (busy) return;
+          update((current) => {
+            if (
+              picker &&
+              current.exercises.some((x) =>
+                exerciseIdsMatch(x.libraryId, entries[0].libraryId),
+              )
+            )
+              return current;
+            return {
+              ...current,
+              exercises: picker
+                ? [...current.exercises, ...entries]
+                : current.exercises.map(
+                    (e) => entries.find((x) => x.id === e.id) ?? e,
+                  ),
+            };
+          });
+          setSteps(settings);
+          cancel();
+        },
+      }}
+    />
+  ) : null;
+  return (
+    <ScreenModal
+      visible
+      animationType="slide"
+      onRequestClose={back}
+      swipeBack={{ onPress: back, disabled: !!item || !!group }}
+    >
+      {picker ? (
+        <ExerciseLibrary
+          visible
+          presentation="embedded"
+          history={history}
+          selectedIds={selected}
+          onClose={back}
+          onDone={back}
+          onAdd={(exercise) => {
+            if (
+              busy ||
+              selected.some((id) => exerciseIdsMatch(id, exercise.id))
+            )
+              return;
+            if (equipmentPolicyFor(exercise.id)?.supportsSetGroups)
+              compose(exercise.id);
+            else configure(createExercise(exercise, createWorkoutSnapshotId));
+          }}
+          onCloseOverlay={cancel}
+          overlay={
+            group ? (
+              <AppScrollView contentContainerStyle={s.content}>
+                <NextGymPicker disabled={busy} />
+                <ExerciseGroupComposer
+                  editPlanRest
+                  initialExerciseId={group}
+                  existingOutsideIds={selected}
+                  busy={busy}
+                  onCancel={cancel}
+                  onApply={async (entries) => {
+                    if (busy) return false;
+                    update(
+                      appendExerciseGroup(
+                        draft,
+                        entries,
+                        exerciseLibrary,
+                        createWorkoutSnapshotId,
+                      ),
+                    );
+                    cancel();
+                    return true;
+                  }}
+                />
+              </AppScrollView>
+            ) : (
+              editor
+            )
+          }
+        />
+      ) : (
+        (editor ?? (
+          <TemplateComposition
+            oneOff
+            draft={composition}
+            disabled={busy}
+            saving={false}
+            back={back}
+            add={() => setPicker(true)}
+            edit={(row) =>
+              configure(
+                draft.exercises.find((e) => e.libraryId === row.exerciseIds[0]),
+              )
+            }
+            move={(request) =>
+              update((current) => {
+                if (current !== draft) return current;
+                const moved = moveCompositionRow(composition, request);
+                if (moved === composition) return current;
+                const entries = new Map(
+                  current.exercises.map((e) => [e.libraryId, e]),
+                );
+                return {
+                  ...current,
+                  exercises: moved.exerciseIds.map((id) => entries.get(id)!),
+                };
+              })
+            }
+            remove={(row) => {
+              const ids = draft.exercises
+                .filter((x) => row.exerciseIds.includes(x.libraryId))
+                .map((e) => e.id);
+              update(
+                (current) =>
+                  removeWorkoutExercises(current, ids, false, '').active,
+              );
+            }}
+            save={() => {
+              if (!busy && selected.length)
+                start(draft, steps[JSON.stringify(gym?.id ?? null)] ?? {});
+            }}
+            gym={<NextGymPicker disabled={busy} />}
+          >
+            {discard ? (
+              <Confirmation
+                visible
+                destructive
+                busy={busy}
+                title={t('editor.discardTitle')}
+                message={t('editor.discardMessage')}
+                confirmLabel={t('editor.discard')}
+                cancelLabel={t('editor.keep')}
+                onConfirm={close}
+                onCancel={() => setDiscard(false)}
+              />
+            ) : null}
+          </TemplateComposition>
+        ))
+      )}
+    </ScreenModal>
+  );
+}
+
+type Station = {
+  initial: WorkoutExercise;
+  members?: WorkoutExercise[];
+  editing: boolean;
+  existing: readonly string[];
+  active?: Pick<WorkoutSession, 'gym'>;
+  steps?: StepsByGym;
+  apply: (entries: WorkoutExercise[], steps: StepsByGym) => void;
+};
+
+function openStation(station: Station) {
+  const { plannedRestSeconds: working, plannedWarmupRestSeconds: warmup } =
+    station.initial;
+  return {
+    ...emptyPlan(''),
+    exercises: (station.members ?? [station.initial]).map((e) => ({
+      ...e,
+      ...(e.id === station.initial.id
+        ? { plannedRestSeconds: undefined, plannedWarmupRestSeconds: undefined }
+        : {}),
+      sets: e.sets.map((row) => ({ ...row, type: row.type ?? 'working' })),
+    })),
+    setTypeRestSeconds: { working, warmup },
+  };
+}
+
+function plannedEntries(session: WorkoutSession): WorkoutExercise[] {
+  return session.exercises.map((e, i) => ({
+    ...e,
+    ...(i === session.currentExerciseIndex
+      ? {
+          plannedRestSeconds: session.setTypeRestSeconds?.working,
+          plannedWarmupRestSeconds: session.setTypeRestSeconds?.warmup,
+        }
+      : {}),
+    sets: e.sets.map((row) => {
+      const next = { ...row };
+      delete next.entered;
+      delete next.repeatUndo;
+      next.plannedWeight = row.weight.trim() ? true : undefined;
+      next.plannedReps = row.reps.trim() ? true : undefined;
+      return next;
+    }),
+  }));
+}
+
+export function PreWorkoutPlan({
+  template,
+  station,
+  exerciseRestSeconds,
+  busy,
+  close,
+}: Pick<Props, 'busy' | 'exerciseRestSeconds'> & { close: () => void } & (
+    | { template?: undefined; station: Station }
     | {
-        start?: undefined;
+        station?: undefined;
         template: {
           initial: PlannedExercise;
           editing: boolean;
@@ -84,29 +348,19 @@ export function PreWorkoutPlan({
   const { locale, t } = useLocalization(),
     { unit } = useWeightUnits(),
     s = useWorkoutStyles();
-  // Local only. No store mutations or timer subscriptions while editing.
-  const [draft, update] = useState(() =>
+  const [draft, update] = useState<WorkoutSession>(() =>
     template
       ? openTemplatePlan(template.initial, createWorkoutSnapshotId)
-      : startWorkout(
-          { id: 'ad-hoc', name: t('setPlan.title'), exerciseIds: [] },
-          exerciseLibrary,
-          0,
-          createWorkoutSnapshotId,
-        ),
+      : openStation(station),
   );
-  const [byGym, setByGym] = useState<
-    Record<string, Record<string, WeightStep>>
-  >({});
-  const [machines, setMachines] = useState(!template),
-    [discard, setDiscard] = useState(false);
-  const [picker, setPicker] = useState(false),
-    [composition, setComposition] = useState<string>();
+  const [byGym, setByGym] = useState<StepsByGym>(station?.steps ?? {});
+  const [machines, setMachines] = useState(false);
   const [editing, edit] = useState<string>(),
     [stack, openStack] = useState(false);
   const entryBack = useRef<(() => void) | null>(null);
   const exercise = draft.exercises[draft.currentExerciseIndex];
-  const gym = useNextGym();
+  const nextGym = useNextGym();
+  const gym = station?.active ? station.active.gym : nextGym;
   const scope = JSON.stringify(gym?.id ?? null);
   const steps = byGym[scope] ?? {};
   const key = JSON.stringify(
@@ -123,59 +377,6 @@ export function PreWorkoutPlan({
       ...current,
       [scope]: { ...current[scope], [key]: amount },
     }));
-  const added = (next: WorkoutSession) => {
-    update(setCurrentExercise(next, draft.exercises.length));
-    setComposition(undefined);
-    setPicker(false);
-    setMachines(false);
-  };
-  if (picker)
-    return (
-      <ExerciseLibrary
-        visible
-        history={history}
-        selectedIds={draft.exercises.map((e) => e.libraryId)}
-        onClose={() => {
-          setComposition(undefined);
-          setPicker(false);
-        }}
-        onAdd={(item) => {
-          if (
-            busy ||
-            draft.exercises.some((e) => exerciseIdsMatch(e.libraryId, item.id))
-          )
-            return;
-          if (equipmentPolicyFor(item.id)?.supportsSetGroups)
-            setComposition(item.id);
-          else added(appendExercise(draft, item, createWorkoutSnapshotId));
-        }}
-        onCloseOverlay={() => setComposition(undefined)}
-        overlay={
-          composition ? (
-            <AppScrollView contentContainerStyle={s.content}>
-              <ExerciseGroupComposer
-                initialExerciseId={composition}
-                existingOutsideIds={draft.exercises.map((e) => e.libraryId)}
-                busy={busy}
-                onCancel={() => setComposition(undefined)}
-                onApply={async (entries) => {
-                  if (busy) return false;
-                  added(
-                    appendExerciseGroup(
-                      draft,
-                      entries,
-                      exerciseLibrary,
-                      createWorkoutSnapshotId,
-                    ),
-                  );
-                  return true;
-                }}
-              />
-            </AppScrollView>
-          ) : undefined
-        }
-      />
-    );
   const name = exercise && workoutExerciseLabel(locale, exercise);
   if (stack && exercise)
     return (
@@ -249,51 +450,72 @@ export function PreWorkoutPlan({
       update={update}
       machines={machines || !exercise}
       setMachines={setMachines}
-      onClose={() => (exercise && !template ? setDiscard(true) : close())}
+      onClose={close}
       onEdit={edit}
-      onAdd={() => setPicker(true)}
-      template={
-        template
-          ? {
-              title: template.editing
-                ? t('editor.updateExercise')
-                : t('editor.addExercise'),
-              apply: planned ? () => template.apply(planned) : undefined,
-              details: (
-                <TemplatePlanEquipment
-                  exerciseId={exercise.libraryId}
-                  existing={template.existing}
-                  select={(variant) =>
-                    update((current) => ({
+      onAdd={() => setMachines(true)}
+      template={{
+        title: (template ?? station).editing
+          ? t('editor.updateExercise')
+          : t('editor.addExercise'),
+        apply: station
+          ? () => station.apply(plannedEntries(draft), byGym)
+          : planned
+            ? () => template.apply(planned)
+            : undefined,
+        details: exercise.exerciseGroup ? (
+          draft.exercises.map((member, index) => (
+            <AppButton
+              key={member.id}
+              title={workoutExerciseLabel(locale, member)}
+              onPress={() => {
+                update((current) => {
+                  if (current.currentExerciseIndex === index) return current;
+                  const entries = plannedEntries(current);
+                  const {
+                    plannedRestSeconds: working,
+                    plannedWarmupRestSeconds: warmup,
+                    ...next
+                  } = entries[index];
+                  entries[index] = next;
+                  return setCurrentExercise(
+                    {
                       ...current,
-                      exercises: [
-                        {
-                          ...current.exercises[0],
-                          libraryId: variant.id,
-                          name: variant.name,
-                        },
-                      ],
-                    }))
-                  }
-                />
-              ),
+                      exercises: entries,
+                      setTypeRestSeconds: { working, warmup },
+                    },
+                    index,
+                  );
+                });
+                setMachines(false);
+              }}
+            />
+          ))
+        ) : (
+          <TemplatePlanEquipment
+            exerciseId={exercise.libraryId}
+            existing={(template ?? station).existing}
+            select={(variant) =>
+              update((current) => ({
+                ...current,
+                exercises: [
+                  {
+                    ...current.exercises[0],
+                    libraryId: variant.id,
+                    name: variant.name,
+                  },
+                ],
+              }))
             }
-          : undefined
-      }
-      onStart={
-        start
-          ? () => {
-              if (!busy && exercise) start(draft, steps);
-            }
-          : undefined
-      }
-      onRemove={(entries) => {
-        const ids = entries.map((e) => e.id);
-        update(
-          (current) => removeWorkoutExercises(current, ids, false, '').active,
-        );
+          />
+        ),
       }}
-      gymControls={<NextGymPicker disabled={busy} />}
+      gymControls={
+        station?.active ? (
+          <Text style={s.summary}>{gym?.name ?? t('gym.none')}</Text>
+        ) : (
+          <NextGymPicker disabled={busy} />
+        )
+      }
       stepControls={
         exercise &&
         !exercise.exerciseGroup &&
@@ -301,21 +523,7 @@ export function PreWorkoutPlan({
           <WeightStepControls step={step} onOpen={() => openStack(true)} />
         ) : null
       }
-      dialog={
-        discard ? (
-          <Confirmation
-            visible
-            destructive
-            busy={busy}
-            title={t('editor.discardTitle')}
-            message={t('editor.discardMessage')}
-            confirmLabel={t('editor.discard')}
-            cancelLabel={t('editor.keep')}
-            onConfirm={close}
-            onCancel={() => setDiscard(false)}
-          />
-        ) : null
-      }
+      dialog={null}
     />
   );
 }

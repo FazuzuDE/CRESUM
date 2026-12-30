@@ -1,5 +1,13 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-30 — P0 · Gym selection and composition (#710)
+
+Code and automated coverage extend #700, #704 and #707 to Gym. Keep
+native acceptance open. Repeat the [Gym walkthrough](handoff/VISUAL_GALLERY.md#gym-builder-710)
+on iPhone and Android, including hardware or swipe back, keyboard,
+long drag, safe areas and accessibility announcements. Confirm no native
+text warning on repeated library entry.
+
 ## 2026-12-30 — Raw V11 · Workout composition (#707)
 
 P1. Verify the complete builder on iOS and Android devices, from

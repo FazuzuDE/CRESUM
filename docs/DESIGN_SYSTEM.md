@@ -1,5 +1,15 @@
 # CRESUM Design System v1.0
 
+## 2026-12-30 — Raw Gym builder (#710)
+
+Use the shared composition for one-off planning, with gym selection,
+the reorder handle, counts and Start Workout. Reserve the cover, metadata,
+pending choices and Save Workout for templates. Keep the catalogue mounted
+behind set configuration. Show Cancel and Add or Update in the editor.
+On confirmation mark the row, announce the addition briefly and keep
+Done with the current count above the bottom inset. Active workouts keep
+their existing progress guards and station navigation.
+
 ## 2026-12-30 — Raw V11 · Workout composition (#707)
 
 Use the Raw full-screen header, compact cover with the centered pencil,

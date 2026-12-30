@@ -1,3 +1,10 @@
+import { AppPicker } from '../../components/AppPicker';
+import { WheelPickerSheet } from '../../components/WheelPickerSheet';
+import { TemplateComposition } from '../../components/TemplateComposition';
+import { compositionRows } from '../template-composition';
+import { GymPicker } from '../../components/GymPicker';
+import { RawLibraryHeader } from '../../components/RawLibrary';
+import { AppFlatList } from '../../components/AppFlatList';
 import { HOME_DESIGN_KEY } from '../../components/useHomeDesign';
 import { exerciseLibrary } from '../workout-catalog';
 import { PlateStack } from '../../components/PlateStack';
@@ -1119,6 +1126,17 @@ it('plans before starting, picks a saved plate, and restores targets without log
   const bench = exerciseLibrary.find((x) => x.id === 'barbell-bench-press')!;
   const add = async () => {
     await click('Add equipment');
+    const library = view.root.findByType(ExerciseLibrary);
+    const header = library.findByType(AppFlatList).props.ListHeaderComponent;
+    expect(
+      header.props.children.filter((item: unknown) => typeof item === 'string'),
+    ).toEqual([]);
+    const rawStrings = library
+      .findAllByType(View)
+      .flatMap((node: any) =>
+        node.children.filter((child: unknown) => typeof child === 'string'),
+      );
+    expect(rawStrings).toEqual([]);
     await act(async () =>
       view.root.findByType(ExerciseLibrary).props.onAdd(bench),
     );
@@ -1127,7 +1145,11 @@ it('plans before starting, picks a saved plate, and restores targets without log
   try {
     await click('Set plan');
     await add();
-    await act(async () => plan().onClose());
+    await click('Add Exercise');
+    await click('Done · 1');
+    await act(async () =>
+      view.root.findByType(TemplateComposition).props.back(),
+    );
     await act(async () =>
       view.root
         .findAllByType(Confirmation)
@@ -1148,7 +1170,10 @@ it('plans before starting, picks a saved plate, and restores targets without log
     await click('Increase weight');
     await click('Save');
     await act(async () =>
-      view.root.findByType(LocalizedTextInput).props.onChangeText('Bench A'),
+      view.root
+        .findByType(SetEntrySheet)
+        .findByType(LocalizedTextInput)
+        .props.onChangeText('Bench A'),
     );
     await click('Save');
     await act(async () => view.root.findByType(PlateStack).props.edit(1));
@@ -1172,6 +1197,8 @@ it('plans before starting, picks a saved plate, and restores targets without log
     expect(
       JSON.parse((await AsyncStorage.getItem(STATE_KEY)) ?? '{}').activeWorkout,
     ).toBeFalsy();
+    await click('Add Exercise');
+    await click('Done · 1');
     const earliest = Date.now();
     await click('Start Workout');
     expect(workout().session.startedAt).toBeGreaterThanOrEqual(earliest);
@@ -1616,3 +1643,196 @@ it('edits the live list by gesture, protects recorded rows and undoes only a mat
     await AsyncStorage.clear();
   }
 }, 20000);
+
+it.each(['plan', 'empty'])(
+  'keeps the Gym %s catalogue and commits only confirmed prescriptions',
+  async (route) => {
+    await AsyncStorage.clear();
+    await completeOnboardingForTest();
+    await AsyncStorage.setItem(HOME_DESIGN_KEY, 'raw');
+    const bench = exerciseLibrary.find((x) => x.id === 'barbell-bench-press')!;
+    const second = exerciseLibrary.find((x) => x.id === 'seated-cable-row')!;
+    const gyms = {
+      selectedId: 'a',
+      profiles: ['a', 'b'].map((id, i) => ({
+        id,
+        name: id,
+        settings: {},
+        equipment: [],
+        weights: { [bench.id]: { kg: i ? 5 : 1.25 } },
+      })),
+    };
+    const template = { id: 'mine', name: 'Upper', exerciseIds: [bench.id] };
+    await AsyncStorage.setItem(
+      STATE_KEY,
+      JSON.stringify({
+        schemaVersion: 1,
+        history: [],
+        templates: [template],
+        gyms,
+        activeWorkout: null,
+      }),
+    );
+    let view: ReturnType<typeof create>;
+    await act(async () => {
+      view = create(
+        <AppThemeProvider storage={AsyncStorage}>
+          <App />
+        </AppThemeProvider>,
+      );
+    });
+    const press = async (label: string) =>
+      act(async () => {
+        const match =
+          view.root
+            .findAllByType(AppButton)
+            .find((b: any) => b.props.title === label) ??
+          view.root
+            .findAll(isPressable)
+            .find((b: any) => b.props.accessibilityLabel === label);
+        if (!match || match.props.disabled) throw Error(label);
+        match.props.onPress();
+      });
+    const workout = () =>
+      view.root.findByType(Workout).props.session as WorkoutSession | undefined;
+    const catalog = () =>
+      view.root
+        .findAllByType(ExerciseLibrary)
+        .find((x: any) => x.props.visible);
+    const plan = () => view.root.findByType(RawSetPlan);
+    const row = (i: number) => plan().findAllByType(WorkoutListRow)[i].props;
+    const tapRow = async (i: number) => act(async () => row(i).onPress());
+    const entry = () => view.root.findByType(SetEntrySheet).props;
+    const saveWeight = async (weight: string) =>
+      act(async () => entry().onSave({ weight, reps: '10' }, 'working'));
+    const select = async (item: typeof bench) =>
+      act(async () => catalog().props.onAdd(item));
+    const draft = route === 'plan';
+    try {
+      await act(async () =>
+        view.root.findByType(Dock).props.onChange('workout'),
+      );
+      await press(draft ? 'Set plan' : 'Empty workout');
+      await press(draft ? 'Add equipment' : 'Add exercise');
+      const original = catalog();
+      const header = () => catalog().findByType(RawLibraryHeader).props;
+      await act(async () => header().openFilter('muscle'));
+      const wheel = () => view.root.findByType(AppPicker).props;
+      const chest = wheel().columns[0].indexOf('Chest');
+      expect(chest).toBeGreaterThan(0);
+      await act(async () => wheel().onChange(0, chest));
+      await act(async () =>
+        view.root.findByType(WheelPickerSheet).props.onConfirm(),
+      );
+      const filter = header().filters.muscle;
+      expect(filter).toBeTruthy();
+      await act(async () => header().search('bench'));
+      await select(bench);
+      await tapRow(0);
+      expect(entry().weightStep).toBe(1.25);
+      await saveWeight('30');
+      await act(async () => row(0).onCopy());
+      await press('Rest · Working set');
+      const seconds = wheel().columns[0].indexOf('01:45');
+      expect(seconds).toBeGreaterThan(0);
+      await act(async () => wheel().onChange(0, seconds));
+      await press('Save');
+      if (draft) {
+        await act(async () => {
+          await plan()
+            .findByType(GymPicker)
+            .props.controls.change({ select: 'b' });
+        });
+        await tapRow(1);
+        expect(entry().weightStep).toBe(5);
+        await act(async () => entry().onCancel());
+      } else {
+        expect(plan().findAllByType(GymPicker)).toHaveLength(0);
+        expect(workout()?.exercises).toHaveLength(0);
+      }
+      await press('Add Exercise');
+      expect(catalog() === original).toBe(true);
+      expect(header().query).toBe('bench');
+      expect(header().filters.muscle).toBe(filter);
+      expect(catalog().props.selectedIds).toEqual([bench.id]);
+      await act(async () => header().reset());
+      await select(second);
+      await press('Cancel');
+      expect(catalog().props.selectedIds).toEqual([bench.id]);
+      await select(second);
+      await press('Add Exercise');
+      expect(catalog().props.selectedIds).toEqual([bench.id, second.id]);
+      await press('Done · 2');
+      const composition = () => view.root.findByType(TemplateComposition).props;
+      const rows = () => compositionRows(composition().draft);
+      const open = async (i: number) =>
+        act(async () => composition().edit(rows()[i]));
+      const exercises = () =>
+        draft
+          ? composition().draft.exerciseIds.map(
+              (id: string) =>
+                composition().draft.plannedExercises.find(
+                  (e: any) => e.exerciseId === id,
+                ).plannedSets,
+            )
+          : workout()!.exercises.map((e) => e.sets);
+      const first = exercises()[0];
+      const verify = (
+        exercise: WorkoutSession['exercises'][number]['sets'],
+      ) => {
+        expect(exercise).toHaveLength(3);
+        for (const set of exercise) {
+          expect(set).toMatchObject({
+            weight: '30',
+            reps: '10',
+            plannedWeight: true,
+            plannedReps: true,
+          });
+          expect(set.completedAt).toBeUndefined();
+          expect(set.entered).toBeUndefined();
+        }
+      };
+      verify(first);
+      await act(async () =>
+        draft
+          ? composition().move({
+              exerciseId: rows()[0].id,
+              targetIndex: 1,
+              order: rows().map((x) => x.id),
+            })
+          : row(0).onMove(1),
+      );
+      expect(exercises()[1]).toEqual(first);
+      if (draft) {
+        await open(1);
+        await tapRow(0);
+        await saveWeight('40');
+        await act(async () => plan().props.onClose());
+        expect(exercises()[1]).toEqual(first);
+        await open(0);
+        await press('Warm-up');
+        await press('Update Exercise');
+        expect(exercises()[0][0].type).toBe('warmup');
+        await act(async () => composition().remove(rows()[0]));
+        expect(exercises()).toEqual([first]);
+        expect(workout()).toBeFalsy();
+        await press('Start Workout');
+      }
+      const active = workout()!;
+      expect(active.gym?.id).toBe(draft ? 'b' : 'a');
+      const savedBench = active.exercises.find(
+        (x) => x.libraryId === bench.id,
+      )!;
+      verify(savedBench.sets);
+      expect(savedBench.plannedRestSeconds).toBe(105);
+      expect(active.setTypeRestSeconds?.working).toBeUndefined();
+      const saved = JSON.parse((await AsyncStorage.getItem(STATE_KEY))!);
+      expect(saved.templates).toContainEqual(expect.objectContaining(template));
+      expect(saved.history).toEqual([]);
+      expect(saved.gyms.profiles).toEqual(gyms.profiles);
+    } finally {
+      await act(async () => view.unmount());
+    }
+  },
+  30000,
+);
