@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Çalışma ağırlığı',
+  'strength.relative': 'Göreceli kuvvet',
+  'strength.missing': 'Önceki 7 günde geçerli tartım yok',
+  'strength.unmatched': 'Karşılaştırılabilir set yok',
+  'strength.calculation': 'Nasıl hesaplanır',
   'stats.sidePeaks': 'Her taraf için en yüksek tekrar sayısı',
   'stats.unpairedReps': 'Bazı setler her taraf için ayrı ayrı kaydedilmedi.',
   'wrapped.asOf': '{{date}} itibarıyla',

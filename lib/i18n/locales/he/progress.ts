@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'משקל עבודה',
+  'strength.relative': 'כוח יחסי',
+  'strength.missing': 'אין שקילה תקפה בשבעת הימים שקדמו לאימון',
+  'strength.unmatched': 'אין סט מתאים להשוואה',
+  'strength.calculation': 'אופן החישוב',
   'stats.sidePeaks': 'מספר חזרות מרבי לכל צד',
   'stats.unpairedReps': 'חלק מהסטים לא נרשמו בנפרד לכל צד.',
   'wrapped.asOf': 'נכון ל־⁨{{date}}⁩',

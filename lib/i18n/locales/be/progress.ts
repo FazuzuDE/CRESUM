@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Рабочая вага',
+  'strength.relative': 'Адносная сіла',
+  'strength.missing': 'Няма прыдатнага замеру масы цела за папярэднія 7 дзён',
+  'strength.unmatched': 'Няма супастаўнага падыходу',
+  'strength.calculation': 'Як разлічваецца',
   'stats.sidePeaks': 'Максімум паўтораў кожнага боку',
   'stats.unpairedReps': 'Некаторыя падыходы запісаны без падзелу па баках.',
   'wrapped.asOf': 'На {{date}}',

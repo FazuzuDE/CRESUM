@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'ນ້ຳໜັກຝຶກ',
+  'strength.relative': 'ຄວາມແຂງແຮງທຽບສ່ວນ',
+  'strength.missing': 'ບໍ່ມີການຊັ່ງນ້ຳໜັກທີ່ໃຊ້ໄດ້ໃນ 7 ມື້ກ່ອນ',
+  'strength.unmatched': 'ບໍ່ມີເຊັດທີ່ທຽບໄດ້',
+  'strength.calculation': 'ວິທີຄິດໄລ່',
   'stats.sidePeaks': 'ຈຳນວນຄັ້ງສູງສຸດຕໍ່ຂ້າງ',
   'stats.unpairedReps': 'ບາງຊຸດບໍ່ໄດ້ບັນທຶກແຍກຕາມຂ້າງ.',
   'wrapped.asOf': 'ຂໍ້ມູນຮອດ {{date}}',

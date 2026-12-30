@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Aarbechtsgewiicht',
+  'strength.relative': 'Relativ Kraaft',
+  'strength.missing': 'Keng gülteg Gewiichtsmiessung an de 7 Deeg virdrun',
+  'strength.unmatched': 'Kee vergläichbare Saz',
+  'strength.calculation': 'Berechnung',
   'stats.sidePeaks': 'Maximal Widderhuelunge pro Säit',
   'stats.unpairedReps': 'E puer Sätz goufen net getrennt no Säit erfaasst.',
   'wrapped.asOf': 'Stand vum {{date}}',

@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'ব্যায়ামের ওজন',
+  'strength.relative': 'আপেক্ষিক শক্তি',
+  'strength.missing': 'আগের ৭ দিনে শরীরের ওজনের উপযুক্ত মাপ নেই',
+  'strength.unmatched': 'তুলনাযোগ্য সেট নেই',
+  'strength.calculation': 'হিসাব',
   'stats.sidePeaks': 'প্রতি পাশের সর্বাধিক পুনরাবৃত্তি',
   'stats.unpairedReps': 'কিছু সেট দুই পাশের জন্য আলাদাভাবে নথিভুক্ত করা হয়নি।',
   'wrapped.asOf': '{{date}} পর্যন্ত',

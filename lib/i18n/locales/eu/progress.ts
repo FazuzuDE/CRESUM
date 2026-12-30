@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Laneko pisua',
+  'strength.relative': 'Indar erlatiboa',
+  'strength.missing': 'Ez dago baliozko pisaketarik aurreko 7 egunetan',
+  'strength.unmatched': 'Ez dago serie konparagarririk',
+  'strength.calculation': 'Kalkulua',
   'stats.sidePeaks': 'Alde bakoitzeko gehieneko errepikapenak',
   'stats.unpairedReps': 'Serie batzuk ez dira aldeka bereizita erregistratu.',
   'wrapped.asOf': '{{date}} arte',

@@ -7,6 +7,14 @@ Reuse the live workout gesture and keep the order in the template draft.
 Move grouped equipment variants as a unit and preserve pending gym
 choices at their new exercise boundaries. Save Workout commits the draft.
 
+## 2026-12-29 — Progress relative strength (#705)
+
+The owner approved C28-05 following CSV confirmation. Compute the ratio
+on demand from confirmed external loads, exact reps and a body measurement
+at or before workout start, up to 168 hours old. Preserve gaps, the working
+weight default and existing history. Carry the original evidence through
+CRESUM CSV and History v6. Keep measurements out of the workout payload.
+
 ## 2026-12-29 — Raw V11 · Exercise library and set planner (#704)
 
 The owner approved continuing the Raw V11 builder with the exercise

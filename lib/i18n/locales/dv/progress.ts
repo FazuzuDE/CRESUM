@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'ތަމްރީނުގެ ބުރުދަން',
+  'strength.relative': 'ނިސްބަތީ ބާރު',
+  'strength.missing': 'ކުރީގެ 7 ދުވަހުގެ ސައްހަ ބުރުދަނެއް ނެތް',
+  'strength.unmatched': 'އަޅާކިޔޭ ސެޓެއް ނެތް',
+  'strength.calculation': 'ހިސާބު',
   'stats.sidePeaks': 'ކޮންމެ ފަރާތަކުގެ އެންމެ ގިނަ ރެޕްސް',
   'stats.unpairedReps': 'ބައެއް ސެޓްތައް ފަރާތްތަކަށް ވަކިވަކިން ރެކޯޑުކުރެވިފައިނުވޭ.',
   'wrapped.asOf': '{{date}} ގެ ނިޔަލަށް',

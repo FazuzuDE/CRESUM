@@ -1,3 +1,4 @@
+import { readLoadEvidence } from './load-evidence';
 import { isCardioExerciseId } from './cardio-timer';
 import {
   canonicalCsvDecimalText,
@@ -67,8 +68,9 @@ function readRow(group: Group, row: CsvRecord): boolean {
     observedRest,
     cardioMs,
     plannedRest,
+    evidence,
   ] = row.fields.slice(9);
-  if (!snapshot || !library) return false;
+  if (!snapshot || !library || (evidence && kind !== 'set')) return false;
   const escapedApostrophes = row.fields.length > cresumCsvColumns.length;
   const id = decode(snapshot, escapedApostrophes);
   const libraryId = decode(library, escapedApostrophes);
@@ -163,6 +165,20 @@ function readRow(group: Group, row: CsvRecord): boolean {
         : {}),
       ...(failure ? { performedToFailure: true } : {}),
     };
+    if (evidence) {
+      if (evidence.length > 1024) return false;
+      try {
+        const load = readLoadEvidence(
+          JSON.parse(evidence),
+          libraryId,
+          entry.weight,
+        );
+        if (!load) return false;
+        Object.assign(set, load);
+      } catch {
+        return false;
+      }
+    }
     sets.set(set.id, set);
     exercise.sets.push(set);
   } else if (kind === 'drop_segment') {

@@ -1,3 +1,8 @@
+import {
+  loadEvidence,
+  readLoadEvidence,
+  type LoadEvidence,
+} from '../load-evidence';
 import type {
   PlannedTarget,
   ProgramSlotContext,
@@ -37,6 +42,7 @@ export type CloudHistoryWorkout = {
       other_side_reps: string | null;
       completed_at_ms: number | null;
       set_type?: SetType;
+      load_evidence?: LoadEvidence;
       drop_segments?: DropSetSegment[];
       performed_to_failure?: true;
     }[];
@@ -81,6 +87,9 @@ export function encodeHistoryWorkout(
       ...(e.exerciseGroup ? { exercise_group: { ...e.exerciseGroup } } : {}),
       sets: e.sets.map((s, set_index) => ({
         set_index,
+        ...(s.loadSetup || s.csvLoadOrigin
+          ? { load_evidence: loadEvidence(s) }
+          : {}),
         set_id: s.id,
         weight: s.weight,
         reps: s.reps,
@@ -132,8 +141,16 @@ export function decodeHistoryWorkout(value: unknown): WorkoutSession {
         sets: array(e.sets).map((item, j) => {
           const s = record(item);
           if (s.set_index !== j) return invalid();
+          const evidence =
+            s.load_evidence === undefined
+              ? undefined
+              : typeof e.library_id === 'string' && typeof s.weight === 'string'
+                ? readLoadEvidence(s.load_evidence, e.library_id, s.weight)
+                : undefined;
+          if (s.load_evidence !== undefined && !evidence) return invalid();
           return {
             id: s.set_id,
+            ...evidence,
             weight: s.weight,
             reps: s.reps,
             ...(s.set_type == null ? {} : { type: s.set_type }),

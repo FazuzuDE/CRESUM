@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Радна тежина',
+  'strength.relative': 'Релативна снага',
+  'strength.missing': 'Нема важећег мерења у претходних 7 дана',
+  'strength.unmatched': 'Нема упоредиве серије',
+  'strength.calculation': 'Обрачун',
   'stats.sidePeaks': 'Максималан број понављања по страни',
   'stats.unpairedReps': 'Неке серије нису забележене одвојено за сваку страну.',
   'wrapped.asOf': 'Стање на дан {{date}}',

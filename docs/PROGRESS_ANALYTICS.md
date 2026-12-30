@@ -5,9 +5,9 @@
 Local CSV imports retain source, quantity, unit and basis on matched sets.
 Only confirmed pairs get pair metadata. The plates-only option stores the
 bar mass plus the combined plates once. A bar-inclusive total gives no
-evidence of the bar mass. Existing scalar records stay unchanged. Sync and
-CRESUM CSV export do not yet guarantee transport of this metadata. Do not
-derive a comparison from missing evidence.
+evidence of the bar mass. Existing scalar records stay unchanged. [History v6](CLOUD_SYNC.md) and the optional final CRESUM CSV column
+`load_evidence` retain the basis and source. Old CSV headers remain valid.
+Never derive a comparison from missing evidence.
 
 ## Gym V11 load evidence (#696)
 
@@ -21,8 +21,8 @@ such evidence. Workout entry does not add a CSV assumption or chart.
 ## Confirmed equal pairs
 
 The owner approved the metric and eight views on 2026-12-29 following
-[research #695](https://github.com/FazuzuDE/CRESUM/pull/695). The chart
-and device acceptance remain pending. For this scope the following rules
+[research #695](https://github.com/FazuzuDE/CRESUM/pull/695). Progress now includes the chart (#705).
+Device acceptance remains pending. For this scope the following rules
 take precedence over the earlier proposal below.
 
 - Only explicit evidence of two equal dumbbells used simultaneously
@@ -38,17 +38,22 @@ take precedence over the earlier proposal below.
   combined. The 384 kg volume never enters either numerator. A confirmed
   24 kg total gives 0.15× and 0.30× respectively. Unknown basis yields
   neither point. Missing evidence leaves a gap.
-- Before enabling comparisons, verify load provenance through edit, undo,
-  recovery, history, sync and CSV round trips, including duplicate imports.
-  Retain legacy scalar behavior. The older checks below still apply when
-  evidence of an equal pair is absent.
+- Default to the latest eligible working set's reps. Use its setup for
+  those reps across all periods. Per-hand and total entry formats of
+  equal pairs describe one physical setup. Compare known bars by bar mass.
+  Explicit bar-inclusive totals without a known bar mass form a separate
+  series. Omit independent, single and alternating loads from this version.
+- Read the latest valid measurement within 168 hours before or at the start.
+  Ties with conflicting weights yield a gap. Divide before rounding. Derive
+  the first-to-last change only when two or more points exist. Preserve
+  scalar records, personal records and recommendations.
 
 ## Relative strength research (C28-05)
 
 **Proposal for review · 2026-12-29 · [#694](https://github.com/FazuzuDE/CRESUM/issues/694).**
 The [approved research scope](COMPETITIVE_ACCEPTANCE_DEC28.md#c28-05--relative-strength-analytics)
-requires separate approval of the metric and its presentation. Nothing here
-enables a metric, changes recorded weights, or adds an input to Gym V11.
+led to the approved subset above. The original proposal below also describes
+future cases outside that subset.
 
 ### What the user can compare
 

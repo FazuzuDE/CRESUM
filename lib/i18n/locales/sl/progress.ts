@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Delovna teža',
+  'strength.relative': 'Relativna moč',
+  'strength.missing': 'Ni veljavnega tehtanja v prejšnjih 7 dneh',
+  'strength.unmatched': 'Ni primerljive serije',
+  'strength.calculation': 'Izračun',
   'stats.sidePeaks': 'Največ ponovitev na vsako stran',
   'stats.unpairedReps':
     'Nekatere serije niso bile zabeležene ločeno za vsako stran.',

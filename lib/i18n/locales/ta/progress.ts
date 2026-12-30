@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'பயிற்சி எடை',
+  'strength.relative': 'ஒப்பீட்டு வலிமை',
+  'strength.missing': 'முந்தைய 7 நாட்களில் சரியான உடல் எடை அளவீடு இல்லை',
+  'strength.unmatched': 'ஒப்பிடக்கூடிய செட் இல்லை',
+  'strength.calculation': 'கணக்கீடு',
   'stats.sidePeaks': 'ஒவ்வொரு பக்கத்திற்கும் அதிகபட்ச முறை எண்ணிக்கை',
   'stats.unpairedReps':
     'சில செட்கள் ஒவ்வொரு பக்கத்திற்கும் தனித்தனியாகப் பதிவு செய்யப்படவில்லை.',

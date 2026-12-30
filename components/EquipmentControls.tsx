@@ -60,7 +60,7 @@ function useLabels() {
   };
   return { t, mode, display, kg, entry, label, locale };
 }
-function Sheet({
+export function Sheet({
   title,
   close,
   children,

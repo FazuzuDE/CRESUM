@@ -501,6 +501,7 @@ function Stats({
               content: (
                 <>
                   <ExercisePerformance
+                    measurements={measurements.entries}
                     history={history}
                     period={period}
                     now={now}

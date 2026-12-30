@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Pwysau gwaith',
+  'strength.relative': 'Cryfder cymharol',
+  'strength.missing': 'Dim pwysiad dilys yn y 7 diwrnod blaenorol',
+  'strength.unmatched': 'Dim set gymaradwy',
+  'strength.calculation': 'Cyfrifiad',
   'stats.sidePeaks': 'Uchafswm ailadroddiadau ar bob ochr',
   'stats.unpairedReps': 'Ni chofnodwyd rhai setiau ar wahân ar gyfer pob ochr.',
   'wrapped.asOf': 'Fel o {{date}}',

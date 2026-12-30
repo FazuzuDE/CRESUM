@@ -184,3 +184,53 @@ it('round trips completed sets, drop segments and cardio with original time cont
       .sets[0].completedAt,
   ).toBe(25000);
 });
+
+it('retains the original Hevy basis and saved pair on a CRESUM round trip', async () => {
+  const workout: WorkoutSession = {
+    id: 'w',
+    templateId: 'plan',
+    name: 'Upper',
+    startedAt: 1000,
+    finishedAt: 61000,
+    restDurationSeconds: 60,
+    currentExerciseIndex: 0,
+    exercises: [
+      {
+        id: 'ex',
+        name: 'Press',
+        muscle: 'Chest',
+        libraryId: 'dumbbell-bench-press',
+        sets: [
+          {
+            id: 'p',
+            weight: '48',
+            reps: '8',
+            completedAt: 60000,
+            type: 'working',
+            loadSetup: { kind: 'pair', display: 'each' },
+            csvLoadOrigin: {
+              source: 'Hevy',
+              value: '24',
+              unit: 'kg',
+              basis: 'each',
+            },
+          },
+        ],
+      },
+    ],
+  };
+  const csv = exportWorkoutHistoryCsv([workout]);
+  expect(csv).toContain('load_evidence');
+  const preview = previewWorkoutCsv(csv, []);
+  expect(preview.issues).toEqual([]);
+  const review = csvImportReview(preview, [], new Map());
+  const [entry] = await finalizeCsvHistory(review.entries);
+  expect(entry.workout.exercises[0].sets[0]).toMatchObject({
+    ...workout.exercises[0].sets[0],
+    id: expect.stringMatching(/-s-p$/),
+  });
+  expect(volume(entry.workout)).toBe(384);
+  expect(
+    previewWorkoutCsv(csv.replace('""24""', '""48""'), []).issues.length,
+  ).toBeGreaterThan(0);
+});

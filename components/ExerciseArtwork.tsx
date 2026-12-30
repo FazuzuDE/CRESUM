@@ -8,7 +8,7 @@ import {
   DirectionalIcon as Ionicons,
 } from '@/components/LayoutDirection';
 
-import { Image, View } from 'react-native';
+import { Image, Platform, View } from 'react-native';
 import { resolveExerciseArtwork } from '@/lib/exercise-artwork';
 import {
   resolveExerciseDisplayFrame,
@@ -89,7 +89,7 @@ const useStyles = createThemedStyles((colors) => ({
     maxWidth: '100%',
   },
   artwork: {
-    direction: 'ltr',
+    ...(Platform.OS === 'web' ? {} : { direction: 'ltr' as const }),
     flexShrink: 0,
     overflow: 'hidden',
     borderRadius: radius.md,

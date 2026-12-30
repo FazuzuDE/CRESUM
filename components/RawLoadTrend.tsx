@@ -14,6 +14,58 @@ import {
   DirectionalIcon as Icon,
 } from './LayoutDirection';
 
+export function RawTrendWeeks({
+  weeks,
+  onChange,
+}: {
+  weeks: 4 | 8;
+  onChange: (weeks: 4 | 8) => void;
+}) {
+  const { t } = useLocalization();
+  const colors = useAppColors();
+  const label = (count: 4 | 8) =>
+    count === 4 ? t('muscle.four') : t('progress.eightWeeks');
+  return (
+    <View
+      style={{
+        flexDirection: 'row',
+        borderRadius: radius.sm,
+        padding: 4,
+        backgroundColor: colors.surface,
+      }}
+    >
+      {([4, 8] as const).map((count) => (
+        <Pressable
+          key={count}
+          accessibilityRole="button"
+          accessibilityState={{ selected: count === weeks }}
+          accessibilityLabel={label(count)}
+          style={{
+            flex: 1,
+            minHeight: 44,
+            alignItems: 'center',
+            justifyContent: 'center',
+            borderRadius: radius.sm,
+            backgroundColor:
+              count === weeks ? colors.separator : colors.surface,
+          }}
+          onPress={() => onChange(count)}
+        >
+          <Text
+            style={{
+              ...typography.headline,
+              textAlign: 'center',
+              color: colors.textPrimary,
+            }}
+          >
+            {label(count)}
+          </Text>
+        </Pressable>
+      ))}
+    </View>
+  );
+}
+
 export function RawLoadTrend({
   entries,
   now,
@@ -53,43 +105,7 @@ export function RawLoadTrend({
     count === 4 ? t('muscle.four') : t('progress.eightWeeks');
   return (
     <View style={{ gap: spacing.sm, paddingVertical: spacing.sm }}>
-      <View
-        style={{
-          flexDirection: 'row',
-          borderRadius: radius.sm,
-          padding: 4,
-          backgroundColor: colors.surface,
-        }}
-      >
-        {([4, 8] as const).map((count) => (
-          <Pressable
-            key={count}
-            accessibilityRole="button"
-            accessibilityState={{ selected: count === weeks }}
-            accessibilityLabel={label(count)}
-            style={{
-              flex: 1,
-              minHeight: 44,
-              alignItems: 'center',
-              justifyContent: 'center',
-              borderRadius: radius.sm,
-              backgroundColor:
-                count === weeks ? colors.separator : colors.surface,
-            }}
-            onPress={() => onChange(count)}
-          >
-            <Text
-              style={{
-                ...typography.headline,
-                textAlign: 'center',
-                color: colors.textPrimary,
-              }}
-            >
-              {label(count)}
-            </Text>
-          </Pressable>
-        ))}
-      </View>
+      <RawTrendWeeks weeks={weeks} onChange={onChange} />
       {value ? (
         <View>
           <Text

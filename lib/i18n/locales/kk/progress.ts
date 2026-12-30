@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Жұмыс салмағы',
+  'strength.relative': 'Салыстырмалы күш',
+  'strength.missing': 'Алдыңғы 7 күнде жарамды дене салмағы өлшемі жоқ',
+  'strength.unmatched': 'Салыстыруға болатын сет жоқ',
+  'strength.calculation': 'Есептеу жолы',
   'stats.sidePeaks': 'Әр жақтағы қайталаудың ең көп саны',
   'stats.unpairedReps': 'Кейбір тәсілдер әр жақ үшін бөлек жазылмаған.',
   'wrapped.asOf': '{{date}} күнгі жағдай',

@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'ورزش کا وزن',
+  'strength.relative': 'نسبتی طاقت',
+  'strength.missing': 'پچھلے 7 دنوں میں وزن کی درست پیمائش نہیں ہوئی',
+  'strength.unmatched': 'موازنہ کرنے کے لیے کوئی سیٹ نہیں',
+  'strength.calculation': 'حساب کا طریقہ',
   'stats.sidePeaks': 'ہر طرف کے لیے زیادہ سے زیادہ تکرار',
   'stats.unpairedReps': 'کچھ سیٹ ہر طرف کے لیے الگ الگ درج نہیں کیے گئے۔',
   'wrapped.asOf': '{{date}} تک',

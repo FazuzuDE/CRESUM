@@ -1,3 +1,4 @@
+import { Platform } from 'react-native';
 import { useAppColors } from '@/components/AppThemeProvider';
 import Svg, { Path } from 'react-native-svg';
 import { brand } from '@/lib/theme';
@@ -22,9 +23,13 @@ export function BrandWordmark({
       width={width}
       height={height}
       viewBox="0 0 182 24"
-      accessible
-      accessibilityRole="image"
-      accessibilityLabel="CRESUM"
+      {...(Platform.OS === 'web'
+        ? { role: 'img' as const, 'aria-label': 'CRESUM' }
+        : {
+            accessible: true,
+            accessibilityRole: 'image' as const,
+            accessibilityLabel: 'CRESUM',
+          })}
     >
       <Path
         d={brandWordmarkPath}

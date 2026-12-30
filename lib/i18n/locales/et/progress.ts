@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'Tööraskus',
+  'strength.relative': 'Suhteline jõud',
+  'strength.missing': 'Eelneva 7 päeva jooksul pole sobivat kaalumist',
+  'strength.unmatched': 'Võrreldav seeria puudub',
+  'strength.calculation': 'Arvutus',
   'stats.sidePeaks': 'Maksimaalne korduste arv kummalgi poolel',
   'stats.unpairedReps': 'Mõned seeriad pole poolte kaupa eraldi salvestatud.',
   'wrapped.asOf': 'Seisuga {{date}}',

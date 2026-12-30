@@ -1,4 +1,9 @@
 export default {
+  'strength.working': 'अभ्यासको वजन',
+  'strength.relative': 'सापेक्ष शक्ति',
+  'strength.missing': 'अघिल्ला ७ दिनमा शरीरको तौलको मान्य मापन छैन',
+  'strength.unmatched': 'तुलना गर्न मिल्ने सेट छैन',
+  'strength.calculation': 'गणना',
   'stats.sidePeaks': 'प्रत्येक तर्फको अधिकतम दोहोर्‍याइ',
   'stats.unpairedReps': 'केही सेट प्रत्येक तर्फका लागि छुट्टाछुट्टै अभिलेख गरिएका छैनन्।',
   'wrapped.asOf': '{{date}} सम्म',
