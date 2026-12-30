@@ -148,7 +148,12 @@ export default {
   'workout.cardioPrevious': 'Тамрини қаблӣ',
   'workout.startFromPlan': 'Оғоз аз рӯи нақша',
   'workout.emptyStart': 'Тамрини холӣ',
-  'workout.savedTemplates': 'Шаблонҳои захирашуда',
+  'workout.savedTemplates': 'Машқҳои захирашуда',
+  'workout.oneOff': 'Машқи якдафъаина',
+  'workout.confirmStart': 'Ҳа, оғоз мекунем',
+  'workout.photo': 'Акс',
+  'workout.poster': 'Плакат',
+  'workout.compact': 'Паймон',
   'workout.startHint': 'Нақшаеро интихоб кунед ё аз сифр оғоз кунед',
   'picker.hint':
     'Барои иваз кардани қимати интихобшуда ба боло ё поён лағжонед',

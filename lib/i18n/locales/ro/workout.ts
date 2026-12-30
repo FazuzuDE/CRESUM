@@ -150,7 +150,12 @@ export default {
   'workout.cardioPrevious': 'Sesiunea anterioară',
   'workout.startFromPlan': 'Începe după un plan',
   'workout.emptyStart': 'Antrenament fără exerciții',
-  'workout.savedTemplates': 'Șabloane salvate',
+  'workout.savedTemplates': 'Antrenamente salvate',
+  'workout.oneOff': 'Antrenament unic',
+  'workout.confirmStart': 'Da, începem',
+  'workout.photo': 'Fotografie',
+  'workout.poster': 'Afiș',
+  'workout.compact': 'Restrâns',
   'workout.startHint': 'Alege un plan sau începe de la zero',
   'picker.hint':
     'Glisează în sus sau în jos pentru a schimba valoarea selectată',

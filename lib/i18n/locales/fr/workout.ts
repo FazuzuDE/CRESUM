@@ -151,7 +151,12 @@ export default {
   'workout.cardioPrevious': 'Séance précédente',
   'workout.startFromPlan': 'Démarrer selon le plan',
   'workout.emptyStart': 'Séance vide',
-  'workout.savedTemplates': 'Modèles enregistrés',
+  'workout.savedTemplates': 'Entraînements enregistrés',
+  'workout.oneOff': 'Séance ponctuelle',
+  'workout.confirmStart': 'Oui, commencer',
+  'workout.photo': 'Photo',
+  'workout.poster': 'Affiche',
+  'workout.compact': 'Compact',
   'workout.startHint': 'Choisissez un plan ou partez de zéro',
   'picker.hint':
     'Balayez vers le haut ou le bas pour modifier la valeur sélectionnée',

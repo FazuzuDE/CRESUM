@@ -149,7 +149,12 @@ export default {
   'workout.cardioPrevious': 'წინა ვარჯიში',
   'workout.startFromPlan': 'გეგმით დაწყება',
   'workout.emptyStart': 'ცარიელი ვარჯიში',
-  'workout.savedTemplates': 'შენახული შაბლონები',
+  'workout.savedTemplates': 'შენახული ვარჯიშები',
+  'workout.oneOff': 'ერთჯერადი ვარჯიში',
+  'workout.confirmStart': 'დიახ, დავიწყოთ',
+  'workout.photo': 'ფოტო',
+  'workout.poster': 'პოსტერი',
+  'workout.compact': 'კომპაქტური',
   'workout.startHint': 'აირჩიეთ გეგმა ან დაიწყეთ ნულიდან',
   'picker.hint':
     'არჩეული მნიშვნელობის შესაცვლელად გადაუსვით თითი ზემოთ ან ქვემოთ',

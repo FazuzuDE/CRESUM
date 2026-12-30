@@ -152,7 +152,12 @@ export default {
   'workout.cardioPrevious': 'Letzte Einheit',
   'workout.startFromPlan': 'Nach Plan starten',
   'workout.emptyStart': 'Leeres Training',
-  'workout.savedTemplates': 'Gespeicherte Vorlagen',
+  'workout.savedTemplates': 'Gespeicherte Trainings',
+  'workout.oneOff': 'Einmaliges Training',
+  'workout.confirmStart': 'Ja, starten',
+  'workout.photo': 'Foto',
+  'workout.poster': 'Poster',
+  'workout.compact': 'Kompakt',
   'workout.startHint': 'Wähle einen Plan oder starte ohne Vorlage',
   'picker.hint':
     'Nach oben oder unten wischen, um den ausgewählten Wert zu ändern',
