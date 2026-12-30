@@ -1,5 +1,14 @@
 # CRESUM Decision Log
 
+## 2026-12-30 — Split Gym navigation and unify green actions (#712)
+
+The owner clarified that Set Plan is the directory for gym-specific
+settings. #710 provided a one-off composition at that location. Retain
+that builder under One-off Workout. Route saved workout creation through
+the shared editor and leave active training independent. Reuse the
+approved plate ruler instead of introducing a second step calculator.
+Saved workout launch requires explicit confirmation.
+
 ## 2026-12-30 — Raw Gym route parity (#710)
 
 The owner reproduced the old Gym path on 0.7.09. The previous changes

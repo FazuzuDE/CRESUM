@@ -4,7 +4,7 @@ import {
   removeCompositionRow,
 } from '@/lib/template-composition';
 import { PreWorkoutPlan } from './PreWorkoutPlan';
-import { useNextGym } from './ExerciseGym';
+import { ExerciseGyms, useNextGym, NextGymPicker } from './ExerciseGym';
 import { TemplateFields, TemplateDetails } from './TemplateDetails';
 import { SlotEditor } from './WorkoutSlots';
 import { slotLabel } from '@/lib/i18n/slot-label';
@@ -37,7 +37,7 @@ import type {
   WorkoutSession,
 } from '@/lib/workout-model';
 import { applyEquipmentGroupDraft } from '@/lib/exercise-groups';
-import { useRef, useState } from 'react';
+import { useContext, useRef, useState } from 'react';
 import { ExerciseEquipmentRow } from './ExerciseEquipmentRow';
 import { ExerciseEquipmentSheet } from './ExerciseEquipmentSheet';
 import { TechniqueArtwork } from './TechniqueArtwork';
@@ -72,6 +72,7 @@ import { formatEntryNumber } from '@/lib/i18n/format';
 import type { MessageKey } from '@/lib/i18n/messages';
 
 type Props = {
+  composeFirst?: boolean;
   history?: readonly WorkoutSession[];
   mode: 'create' | 'edit';
   template?: WorkoutTemplate;
@@ -91,7 +92,48 @@ type Configuration = {
   plannedSets?: PlannedSet[];
 };
 
-export function TemplateEditor({
+export function TemplateEditor(props: Props) {
+  const controls = useContext(ExerciseGyms);
+  const raw = useAppTheme().palette === 'raw';
+  const [picked, pick] = useState<string | null | undefined>(
+    props.template?.gymId,
+  );
+  if (!controls || !raw) return <EditorBody {...props} />;
+  const profiles = controls.value?.profiles ?? [];
+  const selectedId =
+    picked === undefined
+      ? controls.value?.selectedId
+      : profiles.find((g) => g.id === picked)?.id;
+  return (
+    <ExerciseGyms.Provider
+      value={{
+        ...controls,
+        value: { profiles, selectedId },
+        change: async (change) => {
+          if ('select' in change) {
+            if (change.select && !profiles.some((g) => g.id === change.select))
+              return false;
+            pick(change.select ?? null);
+            return true;
+          }
+          const ok = await controls.change(change);
+          if (ok && 'create' in change) pick(undefined);
+          return ok;
+        },
+      }}
+    >
+      <EditorBody
+        {...props}
+        onSave={(draft) =>
+          props.onSave({ ...draft, gymId: selectedId ?? null })
+        }
+      />
+    </ExerciseGyms.Provider>
+  );
+}
+
+function EditorBody({
+  composeFirst = false,
   history,
   mode,
   template,
@@ -342,7 +384,7 @@ export function TemplateEditor({
     }
     setError('');
     setStep(
-      draft.exerciseIds.length || draft.slots?.length
+      (raw && composeFirst) || draft.exerciseIds.length || draft.slots?.length
         ? 'composition'
         : 'library',
     );
@@ -439,7 +481,11 @@ export function TemplateEditor({
     }));
     setConfiguration(undefined);
     setError('');
-    setStep(raw && !configuration.editing ? 'library' : 'composition');
+    setStep(
+      raw && !composeFirst && !configuration.editing
+        ? 'library'
+        : 'composition',
+    );
   };
   const goBack = () => {
     setError('');
@@ -447,7 +493,7 @@ export function TemplateEditor({
       setStep(configuration?.editing ? 'composition' : 'library');
     else if (step === 'library')
       setStep(
-        draft.exerciseIds.length || draft.slots?.length
+        (raw && composeFirst) || draft.exerciseIds.length || draft.slots?.length
           ? 'composition'
           : 'name',
       );
@@ -540,12 +586,19 @@ export function TemplateEditor({
             }));
             setConfiguration(undefined);
             setError('');
-            setStep(configuration.editing ? 'composition' : 'library');
+            setStep(
+              configuration.editing || composeFirst ? 'composition' : 'library',
+            );
           },
         }}
       />
     ) : null;
-  const details = { name: draft.name, coverId: draft.coverId, photo };
+  const details = {
+    coverStyle: draft.coverStyle,
+    name: draft.name,
+    coverId: draft.coverId,
+    photo,
+  };
   const detailsPage = detailsOpen ? (
     <TemplateDetails
       initial={details}
@@ -556,6 +609,7 @@ export function TemplateEditor({
           ...current,
           name: next.name,
           coverId: next.coverId,
+          coverStyle: next.coverStyle,
         }));
         setPhoto(next.photo);
         setError('');
@@ -591,6 +645,7 @@ export function TemplateEditor({
                     ...current,
                     name: next.name,
                     coverId: next.coverId,
+                    coverStyle: next.coverStyle,
                   }));
                   setPhoto(next.photo);
                   setError('');
@@ -732,7 +787,9 @@ export function TemplateEditor({
                 setConfiguration(undefined);
                 setError('');
                 setStep(
-                  raw && !configuration.editing ? 'library' : 'composition',
+                  raw && !composeFirst && !configuration.editing
+                    ? 'library'
+                    : 'composition',
                 );
                 return true;
               } catch {
@@ -1158,7 +1215,10 @@ export function TemplateEditor({
       <TemplateComposition
         draft={draft}
         photo={photo}
-        gym={gymLink}
+        gym={
+          gymLink ??
+          (detailsOpen ? null : <NextGymPicker disabled={disabled} />)
+        }
         saving={saving}
         disabled={
           disabled || step !== 'composition' || detailsOpen || !!editingSlot

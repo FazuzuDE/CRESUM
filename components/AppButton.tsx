@@ -13,10 +13,11 @@ import { useBackSwipeAction } from './BackSwipe';
 import type { ComponentProps } from 'react';
 import { View } from 'react-native';
 
-import { spacing, typography } from '@/lib/theme';
+import { approvedGreen, rawColors, spacing, typography } from '@/lib/theme';
 
 export function AppButton({
   title,
+  startAction = false,
   forward = false,
   confirmMark = false,
   prominent = false,
@@ -45,6 +46,7 @@ export function AppButton({
   swipeBack = false,
 }: {
   title: string;
+  startAction?: boolean;
   forward?: boolean;
   confirmMark?: boolean;
   prominent?: boolean;
@@ -136,6 +138,7 @@ export function AppButton({
         choice && compactChoice && s.compactChoice,
         choice && (selected || highlighted) && s.highlighted,
         presentation === 'text' && s.textAction,
+        startAction && { backgroundColor: approvedGreen },
         (pressed || (disabled && dimWhenDisabled)) && s.dim,
       ]}
     >
@@ -177,6 +180,7 @@ export function AppButton({
             neutralText && s.secondaryText,
             disabled && mutedDisabledText && s.mutedText,
             wordmark && s.wordmark,
+            startAction && { color: rawColors.background },
           ]}
         >
           {title}

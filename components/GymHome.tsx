@@ -1,0 +1,344 @@
+import { useContext, useState } from 'react';
+import { View, Pressable, useWindowDimensions } from 'react-native';
+import type { WorkoutSession, WorkoutTemplate } from '@/lib/workout-model';
+import type { WorkoutStore } from '@/lib/workout-store';
+import { isBuiltInTemplate } from '@/lib/workout-templates';
+import { findExercise } from '@/lib/exercise-library';
+import { templateDetails } from '@/lib/home-dashboard';
+import { catalogLabel, exerciseMuscleLabel } from '@/lib/i18n/catalog';
+import {
+  approvedGreen,
+  rawColors,
+  spacing,
+  radius,
+  typography,
+} from '@/lib/theme';
+import { useLocalization } from './LocalizationProvider';
+import {
+  LocalizedText as Text,
+  DirectionalIcon as Icon,
+} from './LayoutDirection';
+import { useRawFace, RawWordmark } from './RawPerformance';
+import { createThemedStyles, useAppTheme } from './AppThemeProvider';
+import { AppScrollView } from './AppScrollView';
+import { AppButton } from './AppButton';
+import { ExerciseGyms } from './ExerciseGym';
+import { GymPicker } from './GymPicker';
+import { GymProfilePage } from './GymProfilePage';
+import { PlanLauncher, type StartPrepared } from './PreWorkoutPlan';
+import { TemplateEditor } from './TemplateEditor';
+import { Confirmation } from './Confirmation';
+import { CoverThumbnail, WorkoutCover } from './WorkoutCover';
+
+export type GymTemplates = Pick<
+  WorkoutStore,
+  'createTemplate' | 'updateTemplate'
+>;
+type Props = {
+  actions?: GymTemplates;
+  busy: boolean;
+  templates: readonly WorkoutTemplate[];
+  history: WorkoutSession[];
+  exerciseRestSeconds?: Readonly<Record<string, number>>;
+  onStartTemplate?: (template: WorkoutTemplate) => void;
+  onStartPlan?: () => void;
+  onStartEmpty?: () => void;
+  onStartPrepared?: StartPrepared;
+};
+
+export function GymHome({
+  actions,
+  busy,
+  templates,
+  history,
+  onStartTemplate,
+  onStartPlan,
+  onStartEmpty,
+  onStartPrepared,
+  exerciseRestSeconds,
+}: Props) {
+  const { t, locale } = useLocalization(),
+    s = useStyles(),
+    raw = useAppTheme().palette === 'raw',
+    face = useRawFace(raw);
+  const { width, fontScale } = useWindowDimensions();
+  const controls = useContext(ExerciseGyms);
+  const [plans, open] = useState(false);
+  const [editing, edit] = useState<{ template?: WorkoutTemplate }>();
+  const [review, ask] = useState<string>();
+  const saved = [
+    ...templates.filter((x) => !isBuiltInTemplate(x.id)).reverse(),
+    ...templates.filter((x) => isBuiltInTemplate(x.id)),
+  ];
+  const name = (item: WorkoutTemplate) =>
+    isBuiltInTemplate(item.id)
+      ? catalogLabel(locale, 'template', item.id, item.name)
+      : item.name;
+  const selected = saved.find((item) => item.id === review);
+  const gym = controls?.value?.profiles.find(
+    (g) =>
+      g.id ===
+      (selected?.gymId === undefined
+        ? controls.value?.selectedId
+        : selected.gymId),
+  );
+  const summary = (item: WorkoutTemplate) => {
+    const d = templateDetails(item);
+    return [
+      t('editor.exercises', { count: d.stationCount ?? d.availableCount }),
+      t('editor.setCount', { count: d.plannedSetCount }),
+    ].join(' · ');
+  };
+  if (plans && controls)
+    return (
+      <GymProfilePage
+        {...controls}
+        directory
+        onClose={() => open(false)}
+        extra={
+          raw && onStartPrepared ? (
+            <PlanLauncher
+              start={onStartPrepared}
+              history={history}
+              busy={busy}
+              exerciseRestSeconds={exerciseRestSeconds}
+              onClose={() => open(false)}
+            />
+          ) : null
+        }
+      />
+    );
+  if (editing && actions) {
+    const item = editing.template;
+    const update = item && !isBuiltInTemplate(item.id);
+    return (
+      <AppScrollView
+        branded
+        dockAware
+        keyboardShouldPersistTaps="handled"
+        contentContainerStyle={s.body}
+      >
+        <TemplateEditor
+          mode={update ? 'edit' : 'create'}
+          template={item}
+          history={history}
+          busy={busy}
+          composeFirst
+          onCancel={() => edit(undefined)}
+          onSave={async (draft) => {
+            const result = await (update
+              ? actions.updateTemplate(item.id, draft)
+              : actions.createTemplate(draft));
+            if (result.ok) edit(undefined);
+            return result;
+          }}
+        />
+      </AppScrollView>
+    );
+  }
+  const narrow = width / fontScale < 362;
+  return (
+    <AppScrollView
+      branded
+      dockAware
+      hideScrollReturn
+      contentContainerStyle={s.body}
+    >
+      {controls ? (
+        <View style={s.line}>
+          {raw ? <RawWordmark /> : null}
+          <View style={{ flex: 1 }}>
+            <GymPicker controls={controls} compact={raw} disabled={busy} />
+          </View>
+        </View>
+      ) : null}
+      <View style={s.line}>
+        <Text accessibilityRole="header" style={[s.title, face]}>
+          {raw ? t('raw.gym') : t('nav.workout')}
+        </Text>
+        <Text style={[s.hint, { flexShrink: 1 }]}>{t('workout.noActive')}</Text>
+      </View>
+      {actions ? (
+        <AppButton
+          title={t('editor.create')}
+          icon="add"
+          disabled={busy}
+          onPress={() => edit({})}
+        />
+      ) : null}
+      {controls ? (
+        <View style={s.panel}>
+          <AppButton
+            title={t('setPlan.title')}
+            icon="options-outline"
+            detail={[t('gym.title'), t('gym.setup')].join(' · ')}
+            presentation="settings"
+            disabled={busy}
+            onPress={() => open(true)}
+          />
+        </View>
+      ) : null}
+      <View
+        style={{ flexDirection: narrow ? 'column' : 'row', gap: spacing.xs }}
+      >
+        {onStartPlan ? (
+          <View style={{ flex: narrow ? undefined : 1 }}>
+            <AppButton
+              title={t('workout.startFromPlan')}
+              secondary
+              disabled={busy}
+              onPress={onStartPlan}
+            />
+          </View>
+        ) : null}
+        {onStartEmpty ? (
+          <View style={{ flex: narrow ? undefined : 1 }}>
+            <AppButton
+              title={t('workout.emptyStart')}
+              secondary
+              disabled={busy}
+              onPress={onStartEmpty}
+            />
+          </View>
+        ) : null}
+      </View>
+      <View style={s.line}>
+        <Text
+          accessibilityRole="header"
+          style={[s.heading, face, { flexShrink: 1 }]}
+        >
+          {t('workout.savedTemplates')}
+        </Text>
+        <Text style={s.hint}>{saved.length}</Text>
+      </View>
+      {!saved.length ? (
+        <Text style={s.hint}>{t('templates.empty')}</Text>
+      ) : null}
+      {saved.map((item) => {
+        const muscles = [
+          ...new Set(
+            item.exerciseIds.flatMap(
+              (id) => findExercise(id)?.primaryMuscles ?? [],
+            ),
+          ),
+        ];
+        return (
+          <View style={[s.line, s.card]} key={item.id}>
+            <Pressable
+              accessibilityRole="button"
+              disabled={busy || !actions}
+              accessibilityHint={t(
+                isBuiltInTemplate(item.id)
+                  ? 'templates.customize'
+                  : 'editor.edit',
+              )}
+              style={[s.line, { flex: 1 }]}
+              onPress={() => edit({ template: item })}
+            >
+              <CoverThumbnail coverId={item.coverId} />
+              <View style={{ flex: 1, gap: spacing.xxs }}>
+                <Text style={[s.name, face]} numberOfLines={2}>
+                  {name(item)}
+                </Text>
+                <Text style={s.hint}>{summary(item)}</Text>
+                {muscles.length ? (
+                  <Text numberOfLines={2} style={s.hint}>
+                    {muscles
+                      .slice(0, 3)
+                      .map((id) => exerciseMuscleLabel(locale, id))
+                      .join(' · ')}
+                    {muscles.length > 3 ? ' +' + (muscles.length - 3) : ''}
+                  </Text>
+                ) : null}
+              </View>
+            </Pressable>
+            {onStartTemplate ? (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={t('templates.startNamed', {
+                  name: name(item),
+                })}
+                disabled={busy}
+                style={s.play}
+                onPress={() => ask(item.id)}
+              >
+                <Icon name="play" color={rawColors.background} size={22} />
+              </Pressable>
+            ) : null}
+          </View>
+        );
+      })}
+      {selected ? (
+        <Confirmation
+          visible
+          title={t('templates.start') + '?'}
+          message={gym?.name ?? t('gym.none')}
+          review={
+            <View style={{ gap: spacing.xs }}>
+              <WorkoutCover
+                coverId={selected.coverId}
+                style={{ width: '100%', height: 128, borderRadius: radius.md }}
+              />
+              <Text style={[s.heading, face]}>{name(selected)}</Text>
+              <Text style={s.hint}>{summary(selected)}</Text>
+              <Text style={s.hint}>
+                {selected.exerciseIds
+                  .map((id) =>
+                    catalogLabel(
+                      locale,
+                      'exercise',
+                      id,
+                      findExercise(id)?.name ?? t('editor.unavailable'),
+                    ),
+                  )
+                  .join(' · ')}
+              </Text>
+            </View>
+          }
+          startAction
+          confirmLabel={t('workout.confirmStart')}
+          cancelLabel={t('common.cancel')}
+          busy={busy}
+          onCancel={() => ask(undefined)}
+          onConfirm={() => {
+            if (!busy) {
+              ask(undefined);
+              onStartTemplate?.(selected);
+            }
+          }}
+        />
+      ) : null}
+    </AppScrollView>
+  );
+}
+const useStyles = createThemedStyles((c) => ({
+  body: {
+    paddingHorizontal: spacing.md,
+    gap: spacing.sm,
+    paddingBottom: spacing.xl,
+  },
+  title: { ...typography.largeTitle, color: c.textPrimary, flexShrink: 1 },
+  heading: { ...typography.title2, color: c.textPrimary },
+  name: { ...typography.title3, color: c.textPrimary },
+  hint: { ...typography.footnote, color: c.textSecondary },
+  line: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: spacing.sm,
+  },
+  panel: { borderRadius: radius.md, overflow: 'hidden' },
+  card: {
+    borderBottomWidth: 1,
+    borderBottomColor: c.separator,
+    paddingBottom: spacing.sm,
+  },
+  play: {
+    alignItems: 'center',
+    justifyContent: 'center',
+    width: 44,
+    height: 44,
+    borderRadius: radius.pill,
+    backgroundColor: approvedGreen,
+  },
+}));

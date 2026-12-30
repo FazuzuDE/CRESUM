@@ -128,7 +128,13 @@ export function CoverThumbnail({ coverId }: { coverId?: string }) {
   );
 }
 
+type HeaderLayout = {
+  layout?: import('@/lib/workout-model').WorkoutTemplate['coverStyle'];
+  title?: string;
+};
 export function EditableCover({
+  layout,
+  title,
   value,
   preview,
   onPress,
@@ -146,7 +152,7 @@ export function EditableCover({
   expanded?: boolean;
   testID?: string;
   compact?: boolean;
-}) {
+} & HeaderLayout) {
   const c = useAppColors();
   return (
     <LiquidPressable
@@ -159,7 +165,7 @@ export function EditableCover({
       corner={radius.md}
       style={{
         width: '100%',
-        height: compact ? 128 : 196,
+        height: layout === 'compact' ? 80 : compact ? 128 : 196,
         borderRadius: radius.md,
         overflow: 'hidden',
         alignItems: 'flex-end',
@@ -169,8 +175,38 @@ export function EditableCover({
       <WorkoutCover
         coverId={value}
         preview={preview}
-        style={{ width: '100%', height: '100%', position: 'absolute' }}
+        style={{
+          width: layout === 'compact' ? 80 : '100%',
+          height: '100%',
+          position: 'absolute',
+          start: 0,
+          borderRadius: radius.md,
+        }}
       />
+      {layout && layout !== 'photo' ? (
+        <View
+          pointerEvents="none"
+          style={{
+            position: 'absolute',
+            start: layout === 'compact' ? 80 : 0,
+            end: 0,
+            bottom: 0,
+            minHeight: layout === 'compact' ? 80 : 52,
+            justifyContent: 'center',
+            paddingStart: spacing.sm,
+            paddingEnd: 56,
+            backgroundColor: layout === 'poster' ? c.scrim : undefined,
+          }}
+        >
+          <Text
+            accessibilityRole="header"
+            numberOfLines={2}
+            style={{ ...typography.title2, color: c.textPrimary }}
+          >
+            {title}
+          </Text>
+        </View>
+      ) : null}
       <View
         pointerEvents="none"
         style={{
@@ -213,7 +249,22 @@ export function EditableCover({
   );
 }
 
+export async function pickLocalPhoto() {
+  type Picker = typeof import('expo-image-picker');
+  // eslint-disable-next-line @typescript-eslint/no-require-imports -- Load only on an explicit library request.
+  const picker = require('expo-image-picker') as Picker;
+  const result = await picker.launchImageLibraryAsync({
+    mediaTypes: ['images'],
+    allowsEditing: true,
+    aspect: [1, 1],
+    quality: 0.82,
+    exif: false,
+  });
+  return result.canceled ? undefined : result.assets[0].uri;
+}
 export function CoverPicker({
+  layout,
+  title,
   hero = false,
   value,
   preview,
@@ -225,7 +276,7 @@ export function CoverPicker({
   hero?: boolean;
   onChange: (value?: string, preview?: string) => void;
   disabled: boolean;
-}) {
+} & HeaderLayout) {
   const { t } = useLocalization();
   const colors = useAppColors();
   const [loading, setLoading] = useState(false);
@@ -235,18 +286,9 @@ export function CoverPicker({
     setLoading(true);
     setError(false);
     try {
-      type Picker = typeof import('expo-image-picker');
-      // eslint-disable-next-line @typescript-eslint/no-require-imports -- Load only on an explicit library request.
-      const picker = require('expo-image-picker') as Picker;
-      const result = await picker.launchImageLibraryAsync({
-        mediaTypes: ['images'],
-        allowsEditing: true,
-        aspect: [1, 1],
-        quality: 0.82,
-        exif: false,
-      });
-      if (!result.canceled) {
-        onChange(undefined, result.assets[0].uri);
+      const photo = await pickLocalPhoto();
+      if (photo) {
+        onChange(undefined, photo);
         if (hero) setOpen(false);
       }
     } catch {
@@ -328,6 +370,8 @@ export function CoverPicker({
       <>
         <EditableCover
           testID="template-cover-picker"
+          layout={layout}
+          title={title}
           value={value}
           preview={preview}
           disabled={disabled || loading}

@@ -2294,6 +2294,11 @@ function AppContent({
                   )}
                   history={data.history}
                   templates={visibleTemplates}
+                  templateActions={{
+                    createTemplate: (draft) => store.createTemplate(draft),
+                    updateTemplate: (id, draft) =>
+                      store.updateTemplate(id, draft),
+                  }}
                   onStartTemplate={startTemplate}
                   onStartPlan={() => {
                     if (assignment) {

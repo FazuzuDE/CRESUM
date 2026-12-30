@@ -1,5 +1,6 @@
 import { useContext, useRef, useState } from 'react';
 import { View } from 'react-native';
+import { SegmentedControl } from './SegmentedControl';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { editGyms, type GymChange, type GymProfiles } from '@/lib/gym-profiles';
 import { createWorkoutSnapshotId } from '@/lib/workout-snapshot-id';
@@ -18,7 +19,12 @@ import { ScreenModal } from './ScreenModal';
 import { CoverPicker } from './WorkoutCover';
 import { ExerciseGyms, NextGymPicker } from './ExerciseGym';
 
-type Details = { name: string; coverId?: string; photo?: string };
+type Details = {
+  coverStyle?: import('@/lib/workout-model').WorkoutTemplate['coverStyle'];
+  name: string;
+  coverId?: string;
+  photo?: string;
+};
 
 export function TemplateFields({
   value,
@@ -37,10 +43,22 @@ export function TemplateFields({
     <>
       <CoverPicker
         hero
+        layout={value.coverStyle}
+        title={value.name || t('editor.name')}
         disabled={disabled}
         value={value.coverId}
         preview={value.photo}
         onChange={(coverId, photo) => change({ ...value, coverId, photo })}
+      />
+      <SegmentedControl
+        disabled={disabled}
+        value={value.coverStyle ?? 'photo'}
+        options={[
+          { value: 'photo', label: t('workout.photo') },
+          { value: 'poster', label: t('workout.poster') },
+          { value: 'compact', label: t('workout.compact') },
+        ]}
+        onChange={(coverStyle) => change({ ...value, coverStyle })}
       />
       <View style={{ gap: spacing.xs }}>
         <Text style={{ ...typography.footnote, color: c.textSecondary }}>

@@ -15,18 +15,14 @@ import { gymHistorySet, type GymHistoryMode } from '@/lib/gym-history';
 import { LiquidPressable } from '@/components/LiquidFeedback';
 import { SlideConfirm } from './SlideConfirm';
 import { gymStep, gymPlates, gymSetting } from '@/lib/gym-profiles';
-import { NextGymPicker } from './ExerciseGym';
+import { GymHome, type GymTemplates } from './GymHome';
 import { createWorkoutSnapshotId } from '@/lib/workout-snapshot-id';
-import {
-  PlanLauncher,
-  PreWorkoutPlan,
-  type StartPrepared,
-} from './PreWorkoutPlan';
+import { PreWorkoutPlan, type StartPrepared } from './PreWorkoutPlan';
 import { WeightStepControls } from './WeightStepControls';
 import { PlateChainSheet } from './PlateChainSheet';
 import { adjacentLevel, type WeightStep } from '@/lib/plate-chain';
 import { duration } from '@/lib/workout-time';
-import { CoverThumbnail, CoverPicker, storePhoto } from './WorkoutCover';
+import { CoverPicker, storePhoto } from './WorkoutCover';
 import { RawSetPlan } from './RawSetPlan';
 import { useRawFace } from './RawPerformance';
 
@@ -192,6 +188,7 @@ export function Workout({
   removeExercises,
   replaceExercise,
   templates = [],
+  templateActions,
   onStartTemplate,
   onStartPlan,
   onStartEmpty,
@@ -234,6 +231,7 @@ export function Workout({
   discard?: () => void;
   busy: boolean;
   templates?: readonly WorkoutTemplate[];
+  templateActions?: GymTemplates;
   onStartTemplate?: (template: WorkoutTemplate) => void;
   onStartPlan?: () => void;
   onStartEmpty?: () => void;
@@ -420,92 +418,19 @@ export function Workout({
     setListEdit(undefined);
   if (!session)
     return (
-      <AppScrollView branded dockAware contentContainerStyle={s.content}>
-        <Text accessibilityRole="header" style={s.title}>
-          {t('nav.workout')}
-        </Text>
-        <View style={s.workoutEmpty}>
-          <View style={s.workoutEmptyIcon}>
-            <Ionicons
-              name="barbell-outline"
-              color={colors.primary}
-              size={40}
-              accessible={false}
-            />
-          </View>
-          <Text style={[s.heading, s.centerCopy]}>{t('workout.noActive')}</Text>
-          <Text style={[s.sub, s.centerCopy]}>
-            {onStartEmpty
-              ? t('workout.startHint')
-              : t('workout.chooseTemplate')}
-          </Text>
-        </View>
-        <View style={s.startActions}>
-          {onStartPlan ? (
-            <AppButton
-              title={t('workout.startFromPlan')}
-              disabled={busy}
-              onPress={onStartPlan}
-            />
-          ) : null}
-          {raw && onStartPrepared ? (
-            <PlanLauncher
-              exerciseRestSeconds={exerciseRestSeconds}
-              start={onStartPrepared}
-              history={history}
-              busy={busy}
-            />
-          ) : null}
-          {raw && onStartEmpty ? <NextGymPicker disabled={busy} /> : null}
-          {onStartEmpty ? (
-            <AppButton
-              title={t('workout.emptyStart')}
-              outlined
-              disabled={busy}
-              onPress={onStartEmpty}
-            />
-          ) : null}
-        </View>
-        {templates.length && onStartTemplate ? (
-          <View style={s.startActions}>
-            <Text accessibilityRole="header" style={s.heading}>
-              {t('workout.savedTemplates')}
-            </Text>
-            {templates.map((template) => (
-              <View
-                style={[
-                  s.templateRow,
-                  template.coverId
-                    ? {
-                        flexDirection: 'row',
-                        alignItems: 'center',
-                        gap: spacing.sm,
-                      }
-                    : undefined,
-                ]}
-                key={template.id}
-              >
-                {template.coverId ? (
-                  <CoverThumbnail coverId={template.coverId} />
-                ) : null}
-                <View style={{ flex: 1 }}>
-                  <AppButton
-                    title={catalogLabel(
-                      locale,
-                      'template',
-                      template.id,
-                      template.name,
-                    )}
-                    presentation="settings"
-                    onPress={() => onStartTemplate(template)}
-                    disabled={busy}
-                  />
-                </View>
-              </View>
-            ))}
-          </View>
-        ) : null}
-      </AppScrollView>
+      <GymHome
+        {...{
+          busy,
+          history,
+          templates,
+          onStartEmpty,
+          onStartPlan,
+          onStartPrepared,
+          onStartTemplate,
+          exerciseRestSeconds,
+        }}
+        actions={templateActions}
+      />
     );
   const gymDetails = (libraryId: string) => {
     const gym = session.gym;

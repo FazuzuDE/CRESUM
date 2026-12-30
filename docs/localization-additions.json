@@ -15810,5 +15810,269 @@
     "context": "StringLiteral/PropertyAssignment:accessibilityLabel/ObjectLiteralExpression/ConditionalExpression/ParenthesizedExpression",
     "kind": "brand",
     "reason": "The accessible name of the CRESUM logo stays the same on web and native."
+  },
+  {
+    "file": "components/ExerciseGym.tsx",
+    "line": 959,
+    "text": "stack.save",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Workout and gym route identifier, localized message key or layout choice. Display text uses the locale dictionary."
+  },
+  {
+    "file": "components/ExerciseGym.tsx",
+    "line": 959,
+    "text": "common.done",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Workout and gym route identifier, localized message key or layout choice. Display text uses the locale dictionary."
+  },
+  {
+    "file": "components/GymHome.tsx",
+    "line": 121,
+    "text": "edit",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:mode/JsxAttributes",
+    "kind": "internal",
+    "reason": "Workout and gym route identifier, localized message key or layout choice. Display text uses the locale dictionary."
+  },
+  {
+    "file": "components/GymHome.tsx",
+    "line": 121,
+    "text": "create",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:mode/JsxAttributes",
+    "kind": "internal",
+    "reason": "Workout and gym route identifier, localized message key or layout choice. Display text uses the locale dictionary."
+  },
+  {
+    "file": "components/GymHome.tsx",
+    "line": 181,
+    "text": "column",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:flexDirection/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Workout and gym route identifier, localized message key or layout choice. Display text uses the locale dictionary."
+  },
+  {
+    "file": "components/GymHome.tsx",
+    "line": 181,
+    "text": "row",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:flexDirection/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Workout and gym route identifier, localized message key or layout choice. Display text uses the locale dictionary."
+  },
+  {
+    "file": "components/GymHome.tsx",
+    "line": 231,
+    "text": "templates.customize",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityHint",
+    "kind": "internal",
+    "reason": "Workout and gym route identifier, localized message key or layout choice. Display text uses the locale dictionary."
+  },
+  {
+    "file": "components/GymHome.tsx",
+    "line": 232,
+    "text": "editor.edit",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityHint",
+    "kind": "internal",
+    "reason": "Workout and gym route identifier, localized message key or layout choice. Display text uses the locale dictionary."
+  },
+  {
+    "file": "components/GymProfilePage.tsx",
+    "line": 160,
+    "text": "machines",
+    "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/ConditionalExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Workout and gym route identifier, localized message key or layout choice. Display text uses the locale dictionary."
+  },
+  {
+    "file": "components/GymProfilePage.tsx",
+    "line": 160,
+    "text": "info",
+    "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/ConditionalExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Workout and gym route identifier, localized message key or layout choice. Display text uses the locale dictionary."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 5,
+    "text": "FitX",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 6,
+    "text": "McFIT",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 7,
+    "text": "Fitness First",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 8,
+    "text": "clever fit",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 9,
+    "text": "JOHN REED",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 10,
+    "text": "EASYFITNESS",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 11,
+    "text": "Kieser",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 12,
+    "text": "all inclusive Fitness",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 13,
+    "text": "fit+",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 14,
+    "text": "Bodystreet",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 15,
+    "text": "Mrs.Sporty",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 16,
+    "text": "INJOY",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 17,
+    "text": "Fit/One",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 18,
+    "text": "Fitseveneleven",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 19,
+    "text": "Gold’s Gym",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 20,
+    "text": "Körperformen",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 21,
+    "text": "ELBGYM",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 22,
+    "text": "Holmes Place",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 23,
+    "text": "Just Fit",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 24,
+    "text": "EMS-Lounge",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 25,
+    "text": "EVO Fitness",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 26,
+    "text": "Sportpark",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
+  },
+  {
+    "file": "lib/gym-avatars.ts",
+    "line": 27,
+    "text": "FitnessLOFT",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Optional gym chain badge, stored and displayed as the original proper name."
   }
 ]

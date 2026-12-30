@@ -1,3 +1,5 @@
+const rawAccent = { green: '#D9FC53' } as const;
+export const approvedGreen = rawAccent.green;
 // Values from docs/DESIGN_SYSTEM.md. Native/system font is intentional.
 export const colors = {
   scrim: 'rgba(0,0,0,0.24)',
@@ -5,8 +7,8 @@ export const colors = {
   primary: '#0A84FF',
   libraryActionInk: '#171D27',
   accentText: '#0066CC',
-  libraryAddedText: '#2D634D',
-  libraryAddedEdge: '#549475',
+  libraryAddedText: '#435800',
+  libraryAddedEdge: '#637D14',
   primaryTint: '#EAF5FF',
   secondary: '#5E5CE6',
   background: '#F7F7F9',
@@ -47,8 +49,8 @@ export const palettes: Record<AppColorScheme, AppColors> = {
     primary: '#64B5FF',
     libraryActionInk: '#F5F5F7',
     accentText: '#64B5FF',
-    libraryAddedText: '#92D4B3',
-    libraryAddedEdge: '#75AF92',
+    libraryAddedText: approvedGreen,
+    libraryAddedEdge: approvedGreen,
     primaryTint: '#182F45',
     secondary: '#ABA9FF',
     background: '#101114',
@@ -88,9 +90,11 @@ export const rawColors = {
   background: '#111210',
   surface: '#1E1F1B',
   surfaceSubtle: '#2C2E28',
-  primary: '#D9FC53',
-  accentText: '#D9FC53',
-  libraryActionInk: '#D9FC53',
+  primary: approvedGreen,
+  success: approvedGreen,
+  volumeIncrease: approvedGreen,
+  accentText: approvedGreen,
+  libraryActionInk: approvedGreen,
   primaryTint: '#30371E',
   textPrimary: '#F6F5EB',
   textSecondary: '#B8BAB4',
