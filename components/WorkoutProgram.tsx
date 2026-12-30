@@ -18,6 +18,7 @@ import {
   useRef,
   useState,
   type RefObject,
+  type ReactNode,
 } from 'react';
 import {
   AccessibilityInfo,
@@ -39,7 +40,6 @@ import { cardioElapsed } from '@/lib/cardio-timer';
 import { workoutExerciseLabel, workoutMuscleLabel } from '@/lib/i18n/catalog';
 import {
   isSetComplete,
-  WorkoutExercise,
   WorkoutSession,
   type WorkoutTemplate,
 } from '@/lib/workout-model';
@@ -240,18 +240,73 @@ function ProgramList({
   onSelect: () => void;
   onMove: (move: WorkoutOrderMove) => void;
 }) {
+  const { locale } = useLocalization();
+  return (
+    <ReorderableProgram
+      scope={session.id}
+      busy={busy}
+      scroll={scroll}
+      suppressTapRef={suppressTapRef}
+      items={session.exercises.map((item, index) => ({
+        id: item.id,
+        name: workoutExerciseLabel(locale, item),
+        selected: index === session.currentExerciseIndex,
+        complete: item.cardio
+          ? cardioElapsed(item.cardio, now) >= item.cardio.goalSeconds * 1000
+          : item.sets.length > 0 && item.sets.every(isSetComplete),
+      }))}
+      onMove={onMove}
+      onSelect={(id) => {
+        update((current) =>
+          setCurrentExercise(
+            current,
+            current.exercises.findIndex((item) => item.id === id),
+          ),
+        );
+        onSelect();
+      }}
+    />
+  );
+}
+
+type ProgramItem = {
+  id: string;
+  name: string;
+  selected?: boolean;
+  complete?: boolean;
+  content?: ReactNode;
+};
+export function ReorderableProgram({
+  items,
+  scope,
+  busy,
+  scroll,
+  suppressTapRef,
+  onSelect,
+  onMove,
+  onMenu,
+}: {
+  items: ProgramItem[];
+  scope: string;
+  busy: boolean;
+  scroll: ProgramScroll;
+  suppressTapRef: RefObject<number>;
+  onSelect: (id: string) => void;
+  onMove: (move: WorkoutOrderMove) => void;
+  onMenu?: (id: string) => void;
+}) {
   const s = useStyles();
   const { t } = useLocalization();
   const translate = useRef(t);
   useLayoutEffect(() => {
     translate.current = t;
   }, [t]);
-  const orderKey = JSON.stringify(session.exercises.map((item) => item.id));
+  const orderKey = JSON.stringify(items.map((item) => item.id));
   const ids = useMemo(() => JSON.parse(orderKey) as string[], [orderKey]);
-  const latest = useRef({ update, onSelect, onMove });
+  const latest = useRef({ onSelect, onMove, onMenu });
   useLayoutEffect(() => {
-    latest.current = { update, onSelect, onMove };
-  }, [update, onSelect, onMove]);
+    latest.current = { onSelect, onMove, onMenu };
+  }, [onSelect, onMove, onMenu]);
   const layouts = useRef(new Map<string, Layout>());
   const drag = useRef<Drag | null>(null);
   const mountedRef = useRef(true);
@@ -390,7 +445,7 @@ function ProgramList({
       if (!mountedRef.current || !held || held.id !== owner) return;
       if (success && !busy && held.from !== held.target) {
         latest.current.onMove({
-          sessionId: session.id,
+          sessionId: scope,
           order: held.order,
           exerciseId: held.id,
           targetIndex: held.target,
@@ -398,10 +453,10 @@ function ProgramList({
       }
       cancel();
     },
-    [busy, cancel, session.id],
+    [busy, cancel, scope],
   );
   const select = useCallback(
-    (id: string, nonPointer = false) => {
+    (id: string, nonPointer = false, menu = false) => {
       if (
         !mountedRef.current ||
         busy ||
@@ -409,13 +464,8 @@ function ProgramList({
         (!nonPointer && suppressTapRef.current > Date.now())
       )
         return;
-      latest.current.update((current) =>
-        setCurrentExercise(
-          current,
-          current.exercises.findIndex((item) => item.id === id),
-        ),
-      );
-      latest.current.onSelect();
+      if (menu) latest.current.onMenu?.(id);
+      else latest.current.onSelect(id);
     },
     [busy, suppressTapRef],
   );
@@ -425,14 +475,14 @@ function ProgramList({
       const target = ids.indexOf(id) + direction;
       if (target < 0 || target >= ids.length) return;
       latest.current.onMove({
-        sessionId: session.id,
+        sessionId: scope,
         order: ids,
         exerciseId: id,
         targetIndex: target,
       });
       lightHaptic();
     },
-    [busy, ids, session.id],
+    [busy, ids, scope],
   );
   const resetTap = useCallback(() => {
     if (!drag.current) suppressTapRef.current = 0;
@@ -454,7 +504,7 @@ function ProgramList({
   );
   return (
     <View style={s.program}>
-      {session.exercises.map((item, index) => {
+      {items.map((item, index) => {
         let shift = 0;
         if (position && position.id !== item.id) {
           const distance = position.height + spacing.xs;
@@ -465,20 +515,13 @@ function ProgramList({
         }
         return (
           <ProgramRow
-            complete={
-              item.cardio
-                ? cardioElapsed(item.cardio, now) >=
-                  item.cardio.goalSeconds * 1000
-                : item.sets.length > 0 && item.sets.every(isSetComplete)
-            }
+            complete={!!item.complete}
             key={item.id}
             item={item}
             index={index}
             count={ids.length}
             busy={busy}
-            selected={
-              session.exercises[session.currentExerciseIndex].id === item.id
-            }
+            selected={!!item.selected}
             held={position?.id === item.id}
             offset={offset}
             shift={shift}
@@ -499,7 +542,7 @@ function ProgramList({
 }
 
 type RowProps = {
-  item: WorkoutExercise;
+  item: ProgramItem;
   complete: boolean;
   index: number;
   count: number;
@@ -513,7 +556,7 @@ type RowProps = {
   change: (id: string, delta: number, y: number) => void;
   commit: (id: string, success: boolean) => void;
   cancel: (id?: string) => void;
-  select: (id: string, nonPointer?: boolean) => void;
+  select: (id: string, nonPointer?: boolean, menu?: boolean) => void;
   accessibleMove: (id: string, direction: number) => void;
   resetTap: () => void;
   measure: (id: string, layout: Layout) => void;
@@ -540,8 +583,8 @@ function ProgramRow({
 }: RowProps) {
   const colors = useAppColors();
   const s = useStyles();
-  const { t, locale } = useLocalization();
-  const name = workoutExerciseLabel(locale, item);
+  const { t } = useLocalization();
+  const { name } = item;
   const [rotation] = useState(() => new Animated.Value(0));
   const [displaced] = useState(() => new Animated.Value(0));
   useLayoutEffect(() => {
@@ -617,73 +660,121 @@ function ProgramRow({
         held && cardShadow,
       ]}
     >
-      <GestureDetector gesture={gesture}>
-        <Pressable
-          disabled={busy}
-          accessibilityRole="button"
-          accessibilityLabel={t(
-            complete
-              ? 'workout.selectCompletedExercise'
-              : 'workout.selectExercise',
-            { index: index + 1, name },
-          )}
-          accessibilityHint={t('workout.dragHint')}
-          accessibilityState={{ selected, disabled: busy }}
-          accessibilityActions={
-            busy
-              ? []
-              : [
-                  ...(index > 0
-                    ? [{ name: 'moveUp', label: t('workout.moveUp') }]
-                    : []),
-                  ...(index < count - 1
-                    ? [{ name: 'moveDown', label: t('workout.moveDown') }]
-                    : []),
-                ]
-          }
-          onAccessibilityAction={(event) => {
-            const action = event.nativeEvent.actionName;
-            if (action === 'moveUp') accessibleMove(item.id, -1);
-            if (action === 'moveDown') accessibleMove(item.id, 1);
-            if (action === 'activate') select(item.id, true);
-          }}
-          onAccessibilityTap={() => select(item.id, true)}
-          onPressIn={resetTap}
-          onPress={() => select(item.id)}
-          style={({ pressed }) => [
-            s.item,
-            selected && s.selected,
-            (busy || (pressed && !held)) && s.dim,
+      {item.content ? (
+        <Animated.View
+          style={[
+            s.draftRow,
+            held && s.held,
+            {
+              transform: [
+                {
+                  rotate: rotation.interpolate({
+                    inputRange: [-1, 1],
+                    outputRange: ['-0.6deg', '0.6deg'],
+                  }),
+                },
+              ],
+            },
           ]}
         >
-          <Animated.View
-            style={[
-              s.row,
-              {
-                transform: [
-                  {
-                    rotate: rotation.interpolate({
-                      inputRange: [-1, 1],
-                      outputRange: ['-0.6deg', '0.6deg'],
-                    }),
-                  },
-                ],
-              },
+          <Pressable
+            disabled={busy}
+            accessibilityRole="button"
+            accessibilityLabel={t('editor.editNamed', { name })}
+            onPressIn={resetTap}
+            onPress={() => select(item.id)}
+            style={({ pressed }) => [s.draftCopy, pressed && s.dim]}
+          >
+            {item.content}
+          </Pressable>
+          <GestureDetector gesture={gesture}>
+            <Pressable
+              testID={'template-grip-' + index}
+              accessibilityRole="button"
+              accessibilityLabel={t('templates.edit') + ' · ' + name}
+              accessibilityHint={t('workout.dragHint')}
+              disabled={busy}
+              onPressIn={resetTap}
+              onPress={() => select(item.id, false, true)}
+              style={s.grip}
+            >
+              <Ionicons
+                name="reorder-three-outline"
+                size={24}
+                color={colors.textSecondary}
+              />
+            </Pressable>
+          </GestureDetector>
+        </Animated.View>
+      ) : (
+        <GestureDetector gesture={gesture}>
+          <Pressable
+            disabled={busy}
+            accessibilityRole="button"
+            accessibilityLabel={t(
+              complete
+                ? 'workout.selectCompletedExercise'
+                : 'workout.selectExercise',
+              { index: index + 1, name },
+            )}
+            accessibilityHint={t('workout.dragHint')}
+            accessibilityState={{ selected, disabled: busy }}
+            accessibilityActions={
+              busy
+                ? []
+                : [
+                    ...(index > 0
+                      ? [{ name: 'moveUp', label: t('workout.moveUp') }]
+                      : []),
+                    ...(index < count - 1
+                      ? [{ name: 'moveDown', label: t('workout.moveDown') }]
+                      : []),
+                  ]
+            }
+            onAccessibilityAction={(event) => {
+              const action = event.nativeEvent.actionName;
+              if (action === 'moveUp') accessibleMove(item.id, -1);
+              if (action === 'moveDown') accessibleMove(item.id, 1);
+              if (action === 'activate') select(item.id, true);
+            }}
+            onAccessibilityTap={() => select(item.id, true)}
+            onPressIn={resetTap}
+            onPress={() => select(item.id)}
+            style={({ pressed }) => [
+              s.item,
+              selected && s.selected,
+              (busy || (pressed && !held)) && s.dim,
             ]}
           >
-            <Text style={s.name}>
-              {index + 1}. {name}
-              {complete ? ' ✓' : ''}
-            </Text>
-            <Ionicons
-              name="reorder-two-outline"
-              size={20}
-              color={colors.textSecondary}
-              accessible={false}
-            />
-          </Animated.View>
-        </Pressable>
-      </GestureDetector>
+            <Animated.View
+              style={[
+                s.row,
+                {
+                  transform: [
+                    {
+                      rotate: rotation.interpolate({
+                        inputRange: [-1, 1],
+                        outputRange: ['-0.6deg', '0.6deg'],
+                      }),
+                    },
+                  ],
+                },
+              ]}
+            >
+              <Text style={s.name}>
+                {index + 1}. {name}
+                {complete ? ' ✓' : ''}
+              </Text>
+              <Ionicons
+                name="reorder-two-outline"
+                size={20}
+                color={colors.textSecondary}
+                accessible={false}
+              />
+            </Animated.View>
+          </Pressable>
+        </GestureDetector>
+      )}
     </Animated.View>
   );
 }
@@ -711,6 +802,33 @@ const useStyles = createThemedStyles((colors) => ({
     justifyContent: 'center',
   },
   toggleText: { ...typography.footnote, color: colors.textPrimary },
+  draftRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    borderBottomWidth: 1,
+    borderColor: colors.separator,
+    backgroundColor: colors.background,
+  },
+  draftCopy: {
+    flex: 1,
+    minWidth: 0,
+    flexDirection: 'row',
+    gap: spacing.sm,
+    alignItems: 'center',
+    paddingVertical: spacing.xs,
+  },
+  grip: {
+    width: 44,
+    minHeight: 52,
+    alignSelf: 'stretch',
+    alignItems: 'flex-end',
+    justifyContent: 'center',
+  },
+  held: {
+    backgroundColor: colors.surfaceSubtle,
+    borderColor: colors.primary,
+    borderRadius: radius.sm,
+  },
   program: { gap: spacing.xs, marginVertical: spacing.xs },
   item: {
     padding: spacing.sm,

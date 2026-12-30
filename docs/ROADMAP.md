@@ -1,5 +1,11 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-30 — Raw V11 · Workout composition (#707)
+
+P1. Verify the complete builder on iOS and Android devices, from
+details and exercise selection to reordering and reopening the saved
+workout. Check edge scrolling, haptics, screen readers and nested sheets.
+
 ## 2026-12-29 — C28-05 · Relative strength (#705)
 
 P1. Progress compares confirmed equal pairs and compatible bar loads.

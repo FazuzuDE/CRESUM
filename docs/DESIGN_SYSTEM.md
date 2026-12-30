@@ -1,5 +1,13 @@
 # CRESUM Design System v1.0
 
+## 2026-12-30 — Raw V11 · Workout composition (#707)
+
+Use the Raw full-screen header, compact cover with the centered pencil,
+branch, 56 pt artwork, plan summary and trailing 44 pt handle. Hold for
+450 ms to move a row. A short tap on the handle opens discrete actions.
+Keep the held row's dimensions stable. Place the scroll control beside
+the totals above the save button so it cannot cover the drag handles.
+
 ## 2026-12-29 — Raw V11 · Exercise library and set planner (#704)
 
 Use the existing Raw library, workout thumbnail, pencil, gym branch,

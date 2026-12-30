@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-30 — Raw V11 · Workout composition (#707)
+
+The owner approved the Raw V11 composition and drag-to-reorder step.
+Reuse the live workout gesture and keep the order in the template draft.
+Move grouped equipment variants as a unit and preserve pending gym
+choices at their new exercise boundaries. Save Workout commits the draft.
+
 ## 2026-12-29 — Progress relative strength (#705)
 
 The owner approved C28-05 following CSV confirmation. Compute the ratio
