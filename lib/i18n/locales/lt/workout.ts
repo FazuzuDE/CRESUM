@@ -150,7 +150,12 @@ export default {
   'workout.cardioPrevious': 'Ankstesnė treniruotė',
   'workout.startFromPlan': 'Pradėti pagal planą',
   'workout.emptyStart': 'Tuščia treniruotė',
-  'workout.savedTemplates': 'Išsaugoti šablonai',
+  'workout.savedTemplates': 'Išsaugotos treniruotės',
+  'workout.oneOff': 'Vienkartinė treniruotė',
+  'workout.confirmStart': 'Taip, pradėti',
+  'workout.photo': 'Nuotrauka',
+  'workout.poster': 'Plakatas',
+  'workout.compact': 'Kompaktiška',
   'workout.startHint':
     'Pasirinkite planą arba pradėkite nuo tuščios treniruotės',
   'picker.hint':

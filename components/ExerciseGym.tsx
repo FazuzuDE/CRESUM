@@ -42,6 +42,10 @@ import {
   normalizeDecimalInput,
   normalizeInputDigits,
 } from '@/lib/i18n/format';
+import { catalogLabel } from '@/lib/i18n/catalog';
+import { PlateChainSheet } from './PlateChainSheet';
+import { WeightStepControls } from './WeightStepControls';
+import { entryStep } from '@/lib/set-entry';
 import { validChain } from '@/lib/plate-chain';
 import type { LibraryExercise } from '@/lib/workout-model';
 import { useReducedMotionPreference } from './useReducedMotionPreference';
@@ -722,6 +726,7 @@ export function WeightForm({
   | {
       save?: never;
       editor: {
+        immediate?: boolean;
         pending?: GymWeight;
         note: React.ReactNode;
         apply: (value?: GymWeight) => void;
@@ -742,7 +747,11 @@ export function WeightForm({
     exercise.equipment.includes('ez-bar');
   const [mode, setMode] = useState(Array.isArray(initial) ? 'marks' : 'step');
   const [step, stepText] = useState(
-    typeof initial === 'number' ? String(initial) : '',
+    typeof initial === 'number'
+      ? String(initial)
+      : editor?.immediate && !isBar && initial === undefined
+        ? String(entryStep(exercise.id, unit))
+        : '',
   );
   const [marks, markText] = useState(
     Array.isArray(initial)
@@ -754,6 +763,7 @@ export function WeightForm({
     plateWeights[unit].map((_, i) => plate?.pairs[i] ?? ''),
   );
   const [saved, setSaved] = useState(!!initial);
+  const [ruler, showRuler] = useState(false);
   const decimal = (input: string) => {
     const value = normalizeDecimalInput(input);
     return value && /^\d{1,3}(\.\d{1,2})?$/.test(value) ? value : undefined;
@@ -844,6 +854,48 @@ export function WeightForm({
             ))}
           </View>
         </>
+      ) : editor?.immediate ? (
+        <>
+          <WeightStepControls
+            step={
+              mode === 'marks' && validChain(levels)
+                ? levels
+                : amount || entryStep(exercise.id, unit)
+            }
+            onOpen={() => showRuler(true)}
+          />
+          {ruler ? (
+            <PlateChainSheet
+              exerciseId={exercise.id}
+              name={catalogLabel(
+                locale,
+                'exercise',
+                exercise.id,
+                exercise.name,
+              )}
+              initial={
+                mode === 'marks' && validChain(levels) ? levels : undefined
+              }
+              fixed={{
+                step: amount || entryStep(exercise.id, unit),
+                weight: '',
+                apply: (v) => {
+                  stepText(String(v));
+                  setMode('step');
+                  setSaved(false);
+                  showRuler(false);
+                },
+              }}
+              onApply={(v) => {
+                markText(v.map((n) => String(n / 100)).join(' · '));
+                setMode('marks');
+                setSaved(false);
+                showRuler(false);
+              }}
+              onClose={() => showRuler(false)}
+            />
+          ) : null}
+        </>
       ) : (
         <>
           <SegmentedControl
@@ -908,7 +960,7 @@ export function WeightForm({
         <>
           {editor.note}
           <AppButton
-            title={t('common.done')}
+            title={t(editor.immediate ? 'stack.save' : 'common.done')}
             disabled={disabled || (!noteOnly && !valid)}
             onPress={() => editor.apply(noteOnly ? undefined : value)}
           />

@@ -150,7 +150,12 @@ export default {
   'workout.cardioPrevious': 'Sessió anterior',
   'workout.startFromPlan': 'Comença des d’un pla',
   'workout.emptyStart': 'Entrenament buit',
-  'workout.savedTemplates': 'Plantilles desades',
+  'workout.savedTemplates': 'Entrenaments desats',
+  'workout.oneOff': 'Entrenament puntual',
+  'workout.confirmStart': 'Sí, comencem',
+  'workout.photo': 'Foto',
+  'workout.poster': 'Pòster',
+  'workout.compact': 'Compacte',
   'workout.startHint': 'Tria un pla o comença de zero',
   'picker.hint':
     'Llisca cap amunt o cap avall per canviar el valor seleccionat',

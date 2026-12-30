@@ -184,12 +184,16 @@ export function TemplateComposition({
         safeAreaEdges={[]}
         contentContainerStyle={{ paddingHorizontal }}
       >
-        <Text accessibilityRole="header" style={[s.title, face]}>
-          {oneOff && !rows.length ? t('setPlan.choose') : draft.name.trim()}
-        </Text>
+        {oneOff || !draft.coverStyle || draft.coverStyle === 'photo' ? (
+          <Text accessibilityRole="header" style={[s.title, face]}>
+            {oneOff && !rows.length ? t('setPlan.choose') : draft.name.trim()}
+          </Text>
+        ) : null}
         {details ? (
           <EditableCover
             testID="template-edit-details"
+            layout={draft.coverStyle}
+            title={draft.name}
             compact
             value={draft.coverId}
             preview={photo}
@@ -225,7 +229,7 @@ export function TemplateComposition({
           <AppButton
             secondary={!oneOff || !!rows.length}
             highlighted={!oneOff || !!rows.length}
-            title={oneOff ? t('setPlan.add') : '＋ ' + t('library.addTitle')}
+            title={oneOff ? t('setPlan.add') : '＋ ' + t('editor.addExercise')}
             disabled={blocked}
             onPress={add}
           />

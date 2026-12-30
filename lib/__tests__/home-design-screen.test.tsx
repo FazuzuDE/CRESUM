@@ -98,17 +98,31 @@ it('selects Lime Tempo through Profile Appearance, restores on re-open and rever
         .find((node: { props: { onPress?: () => void } }) => node.props.onPress)
         .props.onPress();
     });
+  expect(
+    view.root.findAllByProps({ accessibilityLabel: 'Accent color #52E4F6' }),
+  ).toHaveLength(0);
+  expect(
+    view.root.findAllByProps({ accessibilityLabel: 'Buttons #60F3B0' }),
+  ).toHaveLength(0);
   await pick('Buttons #FF947C');
   expect(probe().style.borderColor).toBe(appPalettes.raw.primary);
-  await pick('Accent color #52E4F6');
-  expect(probe().style.borderColor).toBe('#52E4F6');
+  await pick('Accent color #83B8FF');
+  expect(probe().style.borderColor).toBe('#83B8FF');
   await act(async () => view.unmount());
   await open();
-  expect(probe().style.borderColor).toBe('#52E4F6');
+  expect(probe().style.borderColor).toBe('#83B8FF');
   expect(JSON.parse(cache.get('cresum.raw.colors.v1')!)).toEqual({
     buttons: '#FF947C',
-    accent: '#52E4F6',
+    accent: '#83B8FF',
   });
+  await act(async () => button('Appearance').props.onPress());
+  await act(async () => view.unmount());
+  cache.set(
+    'cresum.raw.colors.v1',
+    JSON.stringify({ buttons: '#FF947C', accent: '#52E4F6' }),
+  );
+  await open();
+  expect(probe().style.borderColor).toBe(appPalettes.raw.primary);
   await act(async () => button('Appearance').props.onPress());
   await act(async () => button('Original').props.onPress());
   expect(cache.get(HOME_DESIGN_KEY)).toBe('original');

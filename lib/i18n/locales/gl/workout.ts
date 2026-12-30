@@ -150,7 +150,12 @@ export default {
   'workout.cardioPrevious': 'Sesión anterior',
   'workout.startFromPlan': 'Comezar desde un plan',
   'workout.emptyStart': 'Adestramento baleiro',
-  'workout.savedTemplates': 'Modelos gardados',
+  'workout.savedTemplates': 'Adestramentos gardados',
+  'workout.oneOff': 'Adestramento puntual',
+  'workout.confirmStart': 'Si, comezar',
+  'workout.photo': 'Foto',
+  'workout.poster': 'Cartel',
+  'workout.compact': 'Compacto',
   'workout.startHint': 'Escolle un plan ou comeza desde cero',
   'picker.hint':
     'Desliza cara arriba ou abaixo para cambiar o valor seleccionado',

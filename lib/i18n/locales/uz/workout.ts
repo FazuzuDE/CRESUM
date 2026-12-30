@@ -149,7 +149,12 @@ export default {
   'workout.cardioPrevious': 'Oldingi mashgʻulot',
   'workout.startFromPlan': 'Reja asosida boshlash',
   'workout.emptyStart': 'Boʻsh mashgʻulot',
-  'workout.savedTemplates': 'Saqlangan shablonlar',
+  'workout.savedTemplates': 'Saqlangan mashg‘ulotlar',
+  'workout.oneOff': 'Bir martalik mashg‘ulot',
+  'workout.confirmStart': 'Ha, boshlaymiz',
+  'workout.photo': 'Surat',
+  'workout.poster': 'Plakat',
+  'workout.compact': 'Ixcham',
   'workout.startHint': 'Reja tanlang yoki noldan boshlang',
   'picker.hint':
     'Tanlangan qiymatni oʻzgartirish uchun yuqoriga yoki pastga suring',

@@ -1144,6 +1144,7 @@ it('plans before starting, picks a saved plate, and restores targets without log
   await mount();
   try {
     await click('Set plan');
+    await click('One-off workout');
     await add();
     await click('Add Exercise');
     await click('Done · 1');
@@ -1158,6 +1159,7 @@ it('plans before starting, picks a saved plate, and restores targets without log
     );
     expect(workout().session).toBeFalsy();
     await click('Set plan');
+    await click('One-off workout');
     await add();
     await click('Weight step');
     await click('Step · 1.25 kg');
@@ -1713,6 +1715,7 @@ it.each(['plan', 'empty'])(
         view.root.findByType(Dock).props.onChange('workout'),
       );
       await press(draft ? 'Set plan' : 'Empty workout');
+      if (draft) await press('One-off workout');
       await press(draft ? 'Add equipment' : 'Add exercise');
       const original = catalog();
       const header = () => catalog().findByType(RawLibraryHeader).props;
@@ -1836,3 +1839,42 @@ it.each(['plan', 'empty'])(
   },
   30000,
 );
+
+it('requires explicit confirmation on a saved workout and preserves the list on cancel', async () => {
+  await AsyncStorage.clear();
+  await completeOnboardingForTest();
+  await AsyncStorage.setItem(HOME_DESIGN_KEY, 'raw');
+  let view: ReturnType<typeof create>;
+  await act(async () => {
+    view = create(
+      <AppThemeProvider storage={AsyncStorage}>
+        <App />
+      </AppThemeProvider>,
+    );
+  });
+  try {
+    await act(async () => view.root.findByType(Dock).props.onChange('workout'));
+    const gym = () => view.root.findByType(Workout);
+    const play = async () =>
+      act(async () =>
+        gym()
+          .findAll(isPressable)
+          .find((b: any) => b.props.accessibilityLabel === 'Start Upper Body')
+          .props.onPress(),
+      );
+    const dialog = () =>
+      gym()
+        .findAllByType(Confirmation)
+        .find((x: any) => x.props.visible).props;
+    await play();
+    expect(gym().props.session).toBeFalsy();
+    expect(dialog().confirmLabel).toBe('Yes, start');
+    await act(async () => dialog().onCancel());
+    expect(gym().props.session).toBeFalsy();
+    await play();
+    await act(async () => dialog().onConfirm());
+    expect(gym().props.session.name).toBe('Upper Body');
+  } finally {
+    await act(async () => view!.unmount());
+  }
+});

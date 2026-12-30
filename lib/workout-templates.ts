@@ -16,7 +16,13 @@ import {
 
 export type TemplateDraft = Pick<
   WorkoutTemplate,
-  'name' | 'exerciseIds' | 'plannedExercises' | 'coverId' | 'slots'
+  | 'name'
+  | 'exerciseIds'
+  | 'plannedExercises'
+  | 'coverId'
+  | 'slots'
+  | 'gymId'
+  | 'coverStyle'
 >;
 
 export type TemplateValidation =
@@ -39,10 +45,29 @@ const normalizeExerciseId = (id: string): string =>
 
 export const isBuiltInTemplate = (id: string): boolean => builtInIds.has(id);
 
+export function templatePreferences(value?: {
+  gymId?: unknown;
+  coverStyle?: unknown;
+}): Pick<WorkoutTemplate, 'gymId' | 'coverStyle'> {
+  const { gymId, coverStyle } = value ?? {};
+  return {
+    ...(gymId === null ||
+    (typeof gymId === 'string' && gymId.trim() && gymId.length <= 160)
+      ? { gymId }
+      : {}),
+    ...(coverStyle === 'compact' ||
+    coverStyle === 'poster' ||
+    coverStyle === 'photo'
+      ? { coverStyle }
+      : {}),
+  };
+}
+
 export const createTemplateDraft = (
   template?: WorkoutTemplate,
 ): TemplateDraft => ({
   ...coverFields(template?.coverId),
+  ...templatePreferences(template),
   ...copySlots(template?.slots),
   name: template?.name ?? '',
   exerciseIds: (template?.exerciseIds ?? []).map(normalizeExerciseId),
@@ -147,6 +172,7 @@ export const validateTemplateDraft = (
     ok: true,
     draft: {
       ...coverFields(draft.coverId),
+      ...templatePreferences(draft),
       ...copySlots(draft.slots),
       name,
       exerciseIds,

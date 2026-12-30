@@ -28,9 +28,11 @@ import type { GymProfileControls } from './GymProfilePage';
 
 export function GymPicker({
   controls,
+  compact,
   disabled = false,
 }: {
   controls: GymProfileControls;
+  compact?: boolean;
   disabled?: boolean;
 }) {
   const { t } = useLocalization(),
@@ -95,7 +97,7 @@ export function GymPicker({
           setMode('choose');
         }}
       >
-        <Text style={s.label}>{label}</Text>
+        {!compact ? <Text style={s.label}>{label}</Text> : null}
         <View style={s.value}>
           <Text numberOfLines={1} style={s.name}>
             {gym?.name ?? none}

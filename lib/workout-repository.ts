@@ -43,6 +43,7 @@ import {
   withWorkoutSetSchema,
 } from './workout-set-extensions';
 import { isCardioTimer } from './cardio-timer';
+import { templatePreferences } from './workout-templates';
 import { isGymProfile, isGymProfiles } from './gym-profiles';
 import { validWorkoutSupersets } from './workout-supersets';
 import { readWorkoutTime } from './workout-time';
@@ -160,6 +161,10 @@ function template(value: unknown): WorkoutTemplate {
   return {
     id: value.id,
     ...coverFields(value.coverId),
+    ...templatePreferences({
+      gymId: value.gymId,
+      coverStyle: value.coverStyle,
+    }),
     name: value.name,
     ...(value.origin === undefined ? {} : { origin: { ...value.origin } }),
     exerciseIds,

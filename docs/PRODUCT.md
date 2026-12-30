@@ -1,5 +1,20 @@
 # CRESUM — Product Definition
 
+## 2026-12-30 — Gym V12 (#712)
+
+Gym opens two separate paths. Create Workout uses the shared template
+editor. In Raw, Next opens the composition even when empty. Confirming an
+exercise here returns to that composition. Save Workout persists the cover
+style, gym and order. The card edits a personal workout or creates a copy
+of a built-in one. Play opens a confirmation before any session starts.
+Legacy templates follow the next gym. Explicitly choosing no gym or removing
+a bound gym must not substitute a different gym at launch.
+
+Set Plan lists gym profiles. Opening a profile inspects its equipment
+without changing the next gym. Save commits the station note and weight
+data for that profile. One-off Workout retains the #710 flow. No migration
+or history recalculation is needed.
+
 ## 2026-12-30 — Gym and Raw workout builder (#710)
 
 Set plan opens a one-off composition. Select the gym, add equipment,

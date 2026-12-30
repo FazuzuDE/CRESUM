@@ -336,3 +336,71 @@ it('commits only edited exercise units with the profile, keeping parent, other g
   });
   expect(activeWorkout?.gym).toEqual(first);
 });
+
+it('restores a saved workout gym, equipment and header without changing the next gym or history', async () => {
+  const { store } = await setup();
+  await store.changeGyms({
+    save: { ...north, avatar: 'FitX', stations: [bench] },
+    weightEdits: [{ exerciseId: bench, unit: 'kg', value: 2.5 }],
+  });
+  await store.changeGyms({ save: { ...north, name: 'South', settings: {} } });
+  const [first, second] = store.getSnapshot().data.gyms!.profiles;
+  await store.changeGyms({ select: second.id });
+  const plannedSets = Array.from({ length: 3 }, (_, i) => ({
+    id: String(i),
+    type: 'working' as const,
+    weight: '30',
+    reps: '10',
+  }));
+  const result = await store.createTemplate(
+    {
+      name: 'Press',
+      exerciseIds: [bench],
+      gymId: first.id,
+      coverStyle: 'poster',
+      coverId: '09',
+      plannedExercises: [{ exerciseId: bench, sets: 3, plannedSets }],
+    },
+    () => 'custom-press',
+  );
+  expect(result.ok).toBe(true);
+  await store.load();
+  const saved = store
+    .getSnapshot()
+    .data.templates.find((x) => x.name === 'Press')!;
+  expect(saved).toMatchObject({
+    gymId: first.id,
+    coverStyle: 'poster',
+    coverId: '09',
+  });
+  store.start(saved);
+  await store.waitForPendingWrites();
+  const { activeWorkout, history, gyms } = store.getSnapshot().data;
+  expect(activeWorkout?.gym).toMatchObject({
+    id: first.id,
+    stations: [bench],
+    avatar: 'FitX',
+    weights: { [bench]: { kg: 2.5 } },
+  });
+  expect(gyms?.selectedId).toBe(second.id);
+  expect(history).toEqual([]);
+  const sets = activeWorkout!.exercises[0].sets;
+  expect(sets).toHaveLength(3);
+  for (const set of sets) {
+    expect(set).toMatchObject({ weight: '30', reps: '10' });
+    expect(set.completedAt).toBeUndefined();
+  }
+});
+it.each([null, 'removed'])(
+  'does not silently use a different gym for an explicit binding %s',
+  async (gymId) => {
+    const { store } = await setup();
+    await store.changeGyms({ save: north });
+    await store.changeGyms({
+      select: store.getSnapshot().data.gyms!.profiles[0].id,
+    });
+    store.start({ ...template, gymId });
+    expect(store.getSnapshot().data.activeWorkout?.gym).toBeUndefined();
+    await store.waitForPendingWrites();
+  },
+);

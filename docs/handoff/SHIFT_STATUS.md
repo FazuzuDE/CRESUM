@@ -1,5 +1,14 @@
 # CRESUM shift status
 
+## 2026-12-30 — Gym V12 (#712)
+
+Agent A · [#712](https://github.com/FazuzuDE/CRESUM/issues/712) · `work/issue-712`
+from develop `bceed76d04afb2a34ea367ecd4e788bcae21b7c2` (#711).
+[Base CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52762888241) passed 13/13.
+Follow the [walkthrough](VISUAL_GALLERY.md#gym-v12-712) for saved workouts,
+one-off sessions and gym settings. Confirm device behavior separately.
+See the linked PR for the versioned head and merge checks.
+
 ## 2026-12-30 — P0 · Raw Gym (#710)
 
 Agent B · [#710](https://github.com/FazuzuDE/CRESUM/issues/710) · `work/issue-710`

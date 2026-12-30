@@ -147,7 +147,12 @@ export default {
   'workout.cardioPrevious': 'جلسهٔ قبلی',
   'workout.startFromPlan': 'شروع از روی برنامه',
   'workout.emptyStart': 'تمرین خالی',
-  'workout.savedTemplates': 'الگوهای ذخیره‌شده',
+  'workout.savedTemplates': 'تمرین‌های ذخیره‌شده',
+  'workout.oneOff': 'تمرین یک‌باره',
+  'workout.confirmStart': 'بلی، شروع کنیم',
+  'workout.photo': 'عکس',
+  'workout.poster': 'پوستر',
+  'workout.compact': 'فشرده',
   'workout.startHint': 'برنامه‌ای انتخاب کنید یا از صفر شروع کنید',
   'picker.hint':
     'برای تغییر مقدار انتخاب‌شده، انگشت خود را به بالا یا پایین بکشید',

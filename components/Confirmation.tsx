@@ -16,6 +16,7 @@ export function Confirmation({
   message,
   review,
   confirmLabel,
+  startAction,
   cancelLabel,
   busy = false,
   busyLabel,
@@ -31,6 +32,7 @@ export function Confirmation({
   message: string;
   review?: React.ReactNode;
   confirmLabel: string;
+  startAction?: boolean;
   cancelLabel: string;
   busy?: boolean;
   busyLabel?: string;
@@ -50,6 +52,7 @@ export function Confirmation({
   const actions = (
     <>
       <AppButton
+        startAction={startAction}
         title={busy ? (busyLabel ?? t('workout.saving')) : confirmLabel}
         disabled={busy}
         destructive={destructive}

@@ -1,5 +1,23 @@
 # Визуальная галерея CRESUM
 
+## Gym V12 (#712)
+
+Approved navigation reference, 30 December. Preserve the existing Raw V11
+controls wherever a static mockup differs. Compare the candidate in Raw,
+Russian, kg at 320 × 640, 374 × 700 and 398 × 918. Use two synthetic gyms.
+
+1. Open Set Plan and edit one gym. Set a machine step of 2.5 kg, add
+   a seat note and save. Check the other gym is untouched.
+2. Create a workout, select a poster cover and continue into an empty
+   composition. Add three working sets of 30 kg × 10 and a second exercise
+   with a warm-up. Save and reopen. Check both exercise summaries.
+3. Cancel Play, then confirm. All three planned sets remain unlogged.
+   Check the green button is clear of floating scroll controls.
+
+The earlier #710 walkthrough now starts through One-off Workout.
+Use the PR for exact tested revisions. Web evidence does not establish
+device acceptance.
+
 ## Gym builder 710
 
 30.12.2026 · [#710](https://github.com/FazuzuDE/CRESUM/issues/710).

@@ -20,6 +20,7 @@ import {
 } from 'react-native';
 import {
   appPalettes,
+  approvedGreen,
   type AppColors,
   type AppColorScheme,
   type AppPalette,
@@ -35,9 +36,7 @@ type ThemeStorage = {
 };
 
 export const rawSwatches = [
-  '#D9FC53',
-  '#60F3B0',
-  '#52E4F6',
+  approvedGreen,
   '#83B8FF',
   '#C6A7FF',
   '#FF91BF',
@@ -62,11 +61,15 @@ function useRawColors(storage: ThemeStorage, enabled: boolean) {
       .then((value) => {
         if (!value || !alive || changed.current) return;
         const input = JSON.parse(value);
-        if (
-          rawSwatches.includes(input?.buttons) &&
-          rawSwatches.includes(input?.accent)
-        )
-          setChoices({ buttons: input.buttons, accent: input.accent });
+        // Restore each setting independently when a swatch is retired.
+        setChoices({
+          buttons: rawSwatches.includes(input?.buttons)
+            ? input.buttons
+            : original.buttons,
+          accent: rawSwatches.includes(input?.accent)
+            ? input.accent
+            : original.accent,
+        });
       })
       .catch(() => {
         if (alive) setFailed(true);

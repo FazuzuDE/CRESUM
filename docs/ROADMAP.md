@@ -1,5 +1,11 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-30 — P0 · Gym V12 (#712)
+
+Confirm the [Gym V12 paths](handoff/VISUAL_GALLERY.md#gym-v12-712) on iOS
+and Android. Include device photo permissions, gestures, keyboard entry,
+the weight ruler, and reopening a workout with a different default gym.
+
 ## 2026-12-30 — P0 · Gym selection and composition (#710)
 
 Code and automated coverage extend #700, #704 and #707 to Gym. Keep

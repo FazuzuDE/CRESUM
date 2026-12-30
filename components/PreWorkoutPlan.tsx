@@ -51,18 +51,26 @@ type Props = {
   busy: boolean;
 };
 
-export function PlanLauncher(props: Props) {
+export function PlanLauncher(props: Props & { onClose?: () => void }) {
   const [open, setOpen] = useState(false);
   const { t } = useLocalization();
   return (
     <>
       <AppButton
-        title={t('setPlan.title')}
+        title={t('workout.oneOff')}
         outlined
         disabled={props.busy}
         onPress={() => setOpen(true)}
       />
-      {open ? <WorkoutDraft {...props} close={() => setOpen(false)} /> : null}
+      {open ? (
+        <WorkoutDraft
+          {...props}
+          close={() => {
+            setOpen(false);
+            props.onClose?.();
+          }}
+        />
+      ) : null}
     </>
   );
 }

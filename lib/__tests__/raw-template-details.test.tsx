@@ -1,3 +1,5 @@
+import { TemplateComposition } from '../../components/TemplateComposition';
+import { exerciseLibrary } from '../workout-catalog';
 import { RawSetPlan } from '../../components/RawSetPlan';
 import { ReorderableProgram } from '../../components/WorkoutProgram';
 import { TextInput, View } from 'react-native';
@@ -250,6 +252,54 @@ it('stays in the same library for multiple additions, cancels cleanly and saves 
           ]),
         }),
       ]),
+    }),
+  );
+  await act(async () => view!.unmount());
+});
+
+it('opens an empty composition from Gym and returns there after every configured exercise', async () => {
+  const save = jest.fn().mockResolvedValue({ ok: true });
+  const locale = new LocaleStore(
+    { getItem: async () => null, setItem: async () => {} },
+    () => ['en'],
+  );
+  let view: ReturnType<typeof create>;
+  await act(async () => {
+    view = create(
+      <LocalizationProvider store={locale}>
+        <TemplateEditor
+          mode="create"
+          composeFirst
+          busy={false}
+          onSave={save}
+          onCancel={() => {}}
+        />
+      </LocalizationProvider>,
+    );
+  });
+  const root = view!.root;
+  await act(async () =>
+    root.findByType(TextInput).props.onChangeText('Strength'),
+  );
+  await act(async () => root.findByType(TextInput).props.onSubmitEditing());
+  const composition = () => root.findByType(TemplateComposition).props;
+  expect(composition().draft.exerciseIds).toEqual([]);
+  for (const id of ['barbell-bench-press', 'seated-cable-row']) {
+    await act(async () => composition().add());
+    await act(async () =>
+      root
+        .findByType(ExerciseLibrary)
+        .props.onAdd(exerciseLibrary.find((x) => x.id === id)),
+    );
+    await act(async () => root.findByType(RawSetPlan).props.template.apply());
+    expect(composition().draft.exerciseIds).toContain(id);
+    expect(root.findByType(ExerciseLibrary).props.visible).toBe(false);
+  }
+  expect(save).not.toHaveBeenCalled();
+  await act(async () => composition().save());
+  expect(save).toHaveBeenCalledWith(
+    expect.objectContaining({
+      exerciseIds: ['barbell-bench-press', 'seated-cable-row'],
     }),
   );
   await act(async () => view!.unmount());

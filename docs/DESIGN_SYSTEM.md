@@ -1,5 +1,15 @@
 # CRESUM Design System v1.0
 
+## 2026-12-30 — Gym V12 (#712)
+
+Use the Raw V11 controls for the new Gym routes. Keep the existing cover
+picker, metadata, drag and set mechanics. Offer photo, poster and compact
+headers. A saved card has artwork at the leading edge and a separate 44 pt
+play target. Play and the affirmative launch action use the same #D9FC53
+green with dark ink. Retire mint and turquoise swatches independently.
+Use accessible olive ink on light surfaces. Gym avatars use local chain
+names or an optional local photo. Keep photos off the network.
+
 ## 2026-12-30 — Raw Gym builder (#710)
 
 Use the shared composition for one-off planning, with gym selection,

@@ -150,7 +150,12 @@ export default {
   'workout.cardioPrevious': 'Sessão anterior',
   'workout.startFromPlan': 'Começar pelo plano',
   'workout.emptyStart': 'Treino vazio',
-  'workout.savedTemplates': 'Modelos salvos',
+  'workout.savedTemplates': 'Treinos salvos',
+  'workout.oneOff': 'Treino avulso',
+  'workout.confirmStart': 'Sim, começar',
+  'workout.photo': 'Foto',
+  'workout.poster': 'Pôster',
+  'workout.compact': 'Compacto',
   'workout.startHint': 'Escolha um plano ou comece do zero',
   'picker.hint':
     'Deslize para cima ou para baixo para alterar o valor selecionado',

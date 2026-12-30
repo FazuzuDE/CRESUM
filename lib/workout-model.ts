@@ -155,6 +155,9 @@ export type WorkoutSession = {
 
 export type PlanOrigin = { publicationId: string; version: number };
 export type WorkoutTemplate = {
+  // Missing on legacy templates (follow the next gym). null explicitly opts out.
+  gymId?: string | null;
+  coverStyle?: 'photo' | 'poster' | 'compact';
   slots?: WorkoutSlot[];
   coverId?: string;
   origin?: PlanOrigin;

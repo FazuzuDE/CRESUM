@@ -580,9 +580,9 @@ export class WorkoutStore {
       !activeWorkout.pendingSlots?.length
     )
       throw new Error('This template has no available exercises.');
-    const gym = data.gyms?.profiles.find(
-      ({ id }) => id === data.gyms?.selectedId,
-    );
+    const gymId =
+      template.gymId === undefined ? data.gyms?.selectedId : template.gymId;
+    const gym = data.gyms?.profiles.find(({ id }) => id === gymId);
     this.persist({
       ...data,
       activeWorkout: {

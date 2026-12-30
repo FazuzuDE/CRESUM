@@ -152,7 +152,12 @@ export default {
   'workout.cardioPrevious': 'Viregt Training',
   'workout.startFromPlan': 'Mam Plang starten',
   'workout.emptyStart': 'Eidel Trainingseenheet',
-  'workout.savedTemplates': 'Gespäichert Virlagen',
+  'workout.savedTemplates': 'Gespäichert Trainingen',
+  'workout.oneOff': 'Eemolegen Training',
+  'workout.confirmStart': 'Jo, ufänken',
+  'workout.photo': 'Foto',
+  'workout.poster': 'Plakat',
+  'workout.compact': 'Kompakt',
   'workout.startHint': 'Wielt e Plang oder start ouni Virlag',
   'picker.hint':
     'Sträicht no uewen oder ënnen, fir de gewielte Wäert z’änneren',

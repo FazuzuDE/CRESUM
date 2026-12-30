@@ -1,3 +1,4 @@
+import { validGymAvatar } from './gym-avatars';
 import { validChain, maxLevel } from './plate-ranges';
 import { plateWeights, type PlateSetup } from './plate-calculator';
 import type { WeightStep } from './plate-chain';
@@ -5,6 +6,8 @@ import type { WeightUnit } from './weight-units';
 import { equipmentTaxonomy, type EquipmentId } from './exercise-taxonomy';
 
 export type GymProfile = {
+  avatar?: string;
+  stations?: string[];
   id: string;
   name: string;
   note?: string;
@@ -34,6 +37,11 @@ const textWithin = (value: unknown, limit: number): value is string =>
 export function isGymProfile(value: unknown): value is GymProfile {
   return (
     record(value) &&
+    validGymAvatar(value.avatar) &&
+    (value.stations === undefined ||
+      (Array.isArray(value.stations) &&
+        value.stations.every((id) => textWithin(id, 160)) &&
+        new Set(value.stations).size === value.stations.length)) &&
     textWithin(value.id, 160) &&
     textWithin(value.name, gymNameLimit) &&
     (value.note === undefined || textWithin(value.note, gymSettingLimit)) &&
@@ -263,6 +271,8 @@ export function editGyms(
       ...(note ? { note } : {}),
       ...('group' in change.save ? { group } : {}),
       ...(edits.length ? { weights } : {}),
+      ...('avatar' in change.save ? { avatar: change.save.avatar } : {}),
+      ...(change.save.stations ? { stations: change.save.stations } : {}),
       equipment: change.save.equipment,
       settings: change.save.settings,
     };

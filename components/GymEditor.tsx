@@ -5,6 +5,7 @@ import { AppButton } from './AppButton';
 import { AppPicker } from './AppPicker';
 import { WheelPickerSheet } from './WheelPickerSheet';
 
+import { GymAvatarField } from './GymAvatar';
 import { WeightForm } from './ExerciseGym';
 import { useWeightUnits } from './WeightUnitsProvider';
 import type { LibraryExercise } from '@/lib/workout-model';
@@ -57,12 +58,13 @@ const inventory = equipmentTaxonomy.filter(
   (e) => e.id !== 'open-high-pulley-tower',
 );
 type Props = {
+  route?: 'info' | 'machines';
   initial: GymProfile;
   target?: LibraryExercise;
   profiles: GymProfile[];
   disabled: boolean;
   error: boolean;
-  save: (change: GymChange) => void;
+  save: (change: GymChange, photo?: string) => void;
   cancel: () => void;
   remove: () => void;
 };
@@ -144,6 +146,7 @@ export function GymToolbar({
   );
 }
 export function GymEditor({
+  route,
   initial,
   target,
   profiles,
@@ -157,6 +160,8 @@ export function GymEditor({
     s = useStyles(),
     c = useAppColors();
   const [draft, setDraft] = useState(initial);
+  const [photo, preview] = useState<string>();
+  const machines = route === 'machines';
   const [group, setGroup] = useState<string>();
   const { unit } = useWeightUnits();
   const [edits, setEdits] = useState<GymWeightEdit[]>([]);
@@ -233,6 +238,8 @@ export function GymEditor({
     if (
       initial.id &&
       !edits.length &&
+      !photo &&
+      draft.avatar === initial.avatar &&
       draft.settings === initial.settings &&
       draft.equipment === initial.equipment &&
       draft.group === initial.group &&
@@ -242,71 +249,105 @@ export function GymEditor({
       save({ rename: initial.id, name });
       return;
     }
-    save({
-      id: initial.id || undefined,
-      ...(edits.length ? { weightEdits: edits } : {}),
-      save: {
-        name,
-        ...(draft.note !== initial.note ? { note: draft.note?.trim() } : {}),
-        group: draft.group?.trim() || undefined,
-        equipment: draft.equipment,
-        settings: draft.settings,
+    save(
+      {
+        id: initial.id || undefined,
+        ...(edits.length ? { weightEdits: edits } : {}),
+        save: {
+          name,
+          avatar: draft.avatar,
+          ...(draft.note !== initial.note ? { note: draft.note?.trim() } : {}),
+          group: draft.group?.trim() || undefined,
+          equipment: draft.equipment,
+          settings: draft.settings,
+        },
       },
-    });
+      photo,
+    );
   };
   const close = () => {
     Keyboard.dismiss();
     setGroup(undefined);
     setNote(undefined);
+    if (machines && target) cancel();
   };
   const header = (
     <View style={s.block}>
       <Text style={s.pageTitle} accessibilityRole="header">
-        {initial.id ? t('gym.edit') : t('gym.new')}
+        {machines
+          ? t('setPlan.add')
+          : initial.id
+            ? t('gym.edit')
+            : t('gym.new')}
       </Text>
-      <View style={s.line}>
-        <Text style={[s.secondary, { flex: 1 }]}>{t('gym.name')}</Text>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel={t('gym.group')}
-          accessibilityValue={{ text: draft.group || t('gym.noGroup') }}
-          style={s.group}
-          disabled={disabled}
-          onPress={() => {
-            Keyboard.dismiss();
-            setGroup(draft.group ?? '');
-          }}
-        >
-          <Icon name="folder-outline" size={18} color={c.accentText} />
-          <Text numberOfLines={1} style={s.groupName}>
-            {draft.group || t('gym.noGroup')}
-          </Text>
-        </Pressable>
-      </View>
-      <Input
-        value={draft.name}
-        onChangeText={(name) => setDraft({ ...draft, name })}
-        maxLength={gymNameLimit}
-        placeholder={t('gym.name')}
-        accessibilityLabel={t('gym.name')}
-        editable={!disabled}
-        style={[s.input, s.nameField]}
-      />
+      {machines ? (
+        <Text style={s.secondary}>{initial.name}</Text>
+      ) : (
+        <>
+          {route === 'info' ? (
+            <GymAvatarField
+              gym={draft}
+              preview={photo}
+              disabled={disabled}
+              change={(avatar, uri) => {
+                preview(uri);
+                setDraft({
+                  ...draft,
+                  avatar,
+                  name:
+                    avatar &&
+                    (!draft.name.trim() || draft.name === draft.avatar)
+                      ? avatar
+                      : draft.name,
+                });
+              }}
+            />
+          ) : null}
+          <View style={s.line}>
+            <Text style={[s.secondary, { flex: 1 }]}>{t('gym.name')}</Text>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={t('gym.group')}
+              accessibilityValue={{ text: draft.group || t('gym.noGroup') }}
+              style={s.group}
+              disabled={disabled}
+              onPress={() => {
+                Keyboard.dismiss();
+                setGroup(draft.group ?? '');
+              }}
+            >
+              <Icon name="folder-outline" size={18} color={c.accentText} />
+              <Text numberOfLines={1} style={s.groupName}>
+                {draft.group || t('gym.noGroup')}
+              </Text>
+            </Pressable>
+          </View>
+          <Input
+            value={draft.name}
+            onChangeText={(name) => setDraft({ ...draft, name })}
+            maxLength={gymNameLimit}
+            placeholder={t('gym.name')}
+            accessibilityLabel={t('gym.name')}
+            editable={!disabled}
+            style={[s.input, s.nameField]}
+          />
 
-      <Text style={s.secondary}>{t('gym.note')}</Text>
-      <Input
-        accessibilityLabel={t('gym.note')}
-        editable={!disabled}
-        value={draft.note ?? ''}
-        onChangeText={(note) => setDraft({ ...draft, note })}
-        multiline
-        maxLength={gymSettingLimit}
-        style={[
-          s.input,
-          s.nameField,
-          { minHeight: 70, maxHeight: 124, textAlignVertical: 'top' },
-        ]}
-      />
+          <Text style={s.secondary}>{t('gym.note')}</Text>
+          <Input
+            accessibilityLabel={t('gym.note')}
+            editable={!disabled}
+            value={draft.note ?? ''}
+            onChangeText={(note) => setDraft({ ...draft, note })}
+            multiline
+            maxLength={gymSettingLimit}
+            style={[
+              s.input,
+              s.nameField,
+              { minHeight: 70, maxHeight: 124, textAlignVertical: 'top' },
+            ]}
+          />
+        </>
+      )}
       {duplicate && (
         <Text accessibilityRole="alert" style={s.error}>
           {t('library.alreadyAddedName', { name })}
@@ -317,104 +358,118 @@ export function GymEditor({
           {t('error.workoutOperation')}
         </Text>
       )}
-      {tab === 'exercise' && (
+      {route !== 'info' ? (
         <>
-          <View style={s.search}>
-            <Icon name="search" size={18} color={c.textSecondary} />
-            <Input
-              style={s.input}
-              value={query}
-              onChangeText={setQuery}
-              accessibilityLabel={t('library.searchLabel')}
-              placeholder={t('library.searchPlaceholder')}
-              returnKeyType="search"
-              clearButtonMode="while-editing"
-            />
-          </View>
-        </>
-      )}
-      <View style={s.tabs}>
-        {tabs.map((value) => (
-          <Pressable
-            key={value}
-            accessibilityRole="button"
-            accessibilityLabel={
-              value === 'exercise' ? t('muscle.results') : t('gym.inventory')
-            }
-            accessibilityState={{ selected: tab === value }}
-            style={[s.tab, tab === value && s.chosen]}
-            onPress={() => {
-              Keyboard.dismiss();
-              setTab(value);
-            }}
-          >
-            <Text style={[s.tabText, tab === value && s.chosenInk]}>
-              {value === 'exercise' ? t('muscle.results') : t('gym.inventory')}
-            </Text>
-          </Pressable>
-        ))}
-      </View>
-      {tab === 'exercise' && (
-        <>
-          <View style={s.line}>
-            {(Object.keys(titles) as Filter[]).map((key) => {
-              const label = options[key][filters[key]];
-              return (
+          {tab === 'exercise' && (
+            <>
+              <View style={s.search}>
+                <Icon name="search" size={18} color={c.textSecondary} />
+                <Input
+                  style={s.input}
+                  value={query}
+                  onChangeText={setQuery}
+                  accessibilityLabel={t('library.searchLabel')}
+                  placeholder={t('library.searchPlaceholder')}
+                  returnKeyType="search"
+                  clearButtonMode="while-editing"
+                />
+              </View>
+            </>
+          )}
+          {!machines ? (
+            <View style={s.tabs}>
+              {tabs.map((value) => (
                 <Pressable
-                  key={key}
+                  key={value}
                   accessibilityRole="button"
                   accessibilityLabel={
-                    key === 'muscle'
-                      ? t('library.filterMuscle', { label })
-                      : t('library.filterEquipment', { label })
+                    value === 'exercise'
+                      ? t('muscle.results')
+                      : t('gym.inventory')
                   }
-                  style={s.filter}
+                  accessibilityState={{ selected: tab === value }}
+                  style={[s.tab, tab === value && s.chosen]}
                   onPress={() => {
                     Keyboard.dismiss();
-                    setWheel({ key, row: filters[key] });
+                    setTab(value);
                   }}
                 >
-                  <Text
-                    style={filters[key] ? s.active : s.filterText}
-                    numberOfLines={1}
-                  >
-                    {filters[key] ? label : titles[key]}
+                  <Text style={[s.tabText, tab === value && s.chosenInk]}>
+                    {value === 'exercise'
+                      ? t('muscle.results')
+                      : t('gym.inventory')}
                   </Text>
-                  <Icon name="chevron-down" size={16} color={c.textPrimary} />
                 </Pressable>
+              ))}
+            </View>
+          ) : null}
+          {tab === 'exercise' && (
+            <>
+              <View style={s.line}>
+                {(Object.keys(titles) as Filter[]).map((key) => {
+                  const label = options[key][filters[key]];
+                  return (
+                    <Pressable
+                      key={key}
+                      accessibilityRole="button"
+                      accessibilityLabel={
+                        key === 'muscle'
+                          ? t('library.filterMuscle', { label })
+                          : t('library.filterEquipment', { label })
+                      }
+                      style={s.filter}
+                      onPress={() => {
+                        Keyboard.dismiss();
+                        setWheel({ key, row: filters[key] });
+                      }}
+                    >
+                      <Text
+                        style={filters[key] ? s.active : s.filterText}
+                        numberOfLines={1}
+                      >
+                        {filters[key] ? label : titles[key]}
+                      </Text>
+                      <Icon
+                        name="chevron-down"
+                        size={16}
+                        color={c.textPrimary}
+                      />
+                    </Pressable>
+                  );
+                })}
+              </View>
+            </>
+          )}
+          {tab === 'exercise' && (
+            <View style={s.legend}>
+              <Text style={s.subheading}>{t('muscle.results')}</Text>
+              <View style={s.dot} />
+              <Text style={s.savedLabel}>{t('gym.configured')}</Text>
+            </View>
+          )}
+          {tab === 'equipment' &&
+            gymEquipment.map(({ id, label }) => {
+              const checked = draft.equipment.includes(id);
+              return (
+                <AppButton
+                  key={id}
+                  title={catalogLabel(locale, 'equipment', id, label)}
+                  presentation="choice"
+                  checked={checked}
+                  disabled={disabled}
+                  onPress={() =>
+                    setDraft({
+                      ...draft,
+                      equipment: checked
+                        ? draft.equipment.filter((item) => item !== id)
+                        : [...draft.equipment, id],
+                    })
+                  }
+                />
               );
             })}
-          </View>
         </>
-      )}
-      {tab === 'exercise' && (
-        <View style={s.legend}>
-          <Text style={s.subheading}>{t('muscle.results')}</Text>
-          <View style={s.dot} />
-          <Text style={s.savedLabel}>{t('gym.configured')}</Text>
-        </View>
-      )}
-      {tab === 'equipment' &&
-        gymEquipment.map(({ id, label }) => {
-          const checked = draft.equipment.includes(id);
-          return (
-            <AppButton
-              key={id}
-              title={catalogLabel(locale, 'equipment', id, label)}
-              presentation="choice"
-              checked={checked}
-              disabled={disabled}
-              onPress={() =>
-                setDraft({
-                  ...draft,
-                  equipment: checked
-                    ? draft.equipment.filter((item) => item !== id)
-                    : [...draft.equipment, id],
-                })
-              }
-            />
-          );
-        })}
+      ) : null}
     </View>
   );
   return (
@@ -425,34 +480,45 @@ export function GymEditor({
         keyboardShouldPersistTaps="handled"
         onLayout={(e) => setWidth(e.nativeEvent.layout.width)}
         fixedHeader={
-          <GymToolbar
-            disabled={disabled}
-            cancel={cancel}
-            remove={
-              initial.id
-                ? () => {
-                    Keyboard.dismiss();
-                    remove();
-                  }
-                : undefined
-            }
-            save={commit}
-            valid={!!name && !duplicate}
-          />
+          machines ? (
+            <AppButton
+              secondary
+              swipeBack
+              title={t('editor.back')}
+              onPress={cancel}
+              disabled={disabled}
+            />
+          ) : (
+            <GymToolbar
+              disabled={disabled}
+              cancel={cancel}
+              remove={
+                initial.id
+                  ? () => {
+                      Keyboard.dismiss();
+                      remove();
+                    }
+                  : undefined
+              }
+              save={commit}
+              valid={!!name && !duplicate}
+            />
+          )
         }
         contentContainerStyle={s.list}
         ListHeaderComponent={header}
-        data={tab === 'exercise' ? matches : []}
+        data={route !== 'info' && tab === 'exercise' ? matches : []}
         numColumns={4}
         keyExtractor={(item) => item.id}
         ListEmptyComponent={
-          tab === 'exercise' ? (
+          route !== 'info' && tab === 'exercise' ? (
             <Text style={s.muted}>{t('library.empty')}</Text>
           ) : undefined
         }
         renderItem={({ item }) => {
           const label = catalogLabel(locale, 'exercise', item.id, item.name);
           const configured =
+            initial.stations?.includes(item.id) ||
             !!gymSetting(initial, item.id) ||
             !!Object.keys(initial.weights?.[item.id] ?? {}).length;
           return (
@@ -517,6 +583,11 @@ export function GymEditor({
             style={s.popup}
             contentContainerStyle={s.block}
           >
+            {error ? (
+              <Text accessibilityRole="alert" style={s.error}>
+                {t('error.workoutOperation')}
+              </Text>
+            ) : null}
             {note ? (
               <View style={s.line}>
                 <ExerciseArtwork
@@ -536,6 +607,7 @@ export function GymEditor({
                 exercise={note.exercise}
                 disabled={disabled}
                 editor={{
+                  immediate: machines,
                   pending: edits.find(
                     (e) => e.exerciseId === note.exercise.id && e.unit === unit,
                   )?.value,
@@ -566,6 +638,24 @@ export function GymEditor({
                     if (note.text.trim())
                       settings[exerciseId] = note.text.trim();
                     else delete settings[exerciseId];
+                    if (machines) {
+                      const stations = [
+                        ...new Set([...(initial.stations ?? []), exerciseId]),
+                      ];
+                      save({
+                        id: initial.id,
+                        save: {
+                          name: initial.name,
+                          settings,
+                          equipment: initial.equipment,
+                          stations,
+                        },
+                        ...(value !== undefined
+                          ? { weightEdits: [{ exerciseId, unit, value }] }
+                          : {}),
+                      });
+                      return;
+                    }
                     setDraft({ ...draft, settings });
                     close();
                   },
