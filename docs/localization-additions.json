@@ -15794,5 +15794,21 @@
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/PropertyAssignment:gap/ObjectLiteralExpression",
     "kind": "internal",
     "reason": "Relative strength translation or icon key, CSV header, period or gap identifier. Display text uses the locale registry."
+  },
+  {
+    "file": "components/BrandWordmark.tsx",
+    "line": 27,
+    "text": "CRESUM",
+    "context": "StringLiteral/PropertyAssignment:'aria-label'/ObjectLiteralExpression/ConditionalExpression/ParenthesizedExpression",
+    "kind": "brand",
+    "reason": "The accessible name of the CRESUM logo stays the same on web and native."
+  },
+  {
+    "file": "components/BrandWordmark.tsx",
+    "line": 31,
+    "text": "CRESUM",
+    "context": "StringLiteral/PropertyAssignment:accessibilityLabel/ObjectLiteralExpression/ConditionalExpression/ParenthesizedExpression",
+    "kind": "brand",
+    "reason": "The accessible name of the CRESUM logo stays the same on web and native."
   }
 ]
