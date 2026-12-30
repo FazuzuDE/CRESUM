@@ -76,7 +76,13 @@ export type ExerciseGroupSnapshot = {
   familyId: string;
   name: string;
 };
-export type PlannedSet = { id: string; weight?: string; reps?: string };
+export type PlannedSet = {
+  type?: SetType;
+  otherSideReps?: string;
+  id: string;
+  weight?: string;
+  reps?: string;
+};
 
 export type WorkoutExercise = {
   loadDefault?: LoadSetup;
@@ -89,13 +95,15 @@ export type WorkoutExercise = {
   originalPrescription?: {
     target?: PlannedTarget;
     plannedRestSeconds?: number;
+    plannedWarmupRestSeconds?: number;
     restOverrideSeconds?: number;
-    sets: Pick<PlannedSet, 'weight' | 'reps'>[];
+    sets: Pick<PlannedSet, 'weight' | 'reps' | 'otherSideReps'>[];
   };
   name: string;
   muscle: string;
   target?: PlannedTarget;
   plannedRestSeconds?: number;
+  plannedWarmupRestSeconds?: number;
   restOverrideSeconds?: number;
   sets: WorkoutSet[];
 };
@@ -157,6 +165,7 @@ export type WorkoutTemplate = {
 };
 
 export type PlannedExercise = {
+  warmupRestSeconds?: number;
   exerciseGroup?: ExerciseGroupSnapshot;
   plannedSets?: PlannedSet[];
   exerciseId: string;

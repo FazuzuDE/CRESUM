@@ -1,3 +1,4 @@
+import { isSetType } from './workout-model';
 import type {
   ExerciseTarget,
   PlannedTarget,
@@ -92,19 +93,25 @@ export function validPlannedSet(value: unknown): value is PlannedSet {
     return false;
   const v = value as Record<string, unknown>;
   return (
-    Object.keys(v).every((k) => ['id', 'weight', 'reps'].includes(k)) &&
+    Object.keys(v).every((k) =>
+      ['id', 'weight', 'reps', 'type', 'otherSideReps'].includes(k),
+    ) &&
+    (v.type === undefined || isSetType(v.type)) &&
     typeof v.id === 'string' &&
     v.id.trim().length > 0 &&
     v.id.length <= 160 &&
     (v.weight === undefined ||
       (typeof v.weight === 'string' &&
         normalizePlannedWeight(v.weight) !== null)) &&
-    (v.reps === undefined ||
-      (typeof v.reps === 'string' &&
-        /^\d+$/.test(v.reps) &&
-        Number.isSafeInteger(Number(v.reps)) &&
-        Number(v.reps) > 0 &&
-        Number(v.reps) <= 1000))
+    [v.reps, v.otherSideReps].every(
+      (reps) =>
+        reps === undefined ||
+        (typeof reps === 'string' &&
+          /^\d+$/.test(reps) &&
+          Number.isSafeInteger(Number(reps)) &&
+          Number(reps) > 0 &&
+          Number(reps) <= 1000),
+    )
   );
 }
 
@@ -122,9 +129,12 @@ export const validPlannedExerciseShape = (
       (Array.isArray(item.plannedSets) &&
         item.plannedSets.length === item.sets &&
         item.plannedSets.every(validPlannedSet) &&
+        item.plannedSets.some((row) => row.type !== 'warmup') &&
         new Set(item.plannedSets.map((s) => s.id)).size ===
           item.plannedSets.length)) &&
     (item.target === undefined || validPlannedTarget(item.target)) &&
+    (item.warmupRestSeconds === undefined ||
+      validRestSeconds(item.warmupRestSeconds)) &&
     (item.restSeconds === undefined || validRestSeconds(item.restSeconds)) &&
     (item.weight === undefined ||
       (typeof item.weight === 'string' &&

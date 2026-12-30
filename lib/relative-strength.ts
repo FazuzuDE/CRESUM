@@ -23,6 +23,7 @@ type Sample = {
   weight: number;
   reps: number;
   setup: string;
+  barKg?: number;
   origin?: WorkoutSet['csvLoadOrigin'];
 };
 type Workout = Pick<
@@ -157,6 +158,9 @@ export function strengthHistory(
             weight: metrics.weight,
             reps: metrics.reps,
             setup,
+            ...(set.loadSetup?.kind === 'bar'
+              ? { barKg: Number(set.loadSetup.bar) }
+              : {}),
             origin: set.csvLoadOrigin,
           });
         });

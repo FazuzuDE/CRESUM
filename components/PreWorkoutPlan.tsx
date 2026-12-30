@@ -1,3 +1,5 @@
+import { openTemplatePlan, readTemplatePlan } from '@/lib/template-set-plan';
+import { TemplatePlanEquipment } from './TemplatePlanEquipment';
 import { NextGymPicker, useNextGym } from './ExerciseGym';
 import { gymStep, gymPlates } from '@/lib/gym-profiles';
 import { useRef, useState } from 'react';
@@ -27,7 +29,7 @@ import {
   startWorkout,
   removeWorkoutExercises,
 } from '@/lib/workout-engine';
-import type { WorkoutSession } from '@/lib/workout-model';
+import type { WorkoutSession, PlannedExercise } from '@/lib/workout-model';
 import { createWorkoutSnapshotId } from '@/lib/workout-snapshot-id';
 
 export type StartPrepared = (
@@ -57,29 +59,46 @@ export function PlanLauncher(props: Props) {
   );
 }
 
-function PreWorkoutPlan({
+export function PreWorkoutPlan({
+  template,
   start,
   exerciseRestSeconds,
   history,
   busy,
   close,
-}: Props & { close: () => void }) {
+}: Omit<Props, 'start' | 'history'> & {
+  close: () => void;
+  history: readonly WorkoutSession[];
+} & (
+    | { start: StartPrepared; template?: undefined }
+    | {
+        start?: undefined;
+        template: {
+          initial: PlannedExercise;
+          editing: boolean;
+          existing: readonly string[];
+          apply: (value: PlannedExercise) => void;
+        };
+      }
+  )) {
   const { locale, t } = useLocalization(),
     { unit } = useWeightUnits(),
     s = useWorkoutStyles();
   // Local only. No store mutations or timer subscriptions while editing.
   const [draft, update] = useState(() =>
-    startWorkout(
-      { id: 'ad-hoc', name: t('setPlan.title'), exerciseIds: [] },
-      exerciseLibrary,
-      0,
-      createWorkoutSnapshotId,
-    ),
+    template
+      ? openTemplatePlan(template.initial, createWorkoutSnapshotId)
+      : startWorkout(
+          { id: 'ad-hoc', name: t('setPlan.title'), exerciseIds: [] },
+          exerciseLibrary,
+          0,
+          createWorkoutSnapshotId,
+        ),
   );
   const [byGym, setByGym] = useState<
     Record<string, Record<string, WeightStep>>
   >({});
-  const [machines, setMachines] = useState(true),
+  const [machines, setMachines] = useState(!template),
     [discard, setDiscard] = useState(false);
   const [picker, setPicker] = useState(false),
     [composition, setComposition] = useState<string>();
@@ -90,7 +109,9 @@ function PreWorkoutPlan({
   const gym = useNextGym();
   const scope = JSON.stringify(gym?.id ?? null);
   const steps = byGym[scope] ?? {};
-  const key = JSON.stringify([exercise?.id, unit]);
+  const key = JSON.stringify(
+    template ? [exercise.libraryId, unit] : [exercise?.id, unit],
+  );
   const step =
     steps[key] ??
     (exercise
@@ -183,9 +204,11 @@ function PreWorkoutPlan({
     );
   const index = exercise?.sets.findIndex((row) => row.id === editing);
   const set = exercise?.sets[index];
+  const planned = template ? readTemplatePlan(draft) : undefined;
   const entryOverlay = set ? (
     <SetEntrySheet
       key={set.id}
+      templatePlan={!!template}
       planHost={entryBack}
       planWarmNumber={
         exercise.sets.slice(0, index).filter((row) => row.type === 'warmup')
@@ -226,12 +249,44 @@ function PreWorkoutPlan({
       update={update}
       machines={machines || !exercise}
       setMachines={setMachines}
-      onClose={() => (exercise ? setDiscard(true) : close())}
+      onClose={() => (exercise && !template ? setDiscard(true) : close())}
       onEdit={edit}
       onAdd={() => setPicker(true)}
-      onStart={() => {
-        if (!busy && exercise) start(draft, steps);
-      }}
+      template={
+        template
+          ? {
+              title: template.editing
+                ? t('editor.updateExercise')
+                : t('editor.addExercise'),
+              apply: planned ? () => template.apply(planned) : undefined,
+              details: (
+                <TemplatePlanEquipment
+                  exerciseId={exercise.libraryId}
+                  existing={template.existing}
+                  select={(variant) =>
+                    update((current) => ({
+                      ...current,
+                      exercises: [
+                        {
+                          ...current.exercises[0],
+                          libraryId: variant.id,
+                          name: variant.name,
+                        },
+                      ],
+                    }))
+                  }
+                />
+              ),
+            }
+          : undefined
+      }
+      onStart={
+        start
+          ? () => {
+              if (!busy && exercise) start(draft, steps);
+            }
+          : undefined
+      }
       onRemove={(entries) => {
         const ids = entries.map((e) => e.id);
         update(

@@ -64,6 +64,10 @@ export function ExercisePerformance({
   const raw = useAppTheme().palette === 'raw';
   const face = useRawFace(raw);
   const [metric, setMetric] = useState<'working' | 'relative'>('working');
+  const metrics = [
+    { value: 'working' as const, label: t('strength.working') },
+    { value: 'relative' as const, label: t('strength.relative') },
+  ];
   const [picked, setIdentityKey] = useState<string>();
   const [selectorOpen, setSelectorOpen] = useState(false);
   const [setsOpen, setSetsOpen] = useState(false);
@@ -108,6 +112,7 @@ export function ExercisePerformance({
         : entries;
     return window.filter((item) => item.finishedAt >= start);
   }, [history, now, weeks, identityKey, raw, period, entries]);
+  const logged = raw && trendSource ? weeklyEntries : entries;
   const estimates = useMemo(
     () =>
       identityKey
@@ -186,14 +191,42 @@ export function ExercisePerformance({
           </Pressable>
           {selected ? (
             <>
-              <SegmentedControl
-                value={metric}
-                onChange={setMetric}
-                options={[
-                  { value: 'working', label: t('strength.working') },
-                  { value: 'relative', label: t('strength.relative') },
-                ]}
-              />
+              {raw ? (
+                <View style={s.tabs}>
+                  {metrics.map(({ value, label }) => {
+                    const active = value === metric;
+                    return (
+                      <Pressable
+                        key={value}
+                        accessibilityRole="button"
+                        accessibilityState={{ selected: active }}
+                        accessibilityLabel={label}
+                        onPress={() => setMetric(value)}
+                        style={[
+                          s.tab,
+                          active && { borderBottomColor: colors.primary },
+                        ]}
+                      >
+                        <Text
+                          style={[
+                            s.tabText,
+                            face,
+                            active && { color: colors.accentText },
+                          ]}
+                        >
+                          {label}
+                        </Text>
+                      </Pressable>
+                    );
+                  })}
+                </View>
+              ) : (
+                <SegmentedControl
+                  value={metric}
+                  onChange={setMetric}
+                  options={metrics}
+                />
+              )}
               {metric === 'relative' ? (
                 <RelativeStrength
                   key={selected.identityKey}
@@ -299,7 +332,10 @@ export function ExercisePerformance({
             contentContainerStyle={s.results}
           >
             <View style={s.entries}>
-              {(raw && trendSource ? weeklyEntries : entries).map((entry) => (
+              {!logged.length ? (
+                <Text style={s.empty}>{t('volume.noData')}</Text>
+              ) : null}
+              {logged.map((entry) => (
                 <View
                   key={`${entry.workoutId}:${entry.exerciseSnapshotId}`}
                   style={s.entry}
@@ -401,6 +437,25 @@ export function ExercisePerformance({
 }
 
 const useStyles = createThemedStyles((colors) => ({
+  tabs: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: spacing.md,
+    borderBottomWidth: 1,
+    borderColor: colors.separator,
+    marginBottom: spacing.sm,
+  },
+  tab: {
+    minHeight: 44,
+    justifyContent: 'center',
+    borderBottomWidth: 2,
+    borderBottomColor: colors.background,
+  },
+  tabText: {
+    ...typography.title3,
+    lineHeight: 28,
+    color: colors.textSecondary,
+  },
   flat: {
     padding: 0,
     paddingHorizontal: 0,

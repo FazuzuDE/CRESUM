@@ -25,7 +25,7 @@ import { useLocalization } from './LocalizationProvider';
 import { useWeightUnits } from './WeightUnitsProvider';
 import { useRawFace } from './RawPerformance';
 import { AppButton } from './AppButton';
-import { SegmentedControl } from './SegmentedControl';
+import { RawTrendWeeks } from './RawLoadTrend';
 import { Sheet } from './EquipmentControls';
 
 export function RelativeStrength({
@@ -81,17 +81,25 @@ export function RelativeStrength({
   const delta =
     latest && points.length > 1 ? value(latest) - value(points[0]) : undefined;
   const multiple = (n: number, precision = 2) =>
-    formatNumber(locale, n, {
+    formatNumber(locale, Number(n.toPrecision(14)), {
       minimumFractionDigits: 2,
       maximumFractionDigits:
         Math.abs(n) > 0 && Math.abs(n) < 0.01 ? 5 : precision,
     }) + '×';
+  const showYear =
+    new Date(rows[0]?.finishedAt ?? now).getFullYear() !==
+    new Date(now).getFullYear();
   const date = (at: number) =>
-    formatDate(locale, at, { day: 'numeric', month: 'short' });
+    formatDate(locale, at, {
+      day: 'numeric',
+      month: 'short',
+      ...(showYear ? { year: 'numeric' as const } : {}),
+    });
   const time = (at: number) =>
     formatDate(locale, at, {
       day: 'numeric',
       month: 'short',
+      year: 'numeric',
       hour: '2-digit',
       minute: '2-digit',
     });
@@ -171,11 +179,17 @@ export function RelativeStrength({
         accessibilityState={{ selected: active }}
         onPress={() => setCombined(total)}
       >
-        <Text style={s.copy}>{total ? t('plates.total') : t('load.each')}</Text>
+        <Text style={[s.copy, active && { color: c.accentText }]}>
+          {total ? t('plates.total') : t('load.each')}
+        </Text>
         <Text
           adjustsFontSizeToFit
           numberOfLines={1}
-          style={[s.ratio, face, active && { color: c.accentText }]}
+          style={[
+            s.ratio,
+            face,
+            { color: active ? c.accentText : c.textSecondary },
+          ]}
         >
           {latest ? multiple(total ? latest.total : latest.each!) : '—'}
         </Text>
@@ -189,25 +203,16 @@ export function RelativeStrength({
     </View>
   );
   return (
-    <View style={s.block}>
-      {raw ? (
-        <SegmentedControl
-          options={[
-            { value: '4', label: t('muscle.four') },
-            { value: '8', label: t('progress.eightWeeks') },
-          ]}
-          value={weeks === 4 ? '4' : '8'}
-          onChange={(v) => onWeeks(v === '4' ? 4 : 8)}
-        />
-      ) : null}
+    <View style={[s.block, !raw && { marginTop: spacing.sm }]}>
+      {raw ? <RawTrendWeeks weeks={weeks} onChange={onWeeks} /> : null}
       {count !== undefined ? (
         <Pressable
-          style={s.row}
+          style={data.counts.length < 2 ? undefined : s.row}
           disabled={data.counts.length < 2}
           accessibilityRole="button"
           onPress={() => setDialog('count')}
         >
-          <Text style={s.fact}>
+          <Text style={s.copy}>
             {t('csv.reps', { reps: formatNumber(locale, count) })}
           </Text>
           {data.counts.length > 1 ? (
@@ -221,12 +226,12 @@ export function RelativeStrength({
             {pair ? basis(false) : null}
             {basis(true)}
           </View>
-          <View style={s.row}>
+          <View style={s.compact}>
             <Text style={s.fact}>
               {delta === undefined
                 ? ''
                 : (delta > 0 ? '+' : '') +
-                  multiple(delta) +
+                  multiple(delta, 3) +
                   ' · ' +
                   date(points[0].finishedAt)}
             </Text>
@@ -324,7 +329,7 @@ export function RelativeStrength({
               </View>
             ) : null}
           </View>
-          <View style={s.row}>
+          <View style={s.compact}>
             <Text style={s.copy}>{date(from)}</Text>
             {from !== to ? <Text style={s.copy}>{date(to)}</Text> : null}
           </View>
@@ -410,6 +415,9 @@ export function RelativeStrength({
               formatNumber(locale, current.setIndex + 1),
             time(current.completedAt),
           )}
+          {current.barKg !== undefined
+            ? detail(t('load.bar'), mass(current.barKg))
+            : null}
           {current.origin
             ? detail(
                 current.origin.source,
@@ -443,6 +451,12 @@ export function RelativeStrength({
 }
 const styles = createThemedStyles((c) => ({
   block: { gap: spacing.sm },
+  compact: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: spacing.xs,
+  },
   row: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -457,8 +471,8 @@ const styles = createThemedStyles((c) => ({
     padding: spacing.sm,
     borderWidth: 1,
     borderRadius: radius.md,
-    borderColor: c.separator,
-    backgroundColor: c.surface,
+    borderColor: c.background,
+    backgroundColor: c.background,
   },
   selected: { borderColor: c.primary, backgroundColor: c.primaryTint },
   ratio: { ...typography.statistic, color: c.textPrimary, lineHeight: 56 },

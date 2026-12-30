@@ -8,6 +8,13 @@ at or before workout start, up to 168 hours old. Preserve gaps, the working
 weight default and existing history. Carry the original evidence through
 CRESUM CSV and History v6. Keep measurements out of the workout payload.
 
+## 2026-12-29 — Raw V11 · Exercise library and set planner (#704)
+
+The owner approved continuing the Raw V11 builder with the exercise
+library and strength set planner. Reuse the workout controls. Keep the
+library open for consecutive additions, preserve independent rest values
+per exercise and commit the workout only from the composition screen.
+
 ## 2026-12-29 — Hevy and Strong load confirmation (#702)
 
 The owner approved choosing per-dumbbell or combined weight and

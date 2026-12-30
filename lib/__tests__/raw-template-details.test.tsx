@@ -1,3 +1,4 @@
+import { RawSetPlan } from '../../components/RawSetPlan';
 import { TextInput } from 'react-native';
 import { TemplateEditor } from '../../components/TemplateEditor';
 import { ExerciseLibrary } from '../../components/ExerciseLibrary';
@@ -140,3 +141,73 @@ it.each(['composition', 'library'] as const)(
     await act(async () => view!.unmount());
   },
 );
+
+it('stays in the same library for multiple additions, cancels cleanly and saves only from composition', async () => {
+  const template = {
+    id: 'custom',
+    name: 'Legs',
+    exerciseIds: ['barbell-bench-press'],
+  };
+  const save = jest.fn().mockResolvedValue({ ok: true });
+  const locale = new LocaleStore(
+    { getItem: async () => null, setItem: async () => {} },
+    () => ['en'],
+  );
+  let view: ReturnType<typeof create>;
+  await act(async () => {
+    view = create(
+      <LocalizationProvider store={locale}>
+        <TemplateEditor
+          mode="edit"
+          template={template}
+          initialStep="library"
+          busy={false}
+          onCancel={() => {}}
+          onSave={save}
+        />
+      </LocalizationProvider>,
+    );
+  });
+  const root = view!.root,
+    library = root.findByType(ExerciseLibrary);
+  const add = async (id: string) =>
+    act(async () => {
+      library.props.onAdd({ id });
+    });
+  const plan = () => root.findByType(RawSetPlan).props;
+  await add('seated-cable-row');
+  await act(async () => plan().onClose());
+  expect(library.props.selectedIds).toEqual(template.exerciseIds);
+  for (const id of ['seated-cable-row', 'dumbbell-shoulder-press']) {
+    await add(id);
+    expect(plan().onStart).toBeUndefined();
+    expect(plan().session.exercises[0].sets).toHaveLength(3);
+    await act(async () => plan().template.apply());
+    expect(root.findByType(ExerciseLibrary)).toBe(library);
+    expect(library.props.visible).toBe(true);
+    expect(library.props.overlay).toBeFalsy();
+  }
+  expect(save).not.toHaveBeenCalled();
+  await act(async () => library.props.onClose());
+  await act(async () => {
+    await root.findByProps({ title: 'Save Workout' }).props.onPress();
+  });
+  expect(save).toHaveBeenCalledWith(
+    expect.objectContaining({
+      exerciseIds: [
+        'barbell-bench-press',
+        'seated-cable-row',
+        'dumbbell-shoulder-press',
+      ],
+      plannedExercises: expect.arrayContaining([
+        expect.objectContaining({
+          exerciseId: 'seated-cable-row',
+          plannedSets: expect.arrayContaining([
+            expect.objectContaining({ type: 'working' }),
+          ]),
+        }),
+      ]),
+    }),
+  );
+  await act(async () => view!.unmount());
+});

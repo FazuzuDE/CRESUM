@@ -15676,6 +15676,54 @@
     "reason": "CSV format or unit symbol, source, catalog or load display discriminator. Descriptive labels use localized messages."
   },
   {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 624,
+    "text": "bottom",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:edges/JsxAttributes",
+    "kind": "internal",
+    "reason": "Safe-area edge identifier for the workout library footer."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 624,
+    "text": "left",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:edges/JsxAttributes",
+    "kind": "internal",
+    "reason": "Safe-area edge identifier for the workout library footer."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 624,
+    "text": "right",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:edges/JsxAttributes",
+    "kind": "internal",
+    "reason": "Safe-area edge identifier for the workout library footer."
+  },
+  {
+    "file": "components/TemplatePlanEquipment.tsx",
+    "line": 23,
+    "text": "START",
+    "context": "StringLiteral/CallExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Initial technique phase identifier. The phase control supplies localized labels."
+  },
+  {
+    "file": "lib/planned-exercise.ts",
+    "line": 97,
+    "text": "type",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/ArrowFunction",
+    "kind": "internal",
+    "reason": "Planned-set storage property validated before reading saved workouts."
+  },
+  {
+    "file": "lib/planned-exercise.ts",
+    "line": 97,
+    "text": "otherSideReps",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/ArrowFunction",
+    "kind": "internal",
+    "reason": "Planned-set storage property validated before reading saved workouts."
+  },
+  {
     "file": "components/RelativeStrength.tsx",
     "line": 148,
     "text": "chart.next",
