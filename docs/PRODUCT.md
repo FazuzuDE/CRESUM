@@ -1,5 +1,15 @@
 # CRESUM — Product Definition
 
+## 2026-12-30 — Gym return and plan controls (#714)
+
+Choose the gym beside the Gym title. Any gym clears the default for unbound
+workouts. It does not merge equipment inventories or override a saved binding.
+The selected profile supplies equipment settings for the next unbound workout.
+Plan settings opens the assigned week or the plan library if unassigned.
+Keep immediate unsaved logging inside Set plan alongside One-off workout.
+All catalogue cardio entries use their timers in saved and one-off plans.
+They add no strength sets. Selected strength entries reopen for editing.
+
 ## 2026-12-30 — Gym V12 (#712)
 
 Gym opens two separate paths. Create Workout uses the shared template

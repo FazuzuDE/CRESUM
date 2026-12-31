@@ -1,5 +1,14 @@
 # CRESUM shift status
 
+## 2026-12-30 — Gym return and plan controls (#714)
+
+Owner-directed continuation of [#714](https://github.com/FazuzuDE/CRESUM/issues/714)
+on the reserved branch `work/issue-714` from develop
+`d273e8cacad7bfdcc14bccfbe93d38a1b885e32a` (#713).
+[Base CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52819891565) passed 13/13.
+Follow the [replay](VISUAL_GALLERY.md#gym-return-714) and check the linked PR
+for current CI. Native device acceptance is separate.
+
 ## 2026-12-30 — Gym V12 (#712)
 
 Agent A · [#712](https://github.com/FazuzuDE/CRESUM/issues/712) · `work/issue-712`

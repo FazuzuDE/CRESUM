@@ -11,6 +11,7 @@ import {
   LocalizedTextInput as Input,
   DirectionalIcon as Icon,
 } from './LayoutDirection';
+import { GymAvatar } from './GymAvatar';
 import { useLocalization } from './LocalizationProvider';
 import { AppPicker } from './AppPicker';
 import { AppButton } from './AppButton';
@@ -50,7 +51,7 @@ export function GymPicker({
     [failed, fail] = useState(false);
   const writing = useRef(false);
   const blocked = disabled || controls.disabled || saving;
-  const none = t('gym.none'),
+  const none = t('gym.any'),
     label = t('gym.single');
   const duplicate = gymNameTaken(profiles, name, undefined, note);
   const index =
@@ -84,7 +85,7 @@ export function GymPicker({
   return (
     <>
       <Pressable
-        style={s.row}
+        style={[s.row, compact && { maxWidth: '100%', borderBottomWidth: 0 }]}
         disabled={blocked}
         accessibilityRole="button"
         accessibilityLabel={[label, gym?.name ?? none, gym?.note]
@@ -98,7 +99,8 @@ export function GymPicker({
         }}
       >
         {!compact ? <Text style={s.label}>{label}</Text> : null}
-        <View style={s.value}>
+        {compact ? <GymAvatar size={40} gym={gym ?? { name: '' }} /> : null}
+        <View style={compact ? { flexShrink: 1, minWidth: 0 } : s.value}>
           <Text numberOfLines={1} style={s.name}>
             {gym?.name ?? none}
           </Text>

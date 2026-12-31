@@ -147,6 +147,8 @@ export default {
   'workout.cardioPause': 'პაუზა',
   'workout.cardioResume': 'განახლება',
   'workout.cardioPrevious': 'წინა ვარჯიში',
+  'gym.any': 'ნებისმიერი დარბაზი',
+  'workout.planSettings': 'გეგმის პარამეტრები',
   'workout.startFromPlan': 'გეგმით დაწყება',
   'workout.emptyStart': 'ცარიელი ვარჯიში',
   'workout.savedTemplates': 'შენახული ვარჯიშები',

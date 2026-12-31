@@ -143,6 +143,8 @@ export default {
   'workout.cardioPause': 'ຢຸດຊົ່ວຄາວ',
   'workout.cardioResume': 'ສືບຕໍ່',
   'workout.cardioPrevious': 'ການຝຶກຄັ້ງກ່ອນ',
+  'gym.any': 'ຟິດເນສໃດກໍໄດ້',
+  'workout.planSettings': 'ຕັ້ງຄ່າແຜນ',
   'workout.startFromPlan': 'ເລີ່ມຈາກແຜນ',
   'workout.emptyStart': 'ການຝຶກເປົ່າ',
   'workout.savedTemplates': 'ການຝຶກທີ່ບັນທຶກໄວ້',

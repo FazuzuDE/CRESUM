@@ -148,6 +148,8 @@ export default {
   'workout.cardioPause': 'Пауза',
   'workout.cardioResume': 'Продовжити',
   'workout.cardioPrevious': 'Попереднє заняття',
+  'gym.any': 'Будь-який зал',
+  'workout.planSettings': 'Налаштування плану',
   'workout.startFromPlan': 'Почати за планом',
   'workout.emptyStart': 'Порожнє тренування',
   'workout.savedTemplates': 'Збережені тренування',

@@ -143,6 +143,8 @@ export default {
   'workout.cardioPause': 'रोकें',
   'workout.cardioResume': 'जारी रखें',
   'workout.cardioPrevious': 'पिछला सत्र',
+  'gym.any': 'कोई भी जिम',
+  'workout.planSettings': 'प्लान की सेटिंग',
   'workout.startFromPlan': 'योजना से शुरू करें',
   'workout.emptyStart': 'खाली वर्कआउट',
   'workout.savedTemplates': 'सहेजे गए वर्कआउट',

@@ -147,6 +147,8 @@ export default {
   'workout.cardioPause': 'Začasno ustavi',
   'workout.cardioResume': 'Nadaljuj',
   'workout.cardioPrevious': 'Prejšnja vadba',
+  'gym.any': 'Kateri koli fitnes',
+  'workout.planSettings': 'Nastavitve načrta',
   'workout.startFromPlan': 'Začni po načrtu',
   'workout.emptyStart': 'Prazen trening',
   'workout.savedTemplates': 'Shranjeni treningi',

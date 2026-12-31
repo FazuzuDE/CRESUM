@@ -146,6 +146,8 @@ export default {
   'workout.cardioPause': 'Sæt på pause',
   'workout.cardioResume': 'Genoptag',
   'workout.cardioPrevious': 'Forrige træning',
+  'gym.any': 'Valgfrit center',
+  'workout.planSettings': 'Planindstillinger',
   'workout.startFromPlan': 'Start fra en plan',
   'workout.emptyStart': 'Start en tom træning',
   'workout.savedTemplates': 'Gemte træningspas',

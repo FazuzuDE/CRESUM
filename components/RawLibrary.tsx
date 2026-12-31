@@ -98,6 +98,7 @@ export function RawLibraryBar({
           </>
         ) : (
           <>
+            {mark}
             <Pressable
               style={[s.line, s.touch, { flexShrink: 1 }]}
               accessibilityRole="button"
@@ -107,7 +108,6 @@ export function RawLibraryBar({
               <Icon name="chevron-back" color={c.primary} size={22} />
               <Text style={s.link}>{backLabel}</Text>
             </Pressable>
-            {mark}
           </>
         )}
       </View>

@@ -1,3 +1,4 @@
+import { isCardioExerciseId } from './cardio-timer';
 import { withWorkoutSlots, type WorkoutSlot } from './workout-slot';
 import type { TemplateDraft } from './workout-templates';
 import type { WorkoutOrderMove } from './training-programs/exercise-order';
@@ -19,7 +20,7 @@ export function compositionRows(draft: TemplateDraft): CompositionRow[] {
   const entries = draft.exerciseIds.map((id) => ({
     id,
     exerciseGroup: plans.get(id)?.exerciseGroup,
-    sets: plans.get(id)?.sets ?? 3,
+    sets: isCardioExerciseId(id) ? 0 : (plans.get(id)?.sets ?? 3),
   }));
   const result: CompositionRow[] = [];
   for (const item of withWorkoutSlots<(typeof entries)[number] | WorkoutSlot>(

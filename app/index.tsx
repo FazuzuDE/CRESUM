@@ -1,3 +1,4 @@
+import { TrainingProgramWeek } from '@/components/TrainingProgramWeek';
 import { FinishReview } from '@/components/FinishReview';
 import { GymSettings, useGymHistory } from '@/components/GymSettings';
 import { ExerciseGyms } from '@/components/ExerciseGym';
@@ -774,6 +775,7 @@ function AppContent({
   );
   const [sharingEditing, setSharingEditing] = useState(false);
   const [managePlans, setManagePlans] = useState<(() => void) | undefined>();
+  const [planSettings, setPlanSettings] = useState<number>();
   const [sharingOpen, setSharingOpen] = useState(!!incomingSharingToken);
   const [sharingToken, setSharingToken] = useState<string | undefined>(
     incomingSharingToken,
@@ -1603,6 +1605,7 @@ function AppContent({
       setAssignment(null);
       setArchivedPrograms([]);
       setScheduleWelcome(undefined);
+      setPlanSettings(undefined);
       setProgramError('');
       setHiddenBuiltInIds([]);
       setHiddenError('');
@@ -1706,6 +1709,46 @@ function AppContent({
       }
       style={[s.root, (showOnboarding || acceptingProgram) && s.onboardingRoot]}
     >
+      {planSettings && assignment && ready && localDataAccess.ready ? (
+        <ScreenModal
+          visible
+          animationType="slide"
+          onRequestClose={() => setPlanSettings(undefined)}
+        >
+          <AppScrollView
+            branded
+            back={{ onPress: () => setPlanSettings(undefined) }}
+            contentContainerStyle={{ padding: 16 }}
+            keyboardShouldPersistTaps="handled"
+          >
+            <TrainingProgramWeek
+              assignment={assignment}
+              exerciseOrders={data.programExerciseOrders}
+              history={data.history}
+              templates={visibleTemplates}
+              active={!!data.activeWorkout}
+              now={planSettings}
+              allowFutureStart={false}
+              onStart={(slot, routine) => {
+                if (busy || slot.date > localDate()) return;
+                setPlanSettings(undefined);
+                startProgramSlot(slot, routine);
+              }}
+              onManage={() => {
+                setPlanSettings(undefined);
+                setTab('profile');
+              }}
+              savePhases={saveProgramPhases}
+              deload={{
+                plans: data.deloadWeeks,
+                activeWorkout: data.activeWorkout,
+                busy,
+                save: (week) => store.changeDeloadWeek(week),
+              }}
+            />
+          </AppScrollView>
+        </ScreenModal>
+      ) : null}
       {sharingOpen && ready && localDataAccess.ready ? (
         <ScreenModal
           visible
@@ -2300,6 +2343,13 @@ function AppContent({
                       store.updateTemplate(id, draft),
                   }}
                   onStartTemplate={startTemplate}
+                  onPlanSettings={() => {
+                    if (assignment) setPlanSettings(Date.now());
+                    else {
+                      setManagePlans(undefined);
+                      setSharingOpen(true);
+                    }
+                  }}
                   onStartPlan={() => {
                     if (assignment) {
                       try {

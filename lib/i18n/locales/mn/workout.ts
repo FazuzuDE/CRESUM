@@ -147,6 +147,8 @@ export default {
   'workout.cardioPause': 'Түр зогсоох',
   'workout.cardioResume': 'Үргэлжлүүлэх',
   'workout.cardioPrevious': 'Өмнөх кардио бэлтгэл',
+  'gym.any': 'Дурын заал',
+  'workout.planSettings': 'Төлөвлөгөөний тохиргоо',
   'workout.startFromPlan': 'Төлөвлөгөөгөөр эхлэх',
   'workout.emptyStart': 'Хоосон бэлтгэл',
   'workout.savedTemplates': 'Хадгалсан бэлтгэлүүд',

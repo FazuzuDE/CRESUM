@@ -284,22 +284,51 @@ it('opens an empty composition from Gym and returns there after every configured
   await act(async () => root.findByType(TextInput).props.onSubmitEditing());
   const composition = () => root.findByType(TemplateComposition).props;
   expect(composition().draft.exerciseIds).toEqual([]);
-  for (const id of ['barbell-bench-press', 'seated-cable-row']) {
+  for (const id of [
+    'barbell-bench-press',
+    'seated-cable-row',
+    'cable-chest-fly',
+  ]) {
     await act(async () => composition().add());
     await act(async () =>
       root
         .findByType(ExerciseLibrary)
         .props.onAdd(exerciseLibrary.find((x) => x.id === id)),
     );
+    expect(root.findByType(ExerciseLibrary).props.presentation).toBe(
+      'embedded',
+    );
+    expect(composition().libraryBack).toBeDefined();
     await act(async () => root.findByType(RawSetPlan).props.template.apply());
     expect(composition().draft.exerciseIds).toContain(id);
     expect(root.findByType(ExerciseLibrary).props.visible).toBe(false);
   }
+  await act(async () => composition().add());
+  const library = () => root.findByType(ExerciseLibrary).props;
+  expect(library().allowCardio).toBe(true);
+  await act(async () =>
+    library().onAdd(exerciseLibrary.find((x) => x.id === 'treadmill-running')),
+  );
+  expect(root.findAllByType(RawSetPlan)).toHaveLength(0);
+  expect(composition().draft.exerciseIds.at(-1)).toBe('treadmill-running');
+  await act(async () => composition().add());
+  await act(async () =>
+    library().onEdit(exerciseLibrary.find((x) => x.id === 'cable-chest-fly')),
+  );
+  expect(root.findByType(RawSetPlan).props.session.exercises[0].libraryId).toBe(
+    'cable-chest-fly',
+  );
+  await act(async () => root.findByType(RawSetPlan).props.template.apply());
   expect(save).not.toHaveBeenCalled();
   await act(async () => composition().save());
   expect(save).toHaveBeenCalledWith(
     expect.objectContaining({
-      exerciseIds: ['barbell-bench-press', 'seated-cable-row'],
+      exerciseIds: [
+        'barbell-bench-press',
+        'seated-cable-row',
+        'cable-chest-fly',
+        'treadmill-running',
+      ],
     }),
   );
   await act(async () => view!.unmount());

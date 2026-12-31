@@ -144,6 +144,8 @@ export default {
   'workout.cardioPause': 'বিরতি',
   'workout.cardioResume': 'চালিয়ে যান',
   'workout.cardioPrevious': 'আগের সেশন',
+  'gym.any': 'যেকোনো জিম',
+  'workout.planSettings': 'পরিকল্পনার সেটিংস',
   'workout.startFromPlan': 'পরিকল্পনা থেকে শুরু করুন',
   'workout.emptyStart': 'খালি ওয়ার্কআউট',
   'workout.savedTemplates': 'সংরক্ষিত ওয়ার্কআউট',

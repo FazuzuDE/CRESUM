@@ -147,6 +147,8 @@ export default {
   'workout.cardioPause': 'Steðga fyribils',
   'workout.cardioResume': 'Halt fram',
   'workout.cardioPrevious': 'Undanfarni venjingartímin',
+  'gym.any': 'Høli eftir vali',
+  'workout.planSettings': 'Ætlanarstillingar',
   'workout.startFromPlan': 'Byrja frá ætlan',
   'workout.emptyStart': 'Tómur venjingartími',
   'workout.savedTemplates': 'Goymdar venjingar',

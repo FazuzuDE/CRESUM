@@ -143,6 +143,8 @@ export default {
   'workout.cardioPause': 'พัก',
   'workout.cardioResume': 'ทำต่อ',
   'workout.cardioPrevious': 'คาร์ดิโอครั้งก่อน',
+  'gym.any': 'ยิมใดก็ได้',
+  'workout.planSettings': 'ตั้งค่าแผน',
   'workout.startFromPlan': 'เริ่มจากแผน',
   'workout.emptyStart': 'เริ่มการฝึกเปล่า',
   'workout.savedTemplates': 'การออกกำลังกายที่บันทึกไว้',

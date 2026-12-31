@@ -148,6 +148,8 @@ export default {
   'workout.cardioPause': 'Кідірту',
   'workout.cardioResume': 'Жалғастыру',
   'workout.cardioPrevious': 'Алдыңғы кардио жаттығуы',
+  'gym.any': 'Кез келген зал',
+  'workout.planSettings': 'Жоспар баптаулары',
   'workout.startFromPlan': 'Жоспар бойынша бастау',
   'workout.emptyStart': 'Бос жаттығу',
   'workout.savedTemplates': 'Сақталған жаттығулар',

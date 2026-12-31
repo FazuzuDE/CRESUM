@@ -150,6 +150,8 @@ export default {
   'workout.cardioPause': 'Pause',
   'workout.cardioResume': 'Fortsetzen',
   'workout.cardioPrevious': 'Letzte Einheit',
+  'gym.any': 'Beliebiges Studio',
+  'workout.planSettings': 'Planeinstellungen',
   'workout.startFromPlan': 'Nach Plan starten',
   'workout.emptyStart': 'Leeres Training',
   'workout.savedTemplates': 'Gespeicherte Trainings',

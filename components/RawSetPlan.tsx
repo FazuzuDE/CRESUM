@@ -642,7 +642,7 @@ export function RawSetPlan({
                 setUndo(undefined);
               }}
             >
-              <Text style={s.link}>{t('stack.undo')}</Text>
+              <Icon name="arrow-undo-outline" size={22} color={c.primary} />
             </Pressable>
           ) : null}
         </View>
@@ -659,20 +659,28 @@ export function RawSetPlan({
         </Pressable>
       ) : null}
       {action ? (
+        <View style={{ flexDirection: 'row', gap: spacing.xs }}>
+          <AppButton
+            paired
+            secondary
+            title={t('common.cancel')}
+            disabled={blocked}
+            onPress={close}
+          />
+          <AppButton
+            paired
+            title={action.title}
+            onPress={action.apply ?? close}
+            disabled={blocked || !action.apply}
+          />
+        </View>
+      ) : (
         <AppButton
-          secondary
-          title={t('common.cancel')}
+          title={launch ? t('templates.start') : t('common.done')}
+          onPress={launch || close}
           disabled={blocked}
-          onPress={close}
         />
-      ) : null}
-      <AppButton
-        title={
-          action?.title ?? (launch ? t('templates.start') : t('common.done'))
-        }
-        onPress={action?.apply ?? (launch || close)}
-        disabled={blocked || (!!action && !action.apply)}
-      />
+      )}
       {dialog}
     </SafeAreaView>
   );

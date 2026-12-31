@@ -147,6 +147,8 @@ export default {
   'workout.cardioPause': 'Pauza',
   'workout.cardioResume': 'Davom ettirish',
   'workout.cardioPrevious': 'Oldingi mashgʻulot',
+  'gym.any': 'Istalgan zal',
+  'workout.planSettings': 'Reja sozlamalari',
   'workout.startFromPlan': 'Reja asosida boshlash',
   'workout.emptyStart': 'Boʻsh mashgʻulot',
   'workout.savedTemplates': 'Saqlangan mashg‘ulotlar',

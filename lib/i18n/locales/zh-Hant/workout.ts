@@ -143,6 +143,8 @@ export default {
   'workout.cardioPause': '暫停',
   'workout.cardioResume': '繼續',
   'workout.cardioPrevious': '上次訓練',
+  'gym.any': '任意健身房',
+  'workout.planSettings': '計畫設定',
   'workout.startFromPlan': '按計畫開始',
   'workout.emptyStart': '空白訓練',
   'workout.savedTemplates': '已儲存的訓練',

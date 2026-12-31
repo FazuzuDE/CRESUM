@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-30 — Gym return and plan controls (#714)
+
+A saved composition and its catalogue share a native presenter. The
+confirmation of a set plan should dismiss just the set editor. Do not
+tear down two stacked native presentations in the same commit. Check
+the [return path](handoff/VISUAL_GALLERY.md#gym-return-714) on iOS.
+
 ## 2026-12-30 — Split Gym navigation and unify green actions (#712)
 
 The owner clarified that Set Plan is the directory for gym-specific

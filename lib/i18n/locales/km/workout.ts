@@ -146,6 +146,8 @@ export default {
   'workout.cardioPause': 'ផ្អាក',
   'workout.cardioResume': 'បន្ត',
   'workout.cardioPrevious': 'វគ្គមុន',
+  'gym.any': 'ក្លឹបហាត់ប្រាណណាមួយ',
+  'workout.planSettings': 'ការកំណត់ផែនការ',
   'workout.startFromPlan': 'ចាប់ផ្ដើមពីផែនការ',
   'workout.emptyStart': 'វគ្គហាត់ទទេ',
   'workout.savedTemplates': 'ការហាត់ប្រាណដែលបានរក្សាទុក',

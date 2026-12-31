@@ -1,4 +1,12 @@
 import {
+  cardioExerciseIds,
+  exerciseLibrary,
+  isManualWorkoutExercise,
+} from '../exercise-library';
+import { isCardioExerciseId } from '../cardio-timer';
+import { startWorkout } from '../workout-engine';
+import { templateDetails } from '../home-dashboard';
+import {
   compositionRows,
   moveCompositionRow,
   removeCompositionRow,
@@ -79,3 +87,33 @@ it('rejects invalid or stale drops and retains the template plans and cover on s
     }),
   ).toBe(next);
 });
+
+it('provides a manual or timer route for every catalog entry', () => {
+  expect(
+    exerciseLibrary
+      .filter(
+        (item) =>
+          !isManualWorkoutExercise(item) && !isCardioExerciseId(item.id),
+      )
+      .map((item) => item.id),
+  ).toEqual([]);
+});
+it.each(Object.values(cardioExerciseIds))(
+  'keeps %s as a timer from a saved plan through launch',
+  (id) => {
+    const template = {
+      id: 'mixed',
+      name: 'Mixed',
+      exerciseIds: ['cable-chest-fly', id],
+    };
+    expect(validateTemplateDraft(template).ok).toBe(true);
+    expect(compositionRows(template).map((row) => row.sets)).toEqual([3, 0]);
+    expect(templateDetails(template).plannedSetCount).toBe(3);
+    const started = startWorkout(template, exerciseLibrary);
+    expect(started.exercises[1]).toMatchObject({
+      libraryId: id,
+      sets: [],
+      cardio: { exerciseId: id, elapsedMs: 0 },
+    });
+  },
+);

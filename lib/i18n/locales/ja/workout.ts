@@ -145,6 +145,8 @@ export default {
   'workout.cardioPause': '一時停止',
   'workout.cardioResume': '再開',
   'workout.cardioPrevious': '前回のセッション',
+  'gym.any': 'すべてのジム',
+  'workout.planSettings': 'プラン設定',
   'workout.startFromPlan': 'プランから開始',
   'workout.emptyStart': '空のワークアウト',
   'workout.savedTemplates': '保存したワークアウト',

@@ -1230,3 +1230,33 @@ it('starts the prescription once in station order with fresh timing and no worko
   expect(hasWorkoutResults(active)).toBe(false);
   expect(store.getSnapshot().data.history).toHaveLength(0);
 });
+
+it('starts a new one-off timer but rejects elapsed and running cardio drafts', async () => {
+  const store = new WorkoutStore(new WorkoutRepository(memoryStorage()));
+  await store.load();
+  const draft = startWorkout(
+    { id: 'ad-hoc', name: 'Bike', exerciseIds: ['upright-stationary-bike'] },
+    exerciseLibrary,
+  );
+  const timer = draft.exercises[0].cardio!;
+  timer.elapsedMs = 100;
+  expect(() => store.startPrepared(draft)).toThrow();
+  timer.elapsedMs = 0;
+  timer.startedAt = 1234;
+  expect(() => store.startPrepared(draft)).toThrow();
+  delete timer.startedAt;
+  expect(store.getSnapshot().data.activeWorkout).toBeNull();
+  const id = store.startPrepared(draft);
+  expect(id).toBeTruthy();
+  await store.waitForPendingWrites();
+  await store.load();
+  expect(store.getSnapshot().data.activeWorkout).toMatchObject({
+    id,
+    exercises: [
+      {
+        sets: [],
+        cardio: { exerciseId: 'upright-stationary-bike', elapsedMs: 0 },
+      },
+    ],
+  });
+});

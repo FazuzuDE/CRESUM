@@ -150,6 +150,8 @@ export default {
   'workout.cardioPause': 'Oedwch',
   'workout.cardioResume': 'Ail-ddechrau',
   'workout.cardioPrevious': 'Sesiwn flaenorol',
+  'gym.any': 'Unrhyw gampfa',
+  'workout.planSettings': 'Gosodiadau’r cynllun',
   'workout.startFromPlan': "Dechreuwch o'r cynllun",
   'workout.emptyStart': 'Ymarfer gwag',
   'workout.savedTemplates': 'Ymarferion wedi’u cadw',

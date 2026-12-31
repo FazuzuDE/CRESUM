@@ -148,6 +148,8 @@ export default {
   'workout.cardioPause': 'Duraklat',
   'workout.cardioResume': 'Devam et',
   'workout.cardioPrevious': 'Önceki seans',
+  'gym.any': 'Herhangi bir salon',
+  'workout.planSettings': 'Plan ayarları',
   'workout.startFromPlan': 'Planla başla',
   'workout.emptyStart': 'Boş antrenman',
   'workout.savedTemplates': 'Kayıtlı antrenmanlar',

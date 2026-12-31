@@ -1,3 +1,4 @@
+import { isCardioExerciseId } from '@/lib/cardio-timer';
 import { TemplateComposition } from './TemplateComposition';
 import { moveCompositionRow } from '@/lib/template-composition';
 import { openTemplatePlan, readTemplatePlan } from '@/lib/template-set-plan';
@@ -181,6 +182,7 @@ function WorkoutDraft({
         <ExerciseLibrary
           visible
           presentation="embedded"
+          allowCardio
           history={history}
           selectedIds={selected}
           onClose={back}
@@ -191,7 +193,14 @@ function WorkoutDraft({
               selected.some((id) => exerciseIdsMatch(id, exercise.id))
             )
               return;
-            if (equipmentPolicyFor(exercise.id)?.supportsSetGroups)
+            if (isCardioExerciseId(exercise.id)) {
+              const cardio = createExercise(exercise, createWorkoutSnapshotId);
+              update((current) =>
+                current.exercises.some((e) => e.libraryId === exercise.id)
+                  ? current
+                  : { ...current, exercises: [...current.exercises, cardio] },
+              );
+            } else if (equipmentPolicyFor(exercise.id)?.supportsSetGroups)
               compose(exercise.id);
             else configure(createExercise(exercise, createWorkoutSnapshotId));
           }}
@@ -519,7 +528,7 @@ export function PreWorkoutPlan({
       }}
       gymControls={
         station?.active ? (
-          <Text style={s.summary}>{gym?.name ?? t('gym.none')}</Text>
+          <Text style={s.summary}>{gym?.name ?? t('gym.any')}</Text>
         ) : (
           <NextGymPicker disabled={busy} />
         )

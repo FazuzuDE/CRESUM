@@ -147,6 +147,8 @@ export default {
   'workout.cardioPause': 'Pauza',
   'workout.cardioResume': 'Pokračovat',
   'workout.cardioPrevious': 'Předchozí trénink',
+  'gym.any': 'Libovolná posilovna',
+  'workout.planSettings': 'Nastavení plánu',
   'workout.startFromPlan': 'Zahájit podle plánu',
   'workout.emptyStart': 'Prázdný trénink',
   'workout.savedTemplates': 'Uložené tréninky',

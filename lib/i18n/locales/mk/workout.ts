@@ -148,6 +148,8 @@ export default {
   'workout.cardioPause': 'Паузирај',
   'workout.cardioResume': 'Продолжи',
   'workout.cardioPrevious': 'Претходен тренинг',
+  'gym.any': 'Која било сала',
+  'workout.planSettings': 'Поставки за планот',
   'workout.startFromPlan': 'Започни според план',
   'workout.emptyStart': 'Празен тренинг',
   'workout.savedTemplates': 'Зачувани тренинзи',

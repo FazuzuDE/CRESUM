@@ -151,6 +151,8 @@ export default {
   'workout.cardioPause': 'I-pause',
   'workout.cardioResume': 'Ituloy',
   'workout.cardioPrevious': 'Nakaraang sesyon',
+  'gym.any': 'Kahit anong gym',
+  'workout.planSettings': 'Mga setting ng plano',
   'workout.startFromPlan': 'Magsimula mula sa plano',
   'workout.emptyStart': 'Workout na walang laman',
   'workout.savedTemplates': 'Mga naka-save na workout',

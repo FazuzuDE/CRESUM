@@ -1,5 +1,19 @@
 # Визуальная галерея CRESUM
 
+## Gym return (#714)
+
+Raw dark, Russian, kg. Inspect 320 × 640, 374 × 700 and 398 × 918.
+Check the Gym header with Any gym and a local chain. Open Create Workout
+and proceed to an empty composition. Cancel a bench press, add cable chest
+fly, enter 35 kg × 10, copy to all three rows, reopen row three and confirm.
+Add the exercise. Expect the composition to return immediately with one
+exercise, three unlogged sets and an enabled Save action. Reopen through
+Added and confirm without duplication. Add treadmill running and save.
+Reopen, check the selected gym and launch. The timer contributes zero
+strength sets. Repeat in One-off workout with an upright stationary bike.
+Verify native dismissal separately. Web rendering cannot establish that
+UIKit completed the transition.
+
 ## Gym V12 (#712)
 
 Approved navigation reference, 30 December. Preserve the existing Raw V11

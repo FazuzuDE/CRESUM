@@ -151,6 +151,8 @@ export default {
   'workout.cardioPause': 'Παύση',
   'workout.cardioResume': 'Συνέχεια',
   'workout.cardioPrevious': 'Προηγούμενη συνεδρία',
+  'gym.any': 'Οποιοδήποτε γυμναστήριο',
+  'workout.planSettings': 'Ρυθμίσεις πλάνου',
   'workout.startFromPlan': 'Έναρξη από πλάνο',
   'workout.emptyStart': 'Κενή προπόνηση',
   'workout.savedTemplates': 'Αποθηκευμένες προπονήσεις',

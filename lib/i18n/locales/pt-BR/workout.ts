@@ -148,6 +148,8 @@ export default {
   'workout.cardioPause': 'Pausar',
   'workout.cardioResume': 'Retomar',
   'workout.cardioPrevious': 'Sessão anterior',
+  'gym.any': 'Qualquer academia',
+  'workout.planSettings': 'Ajustes do plano',
   'workout.startFromPlan': 'Começar pelo plano',
   'workout.emptyStart': 'Treino vazio',
   'workout.savedTemplates': 'Treinos salvos',

@@ -147,6 +147,8 @@ export default {
   'workout.cardioPause': 'Sett på pause',
   'workout.cardioResume': 'Fortsett',
   'workout.cardioPrevious': 'Forrige økt',
+  'gym.any': 'Valgfritt senter',
+  'workout.planSettings': 'Planinnstillinger',
   'workout.startFromPlan': 'Start fra plan',
   'workout.emptyStart': 'Tom økt',
   'workout.savedTemplates': 'Lagrede treningsøkter',

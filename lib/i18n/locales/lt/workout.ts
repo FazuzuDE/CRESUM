@@ -148,6 +148,8 @@ export default {
   'workout.cardioPause': 'Pristabdyti',
   'workout.cardioResume': 'Tęsti',
   'workout.cardioPrevious': 'Ankstesnė treniruotė',
+  'gym.any': 'Bet kuri salė',
+  'workout.planSettings': 'Plano nustatymai',
   'workout.startFromPlan': 'Pradėti pagal planą',
   'workout.emptyStart': 'Tuščia treniruotė',
   'workout.savedTemplates': 'Išsaugotos treniruotės',

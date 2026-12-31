@@ -144,6 +144,8 @@ export default {
   'workout.cardioPause': 'विराम',
   'workout.cardioResume': 'पुन्हा सुरू करा',
   'workout.cardioPrevious': 'मागील सत्र',
+  'gym.any': 'कोणतीही जिम',
+  'workout.planSettings': 'योजनेची सेटिंग्ज',
   'workout.startFromPlan': 'योजनेनुसार सुरू करा',
   'workout.emptyStart': 'रिकामे व्यायाम सत्र',
   'workout.savedTemplates': 'जतन केलेले वर्कआउट',

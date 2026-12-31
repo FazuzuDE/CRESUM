@@ -147,6 +147,8 @@ export default {
   'workout.cardioPause': '일시 정지',
   'workout.cardioResume': '재개',
   'workout.cardioPrevious': '이전 운동',
+  'gym.any': '모든 헬스장',
+  'workout.planSettings': '계획 설정',
   'workout.startFromPlan': '계획대로 시작',
   'workout.emptyStart': '빈 운동',
   'workout.savedTemplates': '저장한 운동',

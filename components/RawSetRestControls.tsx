@@ -286,7 +286,7 @@ export function RawSetRestControls({
 }
 
 const useStyles = createThemedStyles((colors) => ({
-  brand: { alignItems: 'center' },
+  brand: { alignItems: 'flex-start' },
   title: {
     ...typography.title3,
     textAlign: 'center',

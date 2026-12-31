@@ -147,6 +147,8 @@ export default {
   'workout.cardioPause': 'Onderbreek',
   'workout.cardioResume': 'Hervat',
   'workout.cardioPrevious': 'Vorige sessie',
+  'gym.any': 'Enige gimnasium',
+  'workout.planSettings': 'Planinstellings',
   'workout.startFromPlan': 'Begin met ’n plan',
   'workout.emptyStart': 'Leë oefensessie',
   'workout.savedTemplates': 'Gestoorde oefensessies',

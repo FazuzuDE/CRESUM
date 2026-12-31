@@ -144,6 +144,8 @@ export default {
   'workout.cardioPause': 'रोक्नुहोस्',
   'workout.cardioResume': 'जारी राख्नुहोस्',
   'workout.cardioPrevious': 'अघिल्लो सत्र',
+  'gym.any': 'जुनसुकै जिम',
+  'workout.planSettings': 'योजना सेटिङहरू',
   'workout.startFromPlan': 'योजनाबाट सुरु गर्नुहोस्',
   'workout.emptyStart': 'खाली कसरत',
   'workout.savedTemplates': 'सुरक्षित गरिएका कसरतहरू',

@@ -150,6 +150,8 @@ export default {
   'workout.cardioPause': 'Pausatu',
   'workout.cardioResume': 'Jarraitu',
   'workout.cardioPrevious': 'Aurreko saioa',
+  'gym.any': 'Edozein gimnasio',
+  'workout.planSettings': 'Planaren ezarpenak',
   'workout.startFromPlan': 'Hasi plan batetik',
   'workout.emptyStart': 'Entrenamendu hutsa',
   'workout.savedTemplates': 'Gordetako entrenamenduak',

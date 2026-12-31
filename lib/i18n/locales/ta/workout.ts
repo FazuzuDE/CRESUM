@@ -147,6 +147,8 @@ export default {
   'workout.cardioPause': 'இடைநிறுத்து',
   'workout.cardioResume': 'தொடர்',
   'workout.cardioPrevious': 'முந்தைய அமர்வு',
+  'gym.any': 'எந்த உடற்பயிற்சிக் கூடமும்',
+  'workout.planSettings': 'திட்ட அமைப்புகள்',
   'workout.startFromPlan': 'திட்டத்திலிருந்து தொடங்கு',
   'workout.emptyStart': 'புதிய வெற்றுப் பயிற்சி',
   'workout.savedTemplates': 'சேமித்த உடற்பயிற்சிகள்',

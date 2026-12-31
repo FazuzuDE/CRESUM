@@ -147,6 +147,8 @@ export default {
   'workout.cardioPause': 'وقفہ کریں',
   'workout.cardioResume': 'جاری رکھیں',
   'workout.cardioPrevious': 'پچھلا سیشن',
+  'gym.any': 'کوئی بھی جم',
+  'workout.planSettings': 'پلان کی ترتیبات',
   'workout.startFromPlan': 'منصوبے سے شروع کریں',
   'workout.emptyStart': 'خالی سیشن',
   'workout.savedTemplates': 'محفوظ کردہ ورزشیں',

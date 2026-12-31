@@ -146,6 +146,8 @@ export default {
   'workout.cardioPause': 'Таваққуф',
   'workout.cardioResume': 'Идома',
   'workout.cardioPrevious': 'Тамрини қаблӣ',
+  'gym.any': 'Дилхоҳ толор',
+  'workout.planSettings': 'Танзимоти нақша',
   'workout.startFromPlan': 'Оғоз аз рӯи нақша',
   'workout.emptyStart': 'Тамрини холӣ',
   'workout.savedTemplates': 'Машқҳои захирашуда',

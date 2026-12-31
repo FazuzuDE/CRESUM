@@ -148,6 +148,8 @@ export default {
   'workout.cardioPause': 'Pauză',
   'workout.cardioResume': 'Reia',
   'workout.cardioPrevious': 'Sesiunea anterioară',
+  'gym.any': 'Orice sală',
+  'workout.planSettings': 'Setările planului',
   'workout.startFromPlan': 'Începe după un plan',
   'workout.emptyStart': 'Antrenament fără exerciții',
   'workout.savedTemplates': 'Antrenamente salvate',

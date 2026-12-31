@@ -1,5 +1,11 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-30 — Gym return and plan controls (#714)
+
+Check the [Gym return path](handoff/VISUAL_GALLERY.md#gym-return-714)
+on iPhone and Android, including hardware back, cancel and repeat saves.
+Compare the rendered Gym header and plan actions at small widths.
+
 ## 2026-12-30 — P0 · Gym V12 (#712)
 
 Confirm the [Gym V12 paths](handoff/VISUAL_GALLERY.md#gym-v12-712) on iOS

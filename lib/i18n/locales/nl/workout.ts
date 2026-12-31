@@ -149,6 +149,8 @@ export default {
   'workout.cardioPause': 'Pauze',
   'workout.cardioResume': 'Hervatten',
   'workout.cardioPrevious': 'Vorige cardiosessie',
+  'gym.any': 'Elke sportschool',
+  'workout.planSettings': 'Planinstellingen',
   'workout.startFromPlan': 'Starten met een trainingsplan',
   'workout.emptyStart': 'Lege training',
   'workout.savedTemplates': 'Opgeslagen trainingen',

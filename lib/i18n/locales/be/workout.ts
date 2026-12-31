@@ -148,6 +148,8 @@ export default {
   'workout.cardioPause': 'Прыпыніць',
   'workout.cardioResume': 'Аднавіць',
   'workout.cardioPrevious': 'Папярэдняя трэніроўка',
+  'gym.any': 'Любая зала',
+  'workout.planSettings': 'Налады плана',
   'workout.startFromPlan': 'Пачаць па плане',
   'workout.emptyStart': 'Пустая трэніроўка',
   'workout.savedTemplates': 'Захаваныя трэніроўкі',

@@ -145,6 +145,8 @@ export default {
   'workout.cardioPause': 'Tạm dừng',
   'workout.cardioResume': 'Tiếp tục',
   'workout.cardioPrevious': 'Buổi trước',
+  'gym.any': 'Phòng tập bất kỳ',
+  'workout.planSettings': 'Cài đặt kế hoạch',
   'workout.startFromPlan': 'Bắt đầu theo kế hoạch',
   'workout.emptyStart': 'Buổi tập trống',
   'workout.savedTemplates': 'Buổi tập đã lưu',
