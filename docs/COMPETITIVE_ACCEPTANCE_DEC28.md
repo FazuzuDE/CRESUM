@@ -18,6 +18,16 @@ Extend [temporary exercise alternatives](PRODUCT.md#temporary-exercise-alternati
 
 Extend [RIR/RPE and double progression](COMPETITIVE_ROADMAP.md#p11-rirrpe-and-double-progression) and C22-04. Allow the user to enable progression guidance for their own program independently of the generator. Base recommendations on comparable completed working sets, actual available history and explicit RIR or effort where recorded, exact equipment increments and configured unit/side semantics. Unknown input stays unknown; explain, override or dismiss a suggestion. Never rewrite completed results or silently change saved prescriptions. Test manual plans, no history, fatigue or failed sets, incompatible equipment, paired loads, opt-out and backup/recovery. Review thresholds and UI separately.
 
+The December 30 refinement requires explicit independent left/right
+evidence for unilateral progression: compare actual completed working
+sets per side with the matching side, load basis and equipment steps.
+Test asymmetric reps/loads, side-specific failure, missing or unpaired
+legacy evidence and unequal increments. Missing is unknown, not zero
+or a mirrored result. Never multiply repetitions or load by two for a
+unilateral recommendation or treat one side as evidence for the other;
+log actual results separately and retain the existing confirmation,
+dismissal and undo gates. No new progression engine is authorized.
+
 ### C28-04 — Resolve a planned exercise slot during the workout
 
 Extend current program planning and temporary equipment adaptation (C24-03, C26-03). Permit a deliberately unresolved planned slot expressing a movement or muscle group, not a fictional performed exercise. During the workout, explicitly select a concrete stable Library ID after checking equipment availability and exclusions; preserve the planned intent and separately record the actual selection and completed sets. An unresolved slot never contributes completion, volume or history. Test cancel/reopen, offline recovery, duplicate or grouped slots, no suitable option and explicit finish review. Do not silently substitute or rewrite a prior workout.

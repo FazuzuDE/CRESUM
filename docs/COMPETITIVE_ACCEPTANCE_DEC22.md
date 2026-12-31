@@ -85,6 +85,23 @@ compatible comparisons, and how both sides are presented in compact widgets
 remain separate implementation and acceptance work. Do not silently reinterpret
 existing load or compare incompatible bases.
 
+December 30 refinement (approved December 31): extend the existing
+C22-03/C28-05 load-basis contract, including the later #696/#703/#705
+evidence, rather than recalculate historical records. Check single
+dumbbell, confirmed matched pair (per dumbbell versus combined),
+independent sides, and unknown legacy/imported scalar in the active
+workout, History, CSV import/export, tonnage, charts and personal
+records. A display preference or unit conversion must not change
+recorded mass, actual repetition count, volume, comparison eligibility
+or records. For a confirmed simultaneous equal pair at 24 kg each and
+8 reps, the total is 48 kg and volume 384 kg, not doubled again; a
+single dumbbell at 24 kg and 8 reps is 192 kg. Keep separately recorded
+left/right loads and reps independent; no inferred second side.
+Check explicit source basis, CSV roundtrip, ambiguous import and
+unchanged legacy values; incompatible or unknown evidence must not
+be promoted to a comparable record. Reuse existing load conversion
+and aggregation contracts, without a second weight system.
+
 ### C22-05 — personal note isolation and safe links
 
 The existing note editor supports explicit HTTP(S) links in formatted notes,

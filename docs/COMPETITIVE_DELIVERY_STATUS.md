@@ -15,6 +15,16 @@ Acceptance sources:
 [28 December](COMPETITIVE_ACCEPTANCE_DEC28.md).
 The earlier approval packages were integrated in #628 and #630. The eight December 28 criteria are registered in #676; integration of requirements is not integration of their implementations.
 
+## December 30 refinements (approved December 31)
+
+[Roadmap #716](ROADMAP.md#2026-12-30--approved-refinements-approved-2026-12-31)
+extends C18-02, C28-03/C22-04, C22-03/C28-05 and C18-08/C26-07.
+No new checklist IDs: all four refinements remain acceptance work.
+Existing implementation evidence below does not establish coverage
+of the newly specified Core action measurements, unilateral
+recommendations, full dumbbell semantic matrix or research-only
+AI proposal workflow.
+
 ## Delivery sequence
 
 C28-06 Grid merged in [#687](https://github.com/FazuzuDE/CRESUM/pull/687) at `883de5d1` (0.6.87). [Develop checks](https://github.com/FazuzuDE/CRESUM/actions/runs/52396132178) passed 13/13. Native acceptance remains open.
