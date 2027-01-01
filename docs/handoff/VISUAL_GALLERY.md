@@ -1,5 +1,24 @@
 # Визуальная галерея CRESUM
 
+## Supersets (#718)
+
+Approved reference: CRESUM Supersets 03, with the final Гигасет label and
+direct tap editing in both lists. Reproduce in Raw dark, Russian, kg,
+398 × 918, 374 × 700 and 320 × 640. Start with a synthetic leg press,
+leg extension, lying leg curl and hack squat. Add a warm-up to leg press.
+
+1. Open the first row menu. Select leg extension, then lying leg curl using
+   a different search. Find lat pulldown in the library. Expect 03 → 12 → 15.
+2. Confirm four members, set rest between rounds to 120 seconds and apply.
+   Check the frame, connected circles, heading and single exercise outside.
+3. Tap a member in each list. Change the first set, leave the rest intact
+   and return. Detach a member and check 12. Detach again and check 03.
+4. Save, reopen and start. Check the order, rest timing and recovery.
+   Repeat with a one-off plan. Verify swipes, hold and device back separately.
+
+Track candidate SHA, CI and physical acceptance in [#718](https://github.com/FazuzuDE/CRESUM/issues/718).
+Private mockup files are not repository assets.
+
 ## Gym return (#714)
 
 Raw dark, Russian, kg. Inspect 320 × 640, 374 × 700 and 398 × 918.

@@ -1,3 +1,4 @@
+import { copyGroups, validTemplateGroups } from './template-supersets';
 import { validSlots, copySlots } from './workout-slot';
 import { coverFields } from './workout-cover';
 import { defaultTemplates } from './workout-catalog';
@@ -20,6 +21,7 @@ export type TemplateDraft = Pick<
   | 'exerciseIds'
   | 'plannedExercises'
   | 'coverId'
+  | 'supersets'
   | 'slots'
   | 'gymId'
   | 'coverStyle'
@@ -69,6 +71,7 @@ export const createTemplateDraft = (
   ...coverFields(template?.coverId),
   ...templatePreferences(template),
   ...copySlots(template?.slots),
+  ...copyGroups(template?.supersets),
   name: template?.name ?? '',
   exerciseIds: (template?.exerciseIds ?? []).map(normalizeExerciseId),
   ...(template?.plannedExercises === undefined
@@ -168,9 +171,15 @@ export const validateTemplateDraft = (
       return { ok: false, error: 'Invalid exercise group layout.' };
   }
 
+  if (
+    draft.supersets !== undefined &&
+    !validTemplateGroups(draft.supersets, exerciseIds, plannedExercises)
+  )
+    return { ok: false, error: 'Invalid superset.' };
   return {
     ok: true,
     draft: {
+      ...copyGroups(draft.supersets),
       ...coverFields(draft.coverId),
       ...templatePreferences(draft),
       ...copySlots(draft.slots),
@@ -314,6 +323,7 @@ export const updateTemplate = (
     template.id === templateId
       ? {
           ...template,
+          ...(template.supersets ? { supersets: undefined } : {}),
           ...(template.slots ? { slots: undefined } : {}),
           coverId: normalized.coverId,
           ...normalized,
@@ -349,6 +359,7 @@ export const duplicateTemplate = (
   const template: WorkoutTemplate = {
     ...original,
     ...copySlots(original.slots),
+    ...copyGroups(original.supersets),
     id: uniqueTemplateId(templates, idFactory),
     name: `${original.name} Copy`,
     exerciseIds: [...original.exerciseIds],

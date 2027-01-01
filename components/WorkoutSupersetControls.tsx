@@ -8,6 +8,7 @@ import {
   canJoinSuperset,
   updateWorkoutSuperset,
 } from '@/lib/workout-supersets';
+import { GroupHeader } from './Superset';
 import { AppButton } from './AppButton';
 import { ContentScrollView } from './ContentScrollView';
 import { GlassDialog } from './GlassDialog';
@@ -80,6 +81,9 @@ export function WorkoutSupersetControls({
 
   return (
     <>
+      {currentGroup ? (
+        <GroupHeader count={currentGroup.exerciseIds.length} />
+      ) : null}
       <AppButton
         title={t('workout.supersets')}
         value={
@@ -87,7 +91,9 @@ export function WorkoutSupersetControls({
             ? formatNumber(
                 locale,
                 currentGroup.exerciseIds.indexOf(currentId) + 1,
-              ) + '/2'
+              ) +
+              '/' +
+              formatNumber(locale, currentGroup.exerciseIds.length)
             : undefined
         }
         secondary
@@ -106,7 +112,7 @@ export function WorkoutSupersetControls({
             </Text>
             {draft ? (
               <>
-                <Text style={s.previous}>{t('workout.supersetOrder')}</Text>
+                <GroupHeader count={draft.selected.length} />
                 {choices.map((exercise) => {
                   const order = draft.selected.indexOf(exercise.id);
                   return (
@@ -118,9 +124,7 @@ export function WorkoutSupersetControls({
                       }
                       presentation="settings"
                       selected={order >= 0}
-                      disabled={
-                        busy || (order < 0 && draft.selected.length >= 2)
-                      }
+                      disabled={busy}
                       onPress={() =>
                         setDraft({
                           ...draft,
@@ -151,7 +155,7 @@ export function WorkoutSupersetControls({
                   title={t('common.done')}
                   disabled={
                     busy ||
-                    draft.selected.length !== 2 ||
+                    draft.selected.length < 2 ||
                     member === null ||
                     round === null
                   }
@@ -159,10 +163,10 @@ export function WorkoutSupersetControls({
                     if (
                       member !== null &&
                       round !== null &&
-                      draft.selected.length === 2
+                      draft.selected.length >= 2
                     )
                       save({
-                        exerciseIds: [draft.selected[0], draft.selected[1]],
+                        exerciseIds: [...draft.selected],
                         memberRestSeconds: member ?? 0,
                         roundRestSeconds: round ?? defaultRound,
                       });

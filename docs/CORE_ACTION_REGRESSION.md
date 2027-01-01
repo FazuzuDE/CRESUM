@@ -128,3 +128,103 @@ Keep the original baseline and candidate separate; use the same browser,
 host, input path, fixture hash, Node/Playwright versions and capture method. If these conditions
 change, rerun both. Unit tests use invented receipt data solely to
 verify the comparator; they are not the web measurements.
+
+## Expanded 30-pair investigation — 2027-01-01
+
+The owner requested 30 attempts per action on each revision, and runtime
+optimization only after a reproducible regression. Keep the original three
+attempt pilot receipts as historical data; do not pool them into the new
+series. Alternate baseline/candidate order (AB/BA) for each pair. Prepare
+up to six independent Chromium contexts with the fixed synthetic state; use
+CDP to freeze each ready tab, then activate one at a time, wait two animation
+frames, and execute its actual UI actions. No other measured action is in
+flight. Reset state, UI and profile before every attempt. Any new source,
+fixture, environment or capture schedule requires a new matched series.
+
+The expanded runner also observes an actual DOM click timestamp and the
+return from the unchanged `Storage.setItem` implementation. Both are
+monotonic browser times, separate from the outer Playwright clock. For a
+single verified storage write and the expected number of click events,
+report the interval from the last click to that write. This diagnostic
+includes app event handling and persistence but not the complete UI paint;
+it is not a native performance profile. Keep the existing outer end-to-end
+measure, failure checks and action-count criteria.
+
+Report the median, p90 (nearest rank) and maximum for both revisions, the
+median of the paired differences, and the exact one-sided sign test (exclude
+ties). A positive paired median and p < 0.01 is a statistical slower signal
+for the five actions, not a physical-device latency budget or acceptance.
+Separately examine the click-to-write measurement and source/profile evidence
+before attributing any difference to app code. If attempts fail or persistence
+diagnostics are missing/ambiguous, do not infer performance from a favorable
+subset. The existing comparator still flags any median or maximum increase
+for review and retains its previous exit codes. A non-significant result is
+not proof of equivalence or physical-device performance.
+
+Run the paired local capture with two clean checkouts and their locked app
+dependencies installed. Use a fresh output directory outside both checkouts;
+no external user profile or network data is used. Keep the capture Node and
+Playwright/Chromium versions the same while selecting the pinned Expo build
+Node in PATH. For example, with the appropriate provisioned executables:
+
+```sh
+PLAYWRIGHT_MODULE=/absolute/path/to/playwright \
+CHROMIUM_EXECUTABLE=/absolute/path/to/chromium \
+node scripts/core-action-web-capture.cjs --paired BASELINE_CHECKOUT CANDIDATE_CHECKOUT FRESH_OUTPUT
+node scripts/core-action-regression.cjs FRESH_OUTPUT/baseline.json FRESH_OUTPUT/candidate.json
+```
+
+The optional developer-only run is not an additional CI job. Partial JSON
+checkpoints are intentionally not valid final reports; preserve them if setup
+or capture fails. Local and native device acceptance remain separate.
+
+### Observed paired results
+
+[0.7.17 (150 attempts)](handoff/core-action-measurements/0.7.17-web-30.json)
+and [0.7.20 (150 attempts)](handoff/core-action-measurements/0.7.20-web-30.json)
+rebuild the same exact merged commits and reproduce the pilot export digests.
+Node 24.24.0 measurement runtime, Playwright 1.62.1, Chromium 158.0.8127.0,
+Node 22.16.0 Expo build toolchain, unchanged locked dependencies except
+root version. The local run prepared both exports successively in the same
+clean checkout and used the paired capture core. Two earlier short setup
+probes (sequential fresh contexts and warm cache) were stopped to refine
+capture throughput and were not included. All 300 formal attempts verified
+persisted state and visible outcome; no extra actions. All 300 diagnostics
+had the expected click count and exactly one storage write.
+
+| Action               | Before median / p90 / max (ms) | After median / p90 / max (ms) | Median paired delta (ms) | Sign p (slower) |
+| -------------------- | -----------------------------: | ----------------------------: | -----------------------: | --------------: |
+| Record set           |              114.5 / 156 / 435 |             112.5 / 144 / 187 |                       -2 |           0.708 |
+| Adjust weight        |                 88 / 117 / 239 |                84 / 113 / 208 |                       -4 |           0.900 |
+| Restart expired rest |                 76 / 102 / 331 |              82.5 / 120 / 289 |                     +3.5 |           0.229 |
+| Switch exercise      |                203 / 308 / 646 |             210.5 / 269 / 453 |                       +9 |           0.181 |
+| Automatic rest       |                104 / 127 / 289 |               105 / 131 / 201 |                       +5 |           0.172 |
+
+| Action               | Before last click to write median (ms) | After median (ms) | Median paired delta (ms) | Sign p (slower) |
+| -------------------- | -------------------------------------: | ----------------: | -----------------------: | --------------: |
+| Record set           |                                   20.5 |                21 |                     +0.5 |           0.425 |
+| Adjust weight        |                                     16 |                15 |                       +0 |           0.721 |
+| Restart expired rest |                                     13 |                14 |                       +0 |           0.423 |
+| Switch exercise      |                                   33.5 |                35 |                       +2 |           0.100 |
+| Automatic rest       |                                     20 |                19 |                     -0.5 |           0.885 |
+
+The conservative comparator still exits 2: manual restart, exercise switch
+and automatic rest have increased unpaired medians; all five maxima improved.
+No action meets the pre-specified slower signal in either clock measurement.
+For manual restart the original +22 ms three-attempt median difference shrank
+to +6.5 ms, with a paired median of +3.5 ms and p=0.229. The direct
+click-to-write median was 13 → 14 ms, paired median 0 ms. One baseline
+switch attempt took 646 ms end-to-end but only 31 ms from the last click
+to persistence. The remainder includes picker/automation/settling time;
+this example cannot localize all remaining delay to the browser or the app.
+
+Source review: `components/Workout.tsx`, `components/RawGym.tsx`,
+`app/index.tsx`, `restartRest`, `WorkoutStore.persist` and
+`WorkoutRepository.save` are unchanged between the two revisions. Superset
+changes affect group validation/planning and other UI paths; no causal link
+to a reproducible hot-path regression was established by this investigation.
+The 3-attempt pilot's increases are consistent with sampling and scheduling
+variability, rather than a demonstrated runtime defect. Do not introduce a
+speculative production optimization. Keep the three conservative flags and
+repeat the native/device and relevant visual checks; equivalence and native
+acceptance are not established. CI parallelization is unchanged.

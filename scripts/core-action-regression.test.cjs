@@ -1,6 +1,9 @@
 const assert = require('node:assert/strict');
 const { test } = require('node:test');
-const { compareCoreActions } = require('./core-action-regression.cjs');
+const {
+  compareCoreActions,
+  pairedSchedule,
+} = require('./core-action-regression.cjs');
 
 const cases = [
   'record-working-set',
@@ -197,4 +200,64 @@ test('CLI separates review-required from invalid and no-observed-increase receip
   assert.equal(invalid.status, 1);
   assert.match(invalid.stderr, /Measurement context differs/);
   assert.equal(invalid.stdout, '');
+});
+
+function pairedReceipt(sha, duration, writeMs) {
+  const r = receipt(sha);
+  r.context.schedule = pairedSchedule;
+  for (const c of Object.values(r.cases)) {
+    c.samples = Array.from({ length: 30 }, (_, i) => ({
+      ...c.samples[i % 3],
+      elapsedMs: duration(i),
+      diagnostics: {
+        clickCount: 2,
+        storageWrites: 1,
+        lastClickToLastWriteMs: writeMs(i),
+      },
+    }));
+  }
+  return r;
+}
+test('30 paired attempts detect consistent slowdown, report tails and separate storage timing', () => {
+  const base = pairedReceipt(
+    'a',
+    (i) => 100 + i,
+    () => 10,
+  );
+  const next = pairedReceipt(
+    'b',
+    (i) => 105 + i,
+    () => 10,
+  );
+  const p = compareCoreActions(base, next).results[0].paired;
+  assert.equal(p.elapsedMs.medianPairedDelta, 5);
+  assert.equal(p.elapsedMs.baseline.p90, 126);
+  assert.equal(p.elapsedMs.slower, 30);
+  assert.equal(p.elapsedMs.oneSidedSignP, 2 ** -30);
+  assert.equal(p.elapsedMs.slowerSignal, true);
+  assert.equal(p.lastClickToLastWriteMs.slowerSignal, false);
+});
+test('balanced paired differences do not establish slowdown; incomplete or mismatched diagnostics fail closed', () => {
+  const base = pairedReceipt(
+    'a',
+    () => 100,
+    () => 10,
+  );
+  const next = pairedReceipt(
+    'b',
+    (i) => (i % 2 ? 110 : 90),
+    () => 12,
+  );
+  const result = () => compareCoreActions(base, next).results[0].paired;
+  assert.equal(result().elapsedMs.slowerSignal, false);
+  assert.equal(result().elapsedMs.tied, 0);
+  assert.equal(result().lastClickToLastWriteMs.slowerSignal, true);
+  next.cases[cases[0]].samples[0].diagnostics.storageWrites = 2;
+  assert.equal(result().lastClickToLastWriteMs, null);
+  next.cases[cases[0]].samples[0].verified = false;
+  next.cases[cases[0]].samples[0].failure = 'not saved';
+  assert.equal(result().complete, false);
+  base.cases[cases[0]].samples.pop();
+  next.cases[cases[0]].samples.pop();
+  assert.throws(result, /30 attempts/);
 });

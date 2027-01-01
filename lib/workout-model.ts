@@ -116,7 +116,7 @@ export type ProgramSlotContext = {
   phase?: ProgramPhaseSnapshot;
 };
 export type WorkoutSuperset = {
-  exerciseIds: [string, string];
+  exerciseIds: string[];
   memberRestSeconds: number;
   roundRestSeconds: number;
 };
@@ -155,6 +155,8 @@ export type WorkoutSession = {
 
 export type PlanOrigin = { publicationId: string; version: number };
 export type WorkoutTemplate = {
+  /** Catalog ids here, instance ids on a running session. */
+  supersets?: WorkoutSuperset[];
   // Missing on legacy templates (follow the next gym). null explicitly opts out.
   gymId?: string | null;
   coverStyle?: 'photo' | 'poster' | 'compact';

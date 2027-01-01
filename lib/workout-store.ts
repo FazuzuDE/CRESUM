@@ -546,6 +546,7 @@ export class WorkoutStore {
       const plan = readActiveWorkout({
         ...activeWorkout,
         exercises: prepared.exercises,
+        supersets: prepared.supersets,
         setTypeRestSeconds: prepared.setTypeRestSeconds,
       });
       if (
@@ -574,6 +575,7 @@ export class WorkoutStore {
         }
       }
       activeWorkout.exercises = plan.exercises;
+      if (plan.supersets) activeWorkout.supersets = plan.supersets;
       if (plan.setTypeRestSeconds)
         activeWorkout.setTypeRestSeconds = plan.setTypeRestSeconds;
     }

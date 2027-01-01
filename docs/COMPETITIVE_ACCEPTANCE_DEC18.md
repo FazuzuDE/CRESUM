@@ -109,7 +109,8 @@ The first measurement-tooling slice (#719) uses the existing visual QA
 check, not a new CI job. See [the capture protocol](CORE_ACTION_REGRESSION.md)
 for equivalent test states, repeated attempts, action receipts and
 comparison. Synthetic comparator tests do not supply timing evidence.
-Actual matched baseline/candidate measurements and native acceptance
+The 30-pair Web investigation records 300/300 verified attempts and no
+repeatable slowdown; three conservative timing flags and native acceptance
 remain open.
 
 ## P1 — Programs, library and consistency

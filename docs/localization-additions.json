@@ -16122,5 +16122,277 @@
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/CallExpression",
     "kind": "internal",
     "reason": "Localized accessibility label key for the current exercise action."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 470,
+    "text": "workout.supersetAdd",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Localization key for an exercise or superset action."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 472,
+    "text": "workout.replaceExercise",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Localization key for an exercise or superset action."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 474,
+    "text": "library.shortTitle",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Localization key for an exercise or superset action."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 475,
+    "text": "library.addTitle",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Localization key for an exercise or superset action."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 764,
+    "text": "checkmark-circle",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 764,
+    "text": "ellipse-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 15,
+    "text": "workout.gigaName",
+    "context": "StringLiteral/ConditionalExpression/ArrowFunction/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Localization key for an exercise or superset action."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 17,
+    "text": "workout.triName",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Localization key for an exercise or superset action."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 18,
+    "text": "workout.superName",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Localization key for an exercise or superset action."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 40,
+    "text": "M39 23.5H61M39 76.5H61M23.5 39V61M76.5 39V61",
+    "context": "StringLiteral/JsxAttribute:d/JsxAttributes/JsxSelfClosingElement/JsxFragment",
+    "kind": "internal",
+    "reason": "Vector geometry for approved group markers 03, 12 and 15."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 56,
+    "text": "M39 35.5H61M21.5 53L39 66M78.5 53L61 66",
+    "context": "StringLiteral/JsxAttribute:d/JsxAttributes/JsxSelfClosingElement/JsxFragment",
+    "kind": "internal",
+    "reason": "Vector geometry for approved group markers 03, 12 and 15."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 62,
+    "text": "M55 27L52 24A17 17 0 0 0 28 24L9 43A17 17 0 0 0 33 67L67 33A17 17 0 0 1 91 57L72 76A17 17 0 0 1 48 76L45 73",
+    "context": "StringLiteral/JsxAttribute:d/JsxAttributes/JsxSelfClosingElement/ParenthesizedExpression",
+    "kind": "internal",
+    "reason": "Vector geometry for approved group markers 03, 12 and 15."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 107,
+    "text": "button",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:accessibilityRole/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 120,
+    "text": "chevron-down",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 120,
+    "text": "chevron-up",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 161,
+    "text": "memberRestSeconds",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 161,
+    "text": "roundRestSeconds",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 166,
+    "text": "workout.supersetRoundRest",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Localization key for an exercise or superset action."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 166,
+    "text": "workout.supersetMemberRest",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Localization key for an exercise or superset action."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 172,
+    "text": "repeat-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 172,
+    "text": "stopwatch-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 177,
+    "text": "workout.afterRound",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Localization key for an exercise or superset action."
+  },
+  {
+    "file": "components/Superset.tsx",
+    "line": 177,
+    "text": "workout.pause",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Localization key for an exercise or superset action."
+  },
+  {
+    "file": "components/SupersetEditor.tsx",
+    "line": 47,
+    "text": "workout.supersetMemberRest",
+    "context": "StringLiteral/ConditionalExpression/ArrowFunction/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Localization key for an exercise or superset action."
+  },
+  {
+    "file": "components/SupersetEditor.tsx",
+    "line": 48,
+    "text": "workout.supersetRoundRest",
+    "context": "StringLiteral/ConditionalExpression/ArrowFunction/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Localization key for an exercise or superset action."
+  },
+  {
+    "file": "components/SupersetEditor.tsx",
+    "line": 431,
+    "text": "memberRestSeconds",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/SupersetEditor.tsx",
+    "line": 431,
+    "text": "roundRestSeconds",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/SupersetEditor.tsx",
+    "line": 442,
+    "text": "repeat-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/SupersetEditor.tsx",
+    "line": 443,
+    "text": "stopwatch-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/TemplateComposition.tsx",
+    "line": 389,
+    "text": "settings",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/TemplateComposition.tsx",
+    "line": 389,
+    "text": "pick",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/WorkoutProgram.tsx",
+    "line": 617,
+    "text": "pencil-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "components/WorkoutProgram.tsx",
+    "line": 617,
+    "text": "trash-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal control identifier, accessibility role or icon name for exercise groups."
+  },
+  {
+    "file": "lib/workout-templates.ts",
+    "line": 178,
+    "text": "Invalid superset.",
+    "context": "StringLiteral/PropertyAssignment:error/ObjectLiteralExpression/ReturnStatement/IfStatement",
+    "kind": "diagnostic",
+    "reason": "Draft validator diagnostic. The editor displays its localized error message."
   }
 ]

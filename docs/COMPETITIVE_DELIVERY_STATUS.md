@@ -28,8 +28,9 @@ AI proposal workflow.
 ## P0 measurement checkpoint — 2027-01-01
 
 C18-02 [#719](CORE_ACTION_REGRESSION.md) prepares the measurement
-receipt protocol and comparator. Actual matched observations remain
-open; no numerical performance claim or additional acceptance ID.
+receipt protocol, comparator and 300/300 actual paired Web observations.
+No statistically reproducible slowdown was established; native acceptance
+and conservative timing review remain open. No additional acceptance ID.
 
 ## Delivery sequence
 

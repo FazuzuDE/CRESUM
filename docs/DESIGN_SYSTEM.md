@@ -1,5 +1,21 @@
 # CRESUM Design System v1.0
 
+## 2027-01-01 — Supersets (#718)
+
+Use one frame around linked rows with a continuous vertical rail and
+outlined circles. The link command and pairs use mark 03, triples 12, and
+groups of four or more 15. Derive header, rail and selection preview from
+current membership, including after removal. Russian titles are Суперсет,
+Трисет and Гигасет. Keep numeric asset identifiers out of the visible UI.
+
+Tap a member in the composition or group settings to edit its set plan.
+Swipe right to edit, left for removal, hold 450 ms to reorder. Keep the
+ellipsis menu accessible. In settings, removing a member detaches it.
+The composition distinguishes detachment from deleting an exercise.
+Use the existing exercise library for multi-selection and the shared ruler
+for rest intervals, with one-second steps, presets and numeric entry.
+See the [visual replay](handoff/VISUAL_GALLERY.md#supersets-718).
+
 ## 2026-12-30 — Gym return and plan controls (#714)
 
 Keep the Raw wordmark on the left across Gym, composition and catalogue.
