@@ -1,5 +1,18 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-30 — Approved refinements (approved 2026-12-31)
+
+Extend existing criteria, without adding checklist IDs or changing the
+delivery sequence:
+
+- P0: [C18-02](COMPETITIVE_ACCEPTANCE_DEC18.md#c18-02--measurable-usability-before-and-after-redesign) — compare time and action counts for recording a set, changing weight, starting rest and switching exercise before/after interface changes.
+- P1: [C28-03](COMPETITIVE_ACCEPTANCE_DEC28.md#c28-03--opt-in-progression-for-user-authored-plans) / C22-04 — validate independent unilateral progression without inferred doubling.
+- P1: C22-03 / C28-05 — [end-to-end dumbbell load semantics](COMPETITIVE_ACCEPTANCE_DEC22.md#c22-03--existing-load-semantics-audit), including History, CSV, tonnage, charts and records.
+- P3: [C18-08](COMPETITIVE_ACCEPTANCE_DEC18.md#c18-08--mcp-for-chatgpt-and-claude) / C26-07 — research proposal preview, explicit confirmation, cancel/undo and History protection; no write access or automatic changes.
+
+These are approved acceptance refinements, not implementation or native
+acceptance claims. Retain the single PR queue and all 13 mandatory checks.
+
 ## 2026-12-30 — Gym return and plan controls (#714)
 
 Check the [Gym return path](handoff/VISUAL_GALLERY.md#gym-return-714)

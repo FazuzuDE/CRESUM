@@ -132,6 +132,7 @@ scopes, versioning, abuse limits, privacy, portability and developer
 documentation. Produce a feasibility decision with risks and staged
 options. No public API deployment, new paid service or unrestricted
 third-party data access is approved.
+The December 30 refinement belongs to [C18-08](COMPETITIVE_ACCEPTANCE_DEC18.md#c18-08--mcp-for-chatgpt-and-claude): proposal preview, explicit confirmation and undo are research using non-persisting prototypes only. No actual or automated write is approved.
 
 ## Delivery gate
 

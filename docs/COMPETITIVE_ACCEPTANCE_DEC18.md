@@ -90,6 +90,21 @@ must be corrected or explicitly accepted by the owner. Automated and
 physical-device evidence are distinct; a mockup or screenshot alone
 does not establish performance or usability.
 
+The owner-approved December 30 refinement (approved December 31) makes
+four Core actions mandatory in the comparison: record a working set,
+change its weight, start rest, and switch the current exercise. Measure
+elapsed time and intentional user actions from the same ready state to
+the same successful outcome (saved set, applied weight, running rest,
+or selected exercise). Keep the fixture, device/OS, theme, locale,
+viewport, refresh rate, input mode and timer state comparable; record
+both revisions, repetitions of the measurement, results and any
+failures. Include applicable automatic rest separately from manual
+start. Verify the resulting state and count all required taps, gestures
+and inputs; do not hide extra steps by changing the starting state.
+Report regressions in both elapsed time and action count, correct
+material regressions or obtain explicit acceptance; no numerical
+budget or physical performance claim without comparable evidence.
+
 ## P1 — Programs, library and consistency
 
 ### C18-03 — Program pause, vacation and return
@@ -162,6 +177,17 @@ local/offline limits, security and provider requirements. Coordinate
 with the December 26 open API/ecosystem research; produce a feasibility
 decision with risks and staged options. No public MCP server, paid
 provider, unrestricted access or write integration is authorized.
+
+The December 30 refinement extends this same feasibility study, not
+its permission scope. Research a read-only proposal for a future
+program or plan change, showing the exact before/after diff, affected
+scope and consequences before explicit user confirmation. Evaluate
+cancel, undo, stale proposals, conflict/recovery and immutable completed
+history. Use synthetic drafts or a non-persisting simulation to study
+confirmation and undo; no confirmation may trigger a write to an actual
+program, active session or history during this research. No automatic
+write, write credentials, deployed endpoint or production integration
+is authorized; any future write capability requires separate approval.
 
 ## Delivery gate
 
