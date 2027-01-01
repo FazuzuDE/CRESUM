@@ -1,5 +1,18 @@
 # CRESUM Decision Log
 
+## 2027-01-01 — Owner-approved Roadmap refinements (#722)
+
+The owner approved P1 calendar-month analytics (current month default, month
+selection, previous-period comparison, workout count, duration and tonnage),
+P1 automatic monthly/yearly calendar counts with distinct completed/planned
+sessions, P1 factual muscle set counts and disclosed highlight basis without
+physiological measurement claims, P1 optional compatible-only gym template
+filtering with unknown availability distinguished, and P2 preliminary and
+final annual Wrapped with data date and calculation rules. Extend the existing
+workstreams as linked in [Roadmap](ROADMAP.md#2027-01-01--approved-analytics-and-gym-refinements).
+Keep the 51-ID registry, single versioned PR queue and all 13 mandatory
+parallel checks. Approval is not implementation or native acceptance.
+
 ## 2027-01-01 — Supersets (#718)
 
 The owner approved linked circles inside one shared frame, adaptive marks
