@@ -4,7 +4,8 @@
 
 Agent A · [#730](https://github.com/FazuzuDE/CRESUM/issues/730) · work/issue-730.
 Base 37373fc6541c65028b4769f0128cf2b22f68de83 (#729, 13/13).
-Use the Issue for the current PR, exact SHA, checks and device status.
+[PR #731](https://github.com/FazuzuDE/CRESUM/pull/731) · 0.7.31.
+Use the Issue for the exact SHA, timing comparison, checks and device status.
 The [audit](RAW_FEATURE_AUDIT_RU.md) retains the original statuses.
 
 ## 2027-01-01 — Shared handoff (#728)

@@ -12,6 +12,11 @@ In Raw Gym, quick input previews eligible sets in order. Applying a line
 or copying to selected remaining sets must preserve completed rows and
 extended entries. A weight suggestion is not evidence of completion.
 
+In the plate calculator, a tap toggles a denomination and restores the
+last positive quantity in the current draft. Hold to enter 0–99 pairs.
+Cancelling a quantity change leaves the draft unchanged. Confirming the
+calculator applies the total and inventory to the current workout.
+
 ## 2026-12-30 — Core and load semantics refinements
 
 Approved December 31. Preserve existing Core actions and measure the

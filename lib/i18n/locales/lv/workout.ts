@@ -321,6 +321,14 @@ export default {
   'workout.restBySetType': 'Atpūta pēc piegājiena veida',
   'workout.warmupRest': 'Atpūta pēc iesildīšanās piegājiena (sekundēs)',
   'workout.workingRest': 'Atpūta pēc darba piegājiena (sekundēs)',
+  'workout.dropHint':
+    'Samazini svaru bez atpūtas. Visi posmi veido vienu piegājienu.',
+  'workout.plannedDropHint':
+    'Nosaki katra posma svaru un atkārtojumus. Atteici atzīmē treniņā.',
+  'workout.protectedHint':
+    'Pabeigtie, dilstoša svara un līdz atteicei veiktie piegājieni nemainīsies.',
+  'plates.pairHint':
+    'Pieskaries, lai atlasītu vai noņemtu svaru. Turi nospiestu, lai mainītu pāru skaitu.',
   'workout.dropName': 'Dilstošā sērija',
   'workout.quickInput': 'Ātrā ievade',
   'workout.remainingCopy': 'Piemērot atlikušajām',

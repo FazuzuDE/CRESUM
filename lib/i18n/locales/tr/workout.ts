@@ -312,6 +312,14 @@ export default {
   'workout.restBySetType': 'Set türüne göre dinlenme',
   'workout.warmupRest': 'Isınma seti sonrası dinlenme (sn)',
   'workout.workingRest': 'Çalışma seti sonrası dinlenme (sn)',
+  'workout.dropHint':
+    'Dinlenmeden ağırlığı düşür. Tüm aşamalar tek set sayılır.',
+  'workout.plannedDropHint':
+    'Her aşamanın ağırlığını ve tekrarını belirle. Tükenişi antrenmanda işaretle.',
+  'workout.protectedHint':
+    'Tamamlanan setler, düşüş setleri ve tükenişe kadar yapılan setler değişmez.',
+  'plates.pairHint':
+    'Ağırlığı seçmek veya kaldırmak için dokun. Çift sayısını değiştirmek için basılı tut.',
   'workout.dropName': 'Azalan set',
   'workout.quickInput': 'Hızlı giriş',
   'workout.remainingCopy': 'Kalan setlere uygula',

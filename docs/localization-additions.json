@@ -16530,5 +16530,13 @@
     "context": "StringLiteral/ConditionalExpression/PropertyAssignment:flexDirection/ObjectLiteralExpression/JsxExpression",
     "kind": "internal",
     "reason": "Internal set field, keyboard layout, or icon identifier."
+  },
+  {
+    "file": "components/PlateCalculator.tsx",
+    "line": 314,
+    "text": "longpress",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "React Native accessibility action identifier for the plate quantity editor."
   }
 ]

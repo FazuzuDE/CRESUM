@@ -316,6 +316,14 @@ export default {
   'workout.restBySetType': 'Set növünə görə istirahət',
   'workout.warmupRest': 'İsinmə setindən sonra istirahət (saniyə)',
   'workout.workingRest': 'İşçi setdən sonra istirahət (saniyə)',
+  'workout.dropHint':
+    'Fasiləsiz çəkini azaldın. Bütün mərhələlər bir set sayılır.',
+  'workout.plannedDropHint':
+    'Hər mərhələnin çəkisini və təkrarlarını planlayın. Əzələ tükənməsini məşq zamanı qeyd edin.',
+  'workout.protectedHint':
+    'Tamamlanmış, azalan çəkili və tükənməyə qədər setlər dəyişməyəcək.',
+  'plates.pairHint':
+    'Çəkini seçmək və ya silmək üçün toxunun. Cütlərin sayını dəyişmək üçün basıb saxlayın.',
   'workout.dropName': 'Azalan set',
   'workout.quickInput': 'Sürətli giriş',
   'workout.remainingCopy': 'Qalanlarına tətbiq et',

@@ -316,6 +316,14 @@ export default {
   'workout.restBySetType': 'Set turiga qarab dam olish',
   'workout.warmupRest': 'Badan qizdirish setidan keyingi dam (soniya)',
   'workout.workingRest': 'Ishchi setdan keyingi dam (soniya)',
+  'workout.dropHint':
+    'Dam olmasdan vaznni kamaytiring. Barcha bosqichlar bitta set hisoblanadi.',
+  'workout.plannedDropHint':
+    'Har bosqich uchun vazn va takrorlarni belgilang. Mushak toliqishini mashq paytida belgilang.',
+  'workout.protectedHint':
+    'Tugallangan, vazni kamayuvchi va toliqishgacha bajarilgan setlar o‘zgarmaydi.',
+  'plates.pairHint':
+    'Vaznni tanlash yoki olib tashlash uchun bosing. Juftlar sonini o‘zgartirish uchun bosib turing.',
   'workout.dropName': 'Kamayuvchi set',
   'workout.quickInput': 'Tez kiritish',
   'workout.remainingCopy': 'Qolgan setlarga qo‘llash',

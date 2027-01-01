@@ -323,6 +323,14 @@ export default {
   'workout.restBySetType': 'Poilsis pagal serijos tipą',
   'workout.warmupRest': 'Poilsis po apšilimo serijos (sekundėmis)',
   'workout.workingRest': 'Poilsis po darbinės serijos (sekundėmis)',
+  'workout.dropHint':
+    'Mažink svorį be poilsio. Visi etapai skaičiuojami kaip viena serija.',
+  'workout.plannedDropHint':
+    'Nustatyk kiekvieno etapo svorį ir kartojimus. Raumenų išsekimą pažymėk treniruotės metu.',
+  'workout.protectedHint':
+    'Baigtos serijos, mažėjančio svorio serijos ir serijos iki išsekimo nesikeis.',
+  'plates.pairHint':
+    'Bakstelėk svoriui pasirinkti arba pašalinti. Palaikyk, kad pakeistum porų skaičių.',
   'workout.dropName': 'Mažėjančio svorio serija',
   'workout.quickInput': 'Greitas įvedimas',
   'workout.remainingCopy': 'Taikyti likusioms serijoms',

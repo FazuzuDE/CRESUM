@@ -326,6 +326,14 @@ export default {
   'workout.restBySetType': 'Scíth de réir chineál an tacair',
   'workout.warmupRest': 'Scíth tar éis tacar téimh (soicindí)',
   'workout.workingRest': 'Scíth tar éis tacar oibre (soicindí)',
+  'workout.dropHint':
+    'Ísligh an meáchan gan sos. Is aon sraith amháin iad na céimeanna go léir.',
+  'workout.plannedDropHint':
+    'Socraigh meáchan agus athrá gach céime. Marcáil teip le linn na traenála.',
+  'workout.protectedHint':
+    'Ní athrófar sraitheanna críochnaithe, sraitheanna íslithe ná sraitheanna go teip.',
+  'plates.pairHint':
+    'Tapáil meáchan chun é a roghnú nó a bhaint. Coinnigh síos chun líon na bpéirí a athrú.',
   'workout.dropName': 'Sraith laghdaitheach',
   'workout.quickInput': 'Iontráil thapa',
   'workout.remainingCopy': 'Cuir i bhfeidhm ar an gcuid eile',

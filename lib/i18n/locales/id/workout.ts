@@ -307,6 +307,14 @@ export default {
   'workout.restBySetType': 'Jeda menurut jenis set',
   'workout.warmupRest': 'Jeda setelah pemanasan (detik)',
   'workout.workingRest': 'Jeda setelah set kerja (detik)',
+  'workout.dropHint':
+    'Kurangi beban tanpa istirahat. Semua tahap dihitung satu set.',
+  'workout.plannedDropHint':
+    'Atur beban dan repetisi tiap tahap. Tandai kegagalan otot saat latihan.',
+  'workout.protectedHint':
+    'Set selesai, drop set, dan set hingga gagal tidak berubah.',
+  'plates.pairHint':
+    'Ketuk untuk memilih atau menghapus beban. Tekan lama untuk mengubah jumlah pasang.',
   'workout.dropName': 'Set menurun',
   'workout.quickInput': 'Input cepat',
   'workout.remainingCopy': 'Terapkan ke set tersisa',

@@ -311,6 +311,14 @@ export default {
   'workout.restBySetType': 'Puhkepaus seeria tüübi järgi',
   'workout.warmupRest': 'Puhkus pärast soojendusseeriat (sekundites)',
   'workout.workingRest': 'Puhkus pärast tööseeriat (sekundites)',
+  'workout.dropHint':
+    'Vähenda raskust puhkamata. Kõik etapid loetakse üheks seeriaks.',
+  'workout.plannedDropHint':
+    'Määra iga etapi raskus ja kordused. Märgi suutlikkuse piir treeningu ajal.',
+  'workout.protectedHint':
+    'Lõpetatud, langeva raskusega ja suutlikkuse piirini tehtud seeriad ei muutu.',
+  'plates.pairHint':
+    'Puuduta raskust selle valimiseks või eemaldamiseks. Paaride arvu muutmiseks hoia all.',
   'workout.dropName': 'Langev seeria',
   'workout.quickInput': 'Kiirsisestus',
   'workout.remainingCopy': 'Rakenda ülejäänutele',

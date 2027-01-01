@@ -303,6 +303,11 @@ export default {
   'workout.restBySetType': 'እረፍት በዙሩ ዓይነት',
   'workout.warmupRest': 'ከማሟሟቂያ ዙር በኋላ እረፍት (ሰከንድ)',
   'workout.workingRest': 'ከዋና ዙር በኋላ እረፍት (ሰከንድ)',
+  'workout.dropHint': 'ሳያርፉ ክብደቱን ይቀንሱ። ሁሉም ደረጃዎች እንደ አንድ ሴት ይቆጠራሉ።',
+  'workout.plannedDropHint':
+    'ለእያንዳንዱ ደረጃ ክብደትና ድግግሞሽ ይምረጡ። ጡንቻው ሲደክም በልምምድ ጊዜ ምልክት ያድርጉ።',
+  'workout.protectedHint': 'የተጠናቀቁ፣ ክብደት የሚቀንስባቸውና እስከ ድካም የሚሠሩ ሴቶች አይቀየሩም።',
+  'plates.pairHint': 'ክብደቱን ለመምረጥ ወይም ለማስወገድ ይንኩ። የጥንዶችን ብዛት ለመቀየር ተጭነው ይያዙ።',
   'workout.dropName': 'የክብደት ቅነሳ ስብስብ',
   'workout.quickInput': 'ፈጣን ግቤት',
   'workout.remainingCopy': 'ለቀሩት ተግብር',

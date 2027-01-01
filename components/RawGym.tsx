@@ -1,5 +1,4 @@
-import { SetChain, type SetTool } from './DropSetEditor';
-import { LiquidSwitch } from './LiquidFeedback';
+import { SetChain, FailureSwitch, type SetTool } from './DropSetEditor';
 import {
   EquipmentSheet,
   BarPreview,
@@ -1001,7 +1000,9 @@ export function RawGym({
                       {card('reps')}
                     </>
                   ) : null}
-                  <SetChain set={set} />
+                  {set.dropSegments || set.performedToFailure ? (
+                    <SetChain set={set} />
+                  ) : null}
                   <View style={[s.row, { gap: 8, flexWrap: 'wrap' }]}>
                     {!isWarm && !ratio ? (
                       <Pressable
@@ -1069,7 +1070,7 @@ export function RawGym({
                       >
                         {t('workout.toFailure')}
                       </Text>
-                      <LiquidSwitch
+                      <FailureSwitch
                         accessibilityLabel={t('workout.toFailure')}
                         value={!!set.performedToFailure}
                         disabled={busy || !canFlag}
@@ -1310,7 +1311,9 @@ export function RawGym({
                       <View style={s.cut} />
                     </Pressable>
                   </View>
-                  <SetChain set={set} />
+                  {set.dropSegments || set.performedToFailure ? (
+                    <SetChain set={set} />
+                  ) : null}
                 </View>
               )}
             </LiveSetRow>

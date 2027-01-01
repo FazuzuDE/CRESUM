@@ -299,6 +299,12 @@ export default {
   'workout.restBySetType': 'सेट के प्रकार के अनुसार आराम',
   'workout.warmupRest': 'वार्म-अप के बाद आराम (सेकंड)',
   'workout.workingRest': 'वर्किंग सेट के बाद आराम (सेकंड)',
+  'workout.dropHint': 'बिना आराम किए वज़न घटाएँ। सभी चरण मिलकर एक सेट हैं।',
+  'workout.plannedDropHint':
+    'हर चरण का वज़न और दोहराव तय करें। अभ्यास के दौरान फ़ेल्योर दर्ज करें।',
+  'workout.protectedHint': 'पूरे सेट, ड्रॉप सेट और फ़ेल्योर तक किए गए सेट नहीं बदलेंगे।',
+  'plates.pairHint':
+    'वज़न चुनने या हटाने के लिए टैप करें। जोड़ियों की संख्या बदलने के लिए दबाकर रखें।',
   'workout.dropName': 'ड्रॉप सेट',
   'workout.quickInput': 'तेज़ एंट्री',
   'workout.remainingCopy': 'बाकी सेट पर लागू करें',

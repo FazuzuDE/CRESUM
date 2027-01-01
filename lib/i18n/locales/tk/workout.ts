@@ -312,6 +312,14 @@ export default {
   'workout.restBySetType': 'Toplumyň görnüşine görä dynç',
   'workout.warmupRest': 'Gyzynmadan soň dynç (sekunt)',
   'workout.workingRest': 'Iş toplumyndan soň dynç (sekunt)',
+  'workout.dropHint':
+    'Dynç alman agramy azaldyň. Ähli ädimler bir set hasaplanýar.',
+  'workout.plannedDropHint':
+    'Her ädimiň agramyny we gaýtalama sanyny belläň. Myşsa ýadawlygyny türgenleşikde belläň.',
+  'workout.protectedHint':
+    'Tamamlanan, agramy azalýan we ýadawlyga çenli setler üýtgemeýär.',
+  'plates.pairHint':
+    'Agramy saýlamak ýa-da aýyrmak üçin basyň. Jübüt sanyny üýtgetmek üçin basyp saklaň.',
   'workout.dropName': 'Agramy azalýan set',
   'workout.quickInput': 'Çalt girizmek',
   'workout.remainingCopy': 'Galan setlere ulan',

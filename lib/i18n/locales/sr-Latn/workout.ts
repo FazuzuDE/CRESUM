@@ -312,6 +312,14 @@ export default {
   'workout.restBySetType': 'Odmor po vrsti serije',
   'workout.warmupRest': 'Odmor posle zagrevanja (sekunde)',
   'workout.workingRest': 'Odmor posle radne serije (sekunde)',
+  'workout.dropHint':
+    'Smanjuj težinu bez odmora. Svi koraci se računaju kao jedna serija.',
+  'workout.plannedDropHint':
+    'Odredi težinu i ponavljanja za svaki korak. Otkaz označi tokom treninga.',
+  'workout.protectedHint':
+    'Završene serije, opadajuće serije i serije do otkaza ostaju iste.',
+  'plates.pairHint':
+    'Dodirni težinu za izbor ili uklanjanje. Zadrži za promenu broja parova.',
   'workout.dropName': 'Opadajuća serija',
   'workout.quickInput': 'Brzi unos',
   'workout.remainingCopy': 'Primeni na preostale',

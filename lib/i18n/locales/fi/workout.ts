@@ -311,6 +311,14 @@ export default {
   'workout.restBySetType': 'Tauko sarjatyypin mukaan',
   'workout.warmupRest': 'Tauko lämmittelysarjan jälkeen (s)',
   'workout.workingRest': 'Tauko työsarjan jälkeen (s)',
+  'workout.dropHint':
+    'Kevennä painoa ilman taukoa. Kaikki vaiheet lasketaan yhdeksi sarjaksi.',
+  'workout.plannedDropHint':
+    'Aseta kunkin vaiheen paino ja toistot. Merkitse uupumus harjoituksen aikana.',
+  'workout.protectedHint':
+    'Valmiit sarjat, pudotussarjat ja uupumukseen asti tehdyt sarjat eivät muutu.',
+  'plates.pairHint':
+    'Valitse tai poista paino napauttamalla. Muuta parien määrää painamalla pitkään.',
   'workout.dropName': 'Pudotussarja',
   'workout.quickInput': 'Pikasyöttö',
   'workout.remainingCopy': 'Käytä jäljellä oleviin',

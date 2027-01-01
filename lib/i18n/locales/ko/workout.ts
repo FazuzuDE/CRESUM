@@ -304,6 +304,14 @@ export default {
   'workout.restBySetType': '세트 유형별 휴식',
   'workout.warmupRest': '워밍업 후 휴식(초)',
   'workout.workingRest': '본 세트 후 휴식(초)',
+  'workout.dropHint':
+    '쉬지 않고 중량을 낮추세요. 모든 단계를 한 세트로 계산합니다.',
+  'workout.plannedDropHint':
+    '단계별 중량과 횟수를 정하세요. 실패 지점 도달 여부는 운동 중 표시하세요.',
+  'workout.protectedHint':
+    '완료한 세트, 드롭 세트, 실패 지점까지 한 세트는 변경되지 않습니다.',
+  'plates.pairHint':
+    '탭하여 중량을 선택하거나 해제하고 길게 눌러 쌍의 수를 바꾸세요.',
   'workout.dropName': '드롭 세트',
   'workout.quickInput': '빠른 입력',
   'workout.remainingCopy': '남은 세트에 적용',

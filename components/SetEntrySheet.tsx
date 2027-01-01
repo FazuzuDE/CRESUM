@@ -1,5 +1,6 @@
 import {
   DropSetEditor,
+  FailureSwitch,
   SetToolHeading,
   ProtectedSets,
   type SetTool,
@@ -9,7 +10,7 @@ import {
   StepAction,
   type ActiveWeightDraft,
 } from './ActiveWeightPicker';
-import { LiquidSwitch, Edge } from '@/components/LiquidFeedback';
+import { Edge } from '@/components/LiquidFeedback';
 import { popupInset } from './popupLayout';
 import { PlateChainSheet } from './PlateChainSheet';
 import {
@@ -1253,7 +1254,7 @@ export function SetEntrySheet({
             ) : null}
             <View style={s.failureRow}>
               <Text style={s.previous}>{t('workout.toFailure')}</Text>
-              <LiquidSwitch
+              <FailureSwitch
                 accessibilityLabel={t('workout.toFailure')}
                 disabled={locked}
                 value={failure}

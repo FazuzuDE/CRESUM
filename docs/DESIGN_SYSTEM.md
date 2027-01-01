@@ -8,6 +8,10 @@ quick-input shortcut at the set list and the calculator by barbell settings.
 Use a linked vertical rail for stages, explicit kg/lb and repetitions,
 a volume preview and paired actions. Keep the final failure marker with
 the chain on reopening. Preserve the existing equipment, plan and rest tools.
+Keep the expanded editor within the selected row and the standard paired
+buttons. Use the approved lime on the failure switch. Show available plates
+as selectable denominations with a multiplier for multiple pairs. Holding
+a denomination opens the numeric editor with minus, plus and direct input.
 
 ## 2027-01-01 — Supersets (#718)
 

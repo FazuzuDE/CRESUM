@@ -11,6 +11,7 @@ import {
   LocalizedTextInput as TextInput,
   DirectionalIcon as Icon,
 } from './LayoutDirection';
+import { approvedGreen, rawColors } from '@/lib/theme';
 import { LiquidSwitch } from './LiquidFeedback';
 import { useAppColors } from './AppThemeProvider';
 import { useRawFace } from './RawPerformance';
@@ -92,6 +93,24 @@ export function SetToolHeading({
   );
 }
 
+const webThumb =
+  Platform.OS === 'web' ? { activeThumbColor: rawColors.background } : {};
+export function FailureSwitch(
+  props: Pick<
+    import('react-native').SwitchProps,
+    'value' | 'disabled' | 'onValueChange' | 'accessibilityLabel'
+  >,
+) {
+  return (
+    <LiquidSwitch
+      {...props}
+      {...webThumb}
+      trackColor={{ true: approvedGreen, false: rawColors.switchTrack }}
+      thumbColor={props.value ? rawColors.background : rawColors.textPrimary}
+    />
+  );
+}
+
 export function ProtectedSets() {
   const c = useAppColors(),
     { t } = useLocalization();
@@ -106,11 +125,7 @@ export function ProtectedSets() {
     >
       <Icon name="lock-closed-outline" color={c.textSecondary} size={16} />
       <Text style={{ color: c.textSecondary, flex: 1, fontSize: 13 }}>
-        {[
-          t('plan.completed'),
-          t('workout.dropName'),
-          t('workout.toFailure'),
-        ].join(' · ')}
+        {t('workout.protectedHint')}
       </Text>
     </View>
   );
@@ -268,6 +283,11 @@ export function DropSetEditor({
         />
       </View>
       <ScrollView style={{ flexGrow: 0 }} keyboardShouldPersistTaps="handled">
+        <Text
+          style={{ color: c.textSecondary, marginBottom: 14, lineHeight: 20 }}
+        >
+          {plan ? t('workout.plannedDropHint') : t('workout.dropHint')}
+        </Text>
         <View
           style={{
             flexDirection: 'row',
@@ -460,7 +480,7 @@ export function DropSetEditor({
                 </Text>
               ) : null}
             </View>
-            <LiquidSwitch
+            <FailureSwitch
               accessibilityLabel={t('workout.toFailure')}
               value={failure}
               disabled={busy}

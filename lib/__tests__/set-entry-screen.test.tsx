@@ -1546,3 +1546,35 @@ it('applies the calculated bar and total to the same draft without losing its st
     act(() => v.unmount());
   }
 });
+
+it('toggles plate pairs, remembers a custom count and applies only on confirmation', () => {
+  const onPlateSetup = jest.fn(),
+    onSave = jest.fn();
+  const v = render({ initialTool: 'plates', onPlateSetup, onSave });
+  const name = 'Available pairs of 20 kg plates';
+  const chip = () => button(v, name);
+  try {
+    expect(chip().props.accessibilityState.checked).toBe(true);
+    act(() => chip().props.onPress());
+    expect(chip().props.accessibilityState.checked).toBe(false);
+    act(() => chip().props.onLongPress());
+    const quantity = () => field(v, name);
+    act(() => quantity().props.onChangeText('٣'));
+    const confirm = (title: string) =>
+      v.root.findAllByType(AppButton).find((n: any) => n.props.title === title);
+    act(() => confirm('Done').props.onPress());
+    act(() => chip().props.onPress());
+    act(() => chip().props.onPress());
+    expect(chip().props.accessibilityValue.now).toBe(3);
+    act(() => chip().props.onLongPress());
+    act(() => quantity().props.onChangeText('100'));
+    expect(confirm('Done').props.disabled).toBe(true);
+    act(() => confirm('Cancel').props.onPress());
+    expect(chip().props.accessibilityValue.now).toBe(3);
+    expect(onPlateSetup).not.toHaveBeenCalled();
+    act(() => confirm('Use this weight').props.onPress());
+    expect(onPlateSetup.mock.calls[0][0].pairs[1]).toBe('3');
+  } finally {
+    act(() => v.unmount());
+  }
+});

@@ -290,6 +290,11 @@ export default {
   'workout.restBySetType': 'เวลาพักตามประเภทเซต',
   'workout.warmupRest': 'เวลาพักหลังวอร์มอัป (วินาที)',
   'workout.workingRest': 'เวลาพักหลังเซตทำงาน (วินาที)',
+  'workout.dropHint': 'ลดน้ำหนักโดยไม่พัก ทุกขั้นนับเป็นหนึ่งเซต',
+  'workout.plannedDropHint':
+    'กำหนดน้ำหนักและจำนวนครั้งแต่ละขั้น ทำเครื่องหมายเมื่อหมดแรงระหว่างฝึก',
+  'workout.protectedHint': 'เซตที่เสร็จแล้ว ดรอปเซต และเซตที่ทำจนหมดแรงจะไม่เปลี่ยน',
+  'plates.pairHint': 'แตะเพื่อเลือกหรือเอาน้ำหนักออก กดค้างเพื่อเปลี่ยนจำนวนคู่',
   'workout.dropName': 'ดรอปเซต',
   'workout.quickInput': 'กรอกด่วน',
   'workout.remainingCopy': 'ใช้กับเซตที่เหลือ',

@@ -317,6 +317,14 @@ export default {
   'workout.restBySetType': 'Odpočinok podľa typu série',
   'workout.warmupRest': 'Odpočinok po rozcvičovacej sérii (sekundy)',
   'workout.workingRest': 'Odpočinok po pracovnej sérii (sekundy)',
+  'workout.dropHint':
+    'Znižuj záťaž bez prestávky. Všetky kroky tvoria jednu sériu.',
+  'workout.plannedDropHint':
+    'Urči váhu a opakovania pre každý krok. Zlyhanie označ počas tréningu.',
+  'workout.protectedHint':
+    'Dokončené série, zhadzované série a série do zlyhania sa nezmenia.',
+  'plates.pairHint':
+    'Ťuknutím vyberieš alebo odstrániš váhu. Podržaním zmeníš počet párov.',
   'workout.dropName': 'Zhadzovaná séria',
   'workout.quickInput': 'Rýchle zadanie',
   'workout.remainingCopy': 'Použiť na zvyšné série',

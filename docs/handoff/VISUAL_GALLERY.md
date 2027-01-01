@@ -15,7 +15,15 @@ working sets with the first completed.
 4. On clean rows preview 80 кг 10 8 6, test invalid input, then confirm.
    Copy to a subset. Verify only selected incomplete rows change.
 5. Check calculator target, bar, inventory, nearest load, cancel and apply.
-   Repeat with lb and verify return with the keyboard open on both platforms.
+   Tap a denomination off and back on. Hold 20 kg, change two pairs to
+   three, cancel and confirm the draft still has two. Repeat and save.
+   Check the multiplier, calculator result and reopening. Test plus,
+   minus and keyboard at 320 px. Repeat with lb on both platforms.
+
+Approved adaptation in [PR #731](https://github.com/FazuzuDE/CRESUM/pull/731):
+inline active row, bar preview, shared button colors, lime failure switch,
+explanatory text and plate chips with editable quantities. See
+[#730](https://github.com/FazuzuDE/CRESUM/issues/730) for exact evidence.
 
 ## Supersets (#718)
 

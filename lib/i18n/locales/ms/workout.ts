@@ -309,6 +309,14 @@ export default {
   'workout.restBySetType': 'Rehat mengikut jenis set',
   'workout.warmupRest': 'Rehat selepas set pemanasan (saat)',
   'workout.workingRest': 'Rehat selepas set utama (saat)',
+  'workout.dropHint':
+    'Kurangkan beban tanpa rehat. Semua peringkat dikira satu set.',
+  'workout.plannedDropHint':
+    'Tetapkan beban dan ulangan setiap peringkat. Tandakan kegagalan otot semasa latihan.',
+  'workout.protectedHint':
+    'Set selesai, set menurun dan set hingga gagal tidak berubah.',
+  'plates.pairHint':
+    'Ketik untuk memilih atau membuang beban. Tekan lama untuk mengubah bilangan pasangan.',
   'workout.dropName': 'Set menurun',
   'workout.quickInput': 'Input pantas',
   'workout.remainingCopy': 'Gunakan pada set selebihnya',

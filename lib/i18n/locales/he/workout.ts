@@ -310,6 +310,11 @@ export default {
   'workout.restBySetType': 'מנוחה לפי סוג הסט',
   'workout.warmupRest': 'מנוחה אחרי חימום (שניות)',
   'workout.workingRest': 'מנוחה אחרי סט עבודה (שניות)',
+  'workout.dropHint': 'הורידו משקל ללא מנוחה. כל השלבים נחשבים לסט אחד.',
+  'workout.plannedDropHint': 'קבעו משקל וחזרות לכל שלב. סמנו כשל במהלך האימון.',
+  'workout.protectedHint': 'סטים שהושלמו, דרופ סטים וסטים עד כשל לא ישתנו.',
+  'plates.pairHint':
+    'הקישו לבחירת משקל או להסרתו. לחצו לחיצה ארוכה לשינוי מספר הזוגות.',
   'workout.dropName': 'סט יורד',
   'workout.quickInput': 'הזנה מהירה',
   'workout.remainingCopy': 'החלה על הסטים שנותרו',

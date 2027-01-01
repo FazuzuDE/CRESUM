@@ -305,6 +305,13 @@ export default {
   'workout.restBySetType': 'সেটের ধরন অনুযায়ী বিশ্রাম',
   'workout.warmupRest': 'ওয়ার্ম-আপের পর বিশ্রাম (সেকেন্ড)',
   'workout.workingRest': 'মূল সেটের পর বিশ্রাম (সেকেন্ড)',
+  'workout.dropHint': 'বিরতি ছাড়াই ওজন কমান। সব ধাপ মিলে এক সেট।',
+  'workout.plannedDropHint':
+    'প্রতি ধাপের ওজন ও পুনরাবৃত্তি ঠিক করুন। ব্যায়ামের সময় পেশির ব্যর্থতা চিহ্নিত করুন।',
+  'workout.protectedHint':
+    'সম্পন্ন সেট, ড্রপ সেট ও ব্যর্থতা পর্যন্ত সেট অপরিবর্তিত থাকবে।',
+  'plates.pairHint':
+    'ওজন বাছতে বা সরাতে ট্যাপ করুন। জোড়ার সংখ্যা বদলাতে চেপে ধরুন।',
   'workout.dropName': 'ড্রপ সেট',
   'workout.quickInput': 'দ্রুত ইনপুট',
   'workout.remainingCopy': 'বাকি সেটে প্রয়োগ করুন',

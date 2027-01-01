@@ -307,6 +307,13 @@ export default {
   'workout.restBySetType': 'Vila per typ av set',
   'workout.warmupRest': 'Vila efter uppvärmning (sek.)',
   'workout.workingRest': 'Vila efter arbetsset (sek.)',
+  'workout.dropHint': 'Sänk vikten utan vila. Alla steg räknas som ett set.',
+  'workout.plannedDropHint':
+    'Ange vikt och repetitioner för varje steg. Markera utmattning under passet.',
+  'workout.protectedHint':
+    'Avslutade set, dropset och set till utmattning ändras inte.',
+  'plates.pairHint':
+    'Tryck på en vikt för att välja eller ta bort den. Håll inne för att ändra antalet par.',
   'workout.dropName': 'Dropset',
   'workout.quickInput': 'Snabbinmatning',
   'workout.remainingCopy': 'Använd på återstående set',

@@ -314,6 +314,14 @@ export default {
   'workout.restBySetType': 'Hvíld eftir tegund setts',
   'workout.warmupRest': 'Hvíld eftir upphitunarsett (sekúndur)',
   'workout.workingRest': 'Hvíld eftir vinnusett (sekúndur)',
+  'workout.dropHint':
+    'Lækkaðu þyngdina án hvíldar. Öll skrefin teljast ein lota.',
+  'workout.plannedDropHint':
+    'Veldu þyngd og endurtekningar fyrir hvert skref. Merktu vöðvaþrot á æfingunni.',
+  'workout.protectedHint':
+    'Loknar lotur, falllotur og lotur að þroti breytast ekki.',
+  'plates.pairHint':
+    'Pikkaðu til að velja eða fjarlægja þyngd. Haltu inni til að breyta fjölda para.',
   'workout.dropName': 'Fallsett',
   'workout.quickInput': 'Flýtiskráning',
   'workout.remainingCopy': 'Nota á þau sem eftir eru',

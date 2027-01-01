@@ -6,7 +6,11 @@ import {
   LocalizedText as Text,
   LocalizedTextInput as TextInput,
 } from '@/components/LayoutDirection';
-import { formatEntryNumber, formatNumber } from '@/lib/i18n/format';
+import {
+  formatEntryNumber,
+  formatNumber,
+  normalizeInputDigits,
+} from '@/lib/i18n/format';
 import {
   calculatePlateLoad,
   defaultPlateSetup,
@@ -15,7 +19,14 @@ import {
 } from '@/lib/plate-calculator';
 import { radius, spacing, typography } from '@/lib/theme';
 import { useMemo, useState } from 'react';
-import { KeyboardAvoidingView, Platform, ScrollView, View } from 'react-native';
+import {
+  Keyboard,
+  KeyboardAvoidingView,
+  Platform,
+  Pressable,
+  ScrollView,
+  View,
+} from 'react-native';
 import { SetToolHeading } from './DropSetEditor';
 import { useRawFace } from './RawPerformance';
 import { AppButton } from './AppButton';
@@ -46,6 +57,18 @@ export function PlateCalculator({
   const [setup, setSetup] = useState(
     () => initialSetup ?? defaultPlateSetup(unit),
   );
+  const [remembered, remember] = useState(() =>
+    setup.pairs.map((v) => Number(normalizeInputDigits(v)) || 1),
+  );
+  const [editing, edit] = useState<{ index: number; count: string }>();
+  function setCount(index: number, count: number) {
+    if (disabled || !Number.isInteger(count) || count < 0 || count > 99) return;
+    if (count) remember((old) => old.map((n, i) => (i === index ? count : n)));
+    setSetup((old) => ({
+      ...old,
+      pairs: old.pairs.map((n, i) => (i === index ? String(count) : n)),
+    }));
+  }
   const result = useMemo(
     () => calculatePlateLoad(target, setup, unit),
     [target, setup, unit],
@@ -54,6 +77,88 @@ export function PlateCalculator({
   const plateLabel = (weight: number) =>
     `${formatNumber(locale, weight)} ${label}`;
 
+  const pairLabel = (index: number) =>
+    t('plates.pairsFor', { weight: plateLabel(plateWeights[unit][index]) });
+  if (editing) {
+    const { index, count } = editing;
+    const valid = /^\d{1,2}$/.test(count);
+    const back = () => {
+      Keyboard.dismiss();
+      edit(undefined);
+    };
+    const apply = () => {
+      if (!valid || disabled) return;
+      setCount(index, Number(count));
+      back();
+    };
+    const step = (delta: number) => (
+      <Pressable
+        accessibilityRole="button"
+        accessibilityLabel={
+          (delta < 0 ? '−1' : '+1') + ' · ' + pairLabel(index)
+        }
+        disabled={
+          disabled ||
+          (!valid && count !== '') ||
+          (delta < 0 ? Number(count) <= 0 : Number(count) >= 99)
+        }
+        onPress={() => edit({ index, count: String(Number(count) + delta) })}
+        style={s.step}
+      >
+        <Text style={[s.total, { color: colors.primary }]}>
+          {delta < 0 ? '−' : '+'}
+        </Text>
+      </Pressable>
+    );
+    return (
+      <KeyboardAvoidingView
+        behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+        style={[s.container, contextLabel ? s.countSheet : undefined]}
+      >
+        <SetToolHeading
+          title={pairLabel(index)}
+          caption={t('plates.inventory')}
+          close={back}
+        />
+        <View style={s.header}>
+          {step(-1)}
+          <TextInput
+            accessibilityLabel={pairLabel(index)}
+            style={[
+              s.input,
+              s.highlight,
+              face,
+              { textAlign: 'center', flex: 1, minWidth: 0, width: 0 },
+            ]}
+            value={count}
+            editable={!disabled}
+            keyboardType="number-pad"
+            maxLength={2}
+            selectTextOnFocus
+            onSubmitEditing={apply}
+            onChangeText={(value) =>
+              edit({ index, count: normalizeInputDigits(value).trim() })
+            }
+          />
+          {step(1)}
+        </View>
+        <View style={s.footer}>
+          <AppButton
+            paired
+            title={t('common.cancel')}
+            secondary
+            onPress={back}
+          />
+          <AppButton
+            paired
+            title={t('common.done')}
+            disabled={!valid || disabled}
+            onPress={apply}
+          />
+        </View>
+      </KeyboardAvoidingView>
+    );
+  }
   const discs =
     load?.perSide
       .flatMap(
@@ -147,24 +252,29 @@ export function PlateCalculator({
             ))}
           </View>
         ) : null}
-        <View style={s.result} accessibilityLiveRegion="polite">
+        <View
+          style={[s.result, contextLabel ? s.compactResult : undefined]}
+          accessibilityLiveRegion="polite"
+        >
           {load ? (
             <>
-              <Text style={s.label}>
-                {t(load.exact ? 'plates.total' : 'plates.closest')}
-              </Text>
-              <Text
-                style={[
-                  s.total,
-                  contextLabel
-                    ? [face, { fontSize: 26, color: colors.primary }]
-                    : undefined,
-                ]}
-              >
-                {`${formatEntryNumber(locale, load.totalWeight)} ${label}`}
-              </Text>
+              <View style={s.resultLine}>
+                <Text style={[s.label, { flexShrink: 1 }]}>
+                  {t(load.exact ? 'plates.total' : 'plates.closest')}
+                </Text>
+                <Text
+                  style={[
+                    s.total,
+                    contextLabel
+                      ? [face, { fontSize: 26, color: colors.primary }]
+                      : undefined,
+                  ]}
+                >
+                  {`${formatEntryNumber(locale, load.totalWeight)} ${label}`}
+                </Text>
+              </View>
               {load.perSide.length ? (
-                <>
+                <View style={s.resultLine}>
                   <Text style={s.label}>{t('plates.perSide')}</Text>
                   <View style={s.chips}>
                     {load.perSide.map(({ weight, count }) => (
@@ -173,7 +283,7 @@ export function PlateCalculator({
                       </Text>
                     ))}
                   </View>
-                </>
+                </View>
               ) : (
                 <Text style={s.label}>{t('plates.barOnly')}</Text>
               )}
@@ -191,41 +301,57 @@ export function PlateCalculator({
         <Text accessibilityRole="header" style={s.section}>
           {t('plates.inventory')}
         </Text>
+        <Text style={s.label}>{t('plates.pairHint')}</Text>
         <View style={s.inventory}>
-          {plateWeights[unit].map((weight, index) => (
-            <View
-              key={weight}
-              style={[
-                s.stockRow,
-                contextLabel ? { flexDirection: 'column' } : undefined,
-              ]}
-            >
-              <Text style={s.stockWeight}>{plateLabel(weight)}</Text>
-              <TextInput
-                accessibilityLabel={t('plates.pairsFor', {
-                  weight: plateLabel(weight),
-                })}
-                style={[
-                  s.input,
-                  s.quantity,
-                  contextLabel ? { width: 53 } : undefined,
+          {plateWeights[unit].map((weight, index) => {
+            const count =
+              Number(normalizeInputDigits(setup.pairs[index] ?? '')) || 0;
+            const change = () => {
+              Keyboard.dismiss();
+              edit({ index, count: String(count || remembered[index] || 1) });
+            };
+            return (
+              <Pressable
+                key={weight}
+                accessibilityRole="checkbox"
+                accessibilityLabel={pairLabel(index)}
+                accessibilityState={{ checked: count > 0 }}
+                accessibilityValue={{ min: 0, max: 99, now: count }}
+                accessibilityHint={t('plates.pairHint')}
+                accessibilityActions={[
+                  { name: 'longpress', label: pairLabel(index) },
                 ]}
-                keyboardType="number-pad"
-                maxLength={2}
-                value={setup.pairs[index] ?? ''}
-                placeholder="0"
-                placeholderTextColor={colors.textTertiary}
-                onChangeText={(value) =>
-                  setSetup((current) => ({
-                    ...current,
-                    pairs: current.pairs.map((count, i) =>
-                      i === index ? value : count,
-                    ),
-                  }))
+                onAccessibilityAction={({ nativeEvent }) => {
+                  if (!disabled && nativeEvent.actionName === 'longpress')
+                    change();
+                }}
+                disabled={disabled}
+                onPress={() =>
+                  setCount(index, count ? 0 : remembered[index] || 1)
                 }
-              />
-            </View>
-          ))}
+                onLongPress={change}
+                style={[
+                  s.stockRow,
+                  count > 0 && {
+                    backgroundColor: colors.primaryTint,
+                    borderColor: colors.primary,
+                  },
+                ]}
+              >
+                <Text
+                  style={[
+                    s.stockWeight,
+                    count > 0 && { color: colors.primary },
+                  ]}
+                >
+                  {formatNumber(locale, weight)}
+                </Text>
+                {count > 1 ? (
+                  <Text style={s.count}>×{formatNumber(locale, count)}</Text>
+                ) : null}
+              </Pressable>
+            );
+          })}
         </View>
       </ScrollView>
       <View style={contextLabel ? s.footer : undefined}>
@@ -298,7 +424,19 @@ const useStyles = createThemedStyles((colors) => ({
   },
   header: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
   title: { ...typography.title2, flex: 1, color: colors.textPrimary },
-  content: { gap: spacing.md, paddingBottom: spacing.sm },
+  content: { gap: spacing.sm, paddingBottom: spacing.sm },
+  compactResult: {
+    paddingHorizontal: 0,
+    paddingVertical: spacing.xs,
+    backgroundColor: colors.surface,
+  },
+  resultLine: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    gap: spacing.xs,
+  },
   fields: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.md },
   field: { minWidth: 120, flex: 1, gap: spacing.xs },
   label: { ...typography.subheadline, color: colors.textSecondary },
@@ -318,7 +456,12 @@ const useStyles = createThemedStyles((colors) => ({
     backgroundColor: colors.surfaceSubtle,
   },
   total: { ...typography.title2, color: colors.textPrimary },
-  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs },
+  chips: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: spacing.xs,
+    maxWidth: '100%',
+  },
   chip: {
     ...typography.subheadline,
     color: colors.primary,
@@ -329,7 +472,39 @@ const useStyles = createThemedStyles((colors) => ({
   },
   section: { ...typography.headline, color: colors.textPrimary },
   inventory: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
-  stockRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
-  stockWeight: { ...typography.subheadline, color: colors.textPrimary },
-  quantity: { minWidth: 46, textAlign: 'center' },
+  stockRow: {
+    flexDirection: 'row',
+    borderRadius: radius.md,
+    minHeight: 44,
+    minWidth: 48,
+    paddingHorizontal: 8,
+    borderWidth: 1,
+    borderColor: colors.separator,
+    justifyContent: 'center',
+    alignItems: 'center',
+    gap: 3,
+  },
+  stockWeight: {
+    ...typography.subheadline,
+    color: colors.textSecondary,
+    fontWeight: '700',
+  },
+  count: { fontSize: 12, color: colors.primary },
+  step: {
+    width: 52,
+    minHeight: 52,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: colors.surfaceSubtle,
+    borderRadius: radius.md,
+  },
+  countSheet: {
+    flexGrow: 0,
+    flexShrink: 0,
+    flexBasis: 'auto',
+    borderTopLeftRadius: 24,
+    borderTopRightRadius: 24,
+    padding: 16,
+    backgroundColor: colors.surface,
+  },
 }));

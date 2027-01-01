@@ -318,6 +318,14 @@ export default {
   'workout.restBySetType': 'Przerwa według typu serii',
   'workout.warmupRest': 'Przerwa po serii rozgrzewkowej (s)',
   'workout.workingRest': 'Przerwa po serii roboczej (s)',
+  'workout.dropHint':
+    'Zmniejszaj ciężar bez przerw. Wszystkie etapy liczą się jako jedna seria.',
+  'workout.plannedDropHint':
+    'Ustaw ciężar i powtórzenia dla każdego etapu. Upadek mięśniowy zaznacz na treningu.',
+  'workout.protectedHint':
+    'Ukończone serie, drop sety i serie do upadku pozostaną bez zmian.',
+  'plates.pairHint':
+    'Dotknij ciężaru, aby go wybrać lub usunąć. Przytrzymaj, aby zmienić liczbę par.',
   'workout.dropName': 'Seria ze zmniejszaniem ciężaru',
   'workout.quickInput': 'Szybki wpis',
   'workout.remainingCopy': 'Zastosuj do pozostałych',
