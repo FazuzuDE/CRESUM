@@ -71,5 +71,40 @@ owner approval. No numerical phone budget is invented. Keep frame-rate,
 accessibility, visual review and physical device evidence under the existing
 [visual regression](VISUAL_REGRESSION.md) workflow.
 
-The unit tests use invented receipt data solely to verify the comparator.
-No real before/after timings or native measurements are claimed by #719.
+## Web pilot — 2027-01-01
+
+The [0.7.17 baseline receipt](handoff/core-action-measurements/0.7.17-web.json)
+records 15 actual successful automated attempts on exact merged develop
+`28d484e34bb92a9bc54c70e75f2c31f8a94e72f3` (clean Expo Web export).
+Raw dark, Russian, 398 × 918 DPR 1; fresh local Chromium 158 contexts
+for each attempt, fixed app clock, synthetic squat/shoulder press,
+no network. The timing clock is the outer monotonic Node clock; it
+includes automation and persisted-state verification, not physical
+touch latency. Manual rest is a restart from an already expired rest
+in Raw Focus, with Focus entered before timing. Automatic rest is
+measured independently after logging the prepared set.
+
+| Action                           | Attempts | Elapsed ms (median / max) | Intentional actions |
+| -------------------------------- | -------: | ------------------------: | ------------------: |
+| Record set                       |      3/3 |                 160 / 170 |                   1 |
+| Adjust weight by one 2.5 kg step |      3/3 |                 111 / 116 |                   1 |
+| Restart expired rest in Focus    |      3/3 |                   82 / 82 |                   1 |
+| Switch exercise through picker   |      3/3 |                 252 / 264 |                   2 |
+| Automatic rest with set save     |      3/3 |                 128 / 133 |                   1 |
+
+No candidate paired measurement or native acceptance is claimed by this
+baseline. These values are not performance budgets. The optional local
+capture runner uses the tested actions and fixture; it exports a clean
+source checkout itself before running each attempt. Install locked
+dependencies on the checkout and explicitly provide Playwright/Chromium:
+
+```sh
+PLAYWRIGHT_MODULE=/absolute/path/to/playwright \
+CHROMIUM_EXECUTABLE=/absolute/path/to/chromium \
+node scripts/core-action-web-capture.cjs SOURCE_CHECKOUT FRESH_EXPORT_DIR RECEIPT.json
+```
+
+Keep the original baseline and candidate separate; use the same browser,
+host, input path, fixture hash and capture method. If these conditions
+change, rerun both. Unit tests use invented receipt data solely to
+verify the comparator; they are not the web measurements.

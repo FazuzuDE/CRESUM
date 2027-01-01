@@ -212,7 +212,7 @@ function compareCoreActions(baseline, candidate) {
   };
 }
 
-module.exports = { compareCoreActions };
+module.exports = { compareCoreActions, validateCoreActionReceipt: validate };
 
 if (require.main === module) {
   try {
