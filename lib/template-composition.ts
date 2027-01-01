@@ -70,6 +70,13 @@ function applyRows(
     else exerciseIds.push(...row.exerciseIds);
   }
   const next = { ...draft, exerciseIds };
+  if (draft.supersets)
+    next.supersets = draft.supersets
+      .map((g) => ({
+        ...g,
+        exerciseIds: exerciseIds.filter((id) => g.exerciseIds.includes(id)),
+      }))
+      .filter((g) => g.exerciseIds.length > 1);
   if (draft.slots) next.slots = slots;
   if (draft.plannedExercises) {
     const keep = new Set(exerciseIds);
@@ -95,6 +102,25 @@ export function moveCompositionRow(
     rows.some((row, i) => row.id !== order[i])
   )
     return draft;
+  const block = (row: CompositionRow) =>
+    draft.supersets?.find((g) => g.exerciseIds.includes(row.exerciseIds[0]));
+  const source = block(rows[from]),
+    target = block(rows[targetIndex]);
+  if (source !== target) {
+    const moving = source
+      ? rows.filter((r) => block(r) === source)
+      : [rows[from]];
+    const rest = rows.filter((r) => !moving.includes(r));
+    const destination = target
+      ? rest.filter((r) => block(r) === target)
+      : [rows[targetIndex]];
+    const at =
+      from < targetIndex
+        ? rest.indexOf(destination[destination.length - 1]) + 1
+        : rest.indexOf(destination[0]);
+    rest.splice(at, 0, ...moving);
+    return applyRows(draft, rest);
+  }
   rows.splice(targetIndex, 0, ...rows.splice(from, 1));
   return applyRows(draft, rows);
 }

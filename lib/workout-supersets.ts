@@ -17,12 +17,20 @@ export function validWorkoutSupersets(
   const available = new Set(
     exercises.filter(canJoinSuperset).map(({ id }) => id),
   );
+  return validGroupIds(value, available);
+}
+
+export function validGroupIds(
+  value: unknown,
+  available: Set<string>,
+): value is WorkoutSuperset[] {
+  if (!Array.isArray(value)) return false;
   return value.every(
     (item) =>
       item !== null &&
       typeof item === 'object' &&
       Array.isArray(item.exerciseIds) &&
-      item.exerciseIds.length === 2 &&
+      item.exerciseIds.length >= 2 &&
       item.exerciseIds.every(
         (id: unknown) => typeof id === 'string' && available.delete(id),
       ) &&
