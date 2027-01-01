@@ -541,7 +541,9 @@ Home and Progress each have a local layout shared across Light, Dark and Lime Te
 All supported themes must preserve the same Core capabilities and saved state.
 Future progression uses known exact available equipment loads and explains
 each recommendation with an option to retain the previous target. Ready-made
-programs show gym compatibility before acceptance. Interactive charts explain
+programs show gym compatibility before acceptance. Approved 2027-01-01: offer
+an opt-in compatible-only template filter for the selected gym, with unknown
+availability explicitly distinguished from confirmed incompatibility. Interactive charts explain
 units, calculations, source data and actual versus estimated results.
 Annual records remain distinct from lifetime records; Wrapped may offer
 optional personal consistency goals. Desktop access to history, charts and
@@ -584,6 +586,12 @@ Choose a year, compare its workout count, duration and volume with the
 previous calendar year, and view estimated records, frequent exercises and
 muscle participation. The report shows its data date and flags missing data.
 Export an individual card as a local SVG only after selecting its export action.
+
+Approved 2027-01-01: label the current year's report preliminary until the
+calendar year ends; on or after January 1 show the closed year's final report,
+with the actual data as-of date and accessible calculation rules. Final denotes
+period closure, not immutable data: imports, edits and deletions still refresh
+results. Retain original completion-date semantics and missing-data disclosure.
 
 ## Personal notes for exercises and programs
 
@@ -1569,6 +1577,12 @@ changing recorded weights or existing totals.
 
 Prioritize total volume, workout frequency, PRs, weight/repetition progression, estimated 1RM (clearly labeled estimate), and muscle distribution when supported.
 
+Approved 2027-01-01: extend the existing overview with calendar-month analytics,
+current month by default and any month selectable, showing completed workout count,
+duration and recorded tonnage with comparison to the preceding period. Identify
+period boundaries, partial current-month coverage and unavailable metrics. Keep
+existing rolling-period charts independent; do not silently reinterpret 1M.
+
 The selected Progress presentation foregrounds training volume, existing
 estimated records, and selected-exercise logged performance. The shared
 `1W / 1M / 3M / 6M / 1Y / ALL` period continues to scope these projections;
@@ -1702,6 +1716,12 @@ On iOS, a local Expo module hosts Apple's UIPickerView, with discrete selection 
 Profile places **EXERCISE LIBRARY** immediately after **WORKOUTS**, using the same compact wordmark entry. It opens the complete existing searchable/filterable catalog as a separate browse page with Back; browse mode has no Add action and does not change an active workout or template. Existing workout/builder selection sheets remain intact.
 
 Home order is greeting → Your week → primary workout/program → four-week summary → latest workout → other templates. **Month** opens a full Monday-first calendar with previous/next month controls. Blue dates mark actual saved completions only; selecting a day lists all its completed sessions and recorded volumes, or an honest empty state. This calendar does not create a scheduling system or mark planned/missed days as completed.
+
+Approved 2027-01-01: extend existing Home and program calendar projections
+with automatic counts for the selected month and year, separating completed
+workouts from planned sessions. Reuse the current schedule and historical
+completion identities; no manual counting, duplicate schedule system or
+inferred completion.
 
 ### Exercise Technique — approved mockup implementation 2026-10-12
 
@@ -1884,6 +1904,12 @@ a coverage notice and never receive guessed muscle mappings. A set can involve
 multiple muscles; muscle counts must not be summed as a unique total.
 No stimulus coefficients, recovery estimates, intensity normalization, medical
 claims, recommendations, schema changes or history rewrites are introduced.
+
+Approved 2027-01-01: show factual completed-set counts and explain the actual
+basis of highlight intensity in the selected period. Distinguish mapped muscle
+participation from measured physiological load; never imply that estimated
+participation measures stimulus, fatigue or recovery. Preserve source-set
+provenance and unknown coverage.
 
 ### Muscle Map discovery — approved 2026-11-22
 
