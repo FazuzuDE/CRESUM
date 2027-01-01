@@ -328,7 +328,8 @@ export function GymHome({
       {raw && actions ? (
         <AppButton
           title={t('editor.create')}
-          leadingIcon="add"
+          showIcon
+          icon="add"
           outlined
           disabled={busy}
           onPress={() => edit({})}

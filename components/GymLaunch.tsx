@@ -152,7 +152,8 @@ export function LaunchCard({
             <AppButton
               paired
               title={a ? t('workout.startFromPlan') : t('launch.choose')}
-              leadingIcon={a ? 'play' : 'albums-outline'}
+              showIcon
+              icon={a ? 'play' : 'albums-outline'}
               disabled={disabled || (!!a && !start)}
               onPress={() => (a ? start?.() : go('catalog'))}
             />
@@ -162,7 +163,8 @@ export function LaunchCard({
           <AppButton
             secondary
             paired
-            leadingIcon={a ? 'options-outline' : 'sparkles-outline'}
+            showIcon
+            icon={a ? 'options-outline' : 'sparkles-outline'}
             title={a ? t('home.configureWidget') : t('onboarding.findProgram')}
             onPress={() => go(a ? 'week' : 'match')}
             disabled={disabled}
@@ -195,7 +197,8 @@ export function FreeLaunch({
     <>
       <AppButton
         secondary
-        leadingIcon="flash-outline"
+        showIcon
+        icon="flash-outline"
         title={t('launch.free')}
         disabled={busy}
         onPress={() => set('sheet')}
@@ -288,7 +291,8 @@ export function QuickGym({
         {back ? (
           <AppButton
             presentation="text"
-            leadingIcon="chevron-back"
+            showIcon
+            icon="chevron-back"
             title={t('library.back')}
             onPress={back}
           />
@@ -342,7 +346,8 @@ export function QuickGym({
       </View>
       <AppButton
         title={t('workout.addExercise')}
-        leadingIcon="add"
+        showIcon
+        icon="add"
         disabled={busy}
         onPress={open}
       />

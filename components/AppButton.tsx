@@ -25,7 +25,7 @@ export function AppButton({
   accessibilityLabel,
   detail,
   icon,
-  leadingIcon,
+  showIcon = false,
   value,
   highlighted = false,
   onPress,
@@ -55,7 +55,7 @@ export function AppButton({
   accessibilityLabel?: string;
   detail?: string;
   icon?: ComponentProps<typeof Ionicons>['name'];
-  leadingIcon?: ComponentProps<typeof Ionicons>['name'];
+  showIcon?: boolean;
   value?: string;
   highlighted?: boolean;
   onPress: () => void;
@@ -88,6 +88,7 @@ export function AppButton({
         disabled={disabled}
       />
     );
+  const leadingIcon = showIcon ? icon : undefined;
   const schedule = presentation === 'row' && !!detail;
   const settings = presentation === 'settings';
   const choice = presentation === 'choice';
@@ -159,7 +160,7 @@ export function AppButton({
           accessible={false}
         />
       ) : null}
-      {settings && icon ? (
+      {settings && !leadingIcon && icon ? (
         <Ionicons
           name={icon}
           size={22}

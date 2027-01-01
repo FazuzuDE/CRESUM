@@ -236,7 +236,8 @@ export function GymPrograms({
               />
             ) : route === 'match' ? (
               <AppButton
-                leadingIcon="arrow-forward"
+                showIcon
+                icon="arrow-forward"
                 title={t('onboarding.review')}
                 disabled={!match || blocked}
                 onPress={() => match && review(match)}
@@ -266,7 +267,8 @@ export function GymPrograms({
         <AppButton
           presentation="text"
           swipeBack
-          leadingIcon="chevron-back"
+          showIcon
+          icon="chevron-back"
           title={t('library.back')}
           disabled={saving}
           onPress={back}
@@ -281,7 +283,8 @@ export function GymPrograms({
           <AppButton
             outlined
             title={t('onboarding.findProgram')}
-            leadingIcon="sparkles-outline"
+            showIcon
+            icon="sparkles-outline"
             disabled={blocked}
             onPress={() => show('match')}
           />
