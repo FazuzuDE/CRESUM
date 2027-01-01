@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2027-01-01T14:50:00+01:00",
+  "timezone": "Europe/Berlin",
+  "kind": "dated-handoff-not-live-status",
+  "repository": "FazuzuDE/CRESUM",
+  "integration_branch": "develop",
+  "develop": {
+    "sha": "5167af53ca2789615ffacd65b76d18b94efd063a",
+    "version": "0.7.27",
+    "latest_merged_pr": 727,
+    "post_merge_ci_run": 53140784960,
+    "post_merge_ci_status": "success",
+    "post_merge_ci_checks": {
+      "successful": 13,
+      "total": 13
+    },
+    "distinct_languages": 71,
+    "locale_picker_variants": 75,
+    "non_preview_languages": 70
+  },
+  "open_prs": [],
+  "active_documentation_issue": {
+    "number": 728,
+    "branch": "work/issue-728",
+    "status": "in_progress",
+    "owner": "Agent Lead",
+    "scope": "documentation and handoff only"
+  },
+  "competitive_follow_up": {
+    "register": "docs/COMPETITIVE_DELIVERY_STATUS.md",
+    "registered_criteria": 51,
+    "integrated_main_scope": 15,
+    "partial": 10,
+    "pending": 26,
+    "physical_device_acceptance": "open"
+  },
+  "latest_merged_prs": [717, 720, 721, 723, 726, 727],
+  "next_checks": {
+    "core": "Reconcile remaining C24-01 guided transfer requirements and select one confirmed unmet P0 slice if no device is available; otherwise perform the approved native P0 checks. Revalidate queue, ownership and exact develop CI; no numbered successor is assumed.",
+    "raw_v11": "Verify all real routes on iPhone and Android; grouped history remains separate.",
+    "localization": "70 non-Preview languages plus Dhivehi manual Preview; maintain existing localization, including variants, for new features.",
+    "sync": "Verify History v6 migration and mixed-version recovery before releasing sync of confirmed load evidence."
+  },
+  "not_established_by_this_snapshot": [
+    "physical-device acceptance",
+    "store availability",
+    "production History v6 deployment",
+    "private/reference access",
+    "live infrastructure health",
+    "authority to take over another agent task"
+  ],
+  "last_green_develop_ci": {
+    "pull_request": 727,
+    "sha": "5167af53ca2789615ffacd65b76d18b94efd063a",
+    "run": 53140784960
+  }
+}

@@ -27,6 +27,16 @@ Use statuses **Ready**, **In Progress**, **Handoff**, **Review**, **Blocked**,
 Update the existing Issue (or its linked PR) rather than copying the same
 state into a second dashboard.
 
+For a Roadmap criterion, [the delivery register](COMPETITIVE_DELIVERY_STATUS.md)
+is the shared classification of implementation and remaining acceptance. The
+implementer updates affected rows and derived counts in the same relevant PR,
+with exact evidence and unresolved device/deployment gates. Record the next
+action in the owning Issue/PR; do not duplicate active ownership in the register.
+A factual new base or handoff updates the dated snapshot, not an old snapshot.
+After merge verify the actual SHA and all 13 checks; no versioned no-op solely
+to restate a CI result. If no criterion changes, state that in the existing
+Issue/PR.
+
 ## 2. Reserve before editing
 
 1. Read the current `develop`, open Issues and PRs, and relevant owning docs.

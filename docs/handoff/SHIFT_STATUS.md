@@ -1,5 +1,15 @@
 # CRESUM shift status
 
+## 2027-01-01 — Shared handoff (#728)
+
+[Latest dated baseline](2027-01-01-context-ru.md): develop 0.7.27 at
+5167af53, exact control CI 13/13. #720, #721, #723, #726 and #727 are merged;
+#724 and #725 are complete in their owning Issues. Review the [51-ID register](../COMPETITIVE_DELIVERY_STATUS.md)
+for functional gaps and device/service acceptance. The documentation-only
+#728 owner is Agent Lead, branch work/issue-728. Check actual remote refs,
+open Issues and the exact latest develop CI before any new numbered PR.
+Do not transfer active Codex tasks or revise their ownership implicitly.
+
 ## 2027-01-01 — Supersets (#718)
 
 Agent A reserved work/issue-718 from
