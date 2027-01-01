@@ -122,13 +122,7 @@ function WorkoutDraft({
       restSeconds: e.plannedRestSeconds,
       warmupRestSeconds: e.plannedWarmupRestSeconds,
       sets: e.sets.length,
-      plannedSets: e.sets.map(({ id, type, weight, reps, otherSideReps }) => ({
-        id,
-        type,
-        ...(weight ? { weight } : {}),
-        ...(reps ? { reps } : {}),
-        ...(otherSideReps ? { otherSideReps } : {}),
-      })),
+      plannedSets: e.sets,
       exerciseGroup: e.exerciseGroup,
     })),
   };
