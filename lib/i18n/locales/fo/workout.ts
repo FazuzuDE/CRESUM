@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Tíðtakarin byrjar beinanvegin.',
+  'launch.buildHint': 'Vel venjingar og sett fyrst.',
+  'launch.free': 'Byrja uttan ætlan',
+  'launch.now': 'Byrja nú',
+  'launch.build': 'Set fyrst saman',
+  'launch.choose': 'Vel ætlan',
+  'launch.assign': 'Vel venjingarskrá',
+  'launch.duration': 'Longd',
   'load.title': 'Útgerð og vekt',
   'load.single': 'Ein hondvekt',
   'load.pair': 'Tvær eins',

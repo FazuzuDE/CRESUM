@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Đồng hồ bắt đầu ngay.',
+  'launch.buildHint': 'Chọn bài tập và hiệp trước.',
+  'launch.free': 'Bắt đầu không có kế hoạch',
+  'launch.now': 'Bắt đầu ngay',
+  'launch.build': 'Soạn trước',
+  'launch.choose': 'Chọn kế hoạch',
+  'launch.assign': 'Áp dụng chương trình',
+  'launch.duration': 'Thời lượng',
   'load.title': 'Dụng cụ và mức tạ',
   'load.single': 'Một tạ đơn',
   'load.pair': 'Hai tạ bằng nhau',

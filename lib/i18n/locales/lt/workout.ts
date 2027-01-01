@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Laikmatis įsijungs iškart.',
+  'launch.buildHint': 'Pirma pasirinkite pratimus ir serijas.',
+  'launch.free': 'Pradėti be plano',
+  'launch.now': 'Pradėti dabar',
+  'launch.build': 'Pirma sudaryti',
+  'launch.choose': 'Pasirinkti planą',
+  'launch.assign': 'Priskirti programą',
+  'launch.duration': 'Trukmė',
   'load.title': 'Įranga ir svoris',
   'load.single': 'Vienas svarmuo',
   'load.pair': 'Du vienodi',

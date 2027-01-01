@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Ajastin käynnistyy heti.',
+  'launch.buildHint': 'Valitse ensin liikkeet ja sarjat.',
+  'launch.free': 'Aloita ilman suunnitelmaa',
+  'launch.now': 'Aloita nyt',
+  'launch.build': 'Koosta ensin',
+  'launch.choose': 'Valitse suunnitelma',
+  'launch.assign': 'Ota ohjelma käyttöön',
+  'launch.duration': 'Kesto',
   'load.title': 'Välineet ja paino',
   'load.single': 'Yksi käsipaino',
   'load.pair': 'Kaksi samanpainoista',

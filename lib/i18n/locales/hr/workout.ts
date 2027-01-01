@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Mjerač vremena kreće odmah.',
+  'launch.buildHint': 'Prvo odaberite vježbe i serije.',
+  'launch.free': 'Započni bez plana',
+  'launch.now': 'Započni sada',
+  'launch.build': 'Prvo sastavi',
+  'launch.choose': 'Odaberi plan',
+  'launch.assign': 'Dodijeli program',
+  'launch.duration': 'Trajanje',
   'load.title': 'Oprema i težina',
   'load.single': 'Jedna bučica',
   'load.pair': 'Dvije jednake',

@@ -1,5 +1,20 @@
 # CRESUM — Product Definition
 
+## 2027-01-01 — Raw V11 workout start (#732)
+
+In Gym a saved routine, a scheduled session and a one-off workout have separate
+entry points. Start now opens an active session immediately. Compose first
+opens an unsaved exercise and set draft. Neither creates a saved template or
+consumes a program slot. Create workout remains the reusable-template action.
+
+Choose opens the program catalog. Match ranks ready programs at the current
+experience level by goal, frequency and estimated time. Display the proposed
+frequency and approximate duration even when no exact match exists. Never
+shorten prescribed work to fit. Confirming a reviewed schedule installs the
+assignment. Replacing it, including a weekday change, requires confirmation
+and archives the previous assignment. Preserve history, personal templates
+and profile answers, including during recovery.
+
 ## 2026-12-30 — Core and load semantics refinements
 
 Approved December 31. Preserve existing Core actions and measure the

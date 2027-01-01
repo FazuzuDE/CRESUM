@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'El temporitzador comença ara.',
+  'launch.buildHint': 'Tria primer els exercicis i les sèries.',
+  'launch.free': 'Comença sense pla',
+  'launch.now': 'Comença ara',
+  'launch.build': 'Prepara-ho primer',
+  'launch.choose': 'Tria un pla',
+  'launch.assign': 'Assigna el programa',
+  'launch.duration': 'Durada',
   'load.title': 'Equipament i pes',
   'load.single': 'Una manuella',
   'load.pair': 'Dues iguals',

@@ -1,5 +1,16 @@
 # CRESUM Design System v1.0
 
+## 2027-01-01 — Raw V11 Gym launch (#732)
+
+Keep the wordmark and gym selector in the Gym header. The next-session cover
+uses the actual assigned date and separate Start and Configure actions. Without
+an assignment, Choose and Match have different destinations. Stack actions on
+narrow layouts or at larger text scales. Reuse AppButton, GlassDialog, the
+existing composition editor and workout artwork. Only a manual start begins
+a prepared workout. The weekly preview has selectable days, expandable session
+rows and a confirmation footer. Read-only week dates represent stored slots.
+See [nine comparison states](handoff/VISUAL_GALLERY.md#start-03).
+
 ## 2027-01-01 — Supersets (#718)
 
 Use one frame around linked rows with a continuous vertical rail and

@@ -1,5 +1,25 @@
 # Визуальная галерея CRESUM
 
+## Start 03
+
+Reference: owner-approved Start 03, [issue #732](https://github.com/FazuzuDE/CRESUM/issues/732).
+Use Raw dark, Russian, kg, 398 × 918, 374 × 700 and 320 × 640. Use a synthetic
+gym with three saved routines, four recent exercises and a three-day program.
+Use a fresh profile without an assignment for the empty state.
+
+1. With an assignment, compare next date, session, estimated volume and both actions. Verify the started slot.
+2. Without one, compare Any gym, Choose and Match. Check saved routine creation and equipment access.
+3. Open Start without a plan. Compare both options, swipe dismissal and explicit cancel.
+4. Start now. Check elapsed time, disabled Finish, recent exercises, adding a movement and discard.
+5. Compose first. Add three exercises, edit and reorder sets, then start. Verify no timer before start and no new saved template.
+6. Browse ready programs. Open a cover, then go back. Verify the assignment is unchanged.
+7. Match strength, three days, 60 minutes. Also check a shorter budget and an unavailable frequency.
+8. Preview dates, expand a day, change weekdays, reject invalid selections, cancel, then confirm. Verify profile and history.
+9. Open the assigned week. Check completed and next slots, edit days midweek, cancel replacement, then confirm archive.
+
+Record the exact candidate SHA and observed differences in the Issue/PR.
+Web pixel comparison and physical iOS/Android acceptance remain pending.
+
 ## Supersets (#718)
 
 Approved reference: CRESUM Supersets 03, with the final Гигасет label and

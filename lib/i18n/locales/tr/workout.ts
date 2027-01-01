@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Sayaç hemen başlar.',
+  'launch.buildHint': 'Önce egzersizleri ve setleri seçin.',
+  'launch.free': 'Plansız başla',
+  'launch.now': 'Şimdi başla',
+  'launch.build': 'Önce oluştur',
+  'launch.choose': 'Plan seç',
+  'launch.assign': 'Programı ata',
+  'launch.duration': 'Süre',
   'load.title': 'Ekipman ve ağırlık',
   'load.single': 'Tek dambıl',
   'load.pair': 'İki eşit',

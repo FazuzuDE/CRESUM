@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Taýmer derrew başlaýar.',
+  'launch.buildHint': 'Ilki maşklary we toplumlary saýlaň.',
+  'launch.free': 'Meýilnamasyz başla',
+  'launch.now': 'Häzir başla',
+  'launch.build': 'Ilki taýýarla',
+  'launch.choose': 'Meýilnama saýla',
+  'launch.assign': 'Maksatnamany belle',
+  'launch.duration': 'Dowamlylygy',
   'load.title': 'Enjam we agram',
   'load.single': 'Bir gantel',
   'load.pair': 'Iki deň',

@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Tidtagningen börjar direkt.',
+  'launch.buildHint': 'Välj övningar och set först.',
+  'launch.free': 'Starta utan plan',
+  'launch.now': 'Starta nu',
+  'launch.build': 'Sätt ihop först',
+  'launch.choose': 'Välj plan',
+  'launch.assign': 'Tilldela program',
+  'launch.duration': 'Längd',
   'load.title': 'Utrustning och vikt',
   'load.single': 'En hantel',
   'load.pair': 'Två lika',

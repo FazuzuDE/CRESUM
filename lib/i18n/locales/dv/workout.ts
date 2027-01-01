@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'ޓައިމަރު ވަގުތުން ފެށޭނެ.',
+  'launch.buildHint': 'ފުރަތަމަ ކަސްރަތުތަކާއި ސެޓުތައް ހޮވާ.',
+  'launch.free': 'ޕްލޭނެއް ނެތި ފަށާ',
+  'launch.now': 'މިހާރު ފަށާ',
+  'launch.build': 'ފުރަތަމަ ތައްޔާރުކުރޭ',
+  'launch.choose': 'ޕްލޭނެއް ހޮވާ',
+  'launch.assign': 'ޕްރޮގްރާމް ކަނޑައަޅާ',
+  'launch.duration': 'މުއްދަތު',
   'load.title': 'ސާމާނާއި ބަރު',
   'load.single': 'އެއް ޑަމްބެލް',
   'load.pair': 'އެއްވަރު ދެ ބަރު',

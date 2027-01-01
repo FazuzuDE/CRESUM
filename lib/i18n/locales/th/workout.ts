@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'ตัวจับเวลาเริ่มทันที',
+  'launch.buildHint': 'เลือกท่าและเซตก่อน',
+  'launch.free': 'เริ่มโดยไม่มีแผน',
+  'launch.now': 'เริ่มเลย',
+  'launch.build': 'จัดรายการก่อน',
+  'launch.choose': 'เลือกแผน',
+  'launch.assign': 'กำหนดโปรแกรม',
+  'launch.duration': 'ระยะเวลา',
   'load.title': 'อุปกรณ์และน้ำหนัก',
   'load.single': 'ดัมเบลหนึ่งข้าง',
   'load.pair': 'สองข้างเท่ากัน',

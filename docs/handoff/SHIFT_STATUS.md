@@ -1,5 +1,13 @@
 # CRESUM shift status
 
+## 2027-01-01 — Raw V11 Start 03 (#732)
+
+Agent B, work/issue-732 from 37373fc6541c65028b4769f0128cf2b22f68de83.
+[Issue #732](https://github.com/FazuzuDE/CRESUM/issues/732) tracks
+[Start 03](VISUAL_GALLERY.md#start-03) and its open acceptance checks. Reconcile
+shared Workout, localization and docs after #731. Keep parallel CI. Raw audit
+08–10 and 71–72 do not change the 51-ID register or its counts.
+
 ## 2027-01-01 — Shared handoff (#728)
 
 [Latest dated baseline](2027-01-01-context-ru.md): develop 0.7.27 at

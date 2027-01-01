@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Таймерът започва веднага.',
+  'launch.buildHint': 'Първо изберете упражнения и серии.',
+  'launch.free': 'Започни без план',
+  'launch.now': 'Започни сега',
+  'launch.build': 'Първо състави тренировка',
+  'launch.choose': 'Избери план',
+  'launch.assign': 'Задай програма',
+  'launch.duration': 'Продължителност',
   'load.title': 'Оборудване и тегло',
   'load.single': 'Един дъмбел',
   'load.pair': 'Два еднакви',

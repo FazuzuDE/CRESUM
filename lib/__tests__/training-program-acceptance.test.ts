@@ -1,3 +1,4 @@
+import { ONBOARDING_KEY, OnboardingRepository } from '../onboarding-repository';
 import { selectProgram } from '../training-programs/selectors';
 import { makeAssignment } from '../training-programs/assignment';
 import {
@@ -7,7 +8,6 @@ import {
 import { ProgramAcceptance } from '../training-programs/acceptance';
 import { WorkoutRepository, STATE_KEY } from '../workout-repository';
 import { WorkoutStore } from '../workout-store';
-import { OnboardingRepository } from '../onboarding-repository';
 import { initialOnboardingState } from '../onboarding';
 import { exerciseLibrary } from '../exercise-library';
 import { projectProgramWeek } from '../training-programs/schedule';
@@ -384,4 +384,37 @@ it('keeps the assignment current when archive storage fails and allows retry', a
       archived: [current],
     },
   );
+});
+
+it('assigns from Gym without replaying onboarding, even on recovery, and rejects stale replacements', async () => {
+  const { controller, repo, values, fail, store } = await setup();
+  const next = assignment();
+  const profile = JSON.stringify({
+    ...complete,
+    answers: { displayName: 'Person' },
+  });
+  values.set(ONBOARDING_KEY, profile);
+  fail(1);
+  expect(
+    (await controller.accept(next, complete, { expected: null })).status,
+  ).toBe('pending');
+  expect((await repo.load()).pending?.preserveProfile).toBe(true);
+  const restarted = new ProgramAcceptance(repo, store, async () => {
+    throw Error('must not save profile');
+  });
+  expect((await restarted.recover()).assignment).toEqual(next);
+  const replacement = makeAssignment(
+    next.program,
+    'replacement',
+    next.startDate,
+  );
+  expect(
+    (await restarted.accept(replacement, complete, { expected: null })).status,
+  ).toBe('conflict');
+  expect(
+    (await restarted.accept(replacement, complete, { expected: next }))
+      .archived,
+  ).toEqual([next]);
+  expect((await repo.load()).assignment?.id).toBe('replacement');
+  expect(values.get(ONBOARDING_KEY)).toEqual(profile);
 });

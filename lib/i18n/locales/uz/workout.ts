@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Taymer darhol ishga tushadi.',
+  'launch.buildHint': 'Avval mashqlar va setlarni tanlang.',
+  'launch.free': 'Rejasiz boshlash',
+  'launch.now': 'Hozir boshlash',
+  'launch.build': 'Avval tuzish',
+  'launch.choose': 'Reja tanlash',
+  'launch.assign': 'Dasturni belgilash',
+  'launch.duration': 'Davomiyligi',
   'load.title': 'Jihoz va vazn',
   'load.single': 'Bitta gantel',
   'load.pair': 'Ikkita bir xil',

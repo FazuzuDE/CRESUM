@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Taimeris sāks darboties uzreiz.',
+  'launch.buildHint': 'Vispirms izvēlieties vingrinājumus un piegājienus.',
+  'launch.free': 'Sākt bez plāna',
+  'launch.now': 'Sākt tagad',
+  'launch.build': 'Vispirms sastādīt',
+  'launch.choose': 'Izvēlēties plānu',
+  'launch.assign': 'Piešķirt programmu',
+  'launch.duration': 'Ilgums',
   'load.title': 'Aprīkojums un svars',
   'load.single': 'Viena hantele',
   'load.pair': 'Divas vienādas',

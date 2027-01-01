@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'ሰዓት ቆጣሪው ወዲያውኑ ይጀምራል።',
+  'launch.buildHint': 'መጀመሪያ ልምምዶችንና ስብስቦችን ይምረጡ።',
+  'launch.free': 'ያለ ዕቅድ ጀምር',
+  'launch.now': 'አሁን ጀምር',
+  'launch.build': 'መጀመሪያ አዘጋጅ',
+  'launch.choose': 'ዕቅድ ምረጥ',
+  'launch.assign': 'ፕሮግራም መድብ',
+  'launch.duration': 'ቆይታ',
   'load.title': 'መሣሪያና ክብደት',
   'load.single': 'አንድ ዳምቤል',
   'load.pair': 'ሁለት እኩል',

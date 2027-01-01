@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Taymer dərhal başlayır.',
+  'launch.buildHint': 'Əvvəlcə hərəkətləri və setləri seçin.',
+  'launch.free': 'Plansız başla',
+  'launch.now': 'İndi başla',
+  'launch.build': 'Əvvəlcə hazırla',
+  'launch.choose': 'Plan seç',
+  'launch.assign': 'Proqramı təyin et',
+  'launch.duration': 'Müddət',
   'load.title': 'Avadanlıq və çəki',
   'load.single': 'Bir qantel',
   'load.pair': 'İki eyni',

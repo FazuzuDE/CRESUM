@@ -15,6 +15,7 @@ import { gymHistorySet, type GymHistoryMode } from '@/lib/gym-history';
 import { LiquidPressable } from '@/components/LiquidFeedback';
 import { SlideConfirm } from './SlideConfirm';
 import { gymStep, gymPlates, gymSetting } from '@/lib/gym-profiles';
+import { QuickGym, type GymProgramActions } from './GymLaunch';
 import { GymHome, type GymTemplates } from './GymHome';
 import { createWorkoutSnapshotId } from '@/lib/workout-snapshot-id';
 import { PreWorkoutPlan, type StartPrepared } from './PreWorkoutPlan';
@@ -190,6 +191,7 @@ export function Workout({
   templates = [],
   templateActions,
   onStartTemplate,
+  gymProgram,
   onStartPlan,
   onPlanSettings,
   onStartEmpty,
@@ -234,6 +236,7 @@ export function Workout({
   templates?: readonly WorkoutTemplate[];
   templateActions?: GymTemplates;
   onStartTemplate?: (template: WorkoutTemplate) => void;
+  gymProgram?: GymProgramActions;
   onStartPlan?: () => void;
   onPlanSettings?: () => void;
   onStartEmpty?: () => void;
@@ -426,6 +429,7 @@ export function Workout({
           history,
           templates,
           onStartEmpty,
+          gymProgram,
           onStartPlan,
           onPlanSettings,
           onStartPrepared,
@@ -2603,6 +2607,21 @@ export function Workout({
             ) : null}
             {rest > 0 && nextSet >= 0 ? saveAction : null}
           </>
+        ) : raw &&
+          session.templateId === 'ad-hoc' &&
+          session.exercises.length === 0 &&
+          !pending.length ? (
+          <QuickGym
+            finish={finish}
+            history={history}
+            session={session}
+            elapsed={elapsed}
+            busy={busy}
+            back={onHome}
+            open={() => setPicker(true)}
+            add={addFromLibrary}
+            discard={discard}
+          />
         ) : (
           renderStandard()
         )}

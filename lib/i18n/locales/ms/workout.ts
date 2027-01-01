@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Pemasa bermula serta-merta.',
+  'launch.buildHint': 'Pilih senaman dan set dahulu.',
+  'launch.free': 'Mula tanpa pelan',
+  'launch.now': 'Mula sekarang',
+  'launch.build': 'Susun dahulu',
+  'launch.choose': 'Pilih pelan',
+  'launch.assign': 'Tetapkan program',
+  'launch.duration': 'Tempoh',
   'load.title': 'Peralatan dan berat',
   'load.single': 'Satu dumbel',
   'load.pair': 'Dua sama berat',

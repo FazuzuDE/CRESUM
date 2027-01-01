@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Ժամաչափն անմիջապես կմիանա։',
+  'launch.buildHint': 'Նախ ընտրեք վարժություններն ու մոտեցումները։',
+  'launch.free': 'Սկսել առանց պլանի',
+  'launch.now': 'Սկսել հիմա',
+  'launch.build': 'Նախ կազմել',
+  'launch.choose': 'Ընտրել պլան',
+  'launch.assign': 'Նշանակել ծրագիր',
+  'launch.duration': 'Տևողություն',
   'load.title': 'Սարքեր և քաշ',
   'load.single': 'Մեկ համր',
   'load.pair': 'Երկու նույնը',

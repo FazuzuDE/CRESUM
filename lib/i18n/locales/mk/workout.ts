@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Тајмерот започнува веднаш.',
+  'launch.buildHint': 'Прво избери вежби и серии.',
+  'launch.free': 'Започни без план',
+  'launch.now': 'Започни сега',
+  'launch.build': 'Прво состави',
+  'launch.choose': 'Избери план',
+  'launch.assign': 'Додели програма',
+  'launch.duration': 'Времетраење',
   'load.title': 'Опрема и тежина',
   'load.single': 'Еден тег',
   'load.pair': 'Два исти',

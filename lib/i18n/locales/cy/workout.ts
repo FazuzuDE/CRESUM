@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Mae’r amserydd yn dechrau ar unwaith.',
+  'launch.buildHint': 'Dewiswch ymarferion a setiau yn gyntaf.',
+  'launch.free': 'Dechrau heb gynllun',
+  'launch.now': 'Dechrau nawr',
+  'launch.build': 'Paratoi yn gyntaf',
+  'launch.choose': 'Dewis cynllun',
+  'launch.assign': 'Neilltuo rhaglen',
+  'launch.duration': 'Hyd',
   'load.title': 'Offer a phwysau',
   'load.single': 'Un pwys llaw',
   'load.pair': 'Dau gyfartal',

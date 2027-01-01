@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Tajmer se pokreće odmah.',
+  'launch.buildHint': 'Prvo izaberite vežbe i serije.',
+  'launch.free': 'Počni bez plana',
+  'launch.now': 'Počni odmah',
+  'launch.build': 'Prvo sastavi',
+  'launch.choose': 'Izaberi plan',
+  'launch.assign': 'Dodeli program',
+  'launch.duration': 'Trajanje',
   'load.title': 'Oprema i težina',
   'load.single': 'Jedna bučica',
   'load.pair': 'Dve iste',

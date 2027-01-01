@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Таймер бірден іске қосылады.',
+  'launch.buildHint': 'Алдымен жаттығулар мен тәсілдерді таңдаңыз.',
+  'launch.free': 'Жоспарсыз бастау',
+  'launch.now': 'Қазір бастау',
+  'launch.build': 'Алдымен құрастыру',
+  'launch.choose': 'Жоспар таңдау',
+  'launch.assign': 'Бағдарламаны тағайындау',
+  'launch.duration': 'Ұзақтығы',
   'load.title': 'Жабдық пен салмақ',
   'load.single': 'Бір гантель',
   'load.pair': 'Екеуі бірдей',

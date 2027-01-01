@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Die tydhouer begin dadelik.',
+  'launch.buildHint': 'Kies eers oefeninge en stelle.',
+  'launch.free': 'Begin sonder plan',
+  'launch.now': 'Begin nou',
+  'launch.build': 'Stel eers saam',
+  'launch.choose': 'Kies plan',
+  'launch.assign': 'Wys program toe',
+  'launch.duration': 'Duur',
   'load.title': 'Toerusting en gewig',
   'load.single': 'Een handgewig',
   'load.pair': 'Twee eenders',

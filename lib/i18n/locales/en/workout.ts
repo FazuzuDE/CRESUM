@@ -1,4 +1,13 @@
 export default {
+  'launch.nowHint': 'The timer starts immediately. Add exercises as you go.',
+  'launch.buildHint':
+    'Choose exercises and sets. The timer starts when you begin.',
+  'launch.free': 'Start without a plan',
+  'launch.now': 'Start now',
+  'launch.build': 'Build first',
+  'launch.choose': 'Choose plan',
+  'launch.assign': 'Assign program',
+  'launch.duration': 'Duration',
   'load.title': 'Equipment and weight',
   'load.single': 'One dumbbell',
   'load.pair': 'Two equal',

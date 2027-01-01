@@ -16394,5 +16394,197 @@
     "context": "StringLiteral/PropertyAssignment:error/ObjectLiteralExpression/ReturnStatement/IfStatement",
     "kind": "diagnostic",
     "reason": "Draft validator diagnostic. The editor displays its localized error message."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 75,
+    "text": "get_stronger",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 153,
+    "text": "T12:00:00",
+    "context": "StringLiteral/BinaryExpression/NewExpression/PropertyAccessExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 317,
+    "text": "get_stronger",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/JsxExpression/JsxFragment",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 317,
+    "text": "build_muscle",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/JsxExpression/JsxFragment",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 317,
+    "text": "general_fitness",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/JsxExpression/JsxFragment",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 392,
+    "text": "button",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:accessibilityRole/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 392,
+    "text": "text",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:accessibilityRole/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 471,
+    "text": "chevron-up",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 471,
+    "text": "chevron-forward",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 482,
+    "text": "onboarding.movementPerSide",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 483,
+    "text": "onboarding.movement",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 571,
+    "text": "plan.archiveAction",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 571,
+    "text": "launch.assign",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 575,
+    "text": "plan.archiveAction",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:confirmLabel",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymPrograms.tsx",
+    "line": 575,
+    "text": "launch.assign",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:confirmLabel",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymLaunch.tsx",
+    "line": 133,
+    "text": "T12:00:00",
+    "context": "StringLiteral/BinaryExpression/NewExpression/PropertyAccessExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymLaunch.tsx",
+    "line": 155,
+    "text": "play",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:icon/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymLaunch.tsx",
+    "line": 155,
+    "text": "albums-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:icon/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymLaunch.tsx",
+    "line": 165,
+    "text": "options-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:icon/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymLaunch.tsx",
+    "line": 165,
+    "text": "sparkles-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:icon/JsxAttributes",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymLaunch.tsx",
+    "line": 167,
+    "text": "week",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/GymLaunch.tsx",
+    "line": 167,
+    "text": "match",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "lib/training-programs/gym-launch.ts",
+    "line": 93,
+    "text": "L",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/IfStatement",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "lib/training-programs/gym-launch.ts",
+    "line": 93,
+    "text": "universal-2",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/IfStatement",
+    "kind": "internal",
+    "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
   }
 ]

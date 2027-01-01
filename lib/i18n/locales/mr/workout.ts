@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'टायमर लगेच सुरू होईल.',
+  'launch.buildHint': 'आधी व्यायाम आणि सेट निवडा.',
+  'launch.free': 'योजनेशिवाय सुरू करा',
+  'launch.now': 'आता सुरू करा',
+  'launch.build': 'आधी तयार करा',
+  'launch.choose': 'योजना निवडा',
+  'launch.assign': 'कार्यक्रम ठरवा',
+  'launch.duration': 'कालावधी',
   'load.title': 'उपकरणे आणि वजन',
   'load.single': 'एक डंबेल',
   'load.pair': 'दोन समान',

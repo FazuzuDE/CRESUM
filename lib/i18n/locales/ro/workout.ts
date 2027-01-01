@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Cronometrul pornește imediat.',
+  'launch.buildHint': 'Alege mai întâi exercițiile și seriile.',
+  'launch.free': 'Începe fără plan',
+  'launch.now': 'Începe acum',
+  'launch.build': 'Alcătuiește mai întâi',
+  'launch.choose': 'Alege planul',
+  'launch.assign': 'Atribuie programul',
+  'launch.duration': 'Durată',
   'load.title': 'Echipament și greutate',
   'load.single': 'O ganteră',
   'load.pair': 'Două identice',

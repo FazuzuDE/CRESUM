@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Цаг хэмжигч шууд эхэлнэ.',
+  'launch.buildHint': 'Эхлээд дасгал, сетээ сонгоно уу.',
+  'launch.free': 'Төлөвлөгөөгүй эхлэх',
+  'launch.now': 'Одоо эхлэх',
+  'launch.build': 'Эхлээд бүрдүүлэх',
+  'launch.choose': 'Төлөвлөгөө сонгох',
+  'launch.assign': 'Хөтөлбөр тохируулах',
+  'launch.duration': 'Үргэлжлэх хугацаа',
   'load.title': 'Төхөөрөмж ба жин',
   'load.single': 'Нэг гантель',
   'load.pair': 'Хоёр ижил',

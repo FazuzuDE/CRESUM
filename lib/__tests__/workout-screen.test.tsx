@@ -1125,7 +1125,7 @@ it('plans before starting, picks a saved plate, and restores targets without log
     act(async () => view.root.findAllByType(WorkoutListRow)[i].props.onPress());
   const bench = exerciseLibrary.find((x) => x.id === 'barbell-bench-press')!;
   const add = async () => {
-    await click('Add equipment');
+    await click('Add exercise');
     const library = view.root.findByType(ExerciseLibrary);
     const header = library.findByType(AppFlatList).props.ListHeaderComponent;
     expect(
@@ -1143,8 +1143,8 @@ it('plans before starting, picks a saved plate, and restores targets without log
   };
   await mount();
   try {
-    await click('Set plan');
-    await click('One-off workout');
+    await click('Start without a plan');
+    await click('Build first');
     await add();
     await click('Add Exercise');
     await click('Done · 1');
@@ -1158,8 +1158,8 @@ it('plans before starting, picks a saved plate, and restores targets without log
         .props.onConfirm(),
     );
     expect(workout().session).toBeFalsy();
-    await click('Set plan');
-    await click('One-off workout');
+    await click('Start without a plan');
+    await click('Build first');
     await add();
     await click('Weight step');
     await click('Step · 1.25 kg');
@@ -1714,9 +1714,9 @@ it.each(['plan', 'empty'])(
       await act(async () =>
         view.root.findByType(Dock).props.onChange('workout'),
       );
-      await press('Set plan');
-      await press(draft ? 'One-off workout' : 'Empty workout');
-      await press(draft ? 'Add equipment' : 'Add exercise');
+      await press('Start without a plan');
+      await press(draft ? 'Build first' : 'Start now');
+      await press('Add exercise');
       const original = catalog();
       const header = () => catalog().findByType(RawLibraryHeader).props;
       await act(async () => header().openFilter('muscle'));
@@ -1878,3 +1878,69 @@ it('requires explicit confirmation on a saved workout and preserves the list on 
     await act(async () => view!.unmount());
   }
 });
+
+it('opens both Gym program paths, previews without writing, assigns, archives and starts the displayed slot', async () => {
+  await AsyncStorage.clear();
+  await completeOnboardingForTest();
+  await AsyncStorage.setItem(HOME_DESIGN_KEY, 'raw');
+  let view!: ReturnType<typeof create>;
+  const button = (label: string) =>
+    view.root
+      .findAllByType(AppButton)
+      .find((b: any) => b.props.title === label);
+  async function press(label: string) {
+    const b = button(label);
+    if (!b || b.props.disabled)
+      throw Error(
+        'Missing enabled ' +
+          label +
+          ' in ' +
+          view.root
+            .findAllByType(AppButton)
+            .map((n: any) => n.props.title)
+            .join(', '),
+      );
+    await act(async () => {
+      await b.props.onPress();
+    });
+  }
+  await act(async () => {
+    view = create(
+      <AppThemeProvider storage={AsyncStorage}>
+        <App />
+      </AppThemeProvider>,
+    );
+  });
+  try {
+    await act(async () => view.root.findByType(Dock).props.onChange('workout'));
+    const gym = () => view.root.findByType(Workout).props.gymProgram;
+    expect(gym().assignment).toBeNull();
+    await press('Choose plan');
+    await press('Find a program');
+    await press('Review your program');
+    expect(gym().assignment).toBeNull();
+    await press('Cancel');
+    await press('Review your program');
+    await press('Assign program');
+    expect(gym().assignment?.id).toBeTruthy();
+    await press('Customize');
+    await press('Archive program');
+    const dialog = view.root
+      .findAllByType(Confirmation)
+      .find((n: any) => n.props.visible);
+    await act(async () => {
+      await dialog.props.onConfirm();
+    });
+    expect(gym().assignment).toBeNull();
+    await press('Find a program');
+    await press('Review your program');
+    await press('Assign program');
+    const id = gym().assignment.id;
+    await press('Start from plan');
+    expect(
+      view.root.findByType(Workout).props.session.programSlot.assignmentId,
+    ).toBe(id);
+  } finally {
+    await act(async () => view.unmount());
+  }
+}, 30000);

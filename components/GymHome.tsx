@@ -1,3 +1,11 @@
+import {
+  FreeLaunch,
+  LaunchCard,
+  type GymProgramActions,
+  type LaunchRoute,
+} from './GymLaunch';
+import { GymPrograms } from './GymPrograms';
+import { workoutTemplateLabel } from '@/lib/i18n/program';
 import { useContext, useState } from 'react';
 import { View, Pressable, useWindowDimensions } from 'react-native';
 import type { WorkoutSession, WorkoutTemplate } from '@/lib/workout-model';
@@ -25,7 +33,7 @@ import { AppButton } from './AppButton';
 import { ExerciseGyms } from './ExerciseGym';
 import { GymPicker } from './GymPicker';
 import { GymProfilePage } from './GymProfilePage';
-import { PlanLauncher, type StartPrepared } from './PreWorkoutPlan';
+import type { StartPrepared } from './PreWorkoutPlan';
 import { TemplateEditor } from './TemplateEditor';
 import { Confirmation } from './Confirmation';
 import { CoverThumbnail, WorkoutCover } from './WorkoutCover';
@@ -35,6 +43,7 @@ export type GymTemplates = Pick<
   'createTemplate' | 'updateTemplate'
 >;
 type Props = {
+  gymProgram?: GymProgramActions;
   actions?: GymTemplates;
   busy: boolean;
   templates: readonly WorkoutTemplate[];
@@ -49,6 +58,7 @@ type Props = {
 
 export function GymHome({
   actions,
+  gymProgram,
   busy,
   templates,
   history,
@@ -65,6 +75,7 @@ export function GymHome({
     face = useRawFace(raw);
   const { width, fontScale } = useWindowDimensions();
   const controls = useContext(ExerciseGyms);
+  const [route, go] = useState<LaunchRoute>();
   const [plans, open] = useState(false);
   const [editing, edit] = useState<{ template?: WorkoutTemplate }>();
   const [review, ask] = useState<string>();
@@ -73,9 +84,11 @@ export function GymHome({
     ...templates.filter((x) => isBuiltInTemplate(x.id)),
   ];
   const name = (item: WorkoutTemplate) =>
-    isBuiltInTemplate(item.id)
-      ? catalogLabel(locale, 'template', item.id, item.name)
-      : item.name;
+    gymProgram
+      ? workoutTemplateLabel(t, locale, item, gymProgram.assignment)
+      : isBuiltInTemplate(item.id)
+        ? catalogLabel(locale, 'template', item.id, item.name)
+        : item.name;
   const selected = saved.find((item) => item.id === review);
   const gym = controls?.value?.profiles.find(
     (g) =>
@@ -91,6 +104,19 @@ export function GymHome({
       t('editor.setCount', { count: d.plannedSetCount }),
     ].join(' · ');
   };
+  if (raw && route && gymProgram)
+    return (
+      <GymPrograms
+        key={route}
+        initial={route}
+        program={gymProgram}
+        history={history}
+        busy={busy}
+        close={() => go(undefined)}
+        advanced={onPlanSettings}
+        sharing={onPlanSettings}
+      />
+    );
   if (plans && controls)
     return (
       <GymProfilePage
@@ -98,25 +124,14 @@ export function GymHome({
         directory
         onClose={() => open(false)}
         extra={
-          <>
-            {raw && onStartPrepared ? (
-              <PlanLauncher
-                start={onStartPrepared}
-                history={history}
-                busy={busy}
-                exerciseRestSeconds={exerciseRestSeconds}
-                onClose={() => open(false)}
-              />
-            ) : null}
-            {onStartEmpty ? (
-              <AppButton
-                title={t('workout.emptyStart')}
-                secondary
-                disabled={busy}
-                onPress={onStartEmpty}
-              />
-            ) : null}
-          </>
+          !raw && onStartEmpty ? (
+            <AppButton
+              title={t('workout.emptyStart')}
+              secondary
+              disabled={busy}
+              onPress={onStartEmpty}
+            />
+          ) : undefined
         }
       />
     );
@@ -170,50 +185,76 @@ export function GymHome({
           </View>
         ) : null}
       </View>
-      {actions ? (
-        <AppButton
-          title={t('editor.create')}
-          icon="add"
-          disabled={busy}
-          onPress={() => edit({})}
-        />
-      ) : null}
-      {controls ? (
-        <View style={s.panel}>
-          <AppButton
-            title={t('setPlan.title')}
-            icon="options-outline"
-            detail={[t('gym.title'), t('gym.setup')].join(' · ')}
-            presentation="settings"
-            disabled={busy}
-            onPress={() => open(true)}
+      {raw ? (
+        <>
+          {gymProgram ? (
+            <LaunchCard
+              program={gymProgram}
+              busy={busy}
+              history={history}
+              start={onStartPlan}
+              go={go}
+            />
+          ) : null}
+          <FreeLaunch
+            history={history}
+            busy={busy}
+            now={onStartEmpty}
+            start={onStartPrepared}
+            exerciseRestSeconds={exerciseRestSeconds}
           />
-        </View>
-      ) : null}
-      <View
-        style={{ flexDirection: narrow ? 'column' : 'row', gap: spacing.xs }}
-      >
-        {onStartPlan ? (
-          <View style={{ flex: narrow ? undefined : 1 }}>
+        </>
+      ) : (
+        <>
+          {actions ? (
             <AppButton
-              title={t('workout.startFromPlan')}
-              secondary
+              title={t('editor.create')}
+              icon="add"
               disabled={busy}
-              onPress={onStartPlan}
+              onPress={() => edit({})}
             />
+          ) : null}
+          {controls ? (
+            <View style={s.panel}>
+              <AppButton
+                title={t('setPlan.title')}
+                icon="options-outline"
+                detail={[t('gym.title'), t('gym.setup')].join(' · ')}
+                presentation="settings"
+                disabled={busy}
+                onPress={() => open(true)}
+              />
+            </View>
+          ) : null}
+          <View
+            style={{
+              flexDirection: narrow ? 'column' : 'row',
+              gap: spacing.xs,
+            }}
+          >
+            {onStartPlan ? (
+              <View style={{ flex: narrow ? undefined : 1 }}>
+                <AppButton
+                  title={t('workout.startFromPlan')}
+                  secondary
+                  disabled={busy}
+                  onPress={onStartPlan}
+                />
+              </View>
+            ) : null}
+            {onPlanSettings ? (
+              <View style={{ flex: narrow ? undefined : 1 }}>
+                <AppButton
+                  title={t('workout.planSettings')}
+                  secondary
+                  disabled={busy}
+                  onPress={onPlanSettings}
+                />
+              </View>
+            ) : null}
           </View>
-        ) : null}
-        {onPlanSettings ? (
-          <View style={{ flex: narrow ? undefined : 1 }}>
-            <AppButton
-              title={t('workout.planSettings')}
-              secondary
-              disabled={busy}
-              onPress={onPlanSettings}
-            />
-          </View>
-        ) : null}
-      </View>
+        </>
+      )}
       <View style={s.line}>
         <Text
           accessibilityRole="header"
@@ -223,6 +264,15 @@ export function GymHome({
         </Text>
         <Text style={s.hint}>{saved.length}</Text>
       </View>
+      {raw && actions ? (
+        <AppButton
+          title={t('editor.create')}
+          icon="add"
+          outlined
+          disabled={busy}
+          onPress={() => edit({})}
+        />
+      ) : null}
       {!saved.length ? (
         <Text style={s.hint}>{t('templates.empty')}</Text>
       ) : null}
@@ -271,15 +321,32 @@ export function GymHome({
                   name: name(item),
                 })}
                 disabled={busy}
-                style={s.play}
+                style={[
+                  s.play,
+                  raw && { backgroundColor: rawColors.primaryTint },
+                ]}
                 onPress={() => ask(item.id)}
               >
-                <Icon name="play" color={rawColors.background} size={22} />
+                <Icon
+                  name="play"
+                  color={raw ? approvedGreen : rawColors.background}
+                  size={22}
+                />
               </Pressable>
             ) : null}
           </View>
         );
       })}
+      {raw && controls ? (
+        <AppButton
+          title={t('gym.title')}
+          icon="options-outline"
+          detail={t('gym.setup')}
+          presentation="settings"
+          disabled={busy}
+          onPress={() => open(true)}
+        />
+      ) : null}
       {selected ? (
         <Confirmation
           visible

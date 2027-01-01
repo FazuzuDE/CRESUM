@@ -284,7 +284,7 @@ export function TemplateComposition({
       >
         {oneOff || !draft.coverStyle || draft.coverStyle === 'photo' ? (
           <Text accessibilityRole="header" style={[s.title, face]}>
-            {oneOff && !rows.length ? t('setPlan.choose') : draft.name.trim()}
+            {draft.name.trim()}
           </Text>
         ) : null}
         {details ? (
@@ -301,7 +301,11 @@ export function TemplateComposition({
           />
         ) : null}
         {oneOff ? (
-          gym
+          <View style={{ gap: spacing.xs }}>
+            <Text style={s.secondary}>{t('slot.note')}</Text>
+            {gym}
+            <Text style={[s.exercise, face]}>{t('muscle.results')}</Text>
+          </View>
         ) : (
           <View style={s.info}>
             <Text style={s.count}>{count}</Text>
@@ -332,7 +336,11 @@ export function TemplateComposition({
           <AppButton
             secondary={!oneOff || !!rows.length}
             highlighted={!oneOff || !!rows.length}
-            title={oneOff ? t('setPlan.add') : '＋ ' + t('editor.addExercise')}
+            title={
+              oneOff
+                ? t('workout.addExercise')
+                : '＋ ' + t('editor.addExercise')
+            }
             disabled={blocked}
             onPress={add}
           />

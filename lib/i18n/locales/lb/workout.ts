@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Den Timer start direkt.',
+  'launch.buildHint': 'Wielt fir d’éischt Übungen a Sätz.',
+  'launch.free': 'Ouni Plang ufänken',
+  'launch.now': 'Elo ufänken',
+  'launch.build': 'Fir d’éischt zesummestellen',
+  'launch.choose': 'Plang wielen',
+  'launch.assign': 'Programm zouweisen',
+  'launch.duration': 'Dauer',
   'load.title': 'Ausrüstung a Gewiicht',
   'load.single': 'Eng Hantel',
   'load.pair': 'Zwou gläich',

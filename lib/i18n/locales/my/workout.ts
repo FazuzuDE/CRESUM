@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'အချိန်မှတ်စက် ချက်ချင်း စတင်ပါမည်။',
+  'launch.buildHint': 'လေ့ကျင့်ခန်းနှင့် အကျော့များကို အရင်ရွေးပါ။',
+  'launch.free': 'အစီအစဉ်မပါဘဲ စတင်ရန်',
+  'launch.now': 'ယခုစတင်ရန်',
+  'launch.build': 'အရင်ပြင်ဆင်ရန်',
+  'launch.choose': 'အစီအစဉ်ရွေးရန်',
+  'launch.assign': 'အစီအစဉ်သတ်မှတ်ရန်',
+  'launch.duration': 'ကြာချိန်',
   'load.title': 'ကိရိယာနှင့် အလေးချိန်',
   'load.single': 'ဒမ်ဘဲလ်တစ်ခု',
   'load.pair': 'နှစ်ခုတူ',

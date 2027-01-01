@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Tosaíonn an t-amadóir láithreach.',
+  'launch.buildHint': 'Roghnaigh cleachtaí agus tacair ar dtús.',
+  'launch.free': 'Tosaigh gan phlean',
+  'launch.now': 'Tosaigh anois',
+  'launch.build': 'Ullmhaigh ar dtús',
+  'launch.choose': 'Roghnaigh plean',
+  'launch.assign': 'Sann clár',
+  'launch.duration': 'Fad',
   'load.title': 'Trealamh agus meáchan',
   'load.single': 'Dumball amháin',
   'load.pair': 'Dhá cheann chothroma',

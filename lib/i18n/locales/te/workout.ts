@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'టైమర్ వెంటనే మొదలవుతుంది.',
+  'launch.buildHint': 'ముందుగా వ్యాయామాలు, సెట్లు ఎంచుకోండి.',
+  'launch.free': 'ప్రణాళిక లేకుండా ప్రారంభించండి',
+  'launch.now': 'ఇప్పుడే ప్రారంభించండి',
+  'launch.build': 'ముందుగా రూపొందించండి',
+  'launch.choose': 'ప్రణాళికను ఎంచుకోండి',
+  'launch.assign': 'కార్యక్రమాన్ని కేటాయించండి',
+  'launch.duration': 'వ్యవధి',
   'load.title': 'పరికరాలు, బరువు',
   'load.single': 'ఒక డంబెల్',
   'load.pair': 'రెండూ సమానం',

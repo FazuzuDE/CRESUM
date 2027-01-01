@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'زمان‌سنج بی‌درنگ آغاز می‌شود.',
+  'launch.buildHint': 'نخست تمرین‌ها و ست‌ها را انتخاب کنید.',
+  'launch.free': 'آغاز بدون پلان',
+  'launch.now': 'همین حالا آغاز کنید',
+  'launch.build': 'نخست تمرین را بسازید',
+  'launch.choose': 'انتخاب پلان',
+  'launch.assign': 'تعیین برنامه',
+  'launch.duration': 'مدت',
   'load.title': 'وسایل و وزن',
   'load.single': 'یک دمبل',
   'load.pair': 'دو وزن برابر',
