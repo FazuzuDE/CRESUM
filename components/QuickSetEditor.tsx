@@ -1,6 +1,8 @@
+import { SetToolHeading, ProtectedSets } from './DropSetEditor';
+import { useRawFace } from './RawPerformance';
 import { useState } from 'react';
 import { Keyboard, ScrollView, View } from 'react-native';
-import { createThemedStyles } from './AppThemeProvider';
+import { createThemedStyles, useAppColors } from './AppThemeProvider';
 import { AppButton } from './AppButton';
 import {
   LocalizedText as Text,
@@ -18,11 +20,13 @@ import { radius, spacing, typography } from '@/lib/theme';
 export function QuickSetEditor({
   exercise,
   targets,
+  direct,
   busy,
   onApply,
   close,
 }: {
   exercise: { libraryId: string; name: string };
+  direct?: boolean;
   targets: readonly { id: string; index: number }[];
   busy: boolean;
   onApply: (changes: QuickSetChange[]) => void;
@@ -41,6 +45,115 @@ export function QuickSetEditor({
   const ready = Boolean(
     values?.length && values.length <= targets.length && values.every(Boolean),
   );
+  const face = useRawFace(!!direct),
+    c = useAppColors();
+  const parsedLine = direct
+    ? parseQuickSets(line, exercise, locale, kg, targets.length)
+    : undefined;
+  if (direct)
+    return (
+      <ScrollView
+        automaticallyAdjustKeyboardInsets
+        style={{
+          flexGrow: 0,
+          backgroundColor: c.surface,
+          borderTopLeftRadius: 24,
+          borderTopRightRadius: 24,
+          maxHeight: '95%',
+        }}
+        keyboardShouldPersistTaps="handled"
+        contentContainerStyle={s.body}
+      >
+        <SetToolHeading
+          title={t('workout.quickInput')}
+          caption={exercise.name}
+          close={close}
+        />
+        <Text style={{ color: c.textSecondary }}>
+          {t('quick.hint', {
+            example: [
+              formatEntryNumber(locale, '80'),
+              kg,
+              ...['10', '8', '6']
+                .slice(0, targets.length)
+                .map((x) => formatEntryNumber(locale, x)),
+            ].join(' '),
+          })}
+        </Text>
+        <TextInput
+          autoCorrect={false}
+          accessibilityLabel={t('quick.title')}
+          editable={!busy}
+          maxLength={500}
+          value={line}
+          onChangeText={setLine}
+          style={[
+            s.input,
+            face,
+            {
+              fontSize: 24,
+              borderWidth: 1,
+              borderColor: c.primary,
+              color: c.primary,
+              backgroundColor: c.primaryTint,
+            },
+          ]}
+        />
+        {line.trim() && !parsedLine ? (
+          <Text style={s.error}>{t('quick.error')}</Text>
+        ) : null}
+        {parsedLine?.sets.map((x, j) => (
+          <View
+            key={targets[j].id}
+            style={{
+              minHeight: 50,
+              flexDirection: 'row',
+              alignItems: 'center',
+              borderBottomWidth: 1,
+              borderColor: c.separator,
+            }}
+          >
+            <Text style={{ flex: 1, color: c.textPrimary }}>
+              {t('entry.title', { index: targets[j].index })}
+            </Text>
+            <Text style={[face, { fontSize: 21, color: c.textPrimary }]}>
+              {formatEntryNumber(locale, x.weight)}{' '}
+              {parsedLine.unit === 'kg' ? kg : parsedLine.unit} ×{' '}
+              {formatEntryNumber(locale, x.reps)}
+            </Text>
+          </View>
+        ))}
+        <ProtectedSets />
+        <View style={{ flexDirection: 'row', gap: 8 }}>
+          <AppButton
+            paired
+            title={t('common.cancel')}
+            secondary
+            onPress={close}
+            disabled={busy}
+          />
+          <AppButton
+            paired
+            title={t('entry.apply')}
+            disabled={busy || !parsedLine}
+            onPress={() => {
+              if (!parsedLine || busy) return;
+              Keyboard.dismiss();
+              onApply(
+                parsedLine.sets.map((set, index) => ({
+                  id: targets[index].id,
+                  values: quickSetValues(
+                    set,
+                    parsedLine.unit,
+                    exercise.libraryId,
+                  )!,
+                })),
+              );
+            }}
+          />
+        </View>
+      </ScrollView>
+    );
   const showError = error || Boolean(draft && !ready);
   return (
     <ScrollView

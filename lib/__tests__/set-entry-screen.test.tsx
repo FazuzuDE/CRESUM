@@ -1433,3 +1433,116 @@ it.each([true, false])(
     }
   },
 );
+
+it('edits a linked drop chain without committing the draft early', () => {
+  const onSave = jest.fn(),
+    onCancel = jest.fn();
+  const v = render({ initialTool: 'drop', onSave, onCancel });
+  const inputs = () => v.root.findAllByType(TextInput);
+  const apply = () =>
+    v.root.findAllByType(AppButton).find((b: any) => b.props.title === 'Done');
+  try {
+    expect(inputs()).toHaveLength(4);
+    act(() => inputs()[2].props.onChangeText('70'));
+    act(() => inputs()[3].props.onChangeText('5'));
+    expect(apply().props.disabled).toBe(true);
+    act(() => inputs()[2].props.onChangeText('50'));
+    expect(apply().props.disabled).toBe(false);
+    expect(onSave).not.toHaveBeenCalled();
+    act(() => apply().props.onPress());
+    expect(onSave).toHaveBeenCalledWith(
+      { weight: '63.75', reps: '9' },
+      'working',
+      { dropSegments: [{ id: expect.any(String), weight: '50', reps: '5' }] },
+    );
+  } finally {
+    act(() => v.unmount());
+  }
+});
+it('offers only explicitly checked destinations for a batch edit', () => {
+  const onApply = jest.fn();
+  const v = render({
+    initialTool: 'copy',
+    onApply,
+    incomplete: [
+      { id: 's', index: 3 },
+      { id: 'a', index: 4 },
+      { id: 'b', index: 5 },
+    ],
+  });
+  try {
+    const options = v.root.findAll(
+      (x: any) => isPressable(x) && x.props.accessibilityRole === 'checkbox',
+    );
+    expect(options).toHaveLength(2);
+    act(() => options[0].props.onPress());
+    const apply = v.root
+      .findAllByType(AppButton)
+      .find((x: any) => x.props.title === 'Apply · 1');
+    act(() => apply.props.onPress());
+    expect(onApply).toHaveBeenCalledWith(['b'], { weight: '63.75', reps: '9' });
+  } finally {
+    act(() => v.unmount());
+  }
+});
+it('previews only valid quick input and applies it to the eligible IDs', () => {
+  const onQuickApply = jest.fn();
+  const v = render({
+    initialTool: 'quick',
+    onQuickApply,
+    quickExerciseName: 'Bench',
+    incomplete: [
+      { id: 'a', index: 2 },
+      { id: 'b', index: 4 },
+    ],
+  });
+  try {
+    const field = v.root.findByType(TextInput);
+    const apply = () =>
+      v.root
+        .findAllByType(AppButton)
+        .find((x: any) => x.props.title === 'Apply');
+    act(() => field.props.onChangeText('80 kg 10 8 6'));
+    expect(apply().props.disabled).toBe(true);
+    act(() => field.props.onChangeText('80 kg 10 8'));
+    expect(onQuickApply).not.toHaveBeenCalled();
+    act(() => apply().props.onPress());
+    expect(onQuickApply).toHaveBeenCalledWith([
+      { id: 'a', values: { weight: '80', reps: '10' } },
+      { id: 'b', values: { weight: '80', reps: '8' } },
+    ]);
+  } finally {
+    act(() => v.unmount());
+  }
+});
+
+it('applies the calculated bar and total to the same draft without losing its stages', () => {
+  const onSave = jest.fn(),
+    onPlateSetup = jest.fn();
+  const dropSegments = [{ id: 'one', weight: '45', reps: '7' }];
+  const v = render({
+    initialTool: 'plates',
+    set: { id: 's', type: 'working', weight: '80', reps: '9', dropSegments },
+    onSave,
+    onPlateSetup,
+  });
+  try {
+    act(() => field(v, 'Target weight (kg)').props.onChangeText('70'));
+    const apply = v.root
+      .findAllByType(AppButton)
+      .find((node: any) => node.props.title === 'Use this weight');
+    act(() => apply.props.onPress());
+    expect(onPlateSetup).toHaveBeenCalledTimes(1);
+    expect(onSave).toHaveBeenCalledWith(
+      {
+        weight: '70',
+        reps: '9',
+        loadSetup: { kind: 'bar', bar: '20', perSide: false },
+      },
+      'working',
+      { dropSegments },
+    );
+  } finally {
+    act(() => v.unmount());
+  }
+});

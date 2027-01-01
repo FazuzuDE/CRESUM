@@ -102,6 +102,9 @@ export const createExercise = (
                 ? { plannedReps: true as const }
                 : {}),
               ...(row?.type ? { type: row.type } : {}),
+              ...(row?.dropSegments
+                ? { dropSegments: clone(row.dropSegments) }
+                : {}),
               ...(exercise.perSide
                 ? { otherSideReps: row?.otherSideReps ?? '' }
                 : {}),

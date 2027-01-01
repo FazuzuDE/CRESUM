@@ -97,3 +97,60 @@ it('projects only prescription fields and retains stable row ids across edits', 
   session.exercises[0].sets = [session.exercises[0].sets[0]];
   expect(readTemplatePlan(session)).toBeUndefined();
 });
+
+describe('planned drop sets', () => {
+  const segments = [
+    { id: 'd1', weight: '35', reps: '6' },
+    { id: 'd2', weight: '25', reps: '5' },
+  ];
+  const drop = { ...rows[1], dropSegments: segments };
+  const prescription = { ...plan, plannedSets: [rows[0], drop, rows[2]] };
+  it('keeps a planned chain in the editor and cold session, without recording failure or adding sets', () => {
+    const draft = validateTemplateDraft({
+      ...template,
+      plannedExercises: [prescription],
+    });
+    if (!draft.ok) throw Error(draft.error);
+    const session = startWorkout(
+      { ...draft.draft, id: 'test' },
+      exerciseLibrary,
+    );
+    const restored = readActiveWorkout(JSON.parse(JSON.stringify(session)));
+    const working = restored.exercises[0].sets[1];
+    expect(restored.exercises[0].sets).toHaveLength(3);
+    expect(working.dropSegments).toEqual(segments);
+    expect(working.completedAt).toBeUndefined();
+    expect(working.entered).toBeUndefined();
+    expect(working.performedToFailure).toBeUndefined();
+    const editor = openTemplatePlan(prescription, () =>
+      Math.random().toString(),
+    );
+    editor.exercises[0].sets[1].performedToFailure = true;
+    const reread = readTemplatePlan(editor)!.plannedSets![1];
+    expect(reread).toEqual(drop);
+    expect(reread.dropSegments).not.toBe(segments);
+  });
+  it.each([
+    { ...drop, type: 'warmup' },
+    { ...drop, performedToFailure: true },
+    { ...drop, dropSegments: [] },
+    { ...drop, dropSegments: [...segments, segments[0]] },
+    { ...drop, dropSegments: [{ ...segments[0], weight: '45' }] },
+    { ...drop, dropSegments: [{ ...segments[0], performedToFailure: true }] },
+    {
+      ...drop,
+      dropSegments: Array.from({ length: 6 }, (_, i) => ({
+        id: String(i),
+        weight: String(30 - i),
+        reps: '4',
+      })),
+    },
+  ])('rejects malformed or recorded steps %#', (bad) => {
+    expect(
+      validPlannedExerciseShape({
+        ...plan,
+        plannedSets: [rows[0], bad, rows[2]],
+      }),
+    ).toBe(false);
+  });
+});

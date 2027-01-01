@@ -1,5 +1,12 @@
 # CRESUM shift status
 
+## 2027-01-01 — Raw V11 set actions (#730)
+
+Agent A · [#730](https://github.com/FazuzuDE/CRESUM/issues/730) · work/issue-730.
+Base 37373fc6541c65028b4769f0128cf2b22f68de83 (#729, 13/13).
+Use the Issue for the current PR, exact SHA, checks and device status.
+The [audit](RAW_FEATURE_AUDIT_RU.md) retains the original statuses.
+
 ## 2027-01-01 — Shared handoff (#728)
 
 [Latest dated baseline](2027-01-01-context-ru.md): develop 0.7.27 at
