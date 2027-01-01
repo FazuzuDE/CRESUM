@@ -16,6 +16,12 @@ if (!sourceArg || !exportArg || !receiptArg || process.argv.length !== 5) {
 }
 assert.ok(process.env.PLAYWRIGHT_MODULE, 'Provision Playwright explicitly');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE);
+const playwrightVersion = require(
+  path.join(
+    path.dirname(require.resolve(process.env.PLAYWRIGHT_MODULE)),
+    'package.json',
+  ),
+).version;
 const source = fs.realpathSync(sourceArg);
 const root = path.resolve(exportArg);
 const receiptPath = path.resolve(receiptArg);
@@ -173,6 +179,8 @@ state.templates[0].exerciseIds = [
     context: {
       fixture: 'p0-barbell-squat-shoulder-press-v1',
       fixtureDigest,
+      captureNode: process.version,
+      playwrightVersion,
       platform: 'web',
       device: 'local executor headless Chromium',
       os: process.platform + ' ' + require('node:os').release(),

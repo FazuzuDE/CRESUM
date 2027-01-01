@@ -16,7 +16,9 @@
     "timerState": "per-case stopped or expired; configured 90 sec",
     "automaticRest": "applicable",
     "measurementMethod": "Node performance.now before first click through verified persisted state and visible result; fixed app clock; includes Playwright latency",
-    "fixtureDigest": "72dcc38784ea6e59ccda1966ac211f0c8a2d6fb3cfd127eaa530887445b4d7d8"
+    "fixtureDigest": "72dcc38784ea6e59ccda1966ac211f0c8a2d6fb3cfd127eaa530887445b4d7d8",
+    "captureNode": "v24.24.0",
+    "playwrightVersion": "1.62.1"
   },
   "cases": {
     "record-working-set": {

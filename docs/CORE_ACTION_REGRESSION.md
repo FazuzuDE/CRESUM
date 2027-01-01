@@ -92,8 +92,28 @@ measured independently after logging the prepared set.
 | Switch exercise through picker   |      3/3 |                 252 / 264 |                   2 |
 | Automatic rest with set save     |      3/3 |                 128 / 133 |                   1 |
 
-No candidate paired measurement or native acceptance is claimed by this
-baseline. These values are not performance budgets. The optional local
+The [0.7.20 candidate receipt](handoff/core-action-measurements/0.7.20-web.json)
+records another 15/15 successful attempts on exact merged develop
+`46edcbaf2df6ed373aeaababce62a58550eac14a`. Both paired captures used
+Node 24.24.0 and Playwright 1.62.1 for automation, and the same locked
+Node 22.16.0 Expo build toolchain. An earlier exploratory run with
+Node 22 as the measurement clock was not used for this comparison.
+
+| Action               | Candidate median / max (ms) | Median / max delta (ms) | Action count delta |
+| -------------------- | --------------------------: | ----------------------: | -----------------: |
+| Record set           |                   134 / 143 |               -26 / -27 |                  0 |
+| Adjust weight        |                   120 / 156 |                +9 / +40 |                  0 |
+| Restart expired rest |                   104 / 141 |               +22 / +59 |                  0 |
+| Switch exercise      |                   256 / 304 |                +4 / +40 |                  0 |
+| Automatic rest       |                   132 / 148 |                +4 / +15 |                  0 |
+
+Comparator exit 2: four timing increases require review, although all
+30 paired attempts succeeded and action counts were unchanged. Three
+Web attempts per case cannot separate host/automation variability from
+app latency; do not conclude that any native action regressed or that
+performance acceptance is established. Repeat on controlled hardware
+and physical iOS/Android before closing the Roadmap item. These values
+are not performance budgets. The optional local
 capture runner uses the tested actions and fixture; it exports a clean
 source checkout itself before running each attempt. Install locked
 dependencies on the checkout and explicitly provide Playwright/Chromium:
@@ -105,6 +125,6 @@ node scripts/core-action-web-capture.cjs SOURCE_CHECKOUT FRESH_EXPORT_DIR RECEIP
 ```
 
 Keep the original baseline and candidate separate; use the same browser,
-host, input path, fixture hash and capture method. If these conditions
+host, input path, fixture hash, Node/Playwright versions and capture method. If these conditions
 change, rerun both. Unit tests use invented receipt data solely to
 verify the comparator; they are not the web measurements.
