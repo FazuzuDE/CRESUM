@@ -9,6 +9,17 @@ editor. Keep equipment combinations separate from round-based training.
 Follow [#718](https://github.com/FazuzuDE/CRESUM/issues/718) for integration
 and device status.
 
+## 2026-12-31 — Owner-approved December 30 Roadmap refinements (#716)
+
+The owner approved four refinements on December 31: P0 C18-02 mandatory
+Core action time/count comparisons; P1 C28-03/C22-04 independent
+unilateral progression; P1 C22-03/C28-05 consistent dumbbell weight
+basis end to end; P3 C18-08/C26-07 research-only proposal preview,
+confirmation, cancel/undo and completed History protection without
+automatic or actual writes. [Roadmap](ROADMAP.md#2026-12-30--approved-refinements-approved-2026-12-31)
+links the owning criteria. The 51-ID registry remains unchanged;
+approval is not implementation or physical-device acceptance.
+
 ## 2026-12-30 — Gym return and plan controls (#714)
 
 A saved composition and its catalogue share a native presenter. The

@@ -1,5 +1,21 @@
 # CRESUM — Product Definition
 
+## 2026-12-30 — Core and load semantics refinements
+
+Approved December 31. Preserve existing Core actions and measure the
+same successful outcomes before and after interface changes under
+[C18-02](COMPETITIVE_ACCEPTANCE_DEC18.md#c18-02--measurable-usability-before-and-after-redesign).
+Unilateral progression compares explicit actual left/right results
+independently; missing results remain unknown and recommendations
+never infer doubled repetitions or load. Preserve the single, paired
+and independent dumbbell load basis across workout, History, CSV,
+tonnage, charts and personal records; presentation cannot alter stored
+meaning. See [C22-03](COMPETITIVE_ACCEPTANCE_DEC22.md#c22-03--existing-load-semantics-audit)
+and [C28-03](COMPETITIVE_ACCEPTANCE_DEC28.md#c28-03--opt-in-progression-for-user-authored-plans).
+MCP research may evaluate before/after proposal preview, explicit
+confirmation, cancellation and undo only with non-persisting prototypes.
+No real program, active workout or history writes are approved.
+
 ## 2026-12-30 — Gym return and plan controls (#714)
 
 Choose the gym beside the Gym title. Any gym clears the default for unbound
