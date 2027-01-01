@@ -1,5 +1,20 @@
 # CRESUM — Development Roadmap
 
+## 2027-01-01 — Approved analytics and gym refinements
+
+Extend existing workstreams, without new checklist IDs or a change to the
+approved delivery order:
+
+- P1: [Progress analytics](COMPETITIVE_ROADMAP.md#p1--understandable-interactive-charts) — calendar-month overview, month selection, previous-period comparison, workout count, duration and tonnage.
+- P1: [Calendar (C28-08)](COMPETITIVE_ACCEPTANCE_DEC28.md#c28-08--first-day-of-calendar-week) — automatic monthly and yearly counts, with completed and planned sessions distinguished.
+- P1: [Muscle statistics](COMPETITIVE_ROADMAP.md#p1--muscle-statistics-granularity) — factual set counts and an explanation of the highlight intensity basis, not measured physiological load.
+- P1: [Gym compatibility](COMPETITIVE_ROADMAP.md#p1--program-compatibility-with-gym-equipment) — opt-in compatible-only template filtering; distinguish unknown equipment availability.
+- P2: [Wrapped](COMPETITIVE_ROADMAP.md#p2--cresum-wrapped-refinement) — preliminary current-year and final closed-year reports, explicit as-of date and calculation rules.
+
+These refinements are approved requirements, not implemented or device-accepted
+features. Retain the single versioned PR queue and all 13 mandatory parallel
+checks.
+
 ## 2027-01-01 — P0 · Core action measurement (#719)
 
 [Matched Web evidence](CORE_ACTION_REGRESSION.md#observed-paired-results)

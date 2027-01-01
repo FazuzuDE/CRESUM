@@ -204,6 +204,13 @@ Reuse canonical equipment IDs and existing exercise alternatives. Do not
 silently substitute movements, modify programs or block manual logging.
 Test no gym, partial inventory, multiple phases and equipment alternatives.
 
+Approved 2027-01-01: extend this same check to the ready-made template list.
+Offer an optional compatible-only filter; with it enabled, only confirmed
+compatible templates qualify. Keep unknown availability identifiable separately
+from missing equipment and allow returning to the unfiltered list. Reuse
+existing compatibility results. Test toggling filters, gym switching and
+partial/unknown inventories without altering templates or History.
+
 ### P1 — Understandable interactive charts
 
 Extend the existing Progress and Library analytics and PROGRESS_ANALYTICS.md
@@ -213,6 +220,15 @@ Label estimates separately from actual recorded results; explain estimated
 1RM and missing data. Preserve existing source identity, unit conversions
 and eligibility rules. Test empty and sparse series, overlapping muscle
 participation, large history, narrow screens and assistive technology.
+
+Approved 2027-01-01: extend Progress with a calendar-month overview defaulting
+to the current month, selection of any month, preceding-month comparison and
+completed workout count, duration and recorded tonnage. Reuse factual History
+and existing metric contracts rather than duplicate aggregation; retain existing
+rolling-period chart behavior. Label partial periods and missing data; disclose
+the comparison boundaries. Test month/year rollover, leap years, original
+completion-date context, empty months, multiple workouts, edits/imports, unit
+changes and the incomplete current month.
 
 ### P2 — Annual personal records
 
@@ -311,6 +327,13 @@ support previous years, year-on-year comparison and a visible as-of date.
 Respect original workout time-zone semantics and honest missing data. Export
 individual cards only on explicit user action; no automatic publication.
 Test year boundaries, empty years, imports, corrected records and privacy.
+
+Approved 2027-01-01: the current year is preliminary until December 31 ends;
+a closed year is final as a period, starting January 1. Always show the actual
+data as-of date and readable calculation rules for each metric, including
+missing-data policy and recorded versus estimated results. A final report is
+still recomputed on changes to History. Test year rollover, late imports and
+correction of a closed year, without auto-sharing or fabricated completeness.
 
 ### P2 — Unified integrations center
 
@@ -672,6 +695,13 @@ identity, with primary/secondary overlap explicitly defined. Never add
 overlapping counts as unique total or infer anatomical intensity from counts.
 Keep existing masks, red highlights, period and drill-down. Test overlap,
 unknown exercise, zero counts and current versus completed history.
+
+Approved 2027-01-01: show completed-set counts and the actual basis of highlight
+intensity in the selected period with clear legends or details. Keep factual
+counts distinct from estimated muscle participation, and do not present either
+as measured physiological load. No new stimulus coefficients or recovery claims
+are approved. Verify unknown/unmapped coverage, overlapping roles, zero counts,
+period changes and consistency with source-set drilldown.
 
 ### P1 — Missing exercise suggestion
 
