@@ -310,6 +310,16 @@ export default {
   'workout.restBySetType': 'Pause per settype',
   'workout.warmupRest': 'Pause etter oppvarmingssett (sek.)',
   'workout.workingRest': 'Pause etter arbeidssett (sek.)',
+  'workout.dropHint': 'Senk vekten uten pause. Alle trinn teller som ett sett.',
+  'workout.plannedDropHint':
+    'Angi vekt og repetisjoner for hvert trinn. Marker utmattelse under økten.',
+  'workout.protectedHint':
+    'Fullførte sett, droppsett og sett til utmattelse endres ikke.',
+  'plates.pairHint':
+    'Trykk for å velge eller fjerne en vekt. Hold inne for å endre antall par.',
+  'workout.dropName': 'Droppsett',
+  'workout.quickInput': 'Hurtiginntasting',
+  'workout.remainingCopy': 'Bruk på gjenværende sett',
   'workout.superName': 'Supersett',
   'workout.triName': 'Trippelsett',
   'workout.gigaName': 'Gigasett',

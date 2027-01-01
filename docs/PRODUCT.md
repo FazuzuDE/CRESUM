@@ -1,5 +1,22 @@
 # CRESUM — Product Definition
 
+## 2027-01-01 — Raw V11 set actions (#730)
+
+A drop set is one working set with one to five strictly lighter stages.
+A plan may prescribe stages, never completion or failure. Keep the saved
+prescription separate from its editable session copy. Rest and round
+advancement follow explicit completion of the parent. Failure on a chain
+belongs to the final stage. Removing the last stage leaves the base set.
+
+In Raw Gym, quick input previews eligible sets in order. Applying a line
+or copying to selected remaining sets must preserve completed rows and
+extended entries. A weight suggestion is not evidence of completion.
+
+In the plate calculator, a tap toggles a denomination and restores the
+last positive quantity in the current draft. Hold to enter 0–99 pairs.
+Cancelling a quantity change leaves the draft unchanged. Confirming the
+calculator applies the total and inventory to the current workout.
+
 ## 2026-12-30 — Core and load semantics refinements
 
 Approved December 31. Preserve existing Core actions and measure the

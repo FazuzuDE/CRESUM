@@ -318,6 +318,17 @@ export default {
   'workout.restBySetType': 'Pause nach Satztyp',
   'workout.warmupRest': 'Pause nach Aufwärmsatz (Sek.)',
   'workout.workingRest': 'Pause nach Arbeitssatz (Sek.)',
+  'workout.dropHint':
+    'Reduziere das Gewicht ohne Pause. Alle Stufen zählen als ein Satz.',
+  'workout.plannedDropHint':
+    'Plane Gewicht und Wiederholungen pro Stufe. Muskelversagen markierst du im Training.',
+  'workout.protectedHint':
+    'Abgeschlossene Sätze, Reduktionssätze und Sätze bis zum Muskelversagen bleiben unverändert.',
+  'plates.pairHint':
+    'Tippe auf ein Gewicht, um es ein- oder auszuschalten. Halte es gedrückt, um die Anzahl der Paare zu ändern.',
+  'workout.dropName': 'Reduktionssatz',
+  'workout.quickInput': 'Schnelleingabe',
+  'workout.remainingCopy': 'Auf übrige Sätze anwenden',
   'workout.superName': 'Supersatz',
   'workout.triName': 'Dreifachsatz',
   'workout.gigaName': 'Gigasatz',

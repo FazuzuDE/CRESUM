@@ -314,6 +314,17 @@ export default {
   'workout.restBySetType': 'Rust per settype',
   'workout.warmupRest': 'Rust na opwarmset (sec.)',
   'workout.workingRest': 'Rust na werkset (sec.)',
+  'workout.dropHint':
+    'Verlaag het gewicht zonder rust. Alle stappen tellen als één set.',
+  'workout.plannedDropHint':
+    'Plan het gewicht en de herhalingen per stap. Markeer spierfalen tijdens de training.',
+  'workout.protectedHint':
+    'Voltooide sets, dropsets en sets tot spierfalen blijven ongewijzigd.',
+  'plates.pairHint':
+    'Tik op een gewicht om het te kiezen of te verwijderen. Houd ingedrukt om het aantal paren te wijzigen.',
+  'workout.dropName': 'Afbouwset',
+  'workout.quickInput': 'Snelle invoer',
+  'workout.remainingCopy': 'Toepassen op resterende sets',
   'workout.superName': 'Superserie',
   'workout.triName': 'Drievoudige serie',
   'workout.gigaName': 'Gigaserie',

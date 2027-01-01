@@ -315,6 +315,17 @@ export default {
   'workout.restBySetType': 'Pihenő sorozattípus szerint',
   'workout.warmupRest': 'Pihenő a bemelegítő sorozat után (másodperc)',
   'workout.workingRest': 'Pihenő a munkasorozat után (másodperc)',
+  'workout.dropHint':
+    'Pihenő nélkül csökkentsd a súlyt. Az összes lépés egy sorozatnak számít.',
+  'workout.plannedDropHint':
+    'Add meg a súlyt és az ismétléseket lépésenként. Az izombukást edzés közben jelöld.',
+  'workout.protectedHint':
+    'A kész, vetkőző és bukásig végzett sorozatok nem változnak.',
+  'plates.pairHint':
+    'Koppints a súlyra a kijelöléshez vagy törléshez. A párok számához tartsd lenyomva.',
+  'workout.dropName': 'Vetkőző sorozat',
+  'workout.quickInput': 'Gyors bevitel',
+  'workout.remainingCopy': 'Alkalmazás a többire',
   'workout.superName': 'Szuperszett',
   'workout.triName': 'Triszett',
   'workout.gigaName': 'Óriásszett',

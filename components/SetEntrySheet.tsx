@@ -1,9 +1,16 @@
 import {
+  DropSetEditor,
+  FailureSwitch,
+  SetToolHeading,
+  ProtectedSets,
+  type SetTool,
+} from './DropSetEditor';
+import {
   ActiveWeightPicker,
   StepAction,
   type ActiveWeightDraft,
 } from './ActiveWeightPicker';
-import { LiquidSwitch, Edge } from '@/components/LiquidFeedback';
+import { Edge } from '@/components/LiquidFeedback';
 import { popupInset } from './popupLayout';
 import { PlateChainSheet } from './PlateChainSheet';
 import {
@@ -69,7 +76,7 @@ import { QuickSetEditor } from './QuickSetEditor';
 import type { QuickSetChange } from '@/lib/quick-set-entry';
 import { PlateCalculator } from './PlateCalculator';
 import { useWeightUnits } from './WeightUnitsProvider';
-import type { PlateSetup } from '@/lib/plate-calculator';
+import { defaultPlateSetup, type PlateSetup } from '@/lib/plate-calculator';
 import { displayWeight, storedWeight } from '@/lib/weight-units';
 import { useLocalization } from './LocalizationProvider';
 import { formatEntryNumber, formatNumber } from '@/lib/i18n/format';
@@ -105,6 +112,7 @@ export function SetEntrySheet({
   set,
   setNumber,
   initialField,
+  initialTool,
   weightStep,
   onStep,
   onScale,
@@ -126,6 +134,7 @@ export function SetEntrySheet({
   set: WorkoutSet;
   setNumber: number;
   initialField?: 'weight' | 'reps';
+  initialTool?: SetTool;
   weightStep?: WeightStep;
   onStep?: (value: WeightStep) => void;
   onScale?: (levels: readonly number[]) => void;
@@ -138,7 +147,7 @@ export function SetEntrySheet({
     type?: SetType,
     extensions?: WorkoutSetExtensions,
   ) => void;
-  incomplete?: readonly { id: string; index: number }[];
+  incomplete?: readonly { id: string; index: number; previous?: string }[];
   onApply?: (ids: readonly string[], values: SetValues) => void;
   quickExerciseName?: string;
   onQuickApply?: (changes: QuickSetChange[]) => void;
@@ -175,8 +184,19 @@ export function SetEntrySheet({
     !!set.dropSegments?.length || set.performedToFailure === true,
   );
   const [mode, setMode] = useState<'wheel' | 'keypad'>('wheel');
-  const [calculatorOpen, setCalculatorOpen] = useState(false);
-  const [quickTargets, setQuickTargets] = useState<typeof incomplete>();
+  const [calculatorOpen, setCalculatorOpen] = useState(
+    initialTool === 'plates',
+  );
+  const [editingDrops, openDrops] = useState(
+    initialTool === 'drop' || (!!planHost && !!set.dropSegments),
+  );
+  const [batch] = useState(initialTool === 'copy');
+  const [selectedIds, selectIds] = useState(() =>
+    incomplete.filter((r) => r.id !== set.id).map((r) => r.id),
+  );
+  const [quickTargets, setQuickTargets] = useState<
+    typeof incomplete | undefined
+  >(initialTool === 'quick' ? incomplete : undefined);
   const [confirmation, setConfirmation] = useState<{
     sets: typeof incomplete;
     values: SetValues;
@@ -526,17 +546,25 @@ export function SetEntrySheet({
     Keyboard.dismiss();
     setQuickTargets(undefined);
   };
-  const closePage = directRulerOpen
-    ? initialField === 'weight'
+  const closeDrop = () =>
+    initialTool === 'drop' || set.dropSegments ? onCancel() : openDrops(false);
+  const closePage = editingDrops
+    ? closeDrop
+    : batch ||
+        (quickTargets && initialTool === 'quick') ||
+        (calculatorOpen && initialTool === 'plates')
       ? onCancel
-      : () => setWeightDraft(undefined)
-    : quickTargets
-      ? closeQuick
-      : calculatorOpen
-        ? closeCalculator
-        : confirmation
-          ? () => setConfirmation(undefined)
-          : onCancel;
+      : directRulerOpen
+        ? initialField === 'weight'
+          ? onCancel
+          : () => setWeightDraft(undefined)
+        : quickTargets
+          ? closeQuick
+          : calculatorOpen
+            ? closeCalculator
+            : confirmation
+              ? () => setConfirmation(undefined)
+              : onCancel;
   useImperativeHandle(planHost, () => () => {
     if (busy) return;
     if (stackOpen || editingStep) stackBack.current?.();
@@ -664,11 +692,15 @@ export function SetEntrySheet({
   // Compact entries use the same anchored panel and drag handle on iOS.
   // Leave native page sheets available to expanded standalone editors.
   const bottomSheet =
-    rawRuler &&
-    (Platform.OS !== 'ios' || !!planHost || directEntry) &&
-    !calculatorOpen &&
-    !confirmation &&
-    !quickTargets;
+    editingDrops ||
+    batch ||
+    initialTool === 'quick' ||
+    (initialTool === 'plates' && calculatorOpen) ||
+    (rawRuler &&
+      (Platform.OS !== 'ios' || !!planHost || directEntry) &&
+      !calculatorOpen &&
+      !confirmation &&
+      !quickTargets);
   const keypadHeight = Math.min(508, Math.max(474, height - 166));
   const panelStyle = [
     s.container,
@@ -696,10 +728,37 @@ export function SetEntrySheet({
     <View style={[s.titleRow, compactEntry && s.compactTitleRow]}>
       <Text
         accessibilityRole="header"
-        style={[s.title, compactEntry && s.compactTitle, compactFace]}
+        style={[
+          s.title,
+          compactEntry && s.compactTitle,
+          compactFace,
+          planHost && width < 360 && { fontSize: 22 },
+        ]}
       >
         {compactEntry ? planTitle : t('entry.title', { index: setNumber })}
       </Text>
+      {planHost &&
+      setType !== 'warmup' &&
+      repetitions &&
+      libraryId !== 'bodyweight-step-up' ? (
+        <Pressable
+          accessibilityRole="button"
+          disabled={locked}
+          onPress={() => openDrops(true)}
+          style={{
+            minHeight: 44,
+            maxWidth: '35%',
+            flexDirection: 'row',
+            alignItems: 'center',
+            gap: 4,
+          }}
+        >
+          <Icon name="trending-down-outline" size={18} color={colors.primary} />
+          <Text style={{ flexShrink: 1, fontSize: 13, color: colors.primary }}>
+            {t('workout.dropName')}
+          </Text>
+        </Pressable>
+      ) : null}
       {compactEntry ? (
         <>
           <Pressable
@@ -1114,7 +1173,7 @@ export function SetEntrySheet({
           </View>
         ) : null}
         {directEntry ? plateTools : null}
-        {showDetails && !templatePlan && repetitions ? (
+        {showDetails && !templatePlan && !planHost && repetitions ? (
           <View style={s.extendedFields}>
             {drops.map((segment, index) => {
               const title = t('workout.dropStage', {
@@ -1195,7 +1254,7 @@ export function SetEntrySheet({
             ) : null}
             <View style={s.failureRow}>
               <Text style={s.previous}>{t('workout.toFailure')}</Text>
-              <LiquidSwitch
+              <FailureSwitch
                 accessibilityLabel={t('workout.toFailure')}
                 disabled={locked}
                 value={failure}
@@ -1351,7 +1410,142 @@ export function SetEntrySheet({
       style={bottomSheet ? s.backdrop : s.root}
       accessibilityViewIsModal={!!planHost}
     >
-      {directRulerOpen ? (
+      {editingDrops ? (
+        <DropSetEditor
+          libraryId={libraryId}
+          number={setNumber}
+          set={{ ...set, ...values, ...extensions }}
+          plan={!!templatePlan || (!!planHost && !set.performedToFailure)}
+          busy={busy}
+          close={closeDrop}
+          save={onSave}
+        />
+      ) : batch ? (
+        <View
+          style={[
+            s.panel,
+            { paddingHorizontal: 16, paddingBottom: 16, maxHeight: '92%' },
+          ]}
+        >
+          <SetToolHeading
+            caption={quickExerciseName}
+            title={t('workout.remainingCopy')}
+            close={onCancel}
+          />
+          <Text style={[s.previous, { marginVertical: 10 }]}>
+            {t('setPlan.copy')}
+          </Text>
+          <View
+            style={[
+              s.titleRow,
+              {
+                minHeight: 62,
+                borderRadius: 14,
+                backgroundColor: colors.background,
+                paddingHorizontal: 12,
+                marginBottom: 8,
+              },
+            ]}
+          >
+            <Text
+              style={{ color: colors.textPrimary, fontWeight: '700', flex: 1 }}
+            >
+              {planTitle}
+            </Text>
+            <Text
+              style={[s.link, compactFace, { fontSize: 25, flexShrink: 1 }]}
+            >
+              {summary}
+            </Text>
+          </View>
+          <ScrollView style={{ flexGrow: 0 }}>
+            {incomplete
+              .filter((x) => x.id !== set.id)
+              .map(({ id, index, previous }) => {
+                const checked = selectedIds.includes(id);
+                return (
+                  <Pressable
+                    key={id}
+                    accessibilityRole="checkbox"
+                    accessibilityState={{ checked }}
+                    style={{
+                      flexDirection: 'row',
+                      gap: 9,
+                      alignItems: 'center',
+                      borderTopWidth: 1,
+                      borderColor: colors.separator,
+                      minHeight: 58,
+                    }}
+                    disabled={busy}
+                    onPress={() =>
+                      selectIds((ids) =>
+                        checked ? ids.filter((x) => x !== id) : [...ids, id],
+                      )
+                    }
+                  >
+                    <Icon
+                      name={checked ? 'checkbox' : 'square-outline'}
+                      size={21}
+                      color={colors.primary}
+                    />
+                    <Text style={{ flex: 1, color: colors.textPrimary }}>
+                      {t('entry.title', { index })}
+                    </Text>
+                    <View
+                      style={{
+                        maxWidth: '62%',
+                        alignItems: 'center',
+                        flexDirection: 'row',
+                        gap: 4,
+                        flexWrap: 'wrap',
+                        justifyContent: 'flex-end',
+                      }}
+                    >
+                      {previous ? (
+                        <>
+                          <Text style={s.previous}>{previous}</Text>
+                          <Icon
+                            name="chevron-forward"
+                            color={colors.textSecondary}
+                            size={14}
+                          />
+                        </>
+                      ) : null}
+                      <Text
+                        style={{ color: colors.textPrimary, fontWeight: '700' }}
+                      >
+                        {summary}
+                      </Text>
+                    </View>
+                  </Pressable>
+                );
+              })}
+          </ScrollView>
+          <ProtectedSets />
+          <View style={{ flexDirection: 'row', gap: 8 }}>
+            <AppButton
+              paired
+              title={t('common.cancel')}
+              secondary
+              disabled={busy}
+              onPress={onCancel}
+            />
+            <AppButton
+              paired
+              title={
+                t('entry.apply') +
+                ' · ' +
+                formatNumber(locale, selectedIds.length)
+              }
+              disabled={busy || !canSave || !selectedIds.length}
+              onPress={() => {
+                if (!busy && canSave && selectedIds.length)
+                  onApply?.(selectedIds, values);
+              }}
+            />
+          </View>
+        </View>
+      ) : directRulerOpen ? (
         <>
           <Pressable
             testID="weight-dismiss"
@@ -1417,16 +1611,59 @@ export function SetEntrySheet({
       ) : calculatorOpen ? (
         <PlateCalculator
           key={unit}
+          contextLabel={
+            initialTool === 'plates'
+              ? [quickExerciseName, planTitle].filter(Boolean).join(' · ')
+              : undefined
+          }
           targetWeight={draft.weight}
-          initialSetup={plateSetup}
+          initialSetup={
+            initialTool === 'plates' && set.loadSetup?.kind === 'bar'
+              ? {
+                  ...(plateSetup ?? defaultPlateSetup(unit)),
+                  bar: displayWeight(set.loadSetup.bar, unit),
+                }
+              : plateSetup
+          }
           disabled={busy}
-          onCancel={closeCalculator}
+          onCancel={initialTool === 'plates' ? onCancel : closeCalculator}
           onApply={(weight, setup) => {
             if (busy) return;
+            onPlateSetup?.(setup);
+            if (initialTool === 'plates') {
+              const candidate = canonical(
+                {
+                  ...draft,
+                  weight,
+                  loadSetup: {
+                    kind: 'bar',
+                    bar: storedWeight(setup.bar, unit),
+                    perSide:
+                      set.loadSetup?.kind === 'bar' && set.loadSetup.perSide,
+                  },
+                },
+                sourceWeight,
+              );
+              if (
+                entryIsValid(candidate, libraryId) &&
+                (!hasExtensions ||
+                  readSetExtensions(
+                    { ...candidate, ...extensions, type: setType },
+                    exercise,
+                    false,
+                  ))
+              ) {
+                onSave(candidate, set.type, extended ? extensions : undefined);
+                return;
+              }
+              setDraft({ ...draft, weight, loadSetup: candidate.loadSetup });
+              setError(true);
+              closeCalculator();
+              return;
+            }
             retainWheelValues({ weight });
             change('weight', weight);
             setError(false);
-            onPlateSetup?.(setup);
             closeCalculator();
           }}
         />
@@ -1436,7 +1673,8 @@ export function SetEntrySheet({
           targets={quickTargets}
           busy={busy}
           onApply={onQuickApply}
-          close={closeQuick}
+          direct={initialTool === 'quick'}
+          close={initialTool === 'quick' ? onCancel : closeQuick}
         />
       ) : confirmation ? (
         <ScrollView contentContainerStyle={s.confirmation}>
@@ -1487,6 +1725,8 @@ export function SetEntrySheet({
         // Only a visible horizontal ruler owns the modal's horizontal drag.
         // The idle, expanded direct editor and keypad retain ordinary Back.
         disabled:
+          !editingDrops &&
+          !batch &&
           rawRuler &&
           (directRulerOpen || (!directEntry && mode === 'wheel')) &&
           !calculatorOpen &&

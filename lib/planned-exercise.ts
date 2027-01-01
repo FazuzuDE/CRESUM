@@ -1,6 +1,12 @@
+import {
+  readDropSet,
+  readSetNumbers,
+  readSetExtensions,
+} from './workout-set-extensions';
 import { isSetType } from './workout-model';
 import type {
   ExerciseTarget,
+  LibraryExercise,
   PlannedTarget,
   PlannedExercise,
   ExerciseGroupSnapshot,
@@ -88,14 +94,49 @@ export function validExerciseGroup(
   );
 }
 
+function validPlannedDrops(row: Record<string, unknown>) {
+  const parent = readSetNumbers(row);
+  return (
+    !!parent &&
+    !!readDropSet(row.dropSegments, parent, row.type) &&
+    Array.isArray(row.dropSegments) &&
+    row.dropSegments.every((d) =>
+      Object.keys(d).every((key) =>
+        ['id', 'weight', 'reps', 'otherSideReps'].includes(key),
+      ),
+    )
+  );
+}
+
+export function dropsMatchExercise(
+  plan: PlannedExercise,
+  exercise?: LibraryExercise,
+) {
+  return !plan.plannedSets?.some(
+    (row) =>
+      row.dropSegments &&
+      (!exercise ||
+        !!exercise.perSide !== (row.otherSideReps !== undefined) ||
+        !readSetExtensions(row, exercise, false)),
+  );
+}
+
 export function validPlannedSet(value: unknown): value is PlannedSet {
   if (typeof value !== 'object' || value === null || Array.isArray(value))
     return false;
   const v = value as Record<string, unknown>;
   return (
     Object.keys(v).every((k) =>
-      ['id', 'weight', 'reps', 'type', 'otherSideReps'].includes(k),
+      [
+        'id',
+        'weight',
+        'reps',
+        'type',
+        'otherSideReps',
+        'dropSegments',
+      ].includes(k),
     ) &&
+    (v.dropSegments === undefined || validPlannedDrops(v)) &&
     (v.type === undefined || isSetType(v.type)) &&
     typeof v.id === 'string' &&
     v.id.trim().length > 0 &&

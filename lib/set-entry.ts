@@ -221,9 +221,26 @@ export function applySetEntry(
   setIds: readonly string[],
   values: SetValues,
 ): WorkoutSession {
+  // The selection can outlive a completion or an edit on another surface.
+  const exercise = session.exercises.find((item) => item.id === exerciseId);
+  if (!exercise || session.id !== sessionId || session.finishedAt !== undefined)
+    return session;
+  const eligible = [...new Set(setIds)].filter((id) => {
+    const row = exercise.sets.find((s) => s.id === id);
+    return (
+      row &&
+      !isSetComplete(row) &&
+      !row.dropSegments &&
+      !row.performedToFailure &&
+      (row.otherSideReps === undefined) ===
+        (values.otherSideReps === undefined) &&
+      (row.loadSetup?.kind !== 'split' ||
+        sameLoad(row.loadSetup, values.loadSetup))
+    );
+  });
   // One transform writes one snapshot. The normal editor guards also apply to
   // every confirmed target, including sets completed while the sheet was open.
-  return setIds.reduce(
+  return eligible.reduce(
     (current, id) =>
       saveSetEntry(current, sessionId, exerciseId, id, values, 'always'),
     session,

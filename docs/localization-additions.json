@@ -4885,9 +4885,9 @@
   },
   {
     "file": "components/PlateCalculator.tsx",
-    "line": 105,
+    "line": 273,
     "text": "`${formatEntryNumber(locale, load.totalWeight)} ${label}`",
-    "context": "TemplateExpression/JsxExpression/JsxElement/JsxFragment/ParenthesizedExpression",
+    "context": "TemplateExpression/JsxExpression/JsxElement/JsxElement/JsxFragment",
     "kind": "internal",
     "reason": "Plate calculation, numeric display or platform formatting expression."
   },
@@ -16394,5 +16394,149 @@
     "context": "StringLiteral/PropertyAssignment:error/ObjectLiteralExpression/ReturnStatement/IfStatement",
     "kind": "diagnostic",
     "reason": "Draft validator diagnostic. The editor displays its localized error message."
+  },
+  {
+    "file": "components/DropSetEditor.tsx",
+    "line": 161,
+    "text": "weight",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Internal set field, keyboard layout, or icon identifier."
+  },
+  {
+    "file": "components/DropSetEditor.tsx",
+    "line": 161,
+    "text": "reps",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Internal set field, keyboard layout, or icon identifier."
+  },
+  {
+    "file": "components/DropSetEditor.tsx",
+    "line": 161,
+    "text": "otherSideReps",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Internal set field, keyboard layout, or icon identifier."
+  },
+  {
+    "file": "components/DropSetEditor.tsx",
+    "line": 162,
+    "text": "weight",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Internal set field, keyboard layout, or icon identifier."
+  },
+  {
+    "file": "components/DropSetEditor.tsx",
+    "line": 162,
+    "text": "reps",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Internal set field, keyboard layout, or icon identifier."
+  },
+  {
+    "file": "components/DropSetEditor.tsx",
+    "line": 169,
+    "text": "padding",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:behavior/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal set field, keyboard layout, or icon identifier."
+  },
+  {
+    "file": "components/DropSetEditor.tsx",
+    "line": 316,
+    "text": "decimal-pad",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:keyboardType/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal set field, keyboard layout, or icon identifier."
+  },
+  {
+    "file": "components/DropSetEditor.tsx",
+    "line": 316,
+    "text": "number-pad",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:keyboardType/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal set field, keyboard layout, or icon identifier."
+  },
+  {
+    "file": "components/DropSetEditor.tsx",
+    "line": 444,
+    "text": "stack.save",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Localization key for an existing set control."
+  },
+  {
+    "file": "components/DropSetEditor.tsx",
+    "line": 444,
+    "text": "common.done",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Localization key for an existing set control."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 778,
+    "text": "setPlan.warm",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Localization key for an existing set control."
+  },
+  {
+    "file": "components/RawGym.tsx",
+    "line": 778,
+    "text": "workout.setWorking",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Localization key for an existing set control."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 1451,
+    "text": "checkbox",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal set field, keyboard layout, or icon identifier."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 1451,
+    "text": "square-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal set field, keyboard layout, or icon identifier."
+  },
+  {
+    "file": "lib/planned-exercise.ts",
+    "line": 136,
+    "text": "dropSegments",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/ArrowFunction",
+    "kind": "internal",
+    "reason": "Internal set field, keyboard layout, or icon identifier."
+  },
+  {
+    "file": "components/PlateCalculator.tsx",
+    "line": 129,
+    "text": "row",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:flexDirection/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal set field, keyboard layout, or icon identifier."
+  },
+  {
+    "file": "components/PlateCalculator.tsx",
+    "line": 129,
+    "text": "row-reverse",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:flexDirection/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal set field, keyboard layout, or icon identifier."
+  },
+  {
+    "file": "components/PlateCalculator.tsx",
+    "line": 314,
+    "text": "longpress",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "React Native accessibility action identifier for the plate quantity editor."
   }
 ]

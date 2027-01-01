@@ -306,6 +306,16 @@ export default {
   'workout.restBySetType': 'استراحت د دورې د ډول له مخې',
   'workout.warmupRest': 'له ګرمولو وروسته استراحت (ثانیې)',
   'workout.workingRest': 'له اصلي دورې وروسته استراحت (ثانیې)',
+  'workout.dropHint': 'له دمې پرته وزن کم کړئ. ټول پړاوونه یو سېټ ګڼل کېږي.',
+  'workout.plannedDropHint':
+    'د هر پړاو وزن او تکرارونه وټاکئ. د تمرین پر مهال د عضلو ستړیا نښه کړئ.',
+  'workout.protectedHint':
+    'بشپړ شوي، کمېدونکي او تر ستړیا پورې سېټونه نه بدلېږي.',
+  'plates.pairHint':
+    'د وزن ټاکلو یا لرې کولو لپاره یې ووهئ. د جوړو شمېر بدلولو لپاره یې ټینګ ونیسئ.',
+  'workout.dropName': 'د وزن کمولو سېټ',
+  'workout.quickInput': 'چټک ننوت',
+  'workout.remainingCopy': 'پر پاتې سېټونو یې پلي کړئ',
   'workout.superName': 'سوپر سېټ',
   'workout.triName': 'درې ګونی سېټ',
   'workout.gigaName': 'لوی سېټ',

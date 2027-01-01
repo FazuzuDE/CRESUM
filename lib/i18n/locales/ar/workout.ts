@@ -318,6 +318,16 @@ export default {
   'workout.restBySetType': 'الراحة حسب نوع المجموعة',
   'workout.warmupRest': 'الراحة بعد الإحماء (ثانية)',
   'workout.workingRest': 'الراحة بعد مجموعة العمل (ثانية)',
+  'workout.dropHint': 'خفّض الوزن دون راحة. تُحسب كل المراحل مجموعة واحدة.',
+  'workout.plannedDropHint':
+    'حدّد الوزن والتكرارات لكل مرحلة. سجّل الفشل العضلي أثناء التمرين.',
+  'workout.protectedHint':
+    'لن تتغير المجموعات المكتملة أو التنازلية أو التي تصل إلى الفشل العضلي.',
+  'plates.pairHint':
+    'اضغط لاختيار الوزن أو إلغائه. اضغط مطولًا لتغيير عدد الأزواج.',
+  'workout.dropName': 'مجموعة تنازلية',
+  'workout.quickInput': 'إدخال سريع',
+  'workout.remainingCopy': 'تطبيق على المجموعات المتبقية',
   'workout.superName': 'مجموعة فائقة',
   'workout.triName': 'مجموعة ثلاثية',
   'workout.gigaName': 'مجموعة عملاقة',

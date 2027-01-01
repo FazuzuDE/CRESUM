@@ -30,6 +30,7 @@ import {
 } from './workout-model';
 import {
   validPlannedExerciseShape,
+  dropsMatchExercise,
   validPlannedTarget,
   validPlannedSet,
   validExerciseGroup,
@@ -129,7 +130,10 @@ function template(value: unknown): WorkoutTemplate {
   if (value.plannedExercises !== undefined) {
     if (
       !Array.isArray(value.plannedExercises) ||
-      !value.plannedExercises.every(validPlannedExerciseShape)
+      !value.plannedExercises.every(validPlannedExerciseShape) ||
+      value.plannedExercises.some(
+        (p) => !dropsMatchExercise(p, findExercise(p.exerciseId)),
+      )
     )
       return invalid();
     const canonical = (id: string) => canonicalExerciseId(id) ?? id;
@@ -332,7 +336,10 @@ function session(
         !Array.isArray(originalPrescription.sets) ||
         originalPrescription.sets.length !== exercise.sets.length ||
         !originalPrescription.sets.every(
-          (row) => object(row) && validPlannedSet({ ...row, id: 'original' }),
+          (row) =>
+            object(row) &&
+            row.dropSegments === undefined &&
+            validPlannedSet({ ...row, id: 'original' }),
         ))
     )
       return invalid();

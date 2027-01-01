@@ -325,6 +325,17 @@ export default {
   'workout.restBySetType': 'Gorffwys yn ôl math set',
   'workout.warmupRest': 'Gorffwys ar ôl cynhesu (eiliadau)',
   'workout.workingRest': 'Gorffwys ar ôl gweithio set (eiliadau)',
+  'workout.dropHint':
+    'Gostyngwch y pwysau heb orffwys. Mae’r camau i gyd yn cyfrif fel un set.',
+  'workout.plannedDropHint':
+    'Cynlluniwch bwysau ac ailadroddiadau pob cam. Nodwch fethiant yn ystod yr ymarfer.',
+  'workout.protectedHint':
+    'Ni fydd setiau gorffenedig, setiau gostwng na setiau hyd at fethiant yn newid.',
+  'plates.pairHint':
+    'Tapiwch bwysau i’w ddewis neu ei dynnu. Daliwch i newid nifer y parau.',
+  'workout.dropName': 'Set ostyngol',
+  'workout.quickInput': 'Mewnbwn cyflym',
+  'workout.remainingCopy': 'Defnyddio ar y gweddill',
   'workout.superName': 'Uwchset',
   'workout.triName': 'Set driphlyg',
   'workout.gigaName': 'Set enfawr',

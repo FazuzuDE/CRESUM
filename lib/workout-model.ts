@@ -77,6 +77,7 @@ export type ExerciseGroupSnapshot = {
   name: string;
 };
 export type PlannedSet = {
+  dropSegments?: DropSetSegment[];
   type?: SetType;
   otherSideReps?: string;
   id: string;

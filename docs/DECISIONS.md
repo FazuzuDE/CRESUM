@@ -1,5 +1,18 @@
 # CRESUM Decision Log
 
+## 2027-01-01 — Raw V11 set actions (#730)
+
+Owner approved the seven Sets 01 views. Expose drop sets, last-stage
+failure, planned chains, quick entry, selective copy and the plate shortcut
+on the existing workout and plan routes. Keep plans separate from results.
+Do not start a timer or complete a set by editing a drop chain.
+
+The owner approved keeping the active row inline, the bar preview and
+the shared button theme. Explain drop steps, plan versus performance and
+protected sets in context. Use the lime switch for failure. Tap a plate
+denomination to toggle it and hold to edit the number of available pairs.
+Keep multiple pairs instead of limiting a denomination to one pair.
+
 ## 2027-01-01 — Shared status register and handoff (#728)
 
 The owner approved an up-to-date cross-account handoff and a single 51-ID

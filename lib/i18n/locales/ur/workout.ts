@@ -309,6 +309,17 @@ export default {
   'workout.restBySetType': 'سیٹ کی قسم کے مطابق آرام',
   'workout.warmupRest': 'وارم اپ کے بعد آرام (سیکنڈ)',
   'workout.workingRest': 'ورکنگ سیٹ کے بعد آرام (سیکنڈ)',
+  'workout.dropHint':
+    'بغیر آرام کے وزن کم کریں۔ تمام مراحل ایک سیٹ شمار ہوتے ہیں۔',
+  'workout.plannedDropHint':
+    'ہر مرحلے کا وزن اور تکرار طے کریں۔ ورزش کے دوران پٹھوں کی تھکن نشان زد کریں۔',
+  'workout.protectedHint':
+    'مکمل سیٹ، ڈراپ سیٹ اور تھکن تک کیے گئے سیٹ نہیں بدلیں گے۔',
+  'plates.pairHint':
+    'وزن چننے یا ہٹانے کے لیے تھپتھپائیں۔ جوڑوں کی تعداد بدلنے کے لیے دبا کر رکھیں۔',
+  'workout.dropName': 'ڈراپ سیٹ',
+  'workout.quickInput': 'فوری اندراج',
+  'workout.remainingCopy': 'باقی سیٹوں پر لاگو کریں',
   'workout.superName': 'سپر سیٹ',
   'workout.triName': 'ٹرائی سیٹ',
   'workout.gigaName': 'گیگا سیٹ',

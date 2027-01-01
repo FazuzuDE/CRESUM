@@ -317,6 +317,17 @@ export default {
   'workout.restBySetType': 'Διάλειμμα ανά τύπο σετ',
   'workout.warmupRest': 'Διάλειμμα μετά την προθέρμανση (δευτερόλεπτα)',
   'workout.workingRest': 'Διάλειμμα μετά από κύριο σετ (δευτερόλεπτα)',
+  'workout.dropHint':
+    'Μείωσε το βάρος χωρίς διάλειμμα. Όλα τα στάδια μετρούν ως ένα σετ.',
+  'workout.plannedDropHint':
+    'Όρισε βάρος και επαναλήψεις για κάθε στάδιο. Σημείωσε την εξάντληση στην προπόνηση.',
+  'workout.protectedHint':
+    'Τα ολοκληρωμένα σετ, τα drop set και τα σετ μέχρι εξάντληση δεν αλλάζουν.',
+  'plates.pairHint':
+    'Πάτησε για επιλογή ή αφαίρεση βάρους. Κράτησε πατημένο για αλλαγή του αριθμού ζευγών.',
+  'workout.dropName': 'Φθίνουσα σειρά',
+  'workout.quickInput': 'Γρήγορη εισαγωγή',
+  'workout.remainingCopy': 'Εφαρμογή στα υπόλοιπα',
   'workout.superName': 'Σούπερ σετ',
   'workout.triName': 'Τριπλό σετ',
   'workout.gigaName': 'Γιγαντιαίο σετ',

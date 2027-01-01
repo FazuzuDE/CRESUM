@@ -321,6 +321,17 @@ export default {
   'workout.restBySetType': 'Адпачынак паводле тыпу падыходу',
   'workout.warmupRest': 'Адпачынак пасля размінкі (с)',
   'workout.workingRest': 'Адпачынак пасля працоўнага падыходу (с)',
+  'workout.dropHint':
+    'Змяншайце вагу без адпачынку. Усе этапы лічацца адным падыходам.',
+  'workout.plannedDropHint':
+    'Задайце вагу і паўторы для кожнага этапу. Адмову пазначайце падчас трэніроўкі.',
+  'workout.protectedHint':
+    'Выкананыя падыходы, дроп-сэты і падыходы да адмовы не зменяцца.',
+  'plates.pairHint':
+    'Націсніце на вагу, каб выбраць або прыбраць яе. Утрымлівайце, каб змяніць колькасць пар.',
+  'workout.dropName': 'Дроп-сэт',
+  'workout.quickInput': 'Хуткі ўвод',
+  'workout.remainingCopy': 'Ужыць для астатніх',
   'workout.superName': 'Суперсэт',
   'workout.triName': 'Трысэт',
   'workout.gigaName': 'Гігасэт',

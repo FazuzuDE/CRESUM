@@ -312,6 +312,17 @@ export default {
   'workout.restBySetType': 'Цувралын төрлөөр амрах хугацаа',
   'workout.warmupRest': 'Бие халаалтын цувралын дараах амралт (секунд)',
   'workout.workingRest': 'Үндсэн цувралын дараах амралт (секунд)',
+  'workout.dropHint':
+    'Амралгүйгээр жинг бууруулна. Бүх үе шатыг нэг сет гэж тооцно.',
+  'workout.plannedDropHint':
+    'Үе шат бүрийн жин, давталтыг тохируулна. Булчин цуцахыг дасгалын үеэр тэмдэглэнэ.',
+  'workout.protectedHint':
+    'Дууссан, жин бууруулсан болон цуцтал хийсэн сет өөрчлөгдөхгүй.',
+  'plates.pairHint':
+    'Жинг сонгох эсвэл хасахын тулд товшино. Хосын тоог өөрчлөхийн тулд удаан дарна.',
+  'workout.dropName': 'Буурах сет',
+  'workout.quickInput': 'Шуурхай оруулах',
+  'workout.remainingCopy': 'Үлдсэн сетүүдэд хэрэглэх',
   'workout.superName': 'Супер сет',
   'workout.triName': 'Гурвалсан сет',
   'workout.gigaName': 'Гига сет',

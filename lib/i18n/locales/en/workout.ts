@@ -306,6 +306,17 @@ export default {
   'workout.restBySetType': 'Rest by set type',
   'workout.warmupRest': 'Rest after warm-up (seconds)',
   'workout.workingRest': 'Rest after working set (seconds)',
+  'workout.dropHint':
+    'Lower the weight without resting. All stages count as one set.',
+  'workout.plannedDropHint':
+    'Plan the weight and reps for each stage. Mark failure during the workout.',
+  'workout.protectedHint':
+    'Completed sets, drop sets and sets to failure stay unchanged.',
+  'plates.pairHint':
+    'Tap to toggle a plate weight. Hold to change the number of pairs.',
+  'workout.dropName': 'Drop set',
+  'workout.quickInput': 'Quick entry',
+  'workout.remainingCopy': 'Apply to remaining',
   'workout.superName': 'Superset',
   'workout.triName': 'Tri-set',
   'workout.gigaName': 'Gigaset',

@@ -316,6 +316,17 @@ export default {
   'workout.restBySetType': 'Pahinga ayon sa uri ng set',
   'workout.warmupRest': 'Pahinga pagkatapos ng warm-up (segundo)',
   'workout.workingRest': 'Pahinga pagkatapos ng pangunahing set (segundo)',
+  'workout.dropHint':
+    'Bawasan ang bigat nang walang pahinga. Iisang set ang lahat ng yugto.',
+  'workout.plannedDropHint':
+    'Itakda ang bigat at mga ulit bawat yugto. Markahan ang pagkapagod habang nagsasanay.',
+  'workout.protectedHint':
+    'Hindi magbabago ang mga tapos na set, drop set at set hanggang sa hindi na kaya.',
+  'plates.pairHint':
+    'I-tap ang bigat para piliin o alisin. Pindutin nang matagal para baguhin ang dami ng pares.',
+  'workout.dropName': 'Pababang set',
+  'workout.quickInput': 'Mabilis na paglagay',
+  'workout.remainingCopy': 'Ilapat sa natitirang set',
   'workout.superName': 'Tambalang set',
   'workout.triName': 'Tatluhang set',
   'workout.gigaName': 'Malaking set',

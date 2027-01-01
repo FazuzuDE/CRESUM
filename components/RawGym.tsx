@@ -1,3 +1,4 @@
+import { SetChain, FailureSwitch, type SetTool } from './DropSetEditor';
 import {
   EquipmentSheet,
   BarPreview,
@@ -225,7 +226,7 @@ type Props = {
   update: (change: (session: WorkoutSession) => WorkoutSession) => void;
   select: (id: string) => void;
   reopen: (index: number) => void;
-  edit: (field?: 'weight' | 'reps') => void;
+  edit: (field?: 'weight' | 'reps', tool?: SetTool) => void;
   plan: () => void;
   settings: () => void;
   technique?: () => void;
@@ -321,9 +322,38 @@ export function RawGym({
     closeGear();
   };
   const done = e.sets.filter(isSetComplete).length;
+  const ordinary =
+    !!row &&
+    row.type !== 'warmup' &&
+    !row.dropSegments &&
+    !row.performedToFailure &&
+    !ratio;
+  const remaining = ordinary
+    ? copyTargets(e, active, value).filter(
+        (x) => e.sets.indexOf(x) > active && x.loadSetup?.kind !== 'split',
+      ).length
+    : 0;
+  const tools = (tool: SetTool) => {
+    if (!busy && allowTap()) edit(undefined, tool);
+  };
+  const canWrite = (v: SetValues) =>
+    !row?.dropSegments || Number(v.weight) > Number(row.dropSegments[0].weight);
+  const canFlag = !!row && entryIsValid(value, e.libraryId);
+  function flag(next: boolean) {
+    if (!canFlag || busy || !allowTap()) return;
+    update((current) =>
+      current.id === session.id && current.exercises[i]?.sets[active] === row
+        ? saveSetEntry(current, session.id, e.id, row.id, value, 'always', {
+            type: row.type ?? 'working',
+            dropSegments: row.dropSegments,
+            ...(next ? { performedToFailure: true } : {}),
+          })
+        : current,
+    );
+  }
   const summary = stepSummary(step);
   function write(values: SetValues) {
-    if (busy || !row) return;
+    if (busy || !row || !canWrite(values)) return;
     update((current) =>
       current.exercises[i] && matchesPlan(current.exercises[i], e)
         ? saveSetEntry(current, session.id, e.id, row.id, values, 'always')
@@ -443,7 +473,8 @@ export function RawGym({
               label
             : t('raw.weight').replace(label.toUpperCase(), label);
     const precise = () => {
-      if (weight && currentSetup) openGear(right ? 'right' : 'left');
+      if (weight && row.dropSegments) tools('drop');
+      else if (weight && currentSetup) openGear(right ? 'right' : 'left');
       else if (allowTap()) edit(field);
     };
     const sub =
@@ -481,7 +512,8 @@ export function RawGym({
         busy ||
         !part ||
         next === current ||
-        !entryIsValid(changed, e.libraryId);
+        !entryIsValid(changed, e.libraryId) ||
+        !canWrite(changed);
       return (
         <Pressable
           accessibilityRole="button"
@@ -697,6 +729,22 @@ export function RawGym({
           {canUndo ? '\u202f/\u202f' : ' / '}
           {formatNumber(locale, e.sets.length)}
         </Text>
+        {!editingList && ordinary ? (
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={t('quick.title')}
+            disabled={busy}
+            onPress={() => tools('quick')}
+            style={[s.row, { minHeight: 44, maxWidth: '38%' }]}
+          >
+            <Icon name="keypad-outline" size={18} color={c.primary} />
+            {width >= 370 && !canUndo ? (
+              <Text style={[s.link, { fontSize: 12, flexShrink: 1 }]}>
+                {t('workout.quickInput')}
+              </Text>
+            ) : null}
+          </Pressable>
+        ) : null}
         {canUndo ? (
           <Pressable
             style={s.hit}
@@ -724,7 +772,9 @@ export function RawGym({
         {e.sets.map((set, index) => {
           const isWarm = set.type === 'warmup',
             n = formatNumber(locale, isWarm ? ++warm : ++work),
-            title = t(isWarm ? 'setPlan.warm' : 'workout.setWorking'),
+            title = set.dropSegments
+              ? t('workout.dropName')
+              : t(isWarm ? 'setPlan.warm' : 'workout.setWorking'),
             complete = isSetComplete(set);
           const textColor = complete ? c.textSecondary : c.textPrimary;
           const displayed = index === active ? value : undefined;
@@ -799,7 +849,7 @@ export function RawGym({
                     });
                   }}
                 >
-                  <View style={s.row}>
+                  <View style={[s.row, width < 360 && { gap: 1 }]}>
                     <Pressable
                       accessibilityRole="button"
                       {...accessible}
@@ -872,6 +922,23 @@ export function RawGym({
                         </View>
                       </Pressable>
                     ) : null}
+                    {findExercise(e.libraryId)?.equipment.includes(
+                      'barbell',
+                    ) ? (
+                      <Pressable
+                        accessibilityRole="button"
+                        accessibilityLabel={t('plates.title')}
+                        disabled={busy}
+                        onPress={() => tools('plates')}
+                        style={s.hit}
+                      >
+                        <Icon
+                          name="calculator-outline"
+                          color={c.primary}
+                          size={22}
+                        />
+                      </Pressable>
+                    ) : null}
                     <Pressable
                       accessibilityRole="button"
                       accessibilityLabel={t('gym.settings')}
@@ -933,6 +1000,101 @@ export function RawGym({
                       {card('reps')}
                     </>
                   ) : null}
+                  {set.dropSegments || set.performedToFailure ? (
+                    <SetChain set={set} />
+                  ) : null}
+                  <View style={[s.row, { gap: 8, flexWrap: 'wrap' }]}>
+                    {!isWarm && !ratio ? (
+                      <Pressable
+                        accessibilityRole="button"
+                        disabled={busy}
+                        onPress={() => tools('drop')}
+                        style={[
+                          s.row,
+                          {
+                            flex: 1,
+                            minHeight: 46,
+                            justifyContent: 'center',
+                            borderWidth: 1,
+                            borderRadius: 12,
+                            borderColor: set.dropSegments
+                              ? c.primary
+                              : c.separator,
+                            backgroundColor: set.dropSegments
+                              ? c.primaryTint
+                              : c.surfaceSubtle,
+                            paddingHorizontal: 5,
+                          },
+                        ]}
+                      >
+                        <Icon
+                          name="trending-down-outline"
+                          size={18}
+                          color={c.primary}
+                        />
+                        <Text
+                          style={{
+                            color: c.textPrimary,
+                            fontWeight: '700',
+                            fontSize: 14,
+                            flexShrink: 1,
+                          }}
+                        >
+                          {t('workout.dropName')}
+                        </Text>
+                      </Pressable>
+                    ) : null}
+                    <View
+                      style={[
+                        s.row,
+                        {
+                          flex: 1,
+                          minHeight: 46,
+                          justifyContent: 'center',
+                          gap: 6,
+                          borderRadius: 12,
+                          paddingHorizontal: 7,
+                          borderWidth: 1,
+                          borderColor: c.separator,
+                          backgroundColor: c.surfaceSubtle,
+                        },
+                      ]}
+                    >
+                      <Text
+                        style={{
+                          color: c.textPrimary,
+                          fontSize: 14,
+                          fontWeight: '700',
+                          flexShrink: 1,
+                        }}
+                      >
+                        {t('workout.toFailure')}
+                      </Text>
+                      <FailureSwitch
+                        accessibilityLabel={t('workout.toFailure')}
+                        value={!!set.performedToFailure}
+                        disabled={busy || !canFlag}
+                        onValueChange={flag}
+                      />
+                    </View>
+                  </View>
+                  {remaining > 0 ? (
+                    <Pressable
+                      style={[
+                        s.row,
+                        { minHeight: 44, justifyContent: 'flex-end' },
+                      ]}
+                      disabled={busy}
+                      accessibilityRole="button"
+                      onPress={() => tools('copy')}
+                    >
+                      <Icon name="copy-outline" size={16} color={c.primary} />
+                      <Text style={[s.link, { fontSize: 14, flexShrink: 1 }]}>
+                        {t('workout.remainingCopy')} ·{' '}
+                        {formatNumber(locale, remaining)}
+                      </Text>
+                    </Pressable>
+                  ) : null}
                   {currentSetup?.kind === 'bar' ? (
                     <Pressable
                       disabled={busy}
@@ -991,156 +1153,167 @@ export function RawGym({
                   ) : null}
                 </View>
               ) : (
-                <View style={{ flexDirection: 'row', alignItems: 'center' }}>
-                  {editingList && remove ? (
+                <View>
+                  <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+                    {editingList && remove ? (
+                      <Pressable
+                        style={s.hit}
+                        accessibilityRole="button"
+                        accessibilityLabel={t('workout.removeNamed', {
+                          index: index + 1,
+                        })}
+                        disabled={busy}
+                        onPress={() => {
+                          if (allowTap()) remove();
+                        }}
+                      >
+                        <Icon
+                          name="close-circle"
+                          size={24}
+                          color={c.dangerText}
+                        />
+                      </Pressable>
+                    ) : null}
                     <Pressable
-                      style={s.hit}
-                      accessibilityRole="button"
-                      accessibilityLabel={t('workout.removeNamed', {
-                        index: index + 1,
-                      })}
+                      {...accessible}
+                      style={[
+                        s.row,
+                        s.fill,
+                        s.compact,
+                        compact && { minHeight: 44 },
+                      ]}
                       disabled={busy}
+                      accessibilityRole="button"
+                      accessibilityLabel={
+                        complete
+                          ? [
+                              title,
+                              n,
+                              summaryFor(set),
+                              t('workout.tableDone'),
+                            ].join(', ')
+                          : undefined
+                      }
+                      accessibilityHint={
+                        complete ? t('workout.confirmHint') : undefined
+                      }
+                      accessibilityState={{ disabled: busy }}
                       onPress={() => {
-                        if (allowTap()) remove();
+                        if (busy || !allowTap()) return;
+                        if (editingList) endEditing();
+                        if (complete)
+                          setReview({
+                            sessionId: session.id,
+                            exerciseId: e.id,
+                            index,
+                            set,
+                            ordinal: n,
+                          });
+                        else select(set.id);
                       }}
                     >
-                      <Icon
-                        name="close-circle"
-                        size={24}
-                        color={c.dangerText}
-                      />
-                    </Pressable>
-                  ) : null}
-                  <Pressable
-                    {...accessible}
-                    style={[
-                      s.row,
-                      s.fill,
-                      s.compact,
-                      compact && { minHeight: 44 },
-                    ]}
-                    disabled={busy}
-                    accessibilityRole="button"
-                    accessibilityLabel={
-                      complete
-                        ? [
-                            title,
-                            n,
-                            summaryFor(set),
-                            t('workout.tableDone'),
-                          ].join(', ')
-                        : undefined
-                    }
-                    accessibilityHint={
-                      complete ? t('workout.confirmHint') : undefined
-                    }
-                    accessibilityState={{ disabled: busy }}
-                    onPress={() => {
-                      if (busy || !allowTap()) return;
-                      if (editingList) endEditing();
-                      if (complete)
-                        setReview({
-                          sessionId: session.id,
-                          exerciseId: e.id,
-                          index,
-                          set,
-                          ordinal: n,
-                        });
-                      else select(set.id);
-                    }}
-                  >
-                    <View
-                      style={[
-                        s.label,
-                        isWarm && { backgroundColor: c.primaryTint },
-                      ]}
-                    >
-                      {!isWarm ? (
-                        <View pointerEvents="none" style={s.hatch}>
-                          {Array.from({ length: 10 }, (_, k) => (
-                            <View key={k} style={s.slash} />
-                          ))}
-                        </View>
-                      ) : (
-                        <Icon
-                          name="flame-outline"
-                          size={18}
-                          color={c.primary}
-                        />
-                      )}
-                      <Text
+                      <View
                         style={[
-                          s.ordinal,
-                          face,
-                          { color: isWarm ? c.primary : textColor },
+                          s.label,
+                          isWarm && { backgroundColor: c.primaryTint },
                         ]}
                       >
-                        {n}
-                      </Text>
+                        {!isWarm ? (
+                          <View pointerEvents="none" style={s.hatch}>
+                            {Array.from({ length: 10 }, (_, k) => (
+                              <View key={k} style={s.slash} />
+                            ))}
+                          </View>
+                        ) : (
+                          <Icon
+                            name="flame-outline"
+                            size={18}
+                            color={c.primary}
+                          />
+                        )}
+                        <Text
+                          style={[
+                            s.ordinal,
+                            face,
+                            { color: isWarm ? c.primary : textColor },
+                          ]}
+                        >
+                          {n}
+                        </Text>
+                        <Text
+                          style={[
+                            s.link,
+                            {
+                              fontSize: 14,
+                              flexShrink: 1,
+                              color: isWarm ? c.primary : textColor,
+                            },
+                          ]}
+                        >
+                          {title}
+                        </Text>
+                      </View>
                       <Text
+                        numberOfLines={1}
+                        adjustsFontSizeToFit
                         style={[
-                          s.link,
-                          {
-                            fontSize: 14,
-                            flexShrink: 1,
-                            color: isWarm ? c.primary : textColor,
+                          s.number,
+                          face,
+                          { color: textColor, flex: 1.55 },
+                          shown.loadSetup && {
+                            fontSize: Math.min(
+                              22,
+                              Math.max(
+                                12,
+                                Math.floor(
+                                  (width < 360 ? 118 : 160) /
+                                    formatLoad(shown, entry).length,
+                                ),
+                              ),
+                            ),
                           },
                         ]}
                       >
-                        {title}
+                        {formatLoad(shown, entry)}
                       </Text>
-                    </View>
-                    <Text
-                      numberOfLines={1}
-                      adjustsFontSizeToFit
-                      style={[
-                        s.number,
-                        face,
-                        { color: textColor, flex: 1.55 },
-                        shown.loadSetup && {
-                          fontSize: Math.min(
-                            22,
-                            Math.max(
-                              12,
-                              Math.floor(
-                                (width < 360 ? 118 : 160) /
-                                  formatLoad(shown, entry).length,
-                              ),
-                            ),
-                          ),
-                        },
-                      ]}
-                    >
-                      {formatLoad(shown, entry)}
-                    </Text>
-                    <Text style={s.muted}>×</Text>
-                    <Text
-                      numberOfLines={1}
-                      adjustsFontSizeToFit
-                      style={[s.number, face, { color: textColor, flex: 0.8 }]}
-                    >
-                      {shown.reps ? formatEntryNumber(locale, shown.reps) : '—'}
-                    </Text>
-                    <View
-                      style={[
-                        s.check,
-                        complete && { backgroundColor: c.primary },
-                      ]}
-                    >
-                      <Icon
-                        name={
-                          complete
-                            ? 'checkmark'
-                            : editingList
-                              ? 'reorder-two-outline'
-                              : 'chevron-forward'
-                        }
-                        size={18}
-                        color={complete ? c.background : c.textPrimary}
-                      />
-                    </View>
-                    <View style={s.cut} />
-                  </Pressable>
+                      <Text style={s.muted}>×</Text>
+                      <Text
+                        numberOfLines={1}
+                        adjustsFontSizeToFit
+                        style={[
+                          s.number,
+                          face,
+                          { color: textColor, flex: 0.8 },
+                        ]}
+                      >
+                        {shown.reps
+                          ? formatEntryNumber(locale, shown.reps)
+                          : '—'}
+                      </Text>
+                      <View
+                        style={[
+                          s.check,
+                          complete && { backgroundColor: c.primary },
+                        ]}
+                      >
+                        <Icon
+                          name={
+                            complete
+                              ? 'checkmark'
+                              : editingList
+                                ? 'reorder-two-outline'
+                                : 'chevron-forward'
+                          }
+                          size={18}
+                          color={complete ? c.background : c.textPrimary}
+                        />
+                      </View>
+                      <View style={s.cut} />
+                    </Pressable>
+                  </View>
+                  {set.dropSegments || set.performedToFailure ? (
+                    <SetChain set={set} />
+                  ) : null}
                 </View>
               )}
             </LiveSetRow>

@@ -315,6 +315,17 @@ export default {
   'workout.restBySetType': 'Pushimi sipas llojit të serisë',
   'workout.warmupRest': 'Pushimi pas nxehjes (sekonda)',
   'workout.workingRest': 'Pushimi pas serisë së punës (sekonda)',
+  'workout.dropHint':
+    'Ule peshën pa pushim. Të gjithë hapat numërohen si një seri.',
+  'workout.plannedDropHint':
+    'Cakto peshën dhe përsëritjet për çdo hap. Shëno dështimin muskulor gjatë stërvitjes.',
+  'workout.protectedHint':
+    'Seritë e përfunduara, zbritëse dhe deri në dështim nuk ndryshojnë.',
+  'plates.pairHint':
+    'Prek peshën për ta zgjedhur ose hequr. Mbaje shtypur për të ndryshuar numrin e çifteve.',
+  'workout.dropName': 'Seri zbritëse',
+  'workout.quickInput': 'Hyrje e shpejtë',
+  'workout.remainingCopy': 'Zbato te seritë e mbetura',
   'workout.superName': 'Superseri',
   'workout.triName': 'Seri trefishe',
   'workout.gigaName': 'Gigaseri',

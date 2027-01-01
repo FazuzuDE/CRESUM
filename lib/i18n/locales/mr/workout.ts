@@ -303,6 +303,15 @@ export default {
   'workout.restBySetType': 'सेटच्या प्रकारानुसार विश्रांती',
   'workout.warmupRest': 'वॉर्म-अपनंतर विश्रांती (सेकंद)',
   'workout.workingRest': 'मुख्य सेटनंतर विश्रांती (सेकंद)',
+  'workout.dropHint': 'विश्रांती न घेता वजन कमी करा. सर्व टप्पे मिळून एक सेट होतो.',
+  'workout.plannedDropHint':
+    'प्रत्येक टप्प्याचे वजन आणि पुनरावृत्ती ठरवा. व्यायामात स्नायूंची मर्यादा गाठल्याची नोंद करा.',
+  'workout.protectedHint': 'पूर्ण सेट, ड्रॉप सेट आणि मर्यादेपर्यंतचे सेट बदलणार नाहीत.',
+  'plates.pairHint':
+    'वजन निवडण्यासाठी किंवा काढण्यासाठी टॅप करा. जोड्यांची संख्या बदलण्यासाठी दाबून ठेवा.',
+  'workout.dropName': 'ड्रॉप सेट',
+  'workout.quickInput': 'जलद नोंद',
+  'workout.remainingCopy': 'उर्वरित सेटवर लागू करा',
   'workout.superName': 'सुपरसेट',
   'workout.triName': 'ट्रायसेट',
   'workout.gigaName': 'गिगासेट',
