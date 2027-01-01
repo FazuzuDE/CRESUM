@@ -61,6 +61,10 @@ create a follow-up commit solely to report an already visible CI result. If
 substantive context is missing, correct the owning docs in the next scoped PR.
 When refreshing a cross-account snapshot, preserve the old Markdown/JSON pair,
 pin an already observed base and CI, and link the new pair from START_HERE.
+In the same relevant PR, maintain the affected criteria, evidence, remaining
+gates and derived totals in [the delivery register](COMPETITIVE_DELIVERY_STATUS.md).
+Separate implemented, partial and pending work; do not treat an approved
+requirement or existing adjacent foundation as a delivered capability.
 
 `npm run check:preflight` runs the version guard and Expo's dependency check
 before TypeScript, lint and the full test suite, both locally and in CI. This

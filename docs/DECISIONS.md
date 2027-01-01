@@ -1,5 +1,14 @@
 # CRESUM Decision Log
 
+## 2027-01-01 — Shared status register and handoff (#728)
+
+The owner approved an up-to-date cross-account handoff and a single 51-ID
+implementation register. Update affected criteria and counts in each relevant PR,
+with evidence and remaining acceptance; retain historical snapshots, exact
+commit checks, author-owned tasks and the single queue. A dated assessment is
+not live status or native/store readiness. See [register](COMPETITIVE_DELIVERY_STATUS.md)
+and [START_HERE](START_HERE.md).
+
 ## 2027-01-01 — Owner-approved Roadmap refinements (#722)
 
 The owner approved P1 calendar-month analytics (current month default, month
