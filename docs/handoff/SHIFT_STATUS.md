@@ -7,6 +7,8 @@ Agent A reserved work/issue-718 from
 [#718](https://github.com/FazuzuDE/CRESUM/issues/718) for the latest remote
 checkpoint, integration queue and outstanding verification. The visual replay
 is in [the gallery](VISUAL_GALLERY.md#supersets-718).
+Use the [100-scenario Raw audit](RAW_FEATURE_AUDIT_RU.md) to retest rows
+21–25 and 30 after integration. Round history (26) remains separate.
 
 ## 2026-12-30 — Gym return and plan controls (#714)
 
