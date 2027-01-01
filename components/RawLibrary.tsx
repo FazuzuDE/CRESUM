@@ -142,6 +142,7 @@ export function RawLibraryBar({
 }
 
 export function RawLibraryHeader({
+  compactGroup = false,
   title,
   scope,
   onScope,
@@ -159,6 +160,7 @@ export function RawLibraryHeader({
   feedback,
   hasHistory,
 }: {
+  compactGroup?: boolean;
   title: string;
   scope: LibraryScope;
   onScope: (scope: LibraryScope) => void;
@@ -198,7 +200,7 @@ export function RawLibraryHeader({
     <View>
       <Text
         accessibilityRole="header"
-        style={[s.title, face, !browse && { fontSize: 35 }]}
+        style={[s.title, face, !browse && { fontSize: compactGroup ? 26 : 35 }]}
       >
         {title}
       </Text>
@@ -576,6 +578,7 @@ const styles = createThemedStyles((c) => ({
   },
   input: {
     ...typography.body,
+    minWidth: 0,
     flex: 1,
     minHeight: 47,
     color: c.textPrimary,
@@ -692,3 +695,94 @@ const styles = createThemedStyles((c) => ({
   },
   toolLabel: { ...typography.footnote, color: c.textPrimary, flexShrink: 1 },
 }));
+
+export function GroupChoice({
+  exercise,
+  name,
+  selected,
+  toggle,
+  favorites,
+}: {
+  exercise: LibraryExercise;
+  name: string;
+  selected: boolean;
+  toggle: () => void;
+  favorites: Favorites;
+}) {
+  const c = useAppColors(),
+    s = styles(),
+    face = useRawFace(true);
+  const { t, locale } = useLocalization();
+  const fav = favorites.ids.includes(exercise.id);
+  const muscle = exercise.primaryMuscles[0];
+  return (
+    <View
+      style={{
+        flexDirection: 'row',
+        alignItems: 'center',
+        borderBottomWidth: 1,
+        borderColor: c.separator,
+      }}
+    >
+      <Pressable
+        style={{
+          flex: 1,
+          flexDirection: 'row',
+          alignItems: 'center',
+          gap: spacing.xs,
+          paddingVertical: spacing.xs,
+        }}
+        accessibilityRole="checkbox"
+        accessibilityLabel={t('library.selectName', { name })}
+        accessibilityState={{ checked: selected }}
+        onPress={toggle}
+      >
+        <PlanArtwork exercise={exercise.id} size={44} />
+        <View style={{ flex: 1 }}>
+          <Text
+            style={[
+              typography.title3,
+              face,
+              { color: selected ? c.primary : c.textPrimary },
+            ]}
+          >
+            {name}
+          </Text>
+          <Text style={s.meta}>
+            {[
+              muscle && exerciseMuscleLabel(locale, muscle),
+              exercise.equipment[0] &&
+                catalogLabel(
+                  locale,
+                  'equipment',
+                  exercise.equipment[0],
+                  exercise.equipment[0],
+                ),
+            ]
+              .filter(Boolean)
+              .join(' · ')}
+          </Text>
+        </View>
+        <Icon
+          name={selected ? 'checkmark-circle' : 'ellipse-outline'}
+          color={selected ? c.primary : c.textSecondary}
+          size={23}
+        />
+      </Pressable>
+      <LiquidPressable
+        accessibilityRole="checkbox"
+        disabled={favorites.state !== 'ready'}
+        accessibilityState={{ checked: fav }}
+        accessibilityLabel={t('library.favorites') + ' · ' + name}
+        style={s.star}
+        onPress={() => favorites.toggle(exercise.id)}
+      >
+        <Icon
+          name={fav ? 'star' : 'star-outline'}
+          color={fav ? c.primary : c.textSecondary}
+          size={20}
+        />
+      </LiquidPressable>
+    </View>
+  );
+}

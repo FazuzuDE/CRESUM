@@ -43,6 +43,7 @@ import {
   withWorkoutSetSchema,
 } from './workout-set-extensions';
 import { isCardioTimer } from './cardio-timer';
+import { copyGroups, validTemplateGroups } from './template-supersets';
 import { templatePreferences } from './workout-templates';
 import { isGymProfile, isGymProfiles } from './gym-profiles';
 import { validWorkoutSupersets } from './workout-supersets';
@@ -158,7 +159,13 @@ function template(value: unknown): WorkoutTemplate {
     )
       return invalid();
   }
+  if (
+    value.supersets !== undefined &&
+    !validTemplateGroups(value.supersets, exerciseIds, plannedExercises)
+  )
+    return invalid();
   return {
+    ...copyGroups(value.supersets),
     id: value.id,
     ...coverFields(value.coverId),
     ...templatePreferences({

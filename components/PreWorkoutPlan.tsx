@@ -110,9 +110,17 @@ function WorkoutDraft({
   // display; always reorder the original instances with their stable set IDs.
   const composition = {
     name: draft.name,
+    supersets: draft.supersets?.map((g) => ({
+      ...g,
+      exerciseIds: g.exerciseIds.map(
+        (id) => draft.exercises.find((e) => e.id === id)!.libraryId,
+      ),
+    })),
     exerciseIds: selected,
     plannedExercises: draft.exercises.map((e) => ({
       exerciseId: e.libraryId,
+      restSeconds: e.plannedRestSeconds,
+      warmupRestSeconds: e.plannedWarmupRestSeconds,
       sets: e.sets.length,
       plannedSets: e.sets,
       exerciseGroup: e.exerciseGroup,
@@ -238,6 +246,54 @@ function WorkoutDraft({
       ) : (
         (editor ?? (
           <TemplateComposition
+            Editor={PreWorkoutPlan}
+            history={history}
+            setComposition={(next) => {
+              const exercises = next.exerciseIds.map((id) => {
+                const existing = draft.exercises.find(
+                  (e) => e.libraryId === id,
+                );
+                const plan = next.plannedExercises?.find(
+                  (p) => p.exerciseId === id,
+                );
+                if (
+                  existing &&
+                  (!plan ||
+                    composition.plannedExercises.some(
+                      (previous) => previous === plan,
+                    ))
+                )
+                  return existing;
+                const row = createExercise(
+                  exerciseLibrary.find((e) => e.id === id)!,
+                  createWorkoutSnapshotId,
+                  plan,
+                );
+                if (!existing) return row;
+                return {
+                  ...existing,
+                  plannedRestSeconds: row.plannedRestSeconds,
+                  plannedWarmupRestSeconds: row.plannedWarmupRestSeconds,
+                  sets: row.sets.map((set, i) => ({
+                    ...existing.sets.find(
+                      (r) => r.id === plan?.plannedSets?.[i]?.id,
+                    ),
+                    ...set,
+                    id: plan?.plannedSets?.[i]?.id ?? set.id,
+                  })),
+                };
+              });
+              update({
+                ...draft,
+                exercises,
+                supersets: next.supersets?.map((g) => ({
+                  ...g,
+                  exerciseIds: g.exerciseIds.map(
+                    (id) => exercises.find((e) => e.libraryId === id)!.id,
+                  ),
+                })),
+              });
+            }}
             oneOff
             draft={composition}
             disabled={busy}
@@ -260,6 +316,10 @@ function WorkoutDraft({
                 return {
                   ...current,
                   exercises: moved.exerciseIds.map((id) => entries.get(id)!),
+                  supersets: moved.supersets?.map((g) => ({
+                    ...g,
+                    exerciseIds: g.exerciseIds.map((id) => entries.get(id)!.id),
+                  })),
                 };
               })
             }

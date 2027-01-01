@@ -701,18 +701,26 @@ which they were performed. See [temporary exercise alternatives](COMPETITIVE_ROA
 
 ## Supersets in active workouts
 
-In Workout, choose two individual strength exercises in the order they should
-run. A workout can contain several pairs, with each exercise in at most one
-pair. Creating a pair opens its first unfinished exercise. Rest defaults to
-zero seconds between exercises and the workout's base rest between rounds.
-Each duration can be set from 0 to 3600 seconds, with blank using its default.
+In the Raw editor, open a strength exercise's menu to link it to other
+exercises in the workout or library, in selection order. A group has at
+least two distinct members. Keep cardio, unresolved slots and grouped
+equipment stations out of the picker. Each member belongs to at most one
+group. Tapping the row opens its set plan for weight and repetitions.
+Detaching keeps the exercise. Deletion requires confirmation. Below two
+members the group dissolves.
 
-Completing a working or unclassified set opens the next exercise with pending
-work in the earliest unfinished round. The user completes each set explicitly.
-Warm-ups stay outside the pairing logic and use their usual rest policy.
-Removing an exercise dissolves its pair and keeps the remaining log. Reordering
-the workout list preserves the chosen pair order. The active workout restores
-the pair and timer after reopening. Pair settings apply to the active workout.
+Saved templates use catalog IDs. At launch map them to fresh exercise
+instances. One-off plans carry the same timing and order into the session.
+Changing rounds explicitly resizes working rows, retaining warm-ups. Keep
+different individual prescriptions until the user changes rounds.
+
+Each interval accepts 0 to 3600 seconds. A new group defaults to zero
+between exercises and the base rest between rounds. Working sets advance
+to the earliest pending round in group order. Every set requires manual
+completion. Warm-ups use their own rest. Active-session reordering preserves
+the chosen sequence. Restore the group and timer on reopening. Session-only
+changes do not rewrite the saved workout. Finished workouts retain individual
+results. Round-by-round history is separate work.
 
 ## Fast set entry and Profile personalization — approved 2026-11-29
 

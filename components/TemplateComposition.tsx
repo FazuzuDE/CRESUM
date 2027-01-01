@@ -1,5 +1,5 @@
 import { useRef, useState, type ReactNode } from 'react';
-import { AccessibilityInfo, View } from 'react-native';
+import { AccessibilityInfo, View, Pressable } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import {
   compositionRows,
@@ -31,10 +31,30 @@ import { PlanArtwork } from './MetricWidget';
 import { useProgramScroll } from './useProgramScroll';
 import { ReorderableProgram } from './WorkoutProgram';
 import { useWeightUnits } from './WeightUnitsProvider';
+import { Confirmation } from './Confirmation';
+import {
+  SupersetEditor,
+  type GroupRequest,
+  type PlanEditor,
+} from './SupersetEditor';
+import {
+  GroupIcon,
+  GroupHeader,
+  GroupFooter,
+  GroupMarker,
+  type Page,
+  groupNameKey,
+} from './Superset';
+import type { WorkoutSession } from '@/lib/workout-model';
+import { arrangeGroup, groupFor, roundCount } from '@/lib/template-supersets';
+
 import { PlanSummary } from './PlanSummary';
 
 type Props = {
   draft: TemplateDraft;
+  history?: readonly WorkoutSession[];
+  Editor: PlanEditor;
+  setComposition: (next: TemplateDraft) => void;
   photo?: string;
   gym: ReactNode;
   saving: boolean;
@@ -55,6 +75,9 @@ type Props = {
 
 export function TemplateComposition({
   draft,
+  history,
+  Editor,
+  setComposition,
   photo,
   gym,
   saving,
@@ -88,7 +111,22 @@ export function TemplateComposition({
   } = useProgramScroll();
   const suppressTapRef = useRef(0);
   const [menu, open] = useState<string>();
+  const [setup, configure] = useState<GroupRequest>();
+  const [deleting, confirm] = useState<CompositionRow>();
+  const [collapsed, fold] = useState<string[]>([]);
   const rows = compositionRows(draft);
+  const header = (id: string) => groupFor(draft, id)?.exerciseIds[0];
+  const folded = (id: string) => collapsed.includes(header(id) ?? '');
+  const show = (id: string, page: Page) => {
+    open(undefined);
+    configure({ anchor: id, page });
+  };
+  const eligible = (row: CompositionRow) =>
+    !row.groupName &&
+    !row.slot &&
+    !!findExercise(row.exerciseIds[0]) &&
+    !isCardioExerciseId(row.exerciseIds[0]);
+
   const count = t('editor.exercises', { count: rows.length });
   const total = t('editor.setCount', {
     count: rows.reduce((sum, row) => sum + row.sets, 0),
@@ -109,16 +147,57 @@ export function TemplateComposition({
           ? catalogLabel(locale, 'exercise', id, exercise.name)
           : t('editor.unavailableNamed', { id })));
     const summary = t('editor.setCount', { count: row.sets });
+    const group = groupFor(draft, id);
+    const ids = group?.exerciseIds ?? [];
+    const first = ids[0] === id,
+      last = ids.at(-1) === id;
+    const hidden = !!group && folded(id);
+    const timing = (page: Page) => show(id, page);
     return {
+      canEdit: eligible(row) || !!row.slot,
+      onDelete: () => confirm(row),
+      collapsed: hidden,
+      linked: group
+        ? {
+            first,
+            last: last || hidden,
+            header: first ? (
+              <GroupHeader
+                count={ids.length}
+                rounds={Math.max(
+                  ...ids.map((x) =>
+                    roundCount(
+                      draft.plannedExercises?.find((p) => p.exerciseId === x),
+                    ),
+                  ),
+                )}
+                show={timing}
+                folded={hidden}
+                toggle={() =>
+                  fold(
+                    hidden
+                      ? collapsed.filter((x) => x !== id)
+                      : [...collapsed, id],
+                  )
+                }
+              />
+            ) : null,
+            marker: <GroupMarker count={ids.length} index={ids.indexOf(id)} />,
+            footer:
+              last && !hidden ? (
+                <GroupFooter group={group} show={timing} />
+              ) : null,
+          }
+        : undefined,
       id: row.id,
       name,
       content: (
         <>
-          <View style={s.art}>
+          <View style={[s.art, group && { width: 40 }]}>
             {slot ? (
               <Icon name="time-outline" size={28} color={c.primary} />
             ) : exercise ? (
-              <PlanArtwork exercise={id} size={56} />
+              <PlanArtwork exercise={id} size={group ? 40 : 56} />
             ) : (
               <Icon
                 name="alert-circle-outline"
@@ -149,9 +228,23 @@ export function TemplateComposition({
   });
   const index = rows.findIndex((row) => row.id === menu);
   const current = rows[index];
+  const selected = current?.exerciseIds[0];
+  const activeGroup = groupFor(draft, selected);
+  const visible = items.filter(
+    (item, i) =>
+      !item.collapsed ||
+      header(rows[i].exerciseIds[0]) === rows[i].exerciseIds[0],
+  );
+
   const requestMove = (request: WorkoutOrderMove) => {
     open(undefined);
-    move(request);
+    const target = request.order[request.targetIndex];
+    if (!target) return;
+    move({
+      ...request,
+      order: items.map((item) => item.id),
+      targetIndex: items.findIndex((i) => i.id === target),
+    });
     AccessibilityInfo.announceForAccessibility(
       t('workout.moved', {
         index: request.targetIndex + 1,
@@ -220,7 +313,7 @@ export function TemplateComposition({
           scroll={control}
           suppressTapRef={suppressTapRef}
           busy={disabled || !!current}
-          items={items}
+          items={visible}
           onMove={requestMove}
           onMenu={open}
           onSelect={(id) => {
@@ -275,11 +368,50 @@ export function TemplateComposition({
         />
       </View>
       {current ? (
-        <GlassDialog onClose={() => open(undefined)}>
+        <GlassDialog opaque bottom onClose={() => open(undefined)}>
           <ContentScrollView contentContainerStyle={s.options}>
             <Text accessibilityRole="header" style={[s.exercise, face]}>
               {items[index].name}
             </Text>
+            {eligible(current) ? (
+              <>
+                <AppButton
+                  secondary
+                  title={t('templates.edit')}
+                  onPress={() => {
+                    open(undefined);
+                    edit(current);
+                  }}
+                />
+                <Pressable
+                  accessibilityRole="button"
+                  onPress={() =>
+                    show(selected, activeGroup ? 'settings' : 'pick')
+                  }
+                  style={{
+                    flexDirection: 'row',
+                    gap: spacing.sm,
+                    alignItems: 'center',
+                    minHeight: 48,
+                  }}
+                >
+                  <GroupIcon count={activeGroup?.exerciseIds.length} />
+                  <Text
+                    style={{
+                      ...typography.headline,
+                      color: c.primary,
+                      flexShrink: 1,
+                    }}
+                  >
+                    {activeGroup
+                      ? t(groupNameKey(activeGroup.exerciseIds.length)) +
+                        ' · ' +
+                        t('gym.settings')
+                      : t('workout.supersetAdd')}
+                  </Text>
+                </Pressable>
+              </>
+            ) : null}
             {index > 0 ? (
               <AppButton
                 title={t('workout.moveUp')}
@@ -296,12 +428,34 @@ export function TemplateComposition({
                 disabled={disabled}
               />
             ) : null}
+            {activeGroup ? (
+              <AppButton
+                title={t('workout.detach')}
+                secondary
+                onPress={() => {
+                  open(undefined);
+                  setComposition(
+                    arrangeGroup(
+                      draft,
+                      {
+                        ...activeGroup,
+                        exerciseIds: activeGroup.exerciseIds.filter(
+                          (id) => id !== selected,
+                        ),
+                      },
+                      selected,
+                    ),
+                  );
+                }}
+              />
+            ) : null}
             <AppButton
               title={t('templates.delete')}
               destructive
+              opensConfirmation
               onPress={() => {
                 open(undefined);
-                remove(current);
+                confirm(current);
               }}
               disabled={disabled}
             />
@@ -313,6 +467,32 @@ export function TemplateComposition({
             />
           </ContentScrollView>
         </GlassDialog>
+      ) : null}
+      {setup ? (
+        <SupersetEditor
+          Editor={Editor}
+          history={history}
+          draft={draft}
+          request={setup}
+          close={() => configure(undefined)}
+          apply={setComposition}
+        />
+      ) : null}
+      {deleting ? (
+        <Confirmation
+          visible
+          busy={disabled}
+          destructive
+          title={t('templates.delete') + '?'}
+          message={items.find((item) => item.id === deleting.id)?.name ?? ''}
+          confirmLabel={t('templates.delete')}
+          cancelLabel={t('common.cancel')}
+          onCancel={() => confirm(undefined)}
+          onConfirm={() => {
+            remove(deleting);
+            confirm(undefined);
+          }}
+        />
       ) : null}
       {children}
     </SafeAreaView>

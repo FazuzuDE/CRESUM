@@ -28,6 +28,10 @@ import {
   View,
 } from 'react-native';
 
+import { GroupIcon } from './Superset';
+import Swipeable, {
+  type SwipeableMethods,
+} from 'react-native-gesture-handler/ReanimatedSwipeable';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import * as Haptics from 'expo-haptics';
 import { setCurrentExercise } from '@/lib/workout-engine';
@@ -250,6 +254,9 @@ function ProgramList({
       items={session.exercises.map((item, index) => ({
         id: item.id,
         name: workoutExerciseLabel(locale, item),
+        groupSize: session.supersets?.find((g) =>
+          g.exerciseIds.includes(item.id),
+        )?.exerciseIds.length,
         selected: index === session.currentExerciseIndex,
         complete: item.cardio
           ? cardioElapsed(item.cardio, now) >= item.cardio.goalSeconds * 1000
@@ -274,7 +281,19 @@ type ProgramItem = {
   name: string;
   selected?: boolean;
   complete?: boolean;
+  groupSize?: number;
   content?: ReactNode;
+  linked?: {
+    header?: ReactNode;
+    footer?: ReactNode;
+    marker: ReactNode;
+    first: boolean;
+    last: boolean;
+  };
+  onDelete?: () => void;
+  canEdit?: boolean;
+  deleteLabel?: string;
+  collapsed?: boolean;
 };
 export function ReorderableProgram({
   items,
@@ -503,7 +522,7 @@ export function ReorderableProgram({
     [cancel],
   );
   return (
-    <View style={s.program}>
+    <View style={[s.program, items.some((i) => i.linked) && { gap: 0 }]}>
       {items.map((item, index) => {
         let shift = 0;
         if (position && position.id !== item.id) {
@@ -584,7 +603,33 @@ function ProgramRow({
   const colors = useAppColors();
   const s = useStyles();
   const { t } = useLocalization();
-  const { name } = item;
+  const { name, linked } = item;
+  const swipe = useRef<SwipeableMethods>(null);
+  const action = (edit: boolean) => (
+    <Pressable
+      accessibilityRole="button"
+      style={[
+        s.swipe,
+        { backgroundColor: edit ? colors.primary : colors.dangerText },
+      ]}
+      onPress={() => {
+        swipe.current?.close();
+        if (edit) select(item.id);
+        else item.onDelete?.();
+      }}
+    >
+      <Ionicons
+        name={edit ? 'pencil-outline' : 'trash-outline'}
+        size={20}
+        color={colors.background}
+      />
+      <Text style={{ ...typography.footnote, color: colors.background }}>
+        {edit
+          ? t('templates.edit')
+          : (item.deleteLabel ?? t('templates.delete'))}
+      </Text>
+    </Pressable>
+  );
   const [rotation] = useState(() => new Animated.Value(0));
   const [displaced] = useState(() => new Animated.Value(0));
   useLayoutEffect(() => {
@@ -661,51 +706,74 @@ function ProgramRow({
       ]}
     >
       {item.content ? (
-        <Animated.View
-          style={[
-            s.draftRow,
-            held && s.held,
-            {
-              transform: [
-                {
-                  rotate: rotation.interpolate({
-                    inputRange: [-1, 1],
-                    outputRange: ['-0.6deg', '0.6deg'],
-                  }),
-                },
-              ],
-            },
-          ]}
+        <View
+          style={
+            linked && [s.linked, linked.first && s.first, linked.last && s.last]
+          }
         >
-          <Pressable
-            disabled={busy}
-            accessibilityRole="button"
-            accessibilityLabel={t('editor.editNamed', { name })}
-            onPressIn={resetTap}
-            onPress={() => select(item.id)}
-            style={({ pressed }) => [s.draftCopy, pressed && s.dim]}
-          >
-            {item.content}
-          </Pressable>
-          <GestureDetector gesture={gesture}>
-            <Pressable
-              testID={'template-grip-' + index}
-              accessibilityRole="button"
-              accessibilityLabel={t('templates.edit') + ' · ' + name}
-              accessibilityHint={t('workout.dragHint')}
-              disabled={busy}
-              onPressIn={resetTap}
-              onPress={() => select(item.id, false, true)}
-              style={s.grip}
+          {linked?.header}
+          {item.collapsed ? null : (
+            <Swipeable
+              ref={swipe}
+              enabled={!busy && !!(item.onDelete || item.canEdit)}
+              overshootLeft={false}
+              overshootRight={false}
+              renderLeftActions={item.canEdit ? () => action(true) : undefined}
+              renderRightActions={
+                item.onDelete ? () => action(false) : undefined
+              }
             >
-              <Ionicons
-                name="reorder-three-outline"
-                size={24}
-                color={colors.textSecondary}
-              />
-            </Pressable>
-          </GestureDetector>
-        </Animated.View>
+              <GestureDetector gesture={gesture}>
+                <Animated.View
+                  style={[
+                    s.draftRow,
+                    linked && s.linkedRow,
+                    held && s.held,
+                    {
+                      transform: [
+                        {
+                          rotate: rotation.interpolate({
+                            inputRange: [-1, 1],
+                            outputRange: ['-0.6deg', '0.6deg'],
+                          }),
+                        },
+                      ],
+                    },
+                  ]}
+                >
+                  {linked?.marker}
+                  <Pressable
+                    disabled={busy}
+                    accessibilityRole="button"
+                    accessibilityLabel={t('editor.editNamed', { name })}
+                    onPressIn={resetTap}
+                    onPress={() => select(item.id)}
+                    style={({ pressed }) => [s.draftCopy, pressed && s.dim]}
+                  >
+                    {item.content}
+                  </Pressable>
+                  <Pressable
+                    testID={'template-grip-' + index}
+                    accessibilityRole="button"
+                    accessibilityLabel={t('templates.edit') + ' · ' + name}
+                    accessibilityHint={t('workout.dragHint')}
+                    disabled={busy}
+                    onPressIn={resetTap}
+                    onPress={() => select(item.id, false, true)}
+                    style={s.grip}
+                  >
+                    <Ionicons
+                      name="ellipsis-horizontal"
+                      size={24}
+                      color={colors.textSecondary}
+                    />
+                  </Pressable>
+                </Animated.View>
+              </GestureDetector>
+            </Swipeable>
+          )}
+          {linked?.footer}
+        </View>
       ) : (
         <GestureDetector gesture={gesture}>
           <Pressable
@@ -761,6 +829,9 @@ function ProgramRow({
                 },
               ]}
             >
+              {item.groupSize ? (
+                <GroupIcon count={item.groupSize} size={18} />
+              ) : null}
               <Text style={s.name}>
                 {index + 1}. {name}
                 {complete ? ' ✓' : ''}
@@ -802,6 +873,32 @@ const useStyles = createThemedStyles((colors) => ({
     justifyContent: 'center',
   },
   toggleText: { ...typography.footnote, color: colors.textPrimary },
+  swipe: {
+    width: 92,
+    justifyContent: 'center',
+    alignItems: 'center',
+    paddingHorizontal: spacing.xs,
+  },
+  linked: {
+    borderLeftWidth: 1,
+    borderRightWidth: 1,
+    borderColor: colors.primary + '66',
+    backgroundColor: colors.surfaceSubtle,
+    paddingHorizontal: spacing.xs,
+  },
+  first: {
+    borderTopWidth: 1,
+    borderTopLeftRadius: radius.lg,
+    borderTopRightRadius: radius.lg,
+    marginTop: spacing.sm,
+  },
+  last: {
+    borderBottomWidth: 1,
+    borderBottomLeftRadius: radius.lg,
+    borderBottomRightRadius: radius.lg,
+    marginBottom: spacing.sm,
+  },
+  linkedRow: { backgroundColor: colors.surfaceSubtle },
   draftRow: {
     flexDirection: 'row',
     alignItems: 'center',

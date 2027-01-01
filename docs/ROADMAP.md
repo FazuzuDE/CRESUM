@@ -1,5 +1,11 @@
 # CRESUM — Development Roadmap
 
+## 2027-01-01 — Supersets (#718)
+
+Verify the [multi-exercise flow](handoff/VISUAL_GALLERY.md#supersets-718)
+on iPhone and Android, including gesture arbitration, numeric entry, modal
+return and active recovery. Track history of completed rounds separately.
+
 ## 2026-12-30 — Approved refinements (approved 2026-12-31)
 
 Extend existing criteria, without adding checklist IDs or changing the

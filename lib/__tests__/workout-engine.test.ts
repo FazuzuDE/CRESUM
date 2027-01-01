@@ -1192,6 +1192,13 @@ it('starts the prescription once in station order with fresh timing and no worko
     exerciseLibrary,
     1000,
   );
+  draft.supersets = [
+    {
+      exerciseIds: draft.exercises.map((e) => e.id),
+      memberRestSeconds: 5,
+      roundRestSeconds: 80,
+    },
+  ];
   draft.currentExerciseIndex = 1;
   draft.setTypeRestSeconds = { warmup: 60, working: 120 };
   draft.restEndsAt = 5000;
@@ -1216,6 +1223,7 @@ it('starts the prescription once in station order with fresh timing and no worko
     id,
     currentExerciseIndex: 0,
     setTypeRestSeconds: draft.setTypeRestSeconds,
+    supersets: draft.supersets,
   });
   expect(active.startedAt).toBeGreaterThan(draft.startedAt);
   expect(active.restEndsAt).toBeUndefined();

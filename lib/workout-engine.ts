@@ -7,7 +7,7 @@ import {
 import { coverFields } from './workout-cover';
 import { captureWorkoutTime } from './workout-time';
 import { workoutFragmentId } from './workout-fragment-id';
-import { nextSupersetSet } from './workout-supersets';
+import { nextSupersetSet, validWorkoutSupersets } from './workout-supersets';
 import {
   isSetComplete,
   LibraryExercise,
@@ -128,26 +128,43 @@ export const startWorkout = (
   now = Date.now(),
   idFactory: IdFactory = defaultIdFactory,
   programSlot?: ProgramSlotContext,
-): WorkoutSession => ({
-  ...(programSlot ? { programSlot: clone(programSlot) } : {}),
-  id: idFactory(),
-  ...coverFields(template.coverId),
-  templateId: template.id,
-  ...(template.slots?.length ? { pendingSlots: clone(template.slots) } : {}),
-  name: template.name,
-  startedAt: now,
-  startTimeContext: captureWorkoutTime(now),
-  currentExerciseIndex: 0,
-  restDurationSeconds: DEFAULT_REST_SECONDS,
-  baseRestSeconds: DEFAULT_REST_SECONDS,
-  exercises: resolveTemplateExercises(template, library).map((item) => {
-    const planned = template.plannedExercises?.find(
-      (entry) =>
-        (canonicalExerciseId(entry.exerciseId) ?? entry.exerciseId) === item.id,
-    );
-    return createExercise(item, idFactory, planned);
-  }),
-});
+): WorkoutSession => {
+  const session: WorkoutSession = {
+    ...(programSlot ? { programSlot: clone(programSlot) } : {}),
+    id: idFactory(),
+    ...coverFields(template.coverId),
+    templateId: template.id,
+    ...(template.slots?.length ? { pendingSlots: clone(template.slots) } : {}),
+    name: template.name,
+    startedAt: now,
+    startTimeContext: captureWorkoutTime(now),
+    currentExerciseIndex: 0,
+    restDurationSeconds: DEFAULT_REST_SECONDS,
+    baseRestSeconds: DEFAULT_REST_SECONDS,
+    exercises: resolveTemplateExercises(template, library).map((item) => {
+      const planned = template.plannedExercises?.find(
+        (entry) =>
+          (canonicalExerciseId(entry.exerciseId) ?? entry.exerciseId) ===
+          item.id,
+      );
+      return createExercise(item, idFactory, planned);
+    }),
+  };
+  if (template.supersets?.length) {
+    const ids = new Map(session.exercises.map((e) => [e.libraryId, e.id]));
+    const groups = template.supersets
+      .map((g) => ({
+        ...g,
+        exerciseIds: g.exerciseIds.flatMap(
+          (id) => ids.get(canonicalExerciseId(id) ?? id) ?? [],
+        ),
+      }))
+      .filter((g) => g.exerciseIds.length >= 2);
+    if (groups.length && validWorkoutSupersets(groups, session.exercises))
+      session.supersets = groups;
+  }
+  return session;
+};
 
 export const exerciseIdsMatch = (left: string, right: string): boolean =>
   (canonicalExerciseId(left) ?? left) === (canonicalExerciseId(right) ?? right);
@@ -479,9 +496,12 @@ export function removeWorkoutExercises(
         .filter((row) => !ids.includes(row.id)).length,
     }));
   if (active.supersets) {
-    const retained = active.supersets.filter(({ exerciseIds }) =>
-      exerciseIds.every((id) => !ids.includes(id)),
-    );
+    const retained = active.supersets
+      .map((g) => ({
+        ...g,
+        exerciseIds: g.exerciseIds.filter((id) => !ids.includes(id)),
+      }))
+      .filter((g) => g.exerciseIds.length >= 2);
     if (retained.length) active.supersets = retained;
     else delete active.supersets;
   }
@@ -678,14 +698,12 @@ export function replaceWorkoutExercise(
         )
       )
         return [];
-      const [first, second] = pair.exerciseIds;
       return [
         {
           ...pair,
-          exerciseIds: [
-            first === exerciseId ? replacement.id : first,
-            second === exerciseId ? replacement.id : second,
-          ] as [string, string],
+          exerciseIds: pair.exerciseIds.map((id) =>
+            id === exerciseId ? replacement.id : id,
+          ),
         },
       ];
     });

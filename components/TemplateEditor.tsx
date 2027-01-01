@@ -1,3 +1,4 @@
+import { withMemberChange } from '@/lib/template-supersets';
 import { TemplateComposition } from './TemplateComposition';
 import {
   moveCompositionRow,
@@ -582,7 +583,8 @@ function EditorBody({
     item &&
     !isCardioExerciseId(item.id) &&
     (item.measurement ?? 'repetitions') === 'repetitions' &&
-    !equipmentPolicy?.supportsSetGroups &&
+    (!equipmentPolicy?.supportsSetGroups ||
+      draft.supersets?.some((g) => g.exerciseIds.includes(item.id))) &&
     !configuredEntry?.exerciseGroup ? (
       <PreWorkoutPlan
         key={item.id}
@@ -598,7 +600,7 @@ function EditorBody({
             if (disabled) return;
             const old = configuration.exerciseId;
             setDraft((current) => ({
-              ...current,
+              ...withMemberChange(current, old, plan.exerciseId),
               exerciseIds: configuration.editing
                 ? current.exerciseIds.map((id) =>
                     id === old ? plan.exerciseId : id,
@@ -1248,6 +1250,9 @@ function EditorBody({
   ) {
     return (
       <TemplateComposition
+        Editor={PreWorkoutPlan}
+        setComposition={setDraft}
+        history={history}
         libraryBack={embeddedLibrary ? goBack : undefined}
         draft={draft}
         photo={photo}

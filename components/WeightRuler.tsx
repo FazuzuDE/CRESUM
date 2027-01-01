@@ -55,6 +55,7 @@ export function RulerArea(props: ComponentProps<typeof SafeAreaView>) {
 
 type Gesture = Drag & { origin: number; local: number };
 export function WeightRuler({
+  seconds = false,
   planCard = false,
   position,
   minimum,
@@ -65,6 +66,7 @@ export function WeightRuler({
   onSet,
   onActive,
 }: {
+  seconds?: boolean;
   planCard?: boolean;
   position: number;
   minimum: number;
@@ -164,7 +166,8 @@ export function WeightRuler({
     return Array.from({ length: 2 * span + 1 }, (_, i) => {
       const index = base + i - span;
       if (index < minimum || index > maximum) return null;
-      const major = index % (planCard ? 3 : values ? 4 : 20) === 0;
+      const major =
+        index % (seconds ? 10 : planCard ? 3 : values ? 4 : 20) === 0;
       const [long, mid, short] = planCard ? [12, 8, 5] : [36, 22, 14];
       return (
         <View
@@ -193,13 +196,26 @@ export function WeightRuler({
               numberOfLines={1}
               adjustsFontSizeToFit
             >
-              {values ? values[index] : formatNumber(locale, index / 20)}
+              {values
+                ? values[index]
+                : formatNumber(locale, seconds ? index : index / 20)}
             </Text>
           ) : null}
         </View>
       );
     });
-  }, [base, minimum, maximum, values, s, locale, pitch, planCard, centerMark]);
+  }, [
+    base,
+    minimum,
+    maximum,
+    values,
+    s,
+    locale,
+    pitch,
+    planCard,
+    centerMark,
+    seconds,
+  ]);
   return (
     <View
       style={[s.ruler, planCard && s.cardRuler]}

@@ -19,6 +19,7 @@ export function GlassDialog({
   children,
   onClose,
   visible = true,
+  bottom = false,
   opaque = false,
   transparency = 26.5,
   avoidKeyboard = false,
@@ -26,6 +27,7 @@ export function GlassDialog({
   children: ReactNode;
   onClose: () => void;
   visible?: boolean;
+  bottom?: boolean;
   opaque?: boolean;
   transparency?: number;
   avoidKeyboard?: boolean;
@@ -45,7 +47,7 @@ export function GlassDialog({
       <SafeAreaView style={[s.safeArea, { backgroundColor: dialogScrim }]}>
         <Overlay
           testID="glass-dialog-overlay"
-          style={[s.overlay, overlay]}
+          style={[s.overlay, overlay, bottom && { justifyContent: 'flex-end' }]}
           {...(avoidKeyboard
             ? {
                 behavior:
