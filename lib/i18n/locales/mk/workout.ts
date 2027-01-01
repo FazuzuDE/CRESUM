@@ -321,6 +321,17 @@ export default {
   'workout.restBySetType': 'Одмор според видот на серијата',
   'workout.warmupRest': 'Одмор по загревање (секунди)',
   'workout.workingRest': 'Одмор по работна серија (секунди)',
+  'workout.dropHint':
+    'Намалувајте ја тежината без одмор. Сите чекори се една серија.',
+  'workout.plannedDropHint':
+    'Задајте тежина и повторувања за секој чекор. Откажувањето означете го при вежбање.',
+  'workout.protectedHint':
+    'Завршените, опаѓачките и сериите до отказ не се менуваат.',
+  'plates.pairHint':
+    'Допрете за да изберете или отстраните тежина. Држете за да го смените бројот на парови.',
+  'workout.dropName': 'Опаѓачка серија',
+  'workout.quickInput': 'Брз внес',
+  'workout.remainingCopy': 'Примени на преостанатите',
   'workout.superName': 'Суперсерија',
   'workout.triName': 'Трисерија',
   'workout.gigaName': 'Гигасерија',

@@ -322,6 +322,17 @@ export default {
   'workout.restBySetType': 'Atsedena serie motaren arabera',
   'workout.warmupRest': 'Beroketaren ondorengo atsedena (segundoak)',
   'workout.workingRest': 'Laneko seriearen ondorengo atsedena (segundoak)',
+  'workout.dropHint':
+    'Jaitsi pisua atsedenik hartu gabe. Urrats guztiak serie bakarra dira.',
+  'workout.plannedDropHint':
+    'Zehaztu urrats bakoitzeko pisua eta errepikapenak. Markatu muskulu-nekea entrenamenduan.',
+  'workout.protectedHint':
+    'Amaitutako serieak, beheranzkoak eta akidurarainokoak ez dira aldatuko.',
+  'plates.pairHint':
+    'Sakatu pisua hautatu edo kentzeko. Luze sakatu pare kopurua aldatzeko.',
+  'workout.dropName': 'Beheranzko seriea',
+  'workout.quickInput': 'Sarrera azkarra',
+  'workout.remainingCopy': 'Aplikatu gainerakoei',
   'workout.superName': 'Superseriea',
   'workout.triName': 'Hiruko seriea',
   'workout.gigaName': 'Serie erraldoia',

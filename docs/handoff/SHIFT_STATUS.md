@@ -4,9 +4,17 @@
 
 Agent B, work/issue-732 from 37373fc6541c65028b4769f0128cf2b22f68de83.
 [Issue #732](https://github.com/FazuzuDE/CRESUM/issues/732) tracks
-[Start 03](VISUAL_GALLERY.md#start-03) and its open acceptance checks. Reconcile
-shared Workout, localization and docs after #731. Keep parallel CI. Raw audit
+[Start 03](VISUAL_GALLERY.md#start-03) and its open acceptance checks. Reconciled
+Workout, localization and docs with #731 (develop 4a66816b). Keep parallel CI. Raw audit
 08–10 and 71–72 do not change the 51-ID register or its counts.
+
+## 2027-01-01 — Raw V11 set actions (#730)
+
+Agent A · [#730](https://github.com/FazuzuDE/CRESUM/issues/730) · work/issue-730.
+Base 37373fc6541c65028b4769f0128cf2b22f68de83 (#729, 13/13).
+[PR #731](https://github.com/FazuzuDE/CRESUM/pull/731) · 0.7.31.
+Use the Issue for the exact SHA, timing comparison, checks and device status.
+The [audit](RAW_FEATURE_AUDIT_RU.md) retains the original statuses.
 
 ## 2027-01-01 — Shared handoff (#728)
 

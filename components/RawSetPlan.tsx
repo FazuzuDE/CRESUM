@@ -484,7 +484,11 @@ export function RawSetPlan({
                   locale,
                   warm ? ++warmCount : ++workCount,
                 ),
-                kind = warm ? t('setPlan.warm') : t('setPlan.work');
+                kind = warm
+                  ? t('setPlan.warm')
+                  : set.dropSegments
+                    ? t('workout.dropName')
+                    : t('setPlan.work');
               const weight = entry(set.weight) || '—';
               const reps = [
                 set.reps,

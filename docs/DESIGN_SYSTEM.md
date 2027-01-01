@@ -11,6 +11,19 @@ a prepared workout. The weekly preview has selectable days, expandable session
 rows and a confirmation footer. Read-only week dates represent stored slots.
 See [nine comparison states](handoff/VISUAL_GALLERY.md#start-03).
 
+## 2027-01-01 — Raw V11 set actions (#730)
+
+Use the [Sets 01 replay](handoff/VISUAL_GALLERY.md#sets-730).
+Keep direct drop and failure controls with the active load cards, the
+quick-input shortcut at the set list and the calculator by barbell settings.
+Use a linked vertical rail for stages, explicit kg/lb and repetitions,
+a volume preview and paired actions. Keep the final failure marker with
+the chain on reopening. Preserve the existing equipment, plan and rest tools.
+Keep the expanded editor within the selected row and the standard paired
+buttons. Use the approved lime on the failure switch. Show available plates
+as selectable denominations with a multiplier for multiple pairs. Holding
+a denomination opens the numeric editor with minus, plus and direct input.
+
 ## 2027-01-01 — Supersets (#718)
 
 Use one frame around linked rows with a continuous vertical rail and

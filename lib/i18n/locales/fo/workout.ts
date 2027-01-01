@@ -317,6 +317,17 @@ export default {
   'workout.restBySetType': 'Hvíld eftir slagi av setti',
   'workout.warmupRest': 'Hvíld eftir upphiting (sekund)',
   'workout.workingRest': 'Hvíld eftir arbeiðssett (sekund)',
+  'workout.dropHint':
+    'Minka vektina uttan hvíld. Øll stigini telja sum eitt sett.',
+  'workout.plannedDropHint':
+    'Áset vekt og endurtøkur fyri hvørt stig. Merk møði undir venjingini.',
+  'workout.protectedHint':
+    'Liðug sett, fallsett og sett til møði verða ikki broytt.',
+  'plates.pairHint':
+    'Trýst á vektina fyri at velja ella taka burtur. Halt inni fyri at broyta talið á pørum.',
+  'workout.dropName': 'Minkandi sett',
+  'workout.quickInput': 'Skjót skráseting',
+  'workout.remainingCopy': 'Nýt á eftirverandi sett',
   'workout.superName': 'Supersett',
   'workout.triName': 'Trísett',
   'workout.gigaName': 'Risasett',

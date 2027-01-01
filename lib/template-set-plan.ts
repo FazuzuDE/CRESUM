@@ -44,7 +44,10 @@ export function readTemplatePlan(
     ...(working === undefined ? {} : { restSeconds: working }),
     sets: exercise.sets.length,
     plannedSets: exercise.sets.map(
-      ({ id, type, weight, reps, otherSideReps }) => ({
+      ({ id, type, weight, reps, otherSideReps, dropSegments }) => ({
+        ...(dropSegments
+          ? { dropSegments: dropSegments.map((d) => ({ ...d })) }
+          : {}),
         id,
         type: type ?? 'working',
         ...(weight ? { weight } : {}),

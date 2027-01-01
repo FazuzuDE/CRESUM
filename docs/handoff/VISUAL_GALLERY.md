@@ -20,6 +20,31 @@ Use a fresh profile without an assignment for the empty state.
 Record the exact candidate SHA and observed differences in the Issue/PR.
 Web pixel comparison and physical iOS/Android acceptance remain pending.
 
+## Sets (#730)
+
+Approved CRESUM Sets 01, Russian Raw dark. Replay at 398 × 918,
+374 × 700 and 320 × 640. Use a synthetic barbell bench press and four
+working sets with the first completed.
+
+1. Choose set 2 at 80 kg × 8. Open Drop set. Add 65 × 6 and 50 × 5.
+   Check 1,280 kg volume and last-stage failure. Cancel must discard.
+2. Save values. Verify no timer until logging. Log once and reopen.
+   Count one completed parent, both stages and one failure flag.
+3. In a saved template edit a working row. Save planned drops, reopen,
+   then start. No prelogged failure, completion or rest.
+4. On clean rows preview 80 кг 10 8 6, test invalid input, then confirm.
+   Copy to a subset. Verify only selected incomplete rows change.
+5. Check calculator target, bar, inventory, nearest load, cancel and apply.
+   Tap a denomination off and back on. Hold 20 kg, change two pairs to
+   three, cancel and confirm the draft still has two. Repeat and save.
+   Check the multiplier, calculator result and reopening. Test plus,
+   minus and keyboard at 320 px. Repeat with lb on both platforms.
+
+Approved adaptation in [PR #731](https://github.com/FazuzuDE/CRESUM/pull/731):
+inline active row, bar preview, shared button colors, lime failure switch,
+explanatory text and plate chips with editable quantities. See
+[#730](https://github.com/FazuzuDE/CRESUM/issues/730) for exact evidence.
+
 ## Supersets (#718)
 
 Approved reference: CRESUM Supersets 03, with the final Гигасет label and

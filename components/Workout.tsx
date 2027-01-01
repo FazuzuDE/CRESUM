@@ -350,6 +350,7 @@ export function Workout({
   const [inputError, setInputError] = useState<unknown>(null);
   const [repeatProposal, setRepeatProposal] = useState<SetRepeatProposal>();
   const [editing, setEditing] = useState<{
+    tool?: import('./DropSetEditor').SetTool;
     field?: 'weight' | 'reps';
     sessionId: string;
     exerciseId: string;
@@ -578,12 +579,7 @@ export function Workout({
     exercise.libraryId !== 'bodyweight-step-up' &&
     (findExercise(exercise.libraryId)?.measurement ?? 'repetitions') ===
       'repetitions' &&
-    !exercise.sets.some(
-      (row) =>
-        row.otherSideReps !== undefined ||
-        row.dropSegments ||
-        row.performedToFailure,
-    );
+    !exercise.sets.some((row) => row.otherSideReps !== undefined);
   const chosen = gym
     ? exercise.sets.findIndex(
         (row) => row.id === selectedGymSet && !isSetComplete(row),
@@ -1177,6 +1173,7 @@ export function Workout({
     entryOpen && editing && editedSet && editedExercise ? (
       <SetEntrySheet
         initialField={editing.field}
+        initialTool={editing.tool}
         planHost={inPlan ? entryBack : undefined}
         planWarmNumber={
           editedExercise.sets
@@ -1252,11 +1249,21 @@ export function Workout({
           inPlan
             ? []
             : editedExercise.sets.flatMap((set, index) =>
-                isSetComplete(set) || set.dropSegments || set.performedToFailure
+                isSetComplete(set) ||
+                set.dropSegments ||
+                set.performedToFailure ||
+                (!!editing.tool &&
+                  (index < editedIndex ||
+                    set.type === 'warmup' ||
+                    set.loadSetup?.kind === 'split'))
                   ? []
                   : [
                       {
                         id: set.id,
+                        previous:
+                          set.weight && set.reps
+                            ? repeatSummary(set)
+                            : undefined,
                         index: setNumberInGroup(
                           session,
                           session.exercises.indexOf(editedExercise),
@@ -1298,7 +1305,7 @@ export function Workout({
         onCancel={() => setEditing(null)}
         onSave={(values, type, extensions) => {
           if (busy || pendingSet) return;
-          if (inPlan || editing.field) {
+          if (inPlan || editing.field || editing.tool || (gym && extensions)) {
             update((current) =>
               saveSetEntry(
                 current,
@@ -2572,8 +2579,9 @@ export function Workout({
                 if (!busy && !pendingSet && isSetComplete(exercise.sets[row]))
                   toggle(row);
               }}
-              edit={(field) =>
+              edit={(field, tool) =>
                 setEditing({
+                  tool,
                   field,
                   sessionId: session.id,
                   exerciseId: exercise.id,

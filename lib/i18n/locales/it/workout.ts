@@ -328,6 +328,17 @@ export default {
   'workout.restBySetType': 'Recupero per tipo di serie',
   'workout.warmupRest': 'Recupero dopo il riscaldamento (s)',
   'workout.workingRest': 'Recupero dopo una serie di lavoro (s)',
+  'workout.dropHint':
+    'Riduci il peso senza pause. Tutte le fasi contano come una serie.',
+  'workout.plannedDropHint':
+    'Imposta peso e ripetizioni per ogni fase. Segna il cedimento durante l’allenamento.',
+  'workout.protectedHint':
+    'Le serie completate, a scalare e a cedimento non cambiano.',
+  'plates.pairHint':
+    'Tocca un peso per selezionarlo o rimuoverlo. Tieni premuto per cambiare il numero di coppie.',
+  'workout.dropName': 'Serie a scalare',
+  'workout.quickInput': 'Inserimento rapido',
+  'workout.remainingCopy': 'Applica alle serie rimanenti',
   'workout.superName': 'Superserie',
   'workout.triName': 'Triserie',
   'workout.gigaName': 'Gigaserie',

@@ -325,6 +325,17 @@ export default {
   'workout.restBySetType': 'Počitek glede na vrsto serije',
   'workout.warmupRest': 'Počitek po ogrevalni seriji (v sekundah)',
   'workout.workingRest': 'Počitek po delovni seriji (v sekundah)',
+  'workout.dropHint':
+    'Znižuj težo brez počitka. Vsi koraki štejejo kot ena serija.',
+  'workout.plannedDropHint':
+    'Določi težo in ponovitve za vsak korak. Odpoved označi med vadbo.',
+  'workout.protectedHint':
+    'Končane serije, padajoče serije in serije do odpovedi se ne spremenijo.',
+  'plates.pairHint':
+    'Tapni za izbiro ali odstranitev teže. Pridrži za spremembo števila parov.',
+  'workout.dropName': 'Padajoča serija',
+  'workout.quickInput': 'Hitri vnos',
+  'workout.remainingCopy': 'Uporabi za preostale',
   'workout.superName': 'Superserija',
   'workout.triName': 'Trojna serija',
   'workout.gigaName': 'Gigaserija',

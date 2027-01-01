@@ -319,6 +319,17 @@ export default {
   'workout.restBySetType': 'Rustyd volgens tipe stel',
   'workout.warmupRest': 'Rus ná opwarming (sekondes)',
   'workout.workingRest': 'Rus ná werkstel (sekondes)',
+  'workout.dropHint':
+    'Verlaag die gewig sonder rus. Al die stappe tel as een stel.',
+  'workout.plannedDropHint':
+    'Beplan gewig en herhalings per stap. Merk spieruitputting tydens die oefensessie.',
+  'workout.protectedHint':
+    'Voltooide stelle, afbou-stelle en stelle tot uitputting bly onveranderd.',
+  'plates.pairHint':
+    'Tik om ’n gewig te kies of te verwyder. Hou in om die aantal pare te verander.',
+  'workout.dropName': 'Afbou-stel',
+  'workout.quickInput': 'Vinnige invoer',
+  'workout.remainingCopy': 'Pas op die res toe',
   'workout.superName': 'Superstel',
   'workout.triName': 'Driestel',
   'workout.gigaName': 'Gigastel',

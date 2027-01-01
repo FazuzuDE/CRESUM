@@ -312,6 +312,15 @@ export default {
   'workout.restBySetType': 'Nghỉ theo loại hiệp',
   'workout.warmupRest': 'Nghỉ sau hiệp khởi động (giây)',
   'workout.workingRest': 'Nghỉ sau hiệp chính (giây)',
+  'workout.dropHint': 'Giảm tạ không nghỉ. Tất cả các bước tính là một hiệp.',
+  'workout.plannedDropHint':
+    'Đặt mức tạ và số lần lặp cho từng bước. Đánh dấu khi kiệt sức trong lúc tập.',
+  'workout.protectedHint':
+    'Hiệp đã xong, hiệp giảm tạ và hiệp đến khi kiệt sức sẽ không đổi.',
+  'plates.pairHint': 'Chạm để chọn hoặc bỏ mức tạ. Nhấn giữ để đổi số cặp.',
+  'workout.dropName': 'Hiệp giảm tạ',
+  'workout.quickInput': 'Nhập nhanh',
+  'workout.remainingCopy': 'Áp dụng cho các hiệp còn lại',
   'workout.superName': 'Hiệp kép',
   'workout.triName': 'Hiệp ba',
   'workout.gigaName': 'Hiệp lớn',

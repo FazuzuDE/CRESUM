@@ -13,6 +13,7 @@ import {
   validPlannedSets,
   validPlannedTarget,
   validPlannedExerciseShape,
+  dropsMatchExercise,
 } from './planned-exercise';
 
 export type TemplateDraft = Pick<
@@ -117,6 +118,10 @@ export const validateTemplateDraft = (
     for (const item of draft.plannedExercises) {
       if (
         !validPlannedExerciseShape({ ...item, weight: undefined }) ||
+        !dropsMatchExercise(
+          item,
+          findExercise(normalizeExerciseId(item.exerciseId)),
+        ) ||
         !validPlannedSets(item.sets) ||
         (item.target !== undefined && !validPlannedTarget(item.target))
       )

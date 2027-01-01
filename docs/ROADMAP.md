@@ -9,6 +9,12 @@ existing program catalog, assignment transaction and workout store. Compare
 interaction and timing checks remain open. No new or completed competitive
 checklist ID is claimed for this Raw V11 work.
 
+## 2027-01-01 — Raw V11 set actions (#730)
+
+Recheck audit rows 27–29, 35–36 and 59 with the real-device replay
+in the [gallery](handoff/VISUAL_GALLERY.md#sets-730). Keep the C18-02
+measurement and device gates open. See [#730](https://github.com/FazuzuDE/CRESUM/issues/730).
+
 ## 2027-01-01 — Approved analytics and gym refinements
 
 Extend existing workstreams, without new checklist IDs or a change to the

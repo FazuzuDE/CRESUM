@@ -311,6 +311,16 @@ export default {
   'workout.restBySetType': 'セットの種類別の休憩',
   'workout.warmupRest': 'ウォームアップ後の休憩（秒）',
   'workout.workingRest': 'メインセット後の休憩（秒）',
+  'workout.dropHint': '休まずに重量を下げます。全段階で1セットです。',
+  'workout.plannedDropHint':
+    '各段階の重量と回数を設定します。限界まで行ったかはトレーニング中に記録します。',
+  'workout.protectedHint':
+    '完了済みのセット、ドロップセット、限界まで行ったセットは変更されません。',
+  'plates.pairHint':
+    'タップで重量を選択または解除し、長押しでペア数を変更します。',
+  'workout.dropName': 'ドロップセット',
+  'workout.quickInput': 'クイック入力',
+  'workout.remainingCopy': '残りのセットに適用',
   'workout.superName': 'スーパーセット',
   'workout.triName': 'トライセット',
   'workout.gigaName': 'ギガセット',

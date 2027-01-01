@@ -328,6 +328,17 @@ export default {
   'workout.restBySetType': 'Descans per tipus de sèrie',
   'workout.warmupRest': 'Descans després de l’escalfament (segons)',
   'workout.workingRest': 'Descans després d’una sèrie de treball (segons)',
+  'workout.dropHint':
+    'Redueix el pes sense descansar. Totes les etapes compten com una sèrie.',
+  'workout.plannedDropHint':
+    'Planifica el pes i les repeticions de cada etapa. Marca la fallada durant l’entrenament.',
+  'workout.protectedHint':
+    'Les sèries completades, descendents i fins a la fallada no canviaran.',
+  'plates.pairHint':
+    'Toca un pes per seleccionar-lo o treure’l. Mantén-lo premut per canviar el nombre de parelles.',
+  'workout.dropName': 'Sèrie descendent',
+  'workout.quickInput': 'Entrada ràpida',
+  'workout.remainingCopy': 'Aplica a la resta',
   'workout.superName': 'Supersèrie',
   'workout.triName': 'Trisèrie',
   'workout.gigaName': 'Gigasèrie',

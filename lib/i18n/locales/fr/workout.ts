@@ -329,6 +329,17 @@ export default {
   'workout.restBySetType': 'Repos par type de série',
   'workout.warmupRest': 'Repos après l’échauffement (s)',
   'workout.workingRest': 'Repos après une série de travail (s)',
+  'workout.dropHint':
+    'Réduisez la charge sans pause. Toutes les étapes comptent pour une série.',
+  'workout.plannedDropHint':
+    'Définissez la charge et les répétitions par étape. Indiquez l’échec pendant l’entraînement.',
+  'workout.protectedHint':
+    'Les séries terminées, dégressives et à l’échec restent inchangées.',
+  'plates.pairHint':
+    'Touchez un poids pour le sélectionner ou le retirer. Maintenez pour modifier le nombre de paires.',
+  'workout.dropName': 'Série dégressive',
+  'workout.quickInput': 'Saisie rapide',
+  'workout.remainingCopy': 'Appliquer aux séries restantes',
   'workout.superName': 'Supersérie',
   'workout.triName': 'Trisérie',
   'workout.gigaName': 'Gigasérie',

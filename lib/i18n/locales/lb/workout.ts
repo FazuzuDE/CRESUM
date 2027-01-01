@@ -330,6 +330,17 @@ export default {
   'workout.restBySetType': 'Paus no Zort vu Saz',
   'workout.warmupRest': 'Paus nom Opwiermen (Sekonnen)',
   'workout.workingRest': 'Paus nom Aarbechtssaz (Sekonnen)',
+  'workout.dropHint':
+    'Reduzéier d’Gewiicht ouni Paus. All Stufe zielen als ee Saz.',
+  'workout.plannedDropHint':
+    'Plang Gewiicht a Widderhuelunge pro Stuf. Markéier Muskelversoen am Training.',
+  'workout.protectedHint':
+    'Fäerdeg Sätz, Dropsätz a Sätz bis zum Muskelversoe bleiwen onverännert.',
+  'plates.pairHint':
+    'Tipp op e Gewiicht fir et ze wielen oder ewechzehuelen. Hal gedréckt fir d’Zuel vun de Puer ze änneren.',
+  'workout.dropName': 'Ofhuelende Saz',
+  'workout.quickInput': 'Séier aginn',
+  'workout.remainingCopy': 'Op déi aner Sätz uwenden',
   'workout.superName': 'Supersaz',
   'workout.triName': 'Dräifachsaz',
   'workout.gigaName': 'Gigasaz',

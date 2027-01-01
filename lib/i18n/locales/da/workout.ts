@@ -319,6 +319,16 @@ export default {
   'workout.restBySetType': 'Pause efter sættype',
   'workout.warmupRest': 'Pause efter opvarmning (sek.)',
   'workout.workingRest': 'Pause efter arbejdssæt (sek.)',
+  'workout.dropHint': 'Sænk vægten uden pause. Alle trin tæller som ét sæt.',
+  'workout.plannedDropHint':
+    'Planlæg vægt og gentagelser for hvert trin. Markér udmattelse under træningen.',
+  'workout.protectedHint':
+    'Afsluttede sæt, dropsæt og sæt til udmattelse ændres ikke.',
+  'plates.pairHint':
+    'Tryk på en vægt for at vælge den til eller fra. Hold inde for at ændre antal par.',
+  'workout.dropName': 'Dropsæt',
+  'workout.quickInput': 'Hurtig indtastning',
+  'workout.remainingCopy': 'Anvend på resterende sæt',
   'workout.superName': 'Supersæt',
   'workout.triName': 'Trisæt',
   'workout.gigaName': 'Gigasæt',

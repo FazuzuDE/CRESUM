@@ -315,6 +315,17 @@ export default {
   'workout.restBySetType': 'استراحت بر اساس نوع ست',
   'workout.warmupRest': 'استراحت پس از ست گرم‌کردن (ثانیه)',
   'workout.workingRest': 'استراحت پس از ست اصلی (ثانیه)',
+  'workout.dropHint':
+    'وزن را بدون وقفه کم کنید. همه مرحله‌ها یک ست حساب می‌شوند.',
+  'workout.plannedDropHint':
+    'وزن و تکرار هر مرحله را تعیین کنید. ناتوانی عضلات را هنگام تمرین نشانی کنید.',
+  'workout.protectedHint':
+    'ست‌های تکمیل‌شده، ست‌های کاهشی و ست‌ها تا ناتوانی تغییر نمی‌کنند.',
+  'plates.pairHint':
+    'برای انتخاب یا حذف وزن لمس کنید. برای تغییر شمار جفت‌ها فشار داده نگه دارید.',
+  'workout.dropName': 'ست کاهشی',
+  'workout.quickInput': 'درج سریع',
+  'workout.remainingCopy': 'تطبیق بر ست‌های باقی‌مانده',
   'workout.superName': 'سوپرست',
   'workout.triName': 'تری\u200cست',
   'workout.gigaName': 'گیگاست',

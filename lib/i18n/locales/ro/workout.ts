@@ -328,6 +328,17 @@ export default {
   'workout.restBySetType': 'Pauză în funcție de tipul seriei',
   'workout.warmupRest': 'Pauză după o serie de încălzire (secunde)',
   'workout.workingRest': 'Pauză după o serie de lucru (secunde)',
+  'workout.dropHint':
+    'Redu greutatea fără pauză. Toate etapele formează o singură serie.',
+  'workout.plannedDropHint':
+    'Stabilește greutatea și repetările pe etape. Marchează epuizarea în timpul antrenamentului.',
+  'workout.protectedHint':
+    'Seriile terminate, descrescătoare și până la epuizare rămân neschimbate.',
+  'plates.pairHint':
+    'Atinge pentru a selecta sau elimina greutatea. Ține apăsat pentru a schimba numărul de perechi.',
+  'workout.dropName': 'Serie descrescătoare',
+  'workout.quickInput': 'Introducere rapidă',
+  'workout.remainingCopy': 'Aplică la seriile rămase',
   'workout.superName': 'Superserie',
   'workout.triName': 'Triserie',
   'workout.gigaName': 'Gigaserie',

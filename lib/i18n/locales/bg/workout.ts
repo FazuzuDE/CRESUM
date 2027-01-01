@@ -319,6 +319,17 @@ export default {
   'workout.restBySetType': 'Почивка според вида серия',
   'workout.warmupRest': 'Почивка след загряваща серия (секунди)',
   'workout.workingRest': 'Почивка след работна серия (секунди)',
+  'workout.dropHint':
+    'Намалявайте тежестта без почивка. Всички стъпки се броят за една серия.',
+  'workout.plannedDropHint':
+    'Задайте тежест и повторения за всяка стъпка. Отбележете отказа по време на тренировката.',
+  'workout.protectedHint':
+    'Завършените, низходящите и сериите до отказ няма да се променят.',
+  'plates.pairHint':
+    'Докоснете тежестта за избор или премахване. Задръжте за промяна на броя двойки.',
+  'workout.dropName': 'Дроп серия',
+  'workout.quickInput': 'Бързо въвеждане',
+  'workout.remainingCopy': 'Приложи към останалите',
   'workout.superName': 'Суперсерия',
   'workout.triName': 'Трисерия',
   'workout.gigaName': 'Гигасерия',

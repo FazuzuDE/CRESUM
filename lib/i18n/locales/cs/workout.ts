@@ -323,6 +323,17 @@ export default {
   'workout.restBySetType': 'Pauza podle typu série',
   'workout.warmupRest': 'Pauza po zahřívací sérii (s)',
   'workout.workingRest': 'Pauza po pracovní sérii (s)',
+  'workout.dropHint':
+    'Snižuj zátěž bez odpočinku. Všechny kroky se počítají jako jedna série.',
+  'workout.plannedDropHint':
+    'Urči váhu a opakování pro každý krok. Selhání označ při tréninku.',
+  'workout.protectedHint':
+    'Dokončené série, shazované série a série do selhání se nezmění.',
+  'plates.pairHint':
+    'Klepnutím váhu vybereš nebo odebereš. Podržením změníš počet párů.',
+  'workout.dropName': 'Shazovaná série',
+  'workout.quickInput': 'Rychlé zadání',
+  'workout.remainingCopy': 'Použít na zbývající série',
   'workout.superName': 'Supersérie',
   'workout.triName': 'Trojsérie',
   'workout.gigaName': 'Gigasérie',
