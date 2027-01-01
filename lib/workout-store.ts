@@ -861,16 +861,15 @@ export class WorkoutStore {
   waitForPendingWrites(): Promise<void> {
     return this.repository.waitForWrites();
   }
-  private async saveCsvChange(next: WorkoutState, message: string) {
+  private async saveCsvChange(next: WorkoutState) {
     const saved = await this.repository.saveVerified(next);
     if (!saved.data) {
       // The write may have landed. Block edits and make Retry read the durable
       // state before any operation can persist the pre-transfer snapshot.
       this.csvReloadRequired = true;
       this.reportLoadFailure();
-      throw new AppError('workout_save_failed', message);
     }
-    this.publish({ data: saved.data, error: '' });
+    return saved;
   }
   async appendCsvHistory(entries: readonly CsvHistoryEntry[]) {
     const { data, ready, busy, error } = this.snapshot;
@@ -1046,7 +1045,7 @@ export class WorkoutStore {
           'backup_busy',
           'Workout history changed during import.',
         );
-      await this.saveCsvChange(
+      const saved = await this.saveCsvChange(
         withWorkoutSetSchema({
           ...data,
           history: [...data.history, ...added],
@@ -1056,8 +1055,13 @@ export class WorkoutStore {
             localHashes,
           },
         }),
-        'CSV history could not be verified after saving.',
       );
+      if (!saved.data)
+        throw new AppError(
+          'workout_save_failed',
+          'CSV history could not be verified after saving.',
+        );
+      this.publish({ data: saved.data, error: '' });
       return result;
     } finally {
       this.publish({ busy: false });
@@ -1164,10 +1168,13 @@ export class WorkoutStore {
     ++this.revision;
     this.publish({ busy: true });
     try {
-      await this.saveCsvChange(
-        next,
-        'CSV import undo could not be verified after saving.',
-      );
+      const saved = await this.saveCsvChange(next);
+      if (!saved.data)
+        throw new AppError(
+          'workout_save_failed',
+          'CSV import undo could not be verified after saving.',
+        );
+      this.publish({ data: saved.data, error: '' });
       return removedIds.size;
     } finally {
       this.publish({ busy: false });
