@@ -1,5 +1,12 @@
 # CRESUM — Development Roadmap
 
+## 2027-01-01 — P0 · Core action measurement (#719)
+
+Prepare comparable before/after receipts for the four C18-02 actions under
+[the measurement protocol](CORE_ACTION_REGRESSION.md). Collect actual
+matched timings and action counts before assessing the Raw changes; the
+comparator alone provides no performance or native acceptance evidence.
+
 ## 2026-12-30 — Approved refinements (approved 2026-12-31)
 
 Extend existing criteria, without adding checklist IDs or changing the

@@ -188,3 +188,6 @@ test('illustrative zero hashes are not valid capture provenance', (t) => {
   baseline.screens[0].referenceSha256 = '0'.repeat(64);
   assert.throws(compare, /Approved visual reference and hash/);
 });
+
+// Core action receipts are part of the existing visual QA check.
+require('./core-action-regression.test.cjs');
