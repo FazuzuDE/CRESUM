@@ -105,6 +105,14 @@ Report regressions in both elapsed time and action count, correct
 material regressions or obtain explicit acceptance; no numerical
 budget or physical performance claim without comparable evidence.
 
+The first measurement-tooling slice (#719) uses the existing visual QA
+check, not a new CI job. See [the capture protocol](CORE_ACTION_REGRESSION.md)
+for equivalent test states, repeated attempts, action receipts and
+comparison. Synthetic comparator tests do not supply timing evidence.
+The 30-pair Web investigation records 300/300 verified attempts and no
+repeatable slowdown; three conservative timing flags and native acceptance
+remain open.
+
 ## P1 — Programs, library and consistency
 
 ### C18-03 — Program pause, vacation and return

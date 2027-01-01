@@ -81,7 +81,7 @@ establish design fidelity. Web evidence cannot establish native iOS/Android
 appearance or physical gesture, audio or haptic behavior. Record any
 unperformed device acceptance separately and never silently accept a baseline.
 
-For interface changes affecting Core actions, include the comparable before/after time and action-count measurements defined in [C18-02](COMPETITIVE_ACCEPTANCE_DEC18.md#c18-02--measurable-usability-before-and-after-redesign): record a set, change weight, start rest and switch exercise. This complements, not replaces, visual and mandatory CI gates.
+For interface changes affecting Core actions, include the comparable before/after time and action-count measurements defined in [C18-02](COMPETITIVE_ACCEPTANCE_DEC18.md#c18-02--measurable-usability-before-and-after-redesign): record a set, change weight, start rest and switch exercise. This complements, not replaces, visual and mandatory CI gates. Use the [Core action receipt protocol](CORE_ACTION_REGRESSION.md) to compare matched measurements without interpreting mocked results as native performance.
 
 ## Capture matrix
 

@@ -25,6 +25,13 @@ of the newly specified Core action measurements, unilateral
 recommendations, full dumbbell semantic matrix or research-only
 AI proposal workflow.
 
+## P0 measurement checkpoint — 2027-01-01
+
+C18-02 [#719](CORE_ACTION_REGRESSION.md) prepares the measurement
+receipt protocol, comparator and 300/300 actual paired Web observations.
+No statistically reproducible slowdown was established; native acceptance
+and conservative timing review remain open. No additional acceptance ID.
+
 ## Delivery sequence
 
 C28-06 Grid merged in [#687](https://github.com/FazuzuDE/CRESUM/pull/687) at `883de5d1` (0.6.87). [Develop checks](https://github.com/FazuzuDE/CRESUM/actions/runs/52396132178) passed 13/13. Native acceptance remains open.
