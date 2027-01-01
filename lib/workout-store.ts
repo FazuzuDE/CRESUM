@@ -80,6 +80,7 @@ export class WorkoutStore {
   private recordSessionId?: string;
   private reportedSets = new Set<string>();
   private pendingSetData: WorkoutState | null = null;
+  private csvReloadRequired = false;
   private listeners = new Set<() => void>();
   private revision = 0;
   private finishValidationError = '';
@@ -127,19 +128,26 @@ export class WorkoutStore {
       personalRecord: null,
     });
     try {
-      const data = await this.repository.load();
+      const data = await this.repository.load({
+        requireExisting: this.csvReloadRequired,
+      });
+      this.csvReloadRequired = false;
       this.publish({ data, ready: true });
     } catch {
-      this.publish(
-        {
-          error:
-            'Could not load saved workouts. Your saved data has been kept. Retry to continue.',
-        },
-        'workout_load_failed',
-      );
+      this.reportLoadFailure();
     } finally {
       this.publish({ busy: false });
     }
+  }
+  private reportLoadFailure() {
+    this.publish(
+      {
+        ...(this.csvReloadRequired ? { ready: false } : {}),
+        error:
+          'Could not load saved workouts. Your saved data has been kept. Retry to continue.',
+      },
+      'workout_load_failed',
+    );
   }
   private persist(next: WorkoutState) {
     const data = withWorkoutSetSchema(next);
@@ -853,6 +861,17 @@ export class WorkoutStore {
   waitForPendingWrites(): Promise<void> {
     return this.repository.waitForWrites();
   }
+  private async saveCsvChange(next: WorkoutState, message: string) {
+    const saved = await this.repository.saveVerified(next);
+    if (!saved.data) {
+      // The write may have landed. Block edits and make Retry read the durable
+      // state before any operation can persist the pre-transfer snapshot.
+      this.csvReloadRequired = true;
+      this.reportLoadFailure();
+      throw new AppError('workout_save_failed', message);
+    }
+    this.publish({ data: saved.data, error: '' });
+  }
   async appendCsvHistory(entries: readonly CsvHistoryEntry[]) {
     const { data, ready, busy, error } = this.snapshot;
     if (!ready || busy || error || this.pendingSetData)
@@ -1027,7 +1046,7 @@ export class WorkoutStore {
           'backup_busy',
           'Workout history changed during import.',
         );
-      const saved = await this.repository.saveVerified(
+      await this.saveCsvChange(
         withWorkoutSetSchema({
           ...data,
           history: [...data.history, ...added],
@@ -1037,13 +1056,8 @@ export class WorkoutStore {
             localHashes,
           },
         }),
+        'CSV history could not be verified after saving.',
       );
-      if (!saved.data)
-        throw new AppError(
-          'workout_save_failed',
-          'CSV history could not be verified after saving.',
-        );
-      this.publish({ data: saved.data, error: '' });
       return result;
     } finally {
       this.publish({ busy: false });
@@ -1150,13 +1164,10 @@ export class WorkoutStore {
     ++this.revision;
     this.publish({ busy: true });
     try {
-      const saved = await this.repository.saveVerified(next);
-      if (!saved.data)
-        throw new AppError(
-          'workout_save_failed',
-          'CSV import undo could not be verified after saving.',
-        );
-      this.publish({ data: saved.data, error: '' });
+      await this.saveCsvChange(
+        next,
+        'CSV import undo could not be verified after saving.',
+      );
       return removedIds.size;
     } finally {
       this.publish({ busy: false });
@@ -1273,6 +1284,7 @@ export class WorkoutStore {
     }
   }
   resetAfterLocalDataRemoval() {
+    this.csvReloadRequired = false;
     ++this.revision;
     this.pendingSetData = null;
     this.finishValidationError = '';

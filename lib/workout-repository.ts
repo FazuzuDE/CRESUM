@@ -720,13 +720,16 @@ export class WorkoutRepository {
     private readonly onCommitted?: (active: WorkoutSession | null) => void,
   ) {}
 
-  async load(): Promise<WorkoutState> {
+  async load(options?: { requireExisting?: boolean }): Promise<WorkoutState> {
     const raw = await this.storage.getItem(STATE_KEY);
     if (raw !== null) {
       const state = normalize(parse(raw));
       this.onCommitted?.(state.activeWorkout);
       return state;
     }
+    // A verified-write retry already had a current document. A missing read
+    // must not initialize a new workout state over a possibly committed batch.
+    if (options?.requireExisting) return invalid();
     const [history, active, templates] = await Promise.all(
       LEGACY_KEYS.map((key) => this.storage.getItem(key)),
     );
