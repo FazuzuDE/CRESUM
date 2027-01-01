@@ -4885,9 +4885,9 @@
   },
   {
     "file": "components/PlateCalculator.tsx",
-    "line": 105,
+    "line": 273,
     "text": "`${formatEntryNumber(locale, load.totalWeight)} ${label}`",
-    "context": "TemplateExpression/JsxExpression/JsxElement/JsxFragment/ParenthesizedExpression",
+    "context": "TemplateExpression/JsxExpression/JsxElement/JsxElement/JsxFragment",
     "kind": "internal",
     "reason": "Plate calculation, numeric display or platform formatting expression."
   },
