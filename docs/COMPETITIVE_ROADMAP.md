@@ -780,6 +780,15 @@ history, templates, rest preferences and independent profile/language/cardio
 records. Concurrent/repeated Finish cannot duplicate the workout. These are
 synthetic repository tests, not evidence of an installed older signed binary.
 
+The [C28-01 upgrade tests](../lib/__tests__/upgrade-durability.test.ts)
+also use a frozen synthetic 0.7.21 superset. Check template and live member
+IDs, exact paired loads, the transition from member to round rest after
+a rejected write, and a single completion across cold reloads. Count the
+stored pair total once in volume. Keep the template group when the active
+session ends. Completed round history remains separate. An unknown schema,
+a missing member or an invalid pair display must leave the saved document
+untouched and allow retry when readable data becomes available.
+
 Installed-build acceptance is still pending. On each platform, write the
 same representative data in an earlier installable build, record the
 build and values, and install the candidate over it without clearing data.
