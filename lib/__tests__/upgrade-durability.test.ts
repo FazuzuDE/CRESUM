@@ -459,12 +459,7 @@ it('resumes a 0.7.21 superset, retries the round transition and counts paired lo
   expect(history[0].supersets).toBeUndefined();
   expect(history[0].exercises).toEqual(completed.exercises);
   expect(history[0].exercises[0].sets).toMatchObject(
-    pairedWorkout.exercises[0].sets.map(({ id, weight, reps, loadSetup }) => ({
-      id,
-      weight,
-      reps,
-      loadSetup,
-    })),
+    pairedWorkout.exercises[0].sets,
   );
   expect(volume(history[0])).toBe(40.5 * 8 + 39.5 * 6 + 35.25 * 10 + 30 * 9);
   expect(await final.finish()).toBeUndefined();
@@ -481,7 +476,9 @@ it.each(['unknown version', 'missing member', 'invalid pair display'])(
     if (problem === 'missing member')
       damaged.activeWorkout.supersets[0].exerciseIds[1] = 'missing';
     if (problem === 'invalid pair display')
-      damaged.activeWorkout.exercises[0].sets[0].loadSetup!.display = 'unknown';
+      Object.assign(damaged.activeWorkout.exercises[0].sets[0], {
+        loadSetup: { kind: 'pair', display: 'unknown' },
+      });
     const storage = storageWith({ [workoutKey]: damaged, fitflow_history: [] });
     const before = new Map(storage.values);
     const committed = jest.fn();
