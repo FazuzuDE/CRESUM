@@ -50,6 +50,13 @@ Extend [Cardio and endurance](COMPETITIVE_ROADMAP.md#p16-cardio-and-endurance). 
 
 Extend existing Calendar, reports and widgets with a reversible optional first-day-of-week preference, defaulting to the current locale convention until explicitly changed. Apply the same grouping and boundaries throughout affected views, including timezone and daylight-saving transitions, while retaining historical timestamps and workout identities. Persist and restore the preference via existing settings contracts. Test locale changes, switch and reversal, week/year rollover, daylight-saving boundaries, offline relaunch, history and widget/report alignment. No rewrite of stored workouts.
 
+Approved 2027-01-01: extend the existing Calendar and schedule projections with
+selected-month and selected-year workout counts. Distinguish completed History
+from planned schedule slots and never count the same completed session again as
+a pending plan. Reuse stable IDs and original date semantics; do not require
+manual counting. Test multiple workouts on one day, empty periods, year/month
+rollover, corrected/imported History and planned, missed and completed sessions.
+
 ## Delivery gate
 
 Keep the single numbered PR queue, exact mandatory parallel CI and all existing Core, device, visual and localization gates. Reuse existing workstreams; the eight checklist IDs are approved requirements, not completed features. No new paid service, store release or external deployment follows from this approval.
