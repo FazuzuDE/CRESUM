@@ -3,6 +3,7 @@ import { LocaleStore } from '../i18n/preference-store';
 import { OnboardingRepository } from '../onboarding-repository';
 import { resolveWeightUnit } from '../weight-units';
 import { remainingRestSeconds, toggleSet } from '../workout-engine';
+import { volume } from '../workout-metrics';
 import { WorkoutRepository } from '../workout-repository';
 import { WorkoutStore } from '../workout-store';
 
@@ -301,5 +302,199 @@ it.each([
     } finally {
       clock.mockRestore();
     }
+  },
+);
+
+// Frozen synthetic 0.7.21 storage. Template groups use catalog IDs, while
+// live groups and the rest owner refer to this session's exercise and set IDs.
+const pairedWorkout = {
+  id: 'grouped-session',
+  name: 'Push and pull',
+  templateId: 'grouped-plan',
+  startedAt: 10_000,
+  currentExerciseIndex: 1,
+  restDurationSeconds: 10,
+  baseRestSeconds: 60,
+  restEndsAt: 30_000,
+  restTrackingSetId: 'press-1',
+  supersets: [
+    {
+      exerciseIds: ['press', 'row'],
+      memberRestSeconds: 10,
+      roundRestSeconds: 75,
+    },
+  ],
+  exercises: [
+    {
+      id: 'press',
+      libraryId: 'dumbbell-bench-press',
+      name: 'Press',
+      muscle: 'Chest',
+      sets: [
+        {
+          id: 'press-1',
+          weight: '40.5',
+          reps: '8',
+          loadSetup: { kind: 'pair', display: 'each' },
+          completedAt: 20_000,
+          plannedRestAfterSeconds: 10,
+        },
+        {
+          id: 'press-2',
+          weight: '39.5',
+          reps: '6',
+          loadSetup: { kind: 'pair', display: 'total' },
+          entered: true,
+        },
+      ],
+    },
+    {
+      id: 'row',
+      libraryId: 'seated-cable-row',
+      name: 'Row',
+      muscle: 'Back',
+      sets: [
+        { id: 'row-1', weight: '35.25', reps: '10', entered: true },
+        { id: 'row-2', weight: '30', reps: '9', entered: true },
+      ],
+    },
+  ],
+};
+const groupedState = {
+  schemaVersion: 1,
+  activeWorkout: pairedWorkout,
+  history: savedState.history,
+  templates: [
+    {
+      id: 'grouped-plan',
+      name: 'Push and pull',
+      exerciseIds: ['dumbbell-bench-press', 'seated-cable-row'],
+      supersets: [
+        {
+          exerciseIds: ['dumbbell-bench-press', 'seated-cable-row'],
+          memberRestSeconds: 10,
+          roundRestSeconds: 75,
+        },
+      ],
+    },
+  ],
+};
+
+it('resumes a 0.7.21 superset, retries the round transition and counts paired loads once after relaunch', async () => {
+  const storage = storageWith({ [workoutKey]: groupedState });
+  const cold = async () => {
+    const store = new WorkoutStore(new WorkoutRepository(storage));
+    await store.load();
+    expect(store.getSnapshot().ready).toBe(true);
+    return store;
+  };
+  const initial = new Map(storage.values);
+  const store = await cold();
+  expect(store.getSnapshot().data).toEqual(groupedState);
+  expect(storage.setItem).not.toHaveBeenCalled();
+  const active = store.getSnapshot().data.activeWorkout!;
+  expect(remainingRestSeconds(active, 24_000)).toBe(6);
+  expect(volume(active)).toBe(324);
+
+  // The rejected round transition must not advance the durable cursor.
+  storage.setItem.mockRejectedValueOnce(new Error('Storage full'));
+  const marker = { exerciseId: 'row', id: 'row-1', index: 1 };
+  expect(
+    await store.recordSet((s) => toggleSet(s, 1, 0, 40_000).session, marker),
+  ).toBe(false);
+  expect(storage.values).toEqual(initial);
+  expect(store.getSnapshot().pendingSet).toEqual(marker);
+  expect((await cold()).getSnapshot().data).toEqual(groupedState);
+  await store.retry();
+  expect(store.getSnapshot().pendingSet).toBeNull();
+
+  const round = await cold();
+  const resumed = round.getSnapshot().data.activeWorkout!;
+  expect(resumed).toMatchObject({
+    id: pairedWorkout.id,
+    currentExerciseIndex: 0,
+    supersets: pairedWorkout.supersets,
+    restTrackingSetId: 'row-1',
+    restEndsAt: 115_000,
+    restDurationSeconds: 75,
+  });
+  expect(resumed.exercises[0]).toEqual(pairedWorkout.exercises[0]);
+  expect(resumed.exercises[1].sets[0].completedAt).toBe(40_000);
+  expect(remainingRestSeconds(resumed, 116_000)).toBe(0);
+  expect(
+    await round.recordSet((s) => toggleSet(s, 0, 1, 120_000).session, {
+      exerciseId: 'press',
+      id: 'press-2',
+      index: 2,
+    }),
+  ).toBe(true);
+  const last = await cold();
+  expect(last.getSnapshot().data.activeWorkout).toMatchObject({
+    currentExerciseIndex: 1,
+    restTrackingSetId: 'press-2',
+    restEndsAt: 130_000,
+  });
+  expect(
+    await last.recordSet((s) => toggleSet(s, 1, 1, 140_000).session, {
+      exerciseId: 'row',
+      id: 'row-2',
+      index: 2,
+    }),
+  ).toBe(true);
+  const completed = last.getSnapshot().data.activeWorkout!;
+  expect(completed.restEndsAt).toBeUndefined();
+  expect(
+    completed.exercises.map((e) => e.sets.map((s) => s.completedAt)),
+  ).toEqual([
+    [20_000, 120_000],
+    [40_000, 140_000],
+  ]);
+  expect(await last.finish()).toBeDefined();
+  const final = await cold();
+  const { activeWorkout, history, templates } = final.getSnapshot().data;
+  expect(activeWorkout).toBeNull();
+  expect(templates).toEqual(groupedState.templates);
+  expect(history.slice(1)).toEqual(groupedState.history);
+  expect(history[0].id).toBe(pairedWorkout.id);
+  expect(history[0].supersets).toBeUndefined();
+  expect(history[0].exercises).toEqual(completed.exercises);
+  expect(history[0].exercises[0].sets).toMatchObject(
+    pairedWorkout.exercises[0].sets,
+  );
+  expect(volume(history[0])).toBe(40.5 * 8 + 39.5 * 6 + 35.25 * 10 + 30 * 9);
+  expect(await final.finish()).toBeUndefined();
+  expect((await cold()).getSnapshot().data.history).toEqual(history);
+});
+
+it.each(['unknown version', 'missing member', 'invalid pair display'])(
+  'preserves a grouped document on startup with %s and retries after recovery',
+  async (problem) => {
+    const damaged = JSON.parse(
+      JSON.stringify(groupedState),
+    ) as typeof groupedState;
+    if (problem === 'unknown version') damaged.schemaVersion = 999;
+    if (problem === 'missing member')
+      damaged.activeWorkout.supersets[0].exerciseIds[1] = 'missing';
+    if (problem === 'invalid pair display')
+      Object.assign(damaged.activeWorkout.exercises[0].sets[0], {
+        loadSetup: { kind: 'pair', display: 'unknown' },
+      });
+    const storage = storageWith({ [workoutKey]: damaged, fitflow_history: [] });
+    const before = new Map(storage.values);
+    const committed = jest.fn();
+    const store = new WorkoutStore(new WorkoutRepository(storage, committed));
+    await store.load();
+    expect(store.getSnapshot().ready).toBe(false);
+    expect(store.getSnapshot().error).toBeTruthy();
+    expect(committed).not.toHaveBeenCalled();
+    expect(storage.values).toEqual(before);
+
+    // Simulate the original readable document becoming available again.
+    storage.values.set(workoutKey, JSON.stringify(groupedState));
+    await store.retry();
+    expect(store.getSnapshot()).toMatchObject({ ready: true, error: '' });
+    expect(store.getSnapshot().data).toEqual(groupedState);
+    expect(committed).toHaveBeenCalledTimes(1);
+    expect(storage.setItem).not.toHaveBeenCalled();
   },
 );
