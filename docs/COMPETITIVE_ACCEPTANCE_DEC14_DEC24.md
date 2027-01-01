@@ -20,6 +20,20 @@ duplicate prevention and undo. Verify cancellation, mixed valid/invalid
 input, large files, locale/unit interpretation, interrupted transfer and
 successful/partial/failed outcomes.
 
+#### Interrupted CSV verification — #725
+
+If both verification reads fail after a CSV import or undo reaches storage,
+a later edit to an active workout can overwrite the committed history with
+the old snapshot. The regression tests reproduce both directions. Keep
+writes blocked while the result is uncertain. Retry must read and validate
+the existing workout document before editing resumes. An unavailable or
+missing document during that retry must not trigger first-run initialization.
+Preserve the active workout, unrelated history, the import receipt or undo
+markers, and duplicate protection. If the recovery read already confirms
+the intended bytes, accept the result without repeating the write. This
+uses the existing localized load-retry flow and workout document format.
+Device storage fault testing remains open.
+
 #### Transfer safety follow-up — 2026-12-27
 
 Mounted Profile → Backup/CSV regression probes reproduced a prior selection

@@ -1593,3 +1593,164 @@ it('Strong handles decimal pounds, unknown basis, zero plates, and remapping wit
   );
   expect(mapped.loadSamples.size).toBe(1);
 });
+
+it.each(['import', 'undo'])(
+  'protects a committed CSV %s from stale workout edits when verification reads fail',
+  async (operation) => {
+    const choices = new Map([
+      ['custom pull', 'seated-cable-row'],
+      ['ignore this', null],
+    ]);
+    const entries = await finalizeCsvHistory(
+      csvImportReview(previewWorkoutCsv(strong, []), [], choices, 'kg').entries,
+    );
+    const activeWorkout = startWorkout(
+      defaultTemplates[0],
+      exerciseLibrary,
+      1000,
+    );
+    const manual = {
+      ...entries[0].workout,
+      id: 'existing',
+      name: 'Manual workout',
+    };
+    let durable = JSON.stringify({
+      ...emptyWorkoutState(),
+      activeWorkout,
+      history: [manual],
+    });
+    let read: 'normal' | 'interrupted' | 'missing' = 'normal';
+    const storage = {
+      getItem: async () => {
+        if (read === 'interrupted') throw Error('Read interrupted');
+        if (read === 'missing') return null;
+        return durable;
+      },
+      setItem: jest.fn(async (_key: string, value: string) => {
+        durable = value;
+      }),
+    };
+    const store = new WorkoutStore(new WorkoutRepository(storage));
+    await store.load();
+    if (operation === 'undo') await store.appendCsvHistory(entries);
+    const batch = store.getSnapshot().data.csvImportBatch;
+    expect(Boolean(batch)).toBe(operation === 'undo');
+    read = 'interrupted';
+    await expect(
+      batch
+        ? store.undoCsvImport(batch.id, () => true)
+        : store.appendCsvHistory(entries),
+    ).rejects.toMatchObject({ code: 'workout_save_failed' });
+    expect(store.getSnapshot()).toMatchObject({ ready: false, busy: false });
+    await expect(store.appendCsvHistory(entries)).rejects.toMatchObject({
+      code: 'backup_busy',
+    });
+    const committed = durable;
+    const expectedIds = batch
+      ? ['existing']
+      : ['existing', entries[0].workout.id];
+    expect(
+      JSON.parse(committed).history.map((w: WorkoutSession) => w.id),
+    ).toEqual(expectedIds);
+    const edit = (w: WorkoutSession) => ({ ...w, name: 'Next edit' });
+    store.updateWorkout(edit);
+    await store.waitForPendingWrites();
+    expect(
+      JSON.parse(durable).history.map((w: WorkoutSession) => w.id),
+    ).toEqual(expectedIds);
+    expect(durable).toBe(committed);
+    await store.retry();
+    expect(store.getSnapshot().ready).toBe(false);
+    expect(durable).toBe(committed);
+    read = 'missing';
+    await store.retry();
+    expect(store.getSnapshot().ready).toBe(false);
+    expect(store.getErrorProblems()).toMatchObject([
+      { code: 'workout_load_failed' },
+    ]);
+    expect(durable).toBe(committed);
+    read = 'normal';
+    await store.retry();
+    expect(store.getSnapshot()).toMatchObject({
+      ready: true,
+      busy: false,
+      error: '',
+    });
+    expect(store.getSnapshot().data.history.map((w) => w.id)).toEqual(
+      expectedIds,
+    );
+    expect(store.getSnapshot().data.activeWorkout).toEqual(activeWorkout);
+    expect(durable).toBe(committed);
+    store.updateWorkout(edit);
+    await store.waitForPendingWrites();
+    const cold = new WorkoutStore(new WorkoutRepository(storage));
+    await cold.load();
+    expect(cold.getSnapshot().data.activeWorkout?.name).toBe('Next edit');
+    expect(cold.getSnapshot().data.history.map((w) => w.id)).toEqual(
+      expectedIds,
+    );
+    if (batch) {
+      expect(cold.getSnapshot().data.csvImportBatch).toBeUndefined();
+      expect(
+        cold.getSnapshot().data.csvUndoneWorkouts?.map((w) => w.id),
+      ).toEqual([entries[0].workout.id]);
+      await expect(
+        cold.undoCsvImport(batch.id, () => true),
+      ).rejects.toMatchObject({ code: 'backup_busy' });
+    } else {
+      expect(cold.getSnapshot().data.csvImportBatch?.workoutIds).toEqual([
+        entries[0].workout.id,
+      ]);
+      await expect(cold.appendCsvHistory(entries)).resolves.toEqual({
+        added: 0,
+        duplicates: 1,
+      });
+    }
+  },
+);
+
+it('accepts a verified recovery read after an interrupted CSV acknowledgement without replaying the write', async () => {
+  const entries = await finalizeCsvHistory(
+    csvImportReview(
+      previewWorkoutCsv(strong, []),
+      [],
+      new Map([
+        ['custom pull', 'seated-cable-row'],
+        ['ignore this', null],
+      ]),
+      'kg',
+    ).entries,
+  );
+  let durable = JSON.stringify(emptyWorkoutState());
+  const storage = {
+    getItem: jest.fn(async () => durable),
+    setItem: jest.fn(async (_key: string, value: string) => {
+      durable = value;
+    }),
+  };
+  const store = new WorkoutStore(new WorkoutRepository(storage));
+  await store.load();
+  storage.getItem.mockRejectedValueOnce(Error('First read interrupted'));
+  await expect(store.appendCsvHistory(entries)).resolves.toEqual({
+    added: 1,
+    duplicates: 0,
+  });
+  expect(store.getSnapshot()).toMatchObject({
+    ready: true,
+    busy: false,
+    error: '',
+  });
+  const batch = store.getSnapshot().data.csvImportBatch!;
+  storage.setItem.mockImplementationOnce(async (_key, value) => {
+    durable = value;
+    throw Error('Acknowledgement interrupted');
+  });
+  await expect(store.undoCsvImport(batch.id, () => true)).resolves.toBe(1);
+  expect(store.getSnapshot().data.history).toEqual([]);
+  expect(store.getSnapshot()).toMatchObject({
+    ready: true,
+    busy: false,
+    error: '',
+  });
+  expect(storage.setItem).toHaveBeenCalledTimes(2);
+});
