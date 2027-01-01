@@ -1,6 +1,6 @@
 {
   "name": "cresum",
-  "version": "0.7.20",
+  "version": "0.7.21",
   "private": true,
   "engines": {
     "node": ">=22.16.0 <23",

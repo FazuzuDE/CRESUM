@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "synthetic": true,
+  "commit": "46edcbaf2df6ed373aeaababce62a58550eac14a",
+  "context": {
+    "fixture": "p0-barbell-squat-shoulder-press-v1",
+    "platform": "web",
+    "device": "local executor headless Chromium",
+    "os": "linux 6.18.64",
+    "renderer": "Chromium 158.0.8127.0",
+    "theme": "raw dark",
+    "locale": "ru-RU",
+    "viewport": "398x918 DPR1",
+    "refreshRate": "headless; no physical refresh rate",
+    "inputMode": "mouse click / direct nudge",
+    "timerState": "per-case stopped or expired; configured 90 sec",
+    "automaticRest": "applicable",
+    "measurementMethod": "Node performance.now before first click through verified persisted state and visible result; fixed app clock; includes Playwright latency",
+    "fixtureDigest": "72dcc38784ea6e59ccda1966ac211f0c8a2d6fb3cfd127eaa530887445b4d7d8",
+    "captureNode": "v24.24.0",
+    "playwrightVersion": "1.62.1"
+  },
+  "cases": {
+    "record-working-set": {
+      "readyState": "Raw Gym, active p0-2 60 kg × 6, rest stopped",
+      "expectedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged",
+      "samples": [
+        {
+          "elapsedMs": 134,
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 143,
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 116,
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        }
+      ]
+    },
+    "change-weight": {
+      "readyState": "Raw Gym, active p0-2 60 kg × 6, step 2.5 kg, rest stopped",
+      "expectedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged",
+      "samples": [
+        {
+          "elapsedMs": 156,
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 105,
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 120,
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        }
+      ]
+    },
+    "start-rest-manual": {
+      "readyState": "Raw Focus, p0-1 recorded, rest deadline expired, 90 sec duration",
+      "expectedOutcome": "rest deadline now + 90 sec; no additional set completed",
+      "samples": [
+        {
+          "elapsedMs": 104,
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 89,
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 141,
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        }
+      ]
+    },
+    "switch-exercise": {
+      "readyState": "Raw Gym, current visual-qa-exercise, two exercises, rest stopped",
+      "expectedOutcome": "second exercise selected; p0-1 unchanged",
+      "samples": [
+        {
+          "elapsedMs": 304,
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 215,
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 256,
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        }
+      ]
+    },
+    "start-rest-automatic": {
+      "readyState": "Raw Gym, active p0-2 60 kg × 6, 90 sec rest configured",
+      "expectedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2",
+      "samples": [
+        {
+          "elapsedMs": 148,
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 132,
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 129,
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "tree": "6ad7557e637ed9e6bd6bf94bfe0c7c203bdbb021",
+    "exportSha256": "40684ea6f44991f02d876e274d11864e29f28a5a7235159bf717f6fff79eddf1",
+    "fixtureDigest": "72dcc38784ea6e59ccda1966ac211f0c8a2d6fb3cfd127eaa530887445b4d7d8"
+  }
+}

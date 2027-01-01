@@ -1,0 +1,1861 @@
+{
+  "schema": 1,
+  "synthetic": true,
+  "commit": "28d484e34bb92a9bc54c70e75f2c31f8a94e72f3",
+  "provenance": {
+    "tree": "fd772b7ec80d2fbcf8587714b40d23b71c9dc148",
+    "exportSha256": "6e947f1a61b22e1a47c2f5582e1e2d4351362acb62ff1c5634325333b8c2955b",
+    "fixtureDigest": "72dcc38784ea6e59ccda1966ac211f0c8a2d6fb3cfd127eaa530887445b4d7d8"
+  },
+  "context": {
+    "fixture": "p0-barbell-squat-shoulder-press-v1",
+    "fixtureDigest": "72dcc38784ea6e59ccda1966ac211f0c8a2d6fb3cfd127eaa530887445b4d7d8",
+    "schedule": "30 pairs per case; AB/BA alternating; fresh isolated page per attempt; preparation waves of six; other tabs frozen, timed actions strictly sequential",
+    "captureNode": "v24.24.0",
+    "playwrightVersion": "1.62.1",
+    "platform": "web",
+    "device": "local executor headless Chromium",
+    "os": "linux 6.18.64",
+    "renderer": "Chromium 158.0.8127.0",
+    "theme": "raw dark",
+    "locale": "ru-RU",
+    "viewport": "398x918 DPR1",
+    "refreshRate": "headless; no physical refresh rate",
+    "inputMode": "mouse click / direct nudge",
+    "timerState": "per-case stopped or expired; configured 90 sec",
+    "automaticRest": "applicable",
+    "measurementMethod": "Node performance.now before first click through verified persisted state and visible result; fixed app clock; includes Playwright latency"
+  },
+  "cases": {
+    "record-working-set": {
+      "readyState": "Raw Gym, active p0-2 60 kg × 6, rest stopped",
+      "expectedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged",
+      "samples": [
+        {
+          "elapsedMs": 168,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 24,
+            "lastClickToLastWriteMs": 24
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 117,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 19,
+            "lastClickToLastWriteMs": 19
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 104,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 17,
+            "lastClickToLastWriteMs": 17
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 95,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 23,
+            "lastClickToLastWriteMs": 23
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 105,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 22,
+            "lastClickToLastWriteMs": 22
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 93,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 19,
+            "lastClickToLastWriteMs": 19
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 135,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 24,
+            "lastClickToLastWriteMs": 24
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 109,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 21,
+            "lastClickToLastWriteMs": 21
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 124,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 18,
+            "lastClickToLastWriteMs": 18
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 114,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 25,
+            "lastClickToLastWriteMs": 25
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 101,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 19,
+            "lastClickToLastWriteMs": 19
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 156,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 41,
+            "lastClickToLastWriteMs": 41
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 145,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 30,
+            "lastClickToLastWriteMs": 30
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 113,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 141,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 19,
+            "lastClickToLastWriteMs": 19
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 115,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 18,
+            "lastClickToLastWriteMs": 18
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 233,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 24,
+            "lastClickToLastWriteMs": 24
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 127,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 26,
+            "lastClickToLastWriteMs": 26
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 110,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 109,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 25,
+            "lastClickToLastWriteMs": 25
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 435,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 16,
+            "lastClickToLastWriteMs": 16
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 129,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 22,
+            "lastClickToLastWriteMs": 22
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 119,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 18,
+            "lastClickToLastWriteMs": 18
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 113,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 22,
+            "lastClickToLastWriteMs": 22
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 134,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 33,
+            "lastClickToLastWriteMs": 33
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 99,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 17,
+            "lastClickToLastWriteMs": 17
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 125,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 25,
+            "lastClickToLastWriteMs": 25
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 87,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 92,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 16,
+            "lastClickToLastWriteMs": 16
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 111,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed once at 60 kg × 6; p0-1 unchanged"
+        }
+      ]
+    },
+    "change-weight": {
+      "readyState": "Raw Gym, active p0-2 60 kg × 6, step 2.5 kg, rest stopped",
+      "expectedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged",
+      "samples": [
+        {
+          "elapsedMs": 94,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 17,
+            "lastClickToLastWriteMs": 17
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 84,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 16,
+            "lastClickToLastWriteMs": 16
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 97,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 19,
+            "lastClickToLastWriteMs": 19
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 93,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 19,
+            "lastClickToLastWriteMs": 19
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 114,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 15,
+            "lastClickToLastWriteMs": 15
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 100,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 25,
+            "lastClickToLastWriteMs": 25
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 131,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 23,
+            "lastClickToLastWriteMs": 23
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 117,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 111,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 28,
+            "lastClickToLastWriteMs": 28
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 88,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 16,
+            "lastClickToLastWriteMs": 16
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 67,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 14,
+            "lastClickToLastWriteMs": 14
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 77,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 16,
+            "lastClickToLastWriteMs": 16
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 103,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 16,
+            "lastClickToLastWriteMs": 16
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 239,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 78,
+            "lastClickToLastWriteMs": 78
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 83,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 16,
+            "lastClickToLastWriteMs": 16
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 71,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 15,
+            "lastClickToLastWriteMs": 15
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 83,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 13,
+            "lastClickToLastWriteMs": 13
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 89,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 15,
+            "lastClickToLastWriteMs": 15
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 78,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 13,
+            "lastClickToLastWriteMs": 13
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 88,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 16,
+            "lastClickToLastWriteMs": 16
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 76,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 14,
+            "lastClickToLastWriteMs": 14
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 80,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 15,
+            "lastClickToLastWriteMs": 15
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 74,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 15,
+            "lastClickToLastWriteMs": 15
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 90,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 18,
+            "lastClickToLastWriteMs": 18
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 132,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 15,
+            "lastClickToLastWriteMs": 15
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 82,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 16,
+            "lastClickToLastWriteMs": 16
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 75,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 14,
+            "lastClickToLastWriteMs": 14
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 87,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 16,
+            "lastClickToLastWriteMs": 16
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 78,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 13,
+            "lastClickToLastWriteMs": 13
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 93,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Увеличить вес"],
+          "verified": true,
+          "observedOutcome": "p0-2 62.5 kg × 6, incomplete; p0-1 unchanged"
+        }
+      ]
+    },
+    "start-rest-manual": {
+      "readyState": "Raw Focus, p0-1 recorded, rest deadline expired, 90 sec duration",
+      "expectedOutcome": "rest deadline now + 90 sec; no additional set completed",
+      "samples": [
+        {
+          "elapsedMs": 66,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 12,
+            "lastClickToLastWriteMs": 12
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 81,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 13,
+            "lastClickToLastWriteMs": 13
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 68,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 10,
+            "lastClickToLastWriteMs": 10
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 70,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 13,
+            "lastClickToLastWriteMs": 13
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 68,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 12,
+            "lastClickToLastWriteMs": 12
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 74,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 13,
+            "lastClickToLastWriteMs": 13
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 75,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 11,
+            "lastClickToLastWriteMs": 11
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 69,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 12,
+            "lastClickToLastWriteMs": 12
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 75,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 11,
+            "lastClickToLastWriteMs": 11
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 65,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 11,
+            "lastClickToLastWriteMs": 11
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 67,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 11,
+            "lastClickToLastWriteMs": 11
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 72,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 15,
+            "lastClickToLastWriteMs": 15
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 89,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 72,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 13,
+            "lastClickToLastWriteMs": 13
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 89,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 93,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 81,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 12,
+            "lastClickToLastWriteMs": 12
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 85,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 14,
+            "lastClickToLastWriteMs": 14
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 102,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 19,
+            "lastClickToLastWriteMs": 19
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 102,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 16,
+            "lastClickToLastWriteMs": 16
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 82,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 14,
+            "lastClickToLastWriteMs": 14
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 142,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 22,
+            "lastClickToLastWriteMs": 22
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 331,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 78,
+            "lastClickToLastWriteMs": 78
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 78,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 15,
+            "lastClickToLastWriteMs": 15
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 87,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 13,
+            "lastClickToLastWriteMs": 13
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 72,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 13,
+            "lastClickToLastWriteMs": 13
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 74,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 13,
+            "lastClickToLastWriteMs": 13
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 77,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 12,
+            "lastClickToLastWriteMs": 12
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 65,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 13,
+            "lastClickToLastWriteMs": 13
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        },
+        {
+          "elapsedMs": 81,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 14,
+            "lastClickToLastWriteMs": 14
+          },
+          "actions": ["Начать заново"],
+          "verified": true,
+          "observedOutcome": "rest deadline now + 90 sec; no additional set completed"
+        }
+      ]
+    },
+    "switch-exercise": {
+      "readyState": "Raw Gym, current visual-qa-exercise, two exercises, rest stopped",
+      "expectedOutcome": "second exercise selected; p0-1 unchanged",
+      "samples": [
+        {
+          "elapsedMs": 203,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 112,
+            "lastClickToLastWriteMs": 29
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 241,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 106,
+            "lastClickToLastWriteMs": 37
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 232,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 111,
+            "lastClickToLastWriteMs": 33
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 193,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 116,
+            "lastClickToLastWriteMs": 32
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 186,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 110,
+            "lastClickToLastWriteMs": 41
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 193,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 119,
+            "lastClickToLastWriteMs": 47
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 191,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 99,
+            "lastClickToLastWriteMs": 32
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 202,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 118,
+            "lastClickToLastWriteMs": 37
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 169,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 99,
+            "lastClickToLastWriteMs": 29
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 203,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 123,
+            "lastClickToLastWriteMs": 37
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 222,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 124,
+            "lastClickToLastWriteMs": 36
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 176,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 105,
+            "lastClickToLastWriteMs": 30
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 237,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 105,
+            "lastClickToLastWriteMs": 39
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 174,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 104,
+            "lastClickToLastWriteMs": 35
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 178,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 98,
+            "lastClickToLastWriteMs": 30
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 426,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 129,
+            "lastClickToLastWriteMs": 34
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 206,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 123,
+            "lastClickToLastWriteMs": 39
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 168,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 98,
+            "lastClickToLastWriteMs": 31
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 202,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 108,
+            "lastClickToLastWriteMs": 32
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 208,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 119,
+            "lastClickToLastWriteMs": 31
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 192,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 116,
+            "lastClickToLastWriteMs": 31
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 238,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 130,
+            "lastClickToLastWriteMs": 45
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 308,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 165,
+            "lastClickToLastWriteMs": 49
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 646,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 111,
+            "lastClickToLastWriteMs": 31
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 206,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 119,
+            "lastClickToLastWriteMs": 33
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 377,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 99,
+            "lastClickToLastWriteMs": 31
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 193,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 118,
+            "lastClickToLastWriteMs": 34
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 286,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 106,
+            "lastClickToLastWriteMs": 38
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 211,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 121,
+            "lastClickToLastWriteMs": 37
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        },
+        {
+          "elapsedMs": 163,
+          "diagnostics": {
+            "clickCount": 2,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 98,
+            "lastClickToLastWriteMs": 27
+          },
+          "actions": ["Выбор тренажёра", "Жим над головой в тренажёре"],
+          "verified": true,
+          "observedOutcome": "second exercise selected; p0-1 unchanged"
+        }
+      ]
+    },
+    "start-rest-automatic": {
+      "readyState": "Raw Gym, active p0-2 60 kg × 6, 90 sec rest configured",
+      "expectedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2",
+      "samples": [
+        {
+          "elapsedMs": 126,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 22,
+            "lastClickToLastWriteMs": 22
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 125,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 24,
+            "lastClickToLastWriteMs": 24
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 151,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 29,
+            "lastClickToLastWriteMs": 29
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 102,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 15,
+            "lastClickToLastWriteMs": 15
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 289,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 198,
+            "lastClickToLastWriteMs": 198
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 105,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 24,
+            "lastClickToLastWriteMs": 24
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 100,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 19,
+            "lastClickToLastWriteMs": 19
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 112,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 93,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 18,
+            "lastClickToLastWriteMs": 18
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 90,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 90,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 112,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 27,
+            "lastClickToLastWriteMs": 27
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 127,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 103,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 23,
+            "lastClickToLastWriteMs": 23
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 90,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 84,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 17,
+            "lastClickToLastWriteMs": 17
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 91,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 24,
+            "lastClickToLastWriteMs": 24
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 92,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 18,
+            "lastClickToLastWriteMs": 18
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 119,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 23,
+            "lastClickToLastWriteMs": 23
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 93,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 17,
+            "lastClickToLastWriteMs": 17
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 102,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 21,
+            "lastClickToLastWriteMs": 21
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 121,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 31,
+            "lastClickToLastWriteMs": 31
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 105,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 22,
+            "lastClickToLastWriteMs": 22
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 96,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 19,
+            "lastClickToLastWriteMs": 19
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 93,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 23,
+            "lastClickToLastWriteMs": 23
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 226,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 19,
+            "lastClickToLastWriteMs": 19
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 95,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 122,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 22,
+            "lastClickToLastWriteMs": 22
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 117,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 19,
+            "lastClickToLastWriteMs": 19
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        },
+        {
+          "elapsedMs": 118,
+          "diagnostics": {
+            "clickCount": 1,
+            "storageWrites": 1,
+            "firstClickToLastWriteMs": 20,
+            "lastClickToLastWriteMs": 20
+          },
+          "actions": ["Завершить подход 2"],
+          "verified": true,
+          "observedOutcome": "p0-2 completed, rest deadline now + 90 sec and tracking p0-2"
+        }
+      ]
+    }
+  }
+}

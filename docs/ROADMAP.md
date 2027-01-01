@@ -1,5 +1,13 @@
 # CRESUM — Development Roadmap
 
+## 2027-01-01 — P0 · Core action measurement (#719)
+
+[Matched Web evidence](CORE_ACTION_REGRESSION.md#observed-paired-results)
+records 300/300 verified attempts across 0.7.17 and 0.7.20, with 30 pairs
+per action (four mandatory plus automatic rest). No repeatable slowdown
+was established; three conservative timing flags remain. Native device
+measurement and visual acceptance stay open.
+
 ## 2027-01-01 — Supersets (#718)
 
 Verify the [multi-exercise flow](handoff/VISUAL_GALLERY.md#supersets-718)
