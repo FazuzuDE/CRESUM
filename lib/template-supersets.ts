@@ -97,7 +97,8 @@ export function arrangeGroup(
           slots: draft.slots.map((slot) => ({
             ...slot,
             before:
-              before(slot.before) + (slot.before > index ? members.length : 0),
+              before(slot.before ?? original.length) +
+              ((slot.before ?? original.length) > index ? members.length : 0),
           })),
         }
       : {}),

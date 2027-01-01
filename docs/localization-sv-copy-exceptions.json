@@ -1,4 +1,8 @@
 {
+  "workout.superName": {
+    "text": "Superset",
+    "reason": "Established Swedish strength-training term for a pair of linked exercises."
+  },
   "catalog.muscle.biceps": {
     "text": "Biceps",
     "reason": "Established Swedish anatomical or gym term."

@@ -1,5 +1,14 @@
 # CRESUM Decision Log
 
+## 2027-01-01 — Supersets (#718)
+
+The owner approved linked circles inside one shared frame, adaptive marks
+03/12/15, the short Russian label Гигасет and direct tap editing of weight
+and reps in both lists. Preserve the existing library, gestures and set
+editor. Keep equipment combinations separate from round-based training.
+Follow [#718](https://github.com/FazuzuDE/CRESUM/issues/718) for integration
+and device status.
+
 ## 2026-12-30 — Gym return and plan controls (#714)
 
 A saved composition and its catalogue share a native presenter. The

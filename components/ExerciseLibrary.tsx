@@ -19,7 +19,12 @@ import {
 import { ScreenModal } from './ScreenModal';
 import { AppButton } from './AppButton';
 import { AppFlatList } from './AppFlatList';
-import { RawLibraryBar, RawLibraryHeader, RawLibraryRow } from './RawLibrary';
+import {
+  GroupChoice,
+  RawLibraryBar,
+  RawLibraryHeader,
+  RawLibraryRow,
+} from './RawLibrary';
 import { useLibraryFavorites } from './useLibraryFavorites';
 import {
   libraryMatches,
@@ -65,6 +70,11 @@ const equipmentFilterOptions = equipmentTaxonomy.filter(
 );
 
 type ExerciseLibraryProps = {
+  grouping?: {
+    exclude: readonly string[];
+    workout: readonly string[];
+    summary: ReactNode;
+  };
   related?: RelatedContext;
   visible: boolean;
   presentation?: 'sheet' | 'page' | 'embedded';
@@ -92,6 +102,7 @@ type ExerciseLibraryProps = {
 
 export function ExerciseLibrary({
   visible,
+  grouping,
   related,
   presentation = 'sheet',
   onClose,
@@ -234,7 +245,7 @@ export function ExerciseLibrary({
     return () => clearTimeout(timer);
   }, [visible, detailAdded, detailAddition]);
 
-  const exact = Boolean(alternatives) || (raw && scope !== 'all');
+  const exact = Boolean(grouping || alternatives) || (raw && scope !== 'all');
   const matches = useMemo(
     () =>
       visible
@@ -244,10 +255,13 @@ export function ExerciseLibrary({
             exact,
           ).filter(
             (exercise) =>
-              !alternatives || alternatives.ids.includes(exercise.id),
+              (!grouping ||
+                (isManualWorkoutExercise(exercise) &&
+                  !grouping.exclude.includes(exercise.id))) &&
+              (!alternatives || alternatives.ids.includes(exercise.id)),
           )
         : [],
-    [visible, query, muscle, equipment, locale, alternatives, exact],
+    [visible, query, muscle, equipment, locale, alternatives, exact, grouping],
   );
   const favoriteIds = scope === 'favorites' ? favorites.ids : undefined;
   const ranked = useMemo(() => {
@@ -279,8 +293,20 @@ export function ExerciseLibrary({
   ]);
   const { items: results, primaryCount } = useMemo(
     () =>
-      groupMuscleResults(ranked, raw && scope === 'all' ? muscle : undefined),
-    [ranked, raw, scope, muscle],
+      grouping
+        ? {
+            items: [...ranked].sort(
+              (a, b) =>
+                Number(grouping.workout.includes(b.id)) -
+                Number(grouping.workout.includes(a.id)),
+            ),
+            primaryCount: ranked.length,
+          }
+        : groupMuscleResults(
+            ranked,
+            raw && scope === 'all' ? muscle : undefined,
+          ),
+    [ranked, raw, scope, muscle, grouping],
   );
   const selectionMode = Boolean(onToggle);
   const browsing = !selectionMode && !onAdd && !alternatives;
@@ -358,7 +384,7 @@ export function ExerciseLibrary({
     !templateHeader &&
     !onEdit &&
     presentation !== 'embedded';
-  const builder = raw && !!(templateHeader || onDone);
+  const builder = raw && !grouping && !!(templateHeader || onDone);
   const previous = useRef(selectedIds);
   const [notice, notify] = useState<string>();
   useEffect(() => {
@@ -402,7 +428,7 @@ export function ExerciseLibrary({
               : undefined
           }
           fixedHeader={
-            raw ? (
+            grouping ? undefined : raw ? (
               <RawLibraryBar
                 browse={browsing}
                 close={libraryBack}
@@ -429,7 +455,10 @@ export function ExerciseLibrary({
             )
           }
           keyboardShouldPersistTaps="handled"
-          contentContainerStyle={[!raw && s.content, { paddingHorizontal }]}
+          contentContainerStyle={[
+            !raw && s.content,
+            { paddingHorizontal: grouping ? spacing.xs : paddingHorizontal },
+          ]}
           data={results}
           keyExtractor={(exercise) => exercise.id}
           initialNumToRender={8}
@@ -439,12 +468,15 @@ export function ExerciseLibrary({
             raw ? (
               <>
                 <RawLibraryHeader
+                  compactGroup={!!grouping}
                   title={t(
-                    alternatives
-                      ? 'workout.replaceExercise'
-                      : browsing
-                        ? 'library.shortTitle'
-                        : 'library.addTitle',
+                    grouping
+                      ? 'workout.supersetAdd'
+                      : alternatives
+                        ? 'workout.replaceExercise'
+                        : browsing
+                          ? 'library.shortTitle'
+                          : 'library.addTitle',
                   )}
                   scope={scope}
                   onScope={(next) => {
@@ -475,7 +507,7 @@ export function ExerciseLibrary({
                   feedback={inlineFeedback}
                   hasHistory={history !== undefined}
                 />
-                {templateHeader}
+                {grouping?.summary ?? templateHeader}
               </>
             ) : (
               <View style={s.listHeader}>
@@ -567,6 +599,34 @@ export function ExerciseLibrary({
                   onPress={() => setGobletEquipmentOpen(true)}
                 />
               ) : null;
+            if (grouping && raw) {
+              const local = grouping.workout.includes(exercise.id);
+              const boundary =
+                !index ||
+                local !== grouping.workout.includes(results[index - 1].id);
+              return (
+                <View>
+                  {boundary ? (
+                    <Text
+                      style={{
+                        ...typography.caption,
+                        color: colors.textSecondary,
+                        marginTop: spacing.sm,
+                      }}
+                    >
+                      {local ? t('nav.workout') : t('library.title')}
+                    </Text>
+                  ) : null}
+                  <GroupChoice
+                    exercise={exercise}
+                    name={name}
+                    selected={selected}
+                    toggle={() => onToggle?.(exercise.id)}
+                    favorites={favorites}
+                  />
+                </View>
+              );
+            }
             if (raw)
               return (
                 <RawLibraryRow
@@ -655,6 +715,34 @@ export function ExerciseLibrary({
             );
           }}
         />
+        {grouping ? (
+          <View
+            style={{
+              flexDirection: 'row',
+              padding: spacing.sm,
+              gap: spacing.xs,
+            }}
+          >
+            <View style={{ flex: 1 }}>
+              <AppButton
+                title={t('common.cancel')}
+                secondary
+                onPress={onClose}
+              />
+            </View>
+            <View style={{ flex: 1 }}>
+              <AppButton
+                title={
+                  t('editor.next') +
+                  ' · ' +
+                  formatNumber(locale, selectedIds.length)
+                }
+                disabled={!selectedIds.length}
+                onPress={onDone!}
+              />
+            </View>
+          </View>
+        ) : null}
         {builder && selectedIds.length > 0 ? (
           <SafeAreaView
             edges={['bottom', 'left', 'right']}
