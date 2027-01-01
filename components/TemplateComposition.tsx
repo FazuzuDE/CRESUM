@@ -334,6 +334,7 @@ export function TemplateComposition({
         />
         <View style={s.add}>
           <AppButton
+            leadingIcon={oneOff ? 'add' : undefined}
             secondary={!oneOff || !!rows.length}
             highlighted={!oneOff || !!rows.length}
             title={
@@ -361,6 +362,7 @@ export function TemplateComposition({
           </Text>
         ) : null}
         <AppButton
+          leadingIcon={oneOff && rows.length ? 'play' : undefined}
           secondary={oneOff && !rows.length}
           title={
             oneOff

@@ -79,17 +79,22 @@ export function GymHome({
   const [plans, open] = useState(false);
   const [editing, edit] = useState<{ template?: WorkoutTemplate }>();
   const [review, ask] = useState<string>();
+  const [showPlan, setShowPlan] = useState(false);
+  const assignedIds = new Set(
+    raw ? gymProgram?.assignment?.templates.map((t) => t.id) : [],
+  );
+  const planRows = templates.filter((t) => assignedIds.has(t.id));
   const saved = [
     ...templates.filter((x) => !isBuiltInTemplate(x.id)).reverse(),
     ...templates.filter((x) => isBuiltInTemplate(x.id)),
-  ];
+  ].filter((t) => !assignedIds.has(t.id));
   const name = (item: WorkoutTemplate) =>
     gymProgram
       ? workoutTemplateLabel(t, locale, item, gymProgram.assignment)
       : isBuiltInTemplate(item.id)
         ? catalogLabel(locale, 'template', item.id, item.name)
         : item.name;
-  const selected = saved.find((item) => item.id === review);
+  const selected = templates.find((item) => item.id === review);
   const gym = controls?.value?.profiles.find(
     (g) =>
       g.id ===
@@ -161,6 +166,62 @@ export function GymHome({
           }}
         />
       </AppScrollView>
+    );
+  }
+  function renderTemplate(item: WorkoutTemplate) {
+    const muscles = [
+      ...new Set(
+        item.exerciseIds.flatMap(
+          (id) => findExercise(id)?.primaryMuscles ?? [],
+        ),
+      ),
+    ];
+    return (
+      <View style={[s.line, s.card]} key={item.id}>
+        <Pressable
+          accessibilityRole="button"
+          disabled={busy || !actions}
+          accessibilityHint={t(
+            isBuiltInTemplate(item.id) ? 'templates.customize' : 'editor.edit',
+          )}
+          style={[s.line, { flex: 1 }]}
+          onPress={() => edit({ template: item })}
+        >
+          <CoverThumbnail coverId={item.coverId} />
+          <View style={{ flex: 1, gap: spacing.xxs }}>
+            <Text style={[s.name, face]} numberOfLines={2}>
+              {name(item)}
+            </Text>
+            <Text style={s.hint}>{summary(item)}</Text>
+            {muscles.length ? (
+              <Text numberOfLines={2} style={s.hint}>
+                {muscles
+                  .slice(0, 3)
+                  .map((id) => exerciseMuscleLabel(locale, id))
+                  .join(' · ')}
+                {muscles.length > 3 ? ' +' + (muscles.length - 3) : ''}
+              </Text>
+            ) : null}
+          </View>
+        </Pressable>
+        {onStartTemplate ? (
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={t('templates.startNamed', {
+              name: name(item),
+            })}
+            disabled={busy}
+            style={[s.play, raw && { backgroundColor: rawColors.primaryTint }]}
+            onPress={() => ask(item.id)}
+          >
+            <Icon
+              name="play"
+              color={raw ? approvedGreen : rawColors.background}
+              size={22}
+            />
+          </Pressable>
+        ) : null}
+      </View>
     );
   }
   const narrow = width / fontScale < 362;
@@ -267,7 +328,7 @@ export function GymHome({
       {raw && actions ? (
         <AppButton
           title={t('editor.create')}
-          icon="add"
+          leadingIcon="add"
           outlined
           disabled={busy}
           onPress={() => edit({})}
@@ -276,67 +337,21 @@ export function GymHome({
       {!saved.length ? (
         <Text style={s.hint}>{t('templates.empty')}</Text>
       ) : null}
-      {saved.map((item) => {
-        const muscles = [
-          ...new Set(
-            item.exerciseIds.flatMap(
-              (id) => findExercise(id)?.primaryMuscles ?? [],
-            ),
-          ),
-        ];
-        return (
-          <View style={[s.line, s.card]} key={item.id}>
-            <Pressable
-              accessibilityRole="button"
-              disabled={busy || !actions}
-              accessibilityHint={t(
-                isBuiltInTemplate(item.id)
-                  ? 'templates.customize'
-                  : 'editor.edit',
-              )}
-              style={[s.line, { flex: 1 }]}
-              onPress={() => edit({ template: item })}
-            >
-              <CoverThumbnail coverId={item.coverId} />
-              <View style={{ flex: 1, gap: spacing.xxs }}>
-                <Text style={[s.name, face]} numberOfLines={2}>
-                  {name(item)}
-                </Text>
-                <Text style={s.hint}>{summary(item)}</Text>
-                {muscles.length ? (
-                  <Text numberOfLines={2} style={s.hint}>
-                    {muscles
-                      .slice(0, 3)
-                      .map((id) => exerciseMuscleLabel(locale, id))
-                      .join(' · ')}
-                    {muscles.length > 3 ? ' +' + (muscles.length - 3) : ''}
-                  </Text>
-                ) : null}
-              </View>
-            </Pressable>
-            {onStartTemplate ? (
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel={t('templates.startNamed', {
-                  name: name(item),
-                })}
-                disabled={busy}
-                style={[
-                  s.play,
-                  raw && { backgroundColor: rawColors.primaryTint },
-                ]}
-                onPress={() => ask(item.id)}
-              >
-                <Icon
-                  name="play"
-                  color={raw ? approvedGreen : rawColors.background}
-                  size={22}
-                />
-              </Pressable>
-            ) : null}
-          </View>
-        );
-      })}
+      {saved.map(renderTemplate)}
+      {planRows.length ? (
+        <View style={s.panel}>
+          <AppButton
+            presentation="settings"
+            icon="calendar-outline"
+            title={t('gym.plan')}
+            value={String(planRows.length)}
+            expanded={showPlan}
+            disabled={busy}
+            onPress={() => setShowPlan(!showPlan)}
+          />
+          {showPlan ? planRows.map(renderTemplate) : null}
+        </View>
+      ) : null}
       {raw && controls ? (
         <AppButton
           title={t('gym.title')}

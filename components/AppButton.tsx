@@ -25,6 +25,7 @@ export function AppButton({
   accessibilityLabel,
   detail,
   icon,
+  leadingIcon,
   value,
   highlighted = false,
   onPress,
@@ -54,6 +55,7 @@ export function AppButton({
   accessibilityLabel?: string;
   detail?: string;
   icon?: ComponentProps<typeof Ionicons>['name'];
+  leadingIcon?: ComponentProps<typeof Ionicons>['name'];
   value?: string;
   highlighted?: boolean;
   onPress: () => void;
@@ -113,6 +115,7 @@ export function AppButton({
       style={({ pressed }) => [
         s.button,
         paired && s.paired,
+        leadingIcon && s.withIcon,
         (forward || confirmMark) && s.row,
         palette === 'raw' &&
           presentation === 'button' && {
@@ -142,6 +145,20 @@ export function AppButton({
         (pressed || (disabled && dimWhenDisabled)) && s.dim,
       ]}
     >
+      {leadingIcon ? (
+        <Ionicons
+          name={leadingIcon}
+          size={18}
+          color={
+            outlined || presentation === 'text'
+              ? colors.primary
+              : secondary
+                ? colors.textPrimary
+                : colors.surface
+          }
+          accessible={false}
+        />
+      ) : null}
       {settings && icon ? (
         <Ionicons
           name={icon}
@@ -152,13 +169,15 @@ export function AppButton({
       ) : null}
       <View
         style={
-          forward || confirmMark
-            ? s.rowContent
-            : choice
-              ? s.choiceContent
-              : presentation === 'row' || settings
-                ? s.rowContent
-                : s.buttonContent
+          leadingIcon
+            ? s.iconLabel
+            : forward || confirmMark
+              ? s.rowContent
+              : choice
+                ? s.choiceContent
+                : presentation === 'row' || settings
+                  ? s.rowContent
+                  : s.buttonContent
         }
       >
         <Text
@@ -166,6 +185,7 @@ export function AppButton({
             s.text,
             (forward || confirmMark) && { textAlign: 'left' },
             prominent && typography.title3,
+            paired && leadingIcon && s.compactChoiceText,
             secondary && s.secondaryText,
             secondary && highlighted && presentation === 'button' && s.linkText,
             (outlined || subtleOutline) && s.linkText,
@@ -234,6 +254,8 @@ export function AppButton({
   );
 }
 const useStyles = createThemedStyles((colors) => ({
+  withIcon: { flexDirection: 'row', gap: spacing.xxs },
+  iconLabel: { minWidth: 0, flexShrink: 1 },
   planSave: { paddingHorizontal: spacing.md, borderRadius: spacing.sm },
   paired: { flex: 1, minWidth: 0, paddingHorizontal: spacing.xs },
   button: {

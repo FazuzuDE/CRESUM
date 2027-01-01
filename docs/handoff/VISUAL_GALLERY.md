@@ -7,7 +7,7 @@ Use Raw dark, Russian, kg, 398 × 918, 374 × 700 and 320 × 640. Use a syntheti
 gym with three saved routines, four recent exercises and a three-day program.
 Use a fresh profile without an assignment for the empty state.
 
-1. With an assignment, compare next date, session, estimated volume and both actions. Verify the started slot.
+1. With an assignment, compare next date, session, estimated volume and both actions. Verify the started slot. Three saved routines must stay three. Expand Plan and check the assigned sessions separately.
 2. Without one, compare Any gym, Choose and Match. Check saved routine creation and equipment access.
 3. Open Start without a plan. Compare both options, swipe dismissal and explicit cancel.
 4. Start now. Check elapsed time, disabled Finish, recent exercises, adding a movement and discard.

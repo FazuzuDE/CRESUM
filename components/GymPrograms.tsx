@@ -1,11 +1,10 @@
 import { useMemo, useRef, useState } from 'react';
 import { View, Pressable } from 'react-native';
 import { spacing, radius } from '@/lib/theme';
-import { programDayLabel, programTitle, goalMessage } from '@/lib/i18n/program';
+import { programDayLabel, programTitle } from '@/lib/i18n/program';
 import { catalogLabel } from '@/lib/i18n/catalog';
 import { formatDate, formatNumber } from '@/lib/i18n/format';
 import { presentAppError } from '@/lib/i18n/errors';
-import type { TrainingGoal } from '@/lib/onboarding';
 import type { WorkoutSession } from '@/lib/workout-model';
 import { findExercise } from '@/lib/exercise-library';
 import { createWorkoutSnapshotId } from '@/lib/workout-snapshot-id';
@@ -69,7 +68,9 @@ export function GymPrograms({
     face = useRawFace(true);
   const [stack, navigate] = useState<Route[]>([initial]);
   const route = stack[stack.length - 1];
-  const [goal, chooseGoal] = useState<TrainingGoal>(
+  const [goal, chooseGoal] = useState<
+    'get_stronger' | 'build_muscle' | 'general_fitness'
+  >(
     answers.goal === 'build_muscle' || answers.goal === 'general_fitness'
       ? answers.goal
       : 'get_stronger',
@@ -170,7 +171,7 @@ export function GymPrograms({
   ) => (
     <View style={s.buttons}>
       <Text style={[s.heading, face]}>{title}</Text>
-      <View style={[s.inline, { flexWrap: 'wrap' }]}>
+      <View style={[s.pair, { flexWrap: 'wrap' }]}>
         {values.map((v) => (
           <View
             key={String(v)}
@@ -235,7 +236,7 @@ export function GymPrograms({
               />
             ) : route === 'match' ? (
               <AppButton
-                icon="arrow-forward"
+                leadingIcon="arrow-forward"
                 title={t('onboarding.review')}
                 disabled={!match || blocked}
                 onPress={() => match && review(match)}
@@ -265,7 +266,7 @@ export function GymPrograms({
         <AppButton
           presentation="text"
           swipeBack
-          icon="chevron-back"
+          leadingIcon="chevron-back"
           title={t('library.back')}
           disabled={saving}
           onPress={back}
@@ -280,7 +281,7 @@ export function GymPrograms({
           <AppButton
             outlined
             title={t('onboarding.findProgram')}
-            icon="sparkles-outline"
+            leadingIcon="sparkles-outline"
             disabled={blocked}
             onPress={() => show('match')}
           />
@@ -312,11 +313,11 @@ export function GymPrograms({
       ) : route === 'match' ? (
         <>
           <Text style={s.meta}>{t('onboarding.findProgramHelp')}</Text>
-          {options<TrainingGoal>(
+          {options<typeof goal>(
             t('onboarding.goalQuestion'),
             ['get_stronger', 'build_muscle', 'general_fitness'],
             goal,
-            (v) => t(goalMessage[v]),
+            (v) => t(`sharing.goal.${v}`),
             chooseGoal,
           )}
           {options(

@@ -2,6 +2,10 @@
 
 ## 2027-01-01 — Raw V11 Start 03 (#732)
 
+Start 03 review on #733 found three assigned sessions mixed into three
+saved routines. Separate those groups in Raw Gym without modifying storage.
+Use the existing short localized goals and opt-in button icons.
+
 Use one Start without a plan sheet with two choices. Immediate start owns the
 timer, composition owns a draft, and only the separate template editor saves
 a routine. Keep browsing and matching available outside onboarding. Matching

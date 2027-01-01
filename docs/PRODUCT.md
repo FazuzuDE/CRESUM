@@ -2,6 +2,10 @@
 
 ## 2027-01-01 — Raw V11 workout start (#732)
 
+In Raw Gym, scheduled program templates have their own expandable Plan row.
+They remain editable and manually launchable without inflating the saved
+routine count. Only exact IDs belonging to the current assignment move.
+
 In Gym a saved routine, a scheduled session and a one-off workout have separate
 entry points. Start now opens an active session immediately. Compose first
 opens an unsaved exercise and set draft. Neither creates a saved template or

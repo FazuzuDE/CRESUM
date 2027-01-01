@@ -60,7 +60,7 @@ export function LaunchCover({
       <View
         style={[
           StyleSheet.absoluteFill,
-          { backgroundColor: rawColors.background, opacity: 0.64 },
+          { backgroundColor: rawColors.background, opacity: 0.5 },
         ]}
       />
       <View style={s.inline}>
@@ -146,13 +146,13 @@ export function LaunchCard({
       }
       detail={a && !day ? t('onboarding.scheduleFlexible') : info}
     >
-      <View style={[s.buttons, pair && s.inline]}>
+      <View style={[s.buttons, pair && s.pair]}>
         {a && !slot ? null : (
           <View style={pair && s.fill}>
             <AppButton
               paired
               title={a ? t('workout.startFromPlan') : t('launch.choose')}
-              icon={a ? 'play' : 'albums-outline'}
+              leadingIcon={a ? 'play' : 'albums-outline'}
               disabled={disabled || (!!a && !start)}
               onPress={() => (a ? start?.() : go('catalog'))}
             />
@@ -162,7 +162,7 @@ export function LaunchCard({
           <AppButton
             secondary
             paired
-            icon={a ? 'options-outline' : 'sparkles-outline'}
+            leadingIcon={a ? 'options-outline' : 'sparkles-outline'}
             title={a ? t('home.configureWidget') : t('onboarding.findProgram')}
             onPress={() => go(a ? 'week' : 'match')}
             disabled={disabled}
@@ -195,7 +195,7 @@ export function FreeLaunch({
     <>
       <AppButton
         secondary
-        icon="flash-outline"
+        leadingIcon="flash-outline"
         title={t('launch.free')}
         disabled={busy}
         onPress={() => set('sheet')}
@@ -288,6 +288,7 @@ export function QuickGym({
         {back ? (
           <AppButton
             presentation="text"
+            leadingIcon="chevron-back"
             title={t('library.back')}
             onPress={back}
           />
@@ -341,7 +342,7 @@ export function QuickGym({
       </View>
       <AppButton
         title={t('workout.addExercise')}
-        icon="add"
+        leadingIcon="add"
         disabled={busy}
         onPress={open}
       />
@@ -412,6 +413,7 @@ export const launchStyles = createThemedStyles((c) => ({
   meta: { ...typography.footnote, color: c.textSecondary },
   fill: { flex: 1, minWidth: 0 },
   buttons: { gap: spacing.xs, marginTop: spacing.xs },
+  pair: { flexDirection: 'row', gap: spacing.xs, alignItems: 'stretch' },
   inline: { flexDirection: 'row', gap: spacing.xs, alignItems: 'center' },
   row: {
     flexDirection: 'row',

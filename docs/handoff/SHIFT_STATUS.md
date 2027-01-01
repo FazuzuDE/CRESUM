@@ -2,7 +2,8 @@
 
 ## 2027-01-01 — Raw V11 Start 03 (#732)
 
-Agent B, work/issue-732 from 37373fc6541c65028b4769f0128cf2b22f68de83.
+Agent B → Lead, [PR #733](https://github.com/FazuzuDE/CRESUM/pull/733), 0.7.33.
+work/issue-732 from 37373fc6541c65028b4769f0128cf2b22f68de83.
 [Issue #732](https://github.com/FazuzuDE/CRESUM/issues/732) tracks
 [Start 03](VISUAL_GALLERY.md#start-03) and its open acceptance checks. Reconciled
 Workout, localization and docs with #731 (develop 4a66816b). Keep parallel CI. Raw audit

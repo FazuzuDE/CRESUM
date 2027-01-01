@@ -1923,6 +1923,27 @@ it('opens both Gym program paths, previews without writing, assigns, archives an
     await press('Review your program');
     await press('Assign program');
     expect(gym().assignment?.id).toBeTruthy();
+    const planned = gym().assignment.templates;
+    const planToggle = () =>
+      view.root
+        .findAllByType(AppButton)
+        .find(
+          (n: any) =>
+            n.props.icon === 'calendar-outline' &&
+            n.props.expanded !== undefined,
+        );
+    expect(planToggle()?.props.value).toBe(String(planned.length));
+    expect(planToggle()?.props.expanded).toBe(false);
+    const plays = () =>
+      view.root
+        .findAll(isPressable)
+        .filter((n: any) => n.props.accessibilityLabel?.startsWith('Start '))
+        .length;
+    const savedCount = plays();
+    await act(async () => planToggle().props.onPress());
+    expect(plays()).toBe(savedCount + planned.length);
+    await act(async () => planToggle().props.onPress());
+    expect(plays()).toBe(savedCount);
     await press('Customize');
     await press('Archive program');
     const dialog = view.root
