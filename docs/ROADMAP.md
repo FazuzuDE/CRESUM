@@ -1,5 +1,11 @@
 # CRESUM — Development Roadmap
 
+## 2027-01-02 — P0 guided transfer (#735)
+
+Verify mixed kg/lb files from preview through history conversion in both
+external adapters. Keep [C24-01](COMPETITIVE_DELIVERY_STATUS.md) partial
+pending broader guided transfer and native acceptance.
+
 ## 2027-01-01 — Raw V11 Start 03 (#732)
 
 [Audit](handoff/RAW_FEATURE_AUDIT_RU.md) 08–10 and 71–72 cover the Gym entry,

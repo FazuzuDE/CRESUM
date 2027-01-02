@@ -1,5 +1,13 @@
 # CRESUM shift status
 
+## 2027-01-02 — C24-01 mixed weight columns (#735)
+
+Lead · [#735](https://github.com/FazuzuDE/CRESUM/issues/735) · work/issue-735
+from develop 241fa0da (#733). Parser and import regression coverage only.
+See the issue for exact commits and checks. No schema or screen changes.
+[Start 03](https://github.com/FazuzuDE/CRESUM/issues/732) retains separate
+physical device acceptance.
+
 ## 2027-01-01 — Raw V11 Start 03 (#732)
 
 Agent B → Lead, [PR #733](https://github.com/FazuzuDE/CRESUM/pull/733), 0.7.33.

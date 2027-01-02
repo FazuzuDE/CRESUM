@@ -1754,3 +1754,46 @@ it('accepts a verified recovery read after an interrupted CSV acknowledgement wi
   });
   expect(storage.setItem).toHaveBeenCalledTimes(2);
 });
+
+it.each([
+  [
+    'Hevy',
+    [
+      'title,start_time,exercise_title,set_index,set_type,weight_kg,weight_lbs,reps',
+      'Upper,2026-07-15T09:52:00Z,Bench Press (Barbell),0,normal,50,,8',
+      'Upper,2026-07-15T09:52:00Z,Bench Press (Barbell),1,normal,,100,6',
+      'Upper,2026-07-15T09:52:00Z,Bench Press (Barbell),2,normal,40,90,4',
+    ],
+  ],
+  [
+    'Strong',
+    [
+      'Date,Workout Name,Exercise Name,Set Order,Weight (kg),Weight (lbs),Reps',
+      '2026-07-15T09:52:00Z,Upper,Bench Press (Barbell),1,50,,8',
+      '2026-07-15T09:52:00Z,Upper,Bench Press (Barbell),2,,100,6',
+      '2026-07-15T09:52:00Z,Upper,Bench Press (Barbell),3,40,90,4',
+    ],
+  ],
+] as const)(
+  'imports %s kg and lb per set and excludes ambiguous rows',
+  async (source, rows) => {
+    const preview = previewWorkoutCsv(rows.join('\n'), []);
+    expect(preview.source).toBe(source);
+    const review = csvImportReview(preview, [], new Map(), 'kg');
+    expect(review).toMatchObject({ skippedRows: 1, needsUnit: false });
+    const [{ workout }] = await finalizeCsvHistory(review.entries);
+    expect(
+      workout.exercises[0].sets.map((set) => [set.weight, set.reps]),
+    ).toEqual([
+      ['50', '8'],
+      ['45.359237', '6'],
+    ]);
+    expect(preview.issues).toEqual([
+      {
+        line: 4,
+        type: 'invalid',
+        column: source === 'Hevy' ? 'weight_lbs' : 'weight (lbs)',
+      },
+    ]);
+  },
+);

@@ -1,5 +1,13 @@
 # CRESUM — Product Definition
 
+## 2027-01-02 — Mixed weight columns (#735)
+
+Hevy and Strong imports read the weight from the populated column of each
+set. Blank weights stay blank. A bare Strong Weight still uses the existing
+unit selection. Report the source line for multiple loads, unsupported
+explicit units or a unit that contradicts its column. Other valid sets
+remain available for review and confirmation.
+
 ## 2027-01-01 — Raw V11 workout start (#732)
 
 In Raw Gym, scheduled program templates have their own expandable Plan row.
