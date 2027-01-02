@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'הטיימר מתחיל מיד.',
+  'launch.buildHint': 'תחילה בוחרים תרגילים וסטים.',
+  'launch.free': 'התחלה ללא תוכנית',
+  'launch.now': 'התחלה עכשיו',
+  'launch.build': 'בניית האימון תחילה',
+  'launch.choose': 'בחירת תוכנית',
+  'launch.assign': 'החלת תוכנית האימונים',
+  'launch.duration': 'משך',
   'load.title': 'ציוד ומשקל',
   'load.single': 'משקולת אחת',
   'load.pair': 'שתיים זהות',

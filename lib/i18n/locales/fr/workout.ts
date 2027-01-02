@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Le chrono démarre immédiatement.',
+  'launch.buildHint': 'Choisissez d’abord les exercices et les séries.',
+  'launch.free': 'Démarrer sans plan',
+  'launch.now': 'Démarrer maintenant',
+  'launch.build': 'Préparer d’abord',
+  'launch.choose': 'Choisir un plan',
+  'launch.assign': 'Appliquer le programme',
+  'launch.duration': 'Durée',
   'load.title': 'Matériel et poids',
   'load.single': 'Un haltère',
   'load.pair': 'Deux identiques',

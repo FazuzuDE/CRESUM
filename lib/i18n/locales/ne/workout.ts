@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'टाइमर तुरुन्तै सुरु हुन्छ।',
+  'launch.buildHint': 'पहिले व्यायाम र सेट छान्नुहोस्।',
+  'launch.free': 'योजनाबिना सुरु गर्नुहोस्',
+  'launch.now': 'अहिले सुरु गर्नुहोस्',
+  'launch.build': 'पहिले तयार गर्नुहोस्',
+  'launch.choose': 'योजना छान्नुहोस्',
+  'launch.assign': 'कार्यक्रम तोक्नुहोस्',
+  'launch.duration': 'अवधि',
   'load.title': 'उपकरण र तौल',
   'load.single': 'एउटा डम्बेल',
   'load.pair': 'दुई समान',

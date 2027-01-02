@@ -109,7 +109,7 @@ export class ProgramAcceptance {
         error: installed.error,
       };
     this.current(epoch);
-    await this.saveOnboarding(pending.onboarding);
+    if (!pending.preserveProfile) await this.saveOnboarding(pending.onboarding);
     this.current(epoch);
     const archived =
       previous && previous.id !== pending.assignment.id
@@ -127,6 +127,7 @@ export class ProgramAcceptance {
   accept(
     assignment: ProgramAssignment,
     onboarding: OnboardingState,
+    gym?: { expected: ProgramAssignment | null },
   ): Promise<AcceptanceResult> {
     return this.run(async (epoch) => {
       const eligibility = programEligibilityError(onboarding.answers);
@@ -152,6 +153,18 @@ export class ProgramAcceptance {
       }
       const document = await this.repository.load();
       this.current(epoch);
+      if (gym) {
+        const snapshot = this.store.getSnapshot();
+        if (
+          !snapshot.ready ||
+          snapshot.busy ||
+          snapshot.data.activeWorkout ||
+          JSON.stringify(document.assignment) !==
+            JSON.stringify(gym.expected) ||
+          (document.pending && !document.pending.preserveProfile)
+        )
+          return { status: 'conflict' };
+      }
       if (document.pending && document.pending.assignment.id !== assignment.id)
         return {
           status: 'conflict',
@@ -177,7 +190,14 @@ export class ProgramAcceptance {
         };
       const next = document.pending
         ? document
-        : { ...document, pending: { assignment, onboarding } };
+        : {
+            ...document,
+            pending: {
+              assignment,
+              onboarding,
+              ...(gym ? { preserveProfile: true as const } : {}),
+            },
+          };
       if (!document.pending) {
         await this.repository.save(next);
         this.current(epoch);

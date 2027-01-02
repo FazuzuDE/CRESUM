@@ -9,6 +9,7 @@ export type ProgramDocument = {
   pending: {
     assignment: ProgramAssignment;
     onboarding: OnboardingState;
+    preserveProfile?: true;
   } | null;
 };
 const validateAssignment = (value: ProgramAssignment): ProgramAssignment => {
@@ -63,6 +64,9 @@ export class ProgramRepository {
             : {
                 assignment: validateAssignment(value.pending.assignment),
                 onboarding: parseOnboardingState(value.pending.onboarding),
+                ...(value.pending.preserveProfile === true
+                  ? { preserveProfile: true as const }
+                  : {}),
               },
       };
     } catch {

@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'ໂມງຈັບເວລາຈະເລີ່ມທັນທີ.',
+  'launch.buildHint': 'ເລືອກທ່າຝຶກ ແລະ ເຊັດກ່ອນ.',
+  'launch.free': 'ເລີ່ມໂດຍບໍ່ມີແຜນ',
+  'launch.now': 'ເລີ່ມດຽວນີ້',
+  'launch.build': 'ຈັດກ່ອນ',
+  'launch.choose': 'ເລືອກແຜນ',
+  'launch.assign': 'ກຳນົດໂປຣແກຣມ',
+  'launch.duration': 'ໄລຍະເວລາ',
   'load.title': 'ອຸປະກອນ ແລະ ນ້ຳໜັກ',
   'load.single': 'ດຳເບວອັນດຽວ',
   'load.pair': 'ສອງອັນເທົ່າກັນ',

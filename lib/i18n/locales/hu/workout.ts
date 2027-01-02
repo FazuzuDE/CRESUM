@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Az időmérő azonnal elindul.',
+  'launch.buildHint': 'Előbb válassz gyakorlatokat és sorozatokat.',
+  'launch.free': 'Indítás terv nélkül',
+  'launch.now': 'Indítás most',
+  'launch.build': 'Előbb összeállítom',
+  'launch.choose': 'Terv választása',
+  'launch.assign': 'Program beállítása',
+  'launch.duration': 'Időtartam',
   'load.title': 'Felszerelés és súly',
   'load.single': 'Egy kézisúlyzó',
   'load.pair': 'Két egyforma',

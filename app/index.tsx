@@ -1,3 +1,4 @@
+import { nextGymWeek } from '@/lib/training-programs/gym-launch';
 import { TrainingProgramWeek } from '@/components/TrainingProgramWeek';
 import { FinishReview } from '@/components/FinishReview';
 import { GymSettings, useGymHistory } from '@/components/GymSettings';
@@ -161,7 +162,6 @@ import { ProgramAcceptance } from '@/lib/training-programs/acceptance';
 import {
   localDate,
   programOrderTemplate,
-  projectProgramWeek,
   templateForProgramSlot,
   timedActivitiesForWorkout,
   type ProjectedProgramSlot,
@@ -1094,6 +1094,45 @@ function AppContent({
       archiveOperation.current = false;
     }
   };
+  const assignGymProgram = async (proposal: ProgramAssignment) => {
+    if (
+      archiveOperation.current ||
+      resetInProgress.current ||
+      backupInProgress.current ||
+      !localDataAccess.isReady() ||
+      !programReady ||
+      programError ||
+      !onboardingReady ||
+      onboardingLoadFailed ||
+      personalizationOperation.current ||
+      acceptingProgram
+    )
+      return false;
+    archiveOperation.current = true;
+    const epoch = onboardingEpoch.current;
+    try {
+      const result = await programAcceptance.accept(proposal, onboardingState, {
+        expected: assignment,
+      });
+      if (resetInProgress.current || epoch !== onboardingEpoch.current)
+        return false;
+      if (
+        result.status !== 'accepted' ||
+        result.assignment?.id !== proposal.id
+      ) {
+        if (result.status === 'pending')
+          setProgramError(t('error.programSave'));
+        return false;
+      }
+      setAssignment(result.assignment);
+      setArchivedPrograms(result.archived ?? []);
+      setDeloadReview(undefined);
+      setScheduleWelcome(undefined);
+      return true;
+    } finally {
+      archiveOperation.current = false;
+    }
+  };
   const recoverProgram = async () => {
     const epoch = onboardingEpoch.current;
     const result = await programAcceptance.recover();
@@ -1226,7 +1265,7 @@ function AppContent({
       return;
     }
     try {
-      store.startEmpty(t('workout.emptyStart'));
+      store.startEmpty(t('workout.oneOff'));
       setTab('workout');
     } catch (problem) {
       Alert.alert(
@@ -2343,6 +2382,20 @@ function AppContent({
                       store.updateTemplate(id, draft),
                   }}
                   onStartTemplate={startTemplate}
+                  gymProgram={{
+                    assignment,
+                    answers: onboardingState.answers,
+                    ready:
+                      programReady &&
+                      onboardingReady &&
+                      !onboardingLoadFailed &&
+                      !programError,
+                    assign: assignGymProgram,
+                    archive: () =>
+                      assignment
+                        ? changeProgramArchive(assignment.id, 'archive')
+                        : Promise.resolve(false),
+                  }}
                   onPlanSettings={() => {
                     if (assignment) setPlanSettings(Date.now());
                     else {
@@ -2353,7 +2406,7 @@ function AppContent({
                   onStartPlan={() => {
                     if (assignment) {
                       try {
-                        const slot = projectProgramWeek(
+                        const slot = nextGymWeek(
                           assignment,
                           data.history,
                           localDate(),

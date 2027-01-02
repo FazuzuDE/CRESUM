@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Timeren starter med det samme.',
+  'launch.buildHint': 'Vælg først øvelser og sæt.',
+  'launch.free': 'Start uden plan',
+  'launch.now': 'Start nu',
+  'launch.build': 'Sammensæt først',
+  'launch.choose': 'Vælg plan',
+  'launch.assign': 'Tildel program',
+  'launch.duration': 'Varighed',
   'load.title': 'Udstyr og vægt',
   'load.single': 'Én håndvægt',
   'load.pair': 'To ens',

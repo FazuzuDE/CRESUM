@@ -1,5 +1,14 @@
 # CRESUM — Development Roadmap
 
+## 2027-01-01 — Raw V11 Start 03 (#732)
+
+[Audit](handoff/RAW_FEATURE_AUDIT_RU.md) 08–10 and 71–72 cover the Gym entry,
+one-off start, repeat matching, preview and week. The candidate uses the
+existing program catalog, assignment transaction and workout store. Compare
+[all nine states](handoff/VISUAL_GALLERY.md#start-03) before merge. Native
+interaction and timing checks remain open. No new or completed competitive
+checklist ID is claimed for this Raw V11 work.
+
 ## 2027-01-01 — Raw V11 set actions (#730)
 
 Recheck audit rows 27–29, 35–36 and 59 with the real-device replay

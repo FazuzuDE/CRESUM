@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': '立即开始计时。',
+  'launch.buildHint': '先选择动作和组数。',
+  'launch.free': '无计划开始',
+  'launch.now': '立即开始',
+  'launch.build': '先编排训练',
+  'launch.choose': '选择计划',
+  'launch.assign': '设置训练方案',
+  'launch.duration': '时长',
   'load.title': '器材与重量',
   'load.single': '单个哑铃',
   'load.pair': '两个同重',

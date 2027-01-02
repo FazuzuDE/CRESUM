@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Časovač se spustí ihned.',
+  'launch.buildHint': 'Nejprve vyberte cviky a série.',
+  'launch.free': 'Začít bez plánu',
+  'launch.now': 'Začít hned',
+  'launch.build': 'Nejdřív sestavit',
+  'launch.choose': 'Vybrat plán',
+  'launch.assign': 'Přiřadit program',
+  'launch.duration': 'Délka',
   'load.title': 'Vybavení a váha',
   'load.single': 'Jedna činka',
   'load.pair': 'Dvě stejné',

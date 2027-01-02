@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Časovnik se zažene takoj.',
+  'launch.buildHint': 'Najprej izberite vaje in serije.',
+  'launch.free': 'Začni brez načrta',
+  'launch.now': 'Začni zdaj',
+  'launch.build': 'Najprej sestavi',
+  'launch.choose': 'Izberi načrt',
+  'launch.assign': 'Dodeli program',
+  'launch.duration': 'Trajanje',
   'load.title': 'Oprema in teža',
   'load.single': 'Ena ročka',
   'load.pair': 'Dve enaki',

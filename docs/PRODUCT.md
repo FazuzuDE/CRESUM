@@ -1,5 +1,24 @@
 # CRESUM — Product Definition
 
+## 2027-01-01 — Raw V11 workout start (#732)
+
+In Raw Gym, scheduled program templates have their own expandable Plan row.
+They remain editable and manually launchable without inflating the saved
+routine count. Only exact IDs belonging to the current assignment move.
+
+In Gym a saved routine, a scheduled session and a one-off workout have separate
+entry points. Start now opens an active session immediately. Compose first
+opens an unsaved exercise and set draft. Neither creates a saved template or
+consumes a program slot. Create workout remains the reusable-template action.
+
+Choose opens the program catalog. Match ranks ready programs at the current
+experience level by goal, frequency and estimated time. Display the proposed
+frequency and approximate duration even when no exact match exists. Never
+shorten prescribed work to fit. Confirming a reviewed schedule installs the
+assignment. Replacing it, including a weekday change, requires confirmation
+and archives the previous assignment. Preserve history, personal templates
+and profile answers, including during recovery.
+
 ## 2027-01-01 — Raw V11 set actions (#730)
 
 A drop set is one working set with one to five strictly lighter stages.

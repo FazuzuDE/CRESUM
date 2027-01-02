@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Il timer parte subito.',
+  'launch.buildHint': 'Scegli prima gli esercizi e le serie.',
+  'launch.free': 'Inizia senza piano',
+  'launch.now': 'Inizia ora',
+  'launch.build': 'Prepara prima',
+  'launch.choose': 'Scegli piano',
+  'launch.assign': 'Assegna programma',
+  'launch.duration': 'Durata',
   'load.title': 'Attrezzi e peso',
   'load.single': 'Un manubrio',
   'load.pair': 'Due uguali',

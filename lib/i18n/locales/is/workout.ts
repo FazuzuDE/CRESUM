@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Tímamælirinn fer strax í gang.',
+  'launch.buildHint': 'Veldu æfingar og sett fyrst.',
+  'launch.free': 'Byrja án áætlunar',
+  'launch.now': 'Byrja núna',
+  'launch.build': 'Setja saman fyrst',
+  'launch.choose': 'Velja áætlun',
+  'launch.assign': 'Virkja æfingaáætlun',
+  'launch.duration': 'Lengd',
   'load.title': 'Búnaður og þyngd',
   'load.single': 'Eitt handlóð',
   'load.pair': 'Tvö eins',

@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'ټایمر سمدستي پیلېږي.',
+  'launch.buildHint': 'لومړی تمرینونه او سیټونه وټاکئ.',
+  'launch.free': 'له پلان پرته پیل کړئ',
+  'launch.now': 'اوس پیل کړئ',
+  'launch.build': 'لومړی یې جوړ کړئ',
+  'launch.choose': 'پلان وټاکئ',
+  'launch.assign': 'پروګرام وټاکئ',
+  'launch.duration': 'موده',
   'load.title': 'وسایل او وزن',
   'load.single': 'یو ډمبل',
   'load.pair': 'دوه برابر',

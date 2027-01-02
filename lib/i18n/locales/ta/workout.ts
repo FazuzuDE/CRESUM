@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'நேரக்கணிப்பு உடனே தொடங்கும்.',
+  'launch.buildHint': 'முதலில் பயிற்சிகளையும் செட்களையும் தேர்ந்தெடுக்கவும்.',
+  'launch.free': 'திட்டமின்றித் தொடங்கு',
+  'launch.now': 'இப்போதே தொடங்கு',
+  'launch.build': 'முதலில் அமை',
+  'launch.choose': 'திட்டத்தைத் தேர்வு செய்',
+  'launch.assign': 'திட்டத்தை ஒதுக்கு',
+  'launch.duration': 'கால அளவு',
   'load.title': 'கருவிகளும் எடையும்',
   'load.single': 'ஒரு டம்பல்',
   'load.pair': 'இரண்டும் சமம்',

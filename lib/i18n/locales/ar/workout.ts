@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'يبدأ المؤقت فورًا.',
+  'launch.buildHint': 'اختر التمارين والمجموعات أولًا.',
+  'launch.free': 'ابدأ دون خطة',
+  'launch.now': 'ابدأ الآن',
+  'launch.build': 'جهّز التمرين أولًا',
+  'launch.choose': 'اختر خطة',
+  'launch.assign': 'اعتمد البرنامج',
+  'launch.duration': 'المدة',
   'load.title': 'المعدات والوزن',
   'load.single': 'دمبل واحد',
   'load.pair': 'وزنان متساويان',

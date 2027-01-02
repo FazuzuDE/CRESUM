@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'ტაიმერი მაშინვე ჩაირთვება.',
+  'launch.buildHint': 'ჯერ აირჩიეთ ვარჯიშები და სეტები.',
+  'launch.free': 'დაწყება გეგმის გარეშე',
+  'launch.now': 'ახლავე დაწყება',
+  'launch.build': 'ჯერ შეადგინეთ',
+  'launch.choose': 'გეგმის არჩევა',
+  'launch.assign': 'პროგრამის დანიშვნა',
+  'launch.duration': 'ხანგრძლივობა',
   'load.title': 'ინვენტარი და წონა',
   'load.single': 'ერთი ჰანტელი',
   'load.pair': 'ორი ერთნაირი',

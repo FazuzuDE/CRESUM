@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Таймер запуститься одразу.',
+  'launch.buildHint': 'Спочатку виберіть вправи й підходи.',
+  'launch.free': 'Почати без плану',
+  'launch.now': 'Почати зараз',
+  'launch.build': 'Спочатку скласти',
+  'launch.choose': 'Вибрати план',
+  'launch.assign': 'Призначити програму',
+  'launch.duration': 'Тривалість',
   'load.title': 'Обладнання й вага',
   'load.single': 'Одна гантель',
   'load.pair': 'Дві однакові',

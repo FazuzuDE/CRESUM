@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'টাইমার সঙ্গে সঙ্গে শুরু হবে।',
+  'launch.buildHint': 'আগে ব্যায়াম ও সেট বাছুন।',
+  'launch.free': 'পরিকল্পনা ছাড়া শুরু করুন',
+  'launch.now': 'এখনই শুরু করুন',
+  'launch.build': 'আগে সাজান',
+  'launch.choose': 'পরিকল্পনা বাছুন',
+  'launch.assign': 'প্রোগ্রাম নির্ধারণ করুন',
+  'launch.duration': 'সময়কাল',
   'load.title': 'সরঞ্জাম ও ওজন',
   'load.single': 'একটি ডাম্বেল',
   'load.pair': 'দুটি সমান',

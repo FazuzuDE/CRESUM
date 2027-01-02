@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'タイマーがすぐに開始します。',
+  'launch.buildHint': '先に種目とセットを選択します。',
+  'launch.free': 'プランなしで開始',
+  'launch.now': '今すぐ開始',
+  'launch.build': '先に組み立てる',
+  'launch.choose': 'プランを選択',
+  'launch.assign': 'プログラムを設定',
+  'launch.duration': '所要時間',
   'load.title': '器具と重量',
   'load.single': 'ダンベル1個',
   'load.pair': '左右同じ',

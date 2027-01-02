@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Magsisimula agad ang timer.',
+  'launch.buildHint': 'Piliin muna ang mga ehersisyo at set.',
+  'launch.free': 'Magsimula nang walang plano',
+  'launch.now': 'Magsimula ngayon',
+  'launch.build': 'Buuin muna',
+  'launch.choose': 'Pumili ng plano',
+  'launch.assign': 'Itakda ang programa',
+  'launch.duration': 'Tagal',
   'load.title': 'Kagamitan at bigat',
   'load.single': 'Isang dumbbell',
   'load.pair': 'Dalawang magkapareho',

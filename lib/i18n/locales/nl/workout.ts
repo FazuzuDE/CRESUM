@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'De timer start meteen.',
+  'launch.buildHint': 'Kies eerst oefeningen en sets.',
+  'launch.free': 'Zonder plan starten',
+  'launch.now': 'Nu starten',
+  'launch.build': 'Eerst samenstellen',
+  'launch.choose': 'Plan kiezen',
+  'launch.assign': 'Programma toewijzen',
+  'launch.duration': 'Duur',
   'load.title': 'Materiaal en gewicht',
   'load.single': 'Eén halter',
   'load.pair': 'Twee gelijke',

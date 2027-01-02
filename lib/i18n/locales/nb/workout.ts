@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Tidtakeren starter med en gang.',
+  'launch.buildHint': 'Velg øvelser og sett først.',
+  'launch.free': 'Start uten plan',
+  'launch.now': 'Start nå',
+  'launch.build': 'Sett sammen først',
+  'launch.choose': 'Velg plan',
+  'launch.assign': 'Tildel program',
+  'launch.duration': 'Varighet',
   'load.title': 'Utstyr og vekt',
   'load.single': 'Én manual',
   'load.pair': 'To like',

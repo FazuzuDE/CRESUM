@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Kronometroa berehala hasiko da.',
+  'launch.buildHint': 'Aukeratu lehenik ariketak eta serieak.',
+  'launch.free': 'Hasi planik gabe',
+  'launch.now': 'Hasi orain',
+  'launch.build': 'Prestatu lehenik',
+  'launch.choose': 'Aukeratu plana',
+  'launch.assign': 'Esleitu programa',
+  'launch.duration': 'Iraupena',
   'load.title': 'Ekipamendua eta pisua',
   'load.single': 'Mankuerna bat',
   'load.pair': 'Bi berdin',

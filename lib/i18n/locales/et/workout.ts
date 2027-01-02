@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Taimer käivitub kohe.',
+  'launch.buildHint': 'Vali esmalt harjutused ja seeriad.',
+  'launch.free': 'Alusta plaanita',
+  'launch.now': 'Alusta kohe',
+  'launch.build': 'Koosta esmalt',
+  'launch.choose': 'Vali plaan',
+  'launch.assign': 'Määra programm',
+  'launch.duration': 'Kestus',
   'load.title': 'Varustus ja kaal',
   'load.single': 'Üks hantel',
   'load.pair': 'Kaks ühesugust',

@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Το χρονόμετρο ξεκινά αμέσως.',
+  'launch.buildHint': 'Διάλεξε πρώτα ασκήσεις και σετ.',
+  'launch.free': 'Έναρξη χωρίς πλάνο',
+  'launch.now': 'Έναρξη τώρα',
+  'launch.build': 'Πρώτα οργάνωση',
+  'launch.choose': 'Επιλογή πλάνου',
+  'launch.assign': 'Ανάθεση προγράμματος',
+  'launch.duration': 'Διάρκεια',
   'load.title': 'Εξοπλισμός και βάρος',
   'load.single': 'Ένας αλτήρας',
   'load.pair': 'Δύο ίδιοι',

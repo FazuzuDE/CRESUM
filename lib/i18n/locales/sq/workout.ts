@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Kohëmatësi nis menjëherë.',
+  'launch.buildHint': 'Zgjidh fillimisht ushtrimet dhe seritë.',
+  'launch.free': 'Fillo pa plan',
+  'launch.now': 'Fillo tani',
+  'launch.build': 'Përgatite fillimisht',
+  'launch.choose': 'Zgjidh planin',
+  'launch.assign': 'Cakto programin',
+  'launch.duration': 'Kohëzgjatja',
   'load.title': 'Pajisjet dhe pesha',
   'load.single': 'Një girë',
   'load.pair': 'Dy të njëjta',

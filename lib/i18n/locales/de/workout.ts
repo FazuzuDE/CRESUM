@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Der Timer startet sofort.',
+  'launch.buildHint': 'Wähle zuerst Übungen und Sätze aus.',
+  'launch.free': 'Ohne Plan starten',
+  'launch.now': 'Jetzt starten',
+  'launch.build': 'Erst zusammenstellen',
+  'launch.choose': 'Plan wählen',
+  'launch.assign': 'Programm zuweisen',
+  'launch.duration': 'Dauer',
   'load.title': 'Geräte und Gewicht',
   'load.single': 'Eine Kurzhantel',
   'load.pair': 'Zwei gleich schwere',

@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': '타이머가 바로 시작됩니다.',
+  'launch.buildHint': '운동과 세트를 먼저 선택하세요.',
+  'launch.free': '계획 없이 시작',
+  'launch.now': '지금 시작',
+  'launch.build': '먼저 구성하기',
+  'launch.choose': '계획 선택',
+  'launch.assign': '프로그램 지정',
+  'launch.duration': '소요 시간',
   'load.title': '장비 및 무게',
   'load.single': '덤벨 한 개',
   'load.pair': '양쪽 동일',

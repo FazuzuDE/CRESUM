@@ -52,30 +52,6 @@ type Props = {
   busy: boolean;
 };
 
-export function PlanLauncher(props: Props & { onClose?: () => void }) {
-  const [open, setOpen] = useState(false);
-  const { t } = useLocalization();
-  return (
-    <>
-      <AppButton
-        title={t('workout.oneOff')}
-        outlined
-        disabled={props.busy}
-        onPress={() => setOpen(true)}
-      />
-      {open ? (
-        <WorkoutDraft
-          {...props}
-          close={() => {
-            setOpen(false);
-            props.onClose?.();
-          }}
-        />
-      ) : null}
-    </>
-  );
-}
-
 type StepsByGym = Record<string, Record<string, WeightStep>>;
 
 function emptyPlan(name: string) {
@@ -89,7 +65,7 @@ function emptyPlan(name: string) {
 
 // Keep the same native presentation while switching between stations and the
 // catalogue. A set editor is a transaction on top of that mounted catalogue.
-function WorkoutDraft({
+export function WorkoutDraft({
   start,
   history,
   busy,
@@ -99,7 +75,7 @@ function WorkoutDraft({
   const { t } = useLocalization();
   const s = useWorkoutStyles();
   const gym = useNextGym();
-  const [draft, update] = useState(() => emptyPlan(t('setPlan.title')));
+  const [draft, update] = useState(() => emptyPlan(t('workout.oneOff')));
   const [steps, setSteps] = useState<StepsByGym>({});
   const [picker, setPicker] = useState(false);
   const [item, configure] = useState<WorkoutExercise>();

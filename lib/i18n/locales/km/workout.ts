@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'ឧបករណ៍កំណត់ពេលចាប់ផ្ដើមភ្លាមៗ។',
+  'launch.buildHint': 'ជ្រើសរើសលំហាត់ និងសិតជាមុន។',
+  'launch.free': 'ចាប់ផ្ដើមដោយគ្មានផែនការ',
+  'launch.now': 'ចាប់ផ្ដើមឥឡូវនេះ',
+  'launch.build': 'រៀបចំជាមុន',
+  'launch.choose': 'ជ្រើសរើសផែនការ',
+  'launch.assign': 'កំណត់កម្មវិធី',
+  'launch.duration': 'រយៈពេល',
   'load.title': 'ឧបករណ៍ និងទម្ងន់',
   'load.single': 'ដុំទម្ងន់មួយ',
   'load.pair': 'ពីរស្មើគ្នា',

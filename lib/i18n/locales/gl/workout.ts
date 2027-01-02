@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'O cronómetro comeza de inmediato.',
+  'launch.buildHint': 'Escolle primeiro os exercicios e as series.',
+  'launch.free': 'Comezar sen plan',
+  'launch.now': 'Comezar agora',
+  'launch.build': 'Preparar primeiro',
+  'launch.choose': 'Escoller plan',
+  'launch.assign': 'Asignar programa',
+  'launch.duration': 'Duración',
   'load.title': 'Equipo e peso',
   'load.single': 'Unha mancuerna',
   'load.pair': 'Dúas iguais',

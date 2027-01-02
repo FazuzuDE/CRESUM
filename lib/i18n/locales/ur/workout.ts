@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'ٹائمر فوراً شروع ہو گا۔',
+  'launch.buildHint': 'پہلے ورزشیں اور سیٹ منتخب کریں۔',
+  'launch.free': 'منصوبے کے بغیر شروع کریں',
+  'launch.now': 'ابھی شروع کریں',
+  'launch.build': 'پہلے ترتیب دیں',
+  'launch.choose': 'منصوبہ منتخب کریں',
+  'launch.assign': 'پروگرام مقرر کریں',
+  'launch.duration': 'دورانیہ',
   'load.title': 'سامان اور وزن',
   'load.single': 'ایک ڈمبل',
   'load.pair': 'دو برابر',

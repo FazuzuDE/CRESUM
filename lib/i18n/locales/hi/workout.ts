@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'टाइमर तुरंत शुरू होगा।',
+  'launch.buildHint': 'पहले व्यायाम और सेट चुनें।',
+  'launch.free': 'बिना योजना शुरू करें',
+  'launch.now': 'अभी शुरू करें',
+  'launch.build': 'पहले तैयार करें',
+  'launch.choose': 'योजना चुनें',
+  'launch.assign': 'कार्यक्रम तय करें',
+  'launch.duration': 'अवधि',
   'load.title': 'उपकरण और वज़न',
   'load.single': 'एक डंबल',
   'load.pair': 'दो समान',

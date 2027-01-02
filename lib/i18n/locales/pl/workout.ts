@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Stoper ruszy od razu.',
+  'launch.buildHint': 'Najpierw wybierz ćwiczenia i serie.',
+  'launch.free': 'Zacznij bez planu',
+  'launch.now': 'Zacznij teraz',
+  'launch.build': 'Najpierw ułóż trening',
+  'launch.choose': 'Wybierz plan',
+  'launch.assign': 'Przypisz program',
+  'launch.duration': 'Czas trwania',
   'load.title': 'Sprzęt i ciężar',
   'load.single': 'Jeden hantel',
   'load.pair': 'Dwa jednakowe',

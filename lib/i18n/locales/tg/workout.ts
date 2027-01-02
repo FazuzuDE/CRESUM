@@ -1,4 +1,12 @@
 export default {
+  'launch.nowHint': 'Вақтсанҷ фавран оғоз мешавад.',
+  'launch.buildHint': 'Аввал машқҳо ва даврҳоро интихоб кунед.',
+  'launch.free': 'Бе нақша оғоз кардан',
+  'launch.now': 'Ҳозир оғоз кардан',
+  'launch.build': 'Аввал тартиб додан',
+  'launch.choose': 'Интихоби нақша',
+  'launch.assign': 'Таъйини барнома',
+  'launch.duration': 'Давомнокӣ',
   'load.title': 'Таҷҳизот ва вазн',
   'load.single': 'Як гантел',
   'load.pair': 'Ду якхела',
