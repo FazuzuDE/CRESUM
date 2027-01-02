@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Kopi',
+  'saved.activeGym': 'Aktivt treningssenter',
+  'saved.suggest': 'Foreslå tyngre vekt når repetisjonsmålet er nådd',
   'raw.cover': 'Forsidebilde for økt',
   'raw.photo': 'Velg bilde',
   'raw.buttons': 'Knapper',

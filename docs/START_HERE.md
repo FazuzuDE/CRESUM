@@ -11,6 +11,8 @@ HEAD и статусы PR: датированные снимки ниже не �
 [статус суперсетов #718](https://github.com/FazuzuDE/CRESUM/issues/718).
 Суперсеты влиты в #720; физическая приёмка отдельно. Действия с подходами, строки 27–29, 35–36 и 59 — [задача #730](https://github.com/FazuzuDE/CRESUM/issues/730).
 
+Управление сохранёнными тренировками 04.1 — [#738](https://github.com/FazuzuDE/CRESUM/issues/738), [маршрут проверки](handoff/VISUAL_GALLERY.md#saved-738).
+
 ## Первые действия
 
 1. Проверить repository, branch, `git status`, локальные изменения и remote HEAD.

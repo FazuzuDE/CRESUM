@@ -1,4 +1,8 @@
 export default {
+  'saved.copy': 'Копія',
+  'saved.activeGym': 'Активний зал',
+  'saved.suggest':
+    'Пропонувати збільшити вагу після досягнення цілі за повтореннями',
   'raw.cover': 'Обкладинка тренування',
   'raw.photo': 'Вибрати фото',
   'raw.buttons': 'Кнопки',

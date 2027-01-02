@@ -4,9 +4,15 @@ import {
   type GymProgramActions,
   type LaunchRoute,
 } from './GymLaunch';
+import {
+  SavedWorkoutSheet,
+  type SavedManagement,
+  type SavedSelection,
+} from './SavedWorkoutSheet';
+import { DockSpace } from './DockSpace';
 import { GymPrograms } from './GymPrograms';
 import { workoutTemplateLabel } from '@/lib/i18n/program';
-import { useContext, useState } from 'react';
+import { useContext, useEffect, useState } from 'react';
 import { View, Pressable, useWindowDimensions } from 'react-native';
 import type { WorkoutSession, WorkoutTemplate } from '@/lib/workout-model';
 import type { WorkoutStore } from '@/lib/workout-store';
@@ -41,7 +47,7 @@ import { CoverThumbnail, WorkoutCover } from './WorkoutCover';
 export type GymTemplates = Pick<
   WorkoutStore,
   'createTemplate' | 'updateTemplate'
->;
+> & { management?: SavedManagement };
 type Props = {
   gymProgram?: GymProgramActions;
   actions?: GymTemplates;
@@ -78,6 +84,18 @@ export function GymHome({
   const [route, go] = useState<LaunchRoute>();
   const [plans, open] = useState(false);
   const [editing, edit] = useState<{ template?: WorkoutTemplate }>();
+  const dock = useContext(DockSpace);
+  const manage = raw ? actions?.management : undefined;
+  const [notice, notify] = useState<{
+    item: WorkoutTemplate;
+    hidden: boolean;
+  }>();
+  useEffect(() => {
+    if (!notice) return;
+    const timer = setTimeout(() => notify(undefined), 5000);
+    return () => clearTimeout(timer);
+  }, [notice]);
+  const [selection, select] = useState<SavedSelection>();
   const [review, ask] = useState<string>();
   const [showPlan, setShowPlan] = useState(false);
   const assignedIds = new Set(
@@ -169,6 +187,13 @@ export function GymHome({
     );
   }
   function renderTemplate(item: WorkoutTemplate) {
+    const canManage = manage && !assignedIds.has(item.id);
+    const boundGym = controls?.value?.profiles.find(
+      (g) =>
+        g.id ===
+        (item.gymId === undefined ? controls.value?.selectedId : item.gymId),
+    );
+    const showMenu = () => select({ item });
     const muscles = [
       ...new Set(
         item.exerciseIds.flatMap(
@@ -177,7 +202,10 @@ export function GymHome({
       ),
     ];
     return (
-      <View style={[s.line, s.card]} key={item.id}>
+      <View
+        style={[s.line, s.card, canManage && { gap: spacing.xxs }]}
+        key={item.id}
+      >
         <Pressable
           accessibilityRole="button"
           disabled={busy || !actions}
@@ -185,15 +213,60 @@ export function GymHome({
             isBuiltInTemplate(item.id) ? 'templates.customize' : 'editor.edit',
           )}
           style={[s.line, { flex: 1 }]}
-          onPress={() => edit({ template: item })}
+          onLongPress={canManage ? showMenu : undefined}
+          onPress={() =>
+            edit({
+              template: isBuiltInTemplate(item.id)
+                ? { ...item, name: name(item) }
+                : item,
+            })
+          }
         >
-          <CoverThumbnail coverId={item.coverId} />
+          {canManage ? (
+            <WorkoutCover
+              coverId={item.coverId}
+              style={{
+                width: narrow ? 46 : 60,
+                height: narrow ? 52 : 64,
+                borderRadius: radius.sm,
+              }}
+            />
+          ) : (
+            <CoverThumbnail coverId={item.coverId} />
+          )}
           <View style={{ flex: 1, gap: spacing.xxs }}>
             <Text style={[s.name, face]} numberOfLines={2}>
               {name(item)}
             </Text>
             <Text style={s.hint}>{summary(item)}</Text>
-            {muscles.length ? (
+            {canManage ? (
+              <View
+                style={[
+                  s.line,
+                  { justifyContent: 'flex-start', gap: spacing.xxs },
+                ]}
+              >
+                {!isBuiltInTemplate(item.id) ? (
+                  <Icon
+                    name="location-outline"
+                    color={s.hint.color}
+                    size={14}
+                  />
+                ) : null}
+                <Text numberOfLines={2} style={[s.hint, { flexShrink: 1 }]}>
+                  {isBuiltInTemplate(item.id)
+                    ? t('templates.builtIn')
+                    : (boundGym?.name ?? t('gym.any'))}
+                </Text>
+                {manage.settings.plans.includes(item.id) ? (
+                  <Icon
+                    name="trending-up-outline"
+                    color={approvedGreen}
+                    size={17}
+                  />
+                ) : null}
+              </View>
+            ) : muscles.length ? (
               <Text numberOfLines={2} style={s.hint}>
                 {muscles
                   .slice(0, 3)
@@ -204,6 +277,17 @@ export function GymHome({
             ) : null}
           </View>
         </Pressable>
+        {canManage ? (
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={t('templates.more', { name: name(item) })}
+            disabled={busy}
+            onPress={showMenu}
+            style={s.more}
+          >
+            <Icon name="ellipsis-horizontal" size={22} color={s.hint.color} />
+          </Pressable>
+        ) : null}
         {onStartTemplate ? (
           <Pressable
             accessibilityRole="button"
@@ -225,7 +309,7 @@ export function GymHome({
     );
   }
   const narrow = width / fontScale < 362;
-  return (
+  const list = (
     <AppScrollView
       branded
       dockAware
@@ -339,6 +423,43 @@ export function GymHome({
         <Text style={s.hint}>{t('templates.empty')}</Text>
       ) : null}
       {saved.map(renderTemplate)}
+      {manage ? (
+        <AppButton
+          title={t('profile.hidden')}
+          presentation="settings"
+          icon="eye-off-outline"
+          value={String(manage.hidden.length)}
+          disabled={busy || manage.visibilityBusy}
+          onPress={() => select({})}
+        />
+      ) : null}
+      {manage && selection && actions ? (
+        <SavedWorkoutSheet
+          selection={selection}
+          management={{
+            ...manage,
+            visibility: async (id, hidden) => {
+              const item = (hidden ? templates : manage.hidden).find(
+                (x) => x.id === id,
+              );
+              if (!item || !isBuiltInTemplate(id)) return false;
+              const ok = await manage.visibility(id, hidden);
+              if (ok) notify({ item, hidden });
+              return ok;
+            },
+          }}
+          actions={actions}
+          busy={busy}
+          templates={templates}
+          name={name}
+          summary={summary}
+          close={() => select(undefined)}
+          edit={(template) => {
+            select(undefined);
+            edit({ template });
+          }}
+        />
+      ) : null}
       {planRows.length ? (
         <View style={s.panel}>
           <AppButton
@@ -405,6 +526,36 @@ export function GymHome({
       ) : null}
     </AppScrollView>
   );
+  return (
+    <>
+      {list}
+      {manage && notice && !selection ? (
+        <View
+          accessibilityLiveRegion="polite"
+          pointerEvents="box-none"
+          style={[s.notice, { bottom: dock + spacing.sm }]}
+        >
+          <Icon name="checkmark-circle" size={22} color={approvedGreen} />
+          <Text numberOfLines={2} style={[s.hint, { flex: 1 }]}>
+            {name(notice.item)} ·{' '}
+            {t(notice.hidden ? 'profile.hidden' : 'workout.savedTemplates')}
+          </Text>
+          {notice.hidden ? (
+            <AppButton
+              title={t('stack.undo')}
+              presentation="text"
+              disabled={busy || manage.visibilityBusy}
+              onPress={async () => {
+                if (await manage.visibility(notice.item.id, false))
+                  notify(undefined);
+                else select({});
+              }}
+            />
+          ) : null}
+        </View>
+      ) : null}
+    </>
+  );
 }
 const useStyles = createThemedStyles((c) => ({
   body: {
@@ -427,6 +578,26 @@ const useStyles = createThemedStyles((c) => ({
     borderBottomWidth: 1,
     borderBottomColor: c.separator,
     paddingBottom: spacing.sm,
+  },
+  notice: {
+    position: 'absolute',
+    left: spacing.md,
+    right: spacing.md,
+    minHeight: 56,
+    borderColor: c.separator,
+    borderWidth: 1,
+    backgroundColor: c.surfaceSubtle,
+    borderRadius: radius.md,
+    padding: spacing.sm,
+    gap: spacing.xs,
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  more: {
+    width: 44,
+    height: 44,
+    justifyContent: 'center',
+    alignItems: 'center',
   },
   play: {
     alignItems: 'center',

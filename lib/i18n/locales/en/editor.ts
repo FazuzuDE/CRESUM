@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Copy',
+  'saved.activeGym': 'Active gym',
+  'saved.suggest': 'Suggest a heavier weight when I reach my rep target',
   'raw.cover': 'Workout cover',
   'raw.photo': 'Choose photo',
   'raw.buttons': 'Buttons',

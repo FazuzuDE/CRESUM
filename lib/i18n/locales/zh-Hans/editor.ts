@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': '副本',
+  'saved.activeGym': '当前健身房',
+  'saved.suggest': '达到目标次数时建议增加重量',
   'raw.cover': '训练封面',
   'raw.photo': '选取照片',
   'raw.buttons': '按钮',

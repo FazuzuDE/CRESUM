@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Nusxa',
+  'saved.activeGym': 'Faol zal',
+  'saved.suggest': 'Takrorlash maqsadiga yetganda vaznni oshirishni taklif qil',
   'raw.cover': 'Mashg‘ulot muqovasi',
   'raw.photo': 'Rasm tanlash',
   'raw.buttons': 'Tugmalar',

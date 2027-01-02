@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'ច្បាប់ចម្លង',
+  'saved.activeGym': 'កន្លែងហាត់ប្រាណសកម្ម',
+  'saved.suggest': 'ណែនាំឱ្យបង្កើនទម្ងន់ពេលឈានដល់ចំនួនដងគោលដៅ',
   'raw.cover': 'រូបគម្របវគ្គហាត់',
   'raw.photo': 'ជ្រើសរូបថត',
   'raw.buttons': 'ប៊ូតុង',

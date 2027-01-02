@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Surət',
+  'saved.activeGym': 'Aktiv zal',
+  'saved.suggest': 'Təkrar hədəfinə çatanda çəkini artırmağı təklif et',
   'raw.cover': 'Məşq üz qabığı',
   'raw.photo': 'Şəkil seç',
   'raw.buttons': 'Düymələr',

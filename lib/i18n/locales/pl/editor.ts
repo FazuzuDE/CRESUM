@@ -1,4 +1,8 @@
 export default {
+  'saved.copy': 'Kopia',
+  'saved.activeGym': 'Aktywna siłownia',
+  'saved.suggest':
+    'Zaproponuj większy ciężar po osiągnięciu docelowej liczby powtórzeń',
   'raw.cover': 'Okładka treningu',
   'raw.photo': 'Wybierz zdjęcie',
   'raw.buttons': 'Przyciski',

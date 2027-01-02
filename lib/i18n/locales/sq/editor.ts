@@ -1,4 +1,8 @@
 export default {
+  'saved.copy': 'Kopje',
+  'saved.activeGym': 'Palestër aktive',
+  'saved.suggest':
+    'Sugjero më shumë peshë kur arrihet objektivi i përsëritjeve',
   'raw.cover': 'Kopertina e stërvitjes',
   'raw.photo': 'Zgjidh fotografinë',
   'raw.buttons': 'Butonat',

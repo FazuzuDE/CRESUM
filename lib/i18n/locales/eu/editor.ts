@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Kopia',
+  'saved.activeGym': 'Gimnasio aktiboa',
+  'saved.suggest': 'Errepikapen-helburua lortzean pisu gehiago iradoki',
   'raw.cover': 'Entrenamenduaren azaleko irudia',
   'raw.photo': 'Aukeratu argazkia',
   'raw.buttons': 'Botoiak',

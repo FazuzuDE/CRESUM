@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Copi',
+  'saved.activeGym': 'Campfa weithredol',
+  'saved.suggest': 'Awgrymu mwy o bwysau wrth gyrraedd y targed ailadrodd',
   'raw.cover': 'Clawr ymarfer corff',
   'raw.photo': 'Dewiswch lun',
   'raw.buttons': 'Botymau',

@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'עותק',
+  'saved.activeGym': 'חדר כושר פעיל',
+  'saved.suggest': 'להציע משקל גבוה יותר בהגעה ליעד החזרות',
   'raw.cover': 'תמונת שער לאימון',
   'raw.photo': 'בחירת תמונה',
   'raw.buttons': 'כפתורים',

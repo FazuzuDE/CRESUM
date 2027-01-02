@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'प्रत',
+  'saved.activeGym': 'सक्रिय जिम',
+  'saved.suggest': 'पुनरावृत्तीचे लक्ष्य गाठल्यावर वजन वाढवण्याची सूचना द्या',
   'raw.cover': 'व्यायामाचे मुखपृष्ठ',
   'raw.photo': 'फोटो निवडा',
   'raw.buttons': 'बटणे',

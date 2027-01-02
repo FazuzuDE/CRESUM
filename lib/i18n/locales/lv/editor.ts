@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Kopija',
+  'saved.activeGym': 'Aktīvā sporta zāle',
+  'saved.suggest': 'Sasniedzot atkārtojumu mērķi, ieteikt lielāku svaru',
   'raw.cover': 'Treniņa vāks',
   'raw.photo': 'Izvēlēties fotoattēlu',
   'raw.buttons': 'Pogas',

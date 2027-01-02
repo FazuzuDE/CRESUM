@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Kopie',
+  'saved.activeGym': 'Aktives Studio',
+  'saved.suggest': 'Bei erreichter Wiederholungszahl mehr Gewicht vorschlagen',
   'raw.cover': 'Trainingscover',
   'raw.photo': 'Foto auswählen',
   'raw.buttons': 'Schaltflächen',

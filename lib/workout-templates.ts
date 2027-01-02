@@ -330,6 +330,10 @@ export const updateTemplate = (
           ...template,
           ...(template.supersets ? { supersets: undefined } : {}),
           ...(template.slots ? { slots: undefined } : {}),
+          // Omitting the field preserves the binding. Explicit undefined restores inheritance.
+          ...('gymId' in draft && draft.gymId === undefined
+            ? { gymId: undefined }
+            : {}),
           coverId: normalized.coverId,
           ...normalized,
         }

@@ -2377,6 +2377,21 @@ function AppContent({
                   history={data.history}
                   templates={visibleTemplates}
                   templateActions={{
+                    management: {
+                      hidden: data.templates.filter((item) =>
+                        hiddenBuiltInIds.includes(item.id),
+                      ),
+                      visibilityBusy: hiddenBusy || !hiddenReady,
+                      visibility: (id, hidden) =>
+                        updateHiddenBuiltIns(
+                          hidden
+                            ? [...new Set([...hiddenBuiltInIds, id])]
+                            : hiddenBuiltInIds.filter((entry) => entry !== id),
+                        ),
+                      remove: (id) => store.deleteTemplate(id),
+                      settings: gymHistory,
+                      assigned: (id) => assignmentsByTemplate.has(id),
+                    },
                     createTemplate: (draft) => store.createTemplate(draft),
                     updateTemplate: (id, draft) =>
                       store.updateTemplate(id, draft),

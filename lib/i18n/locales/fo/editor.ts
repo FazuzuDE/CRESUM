@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Avrit',
+  'saved.activeGym': 'Virkin venjingarmiðstøð',
+  'saved.suggest': 'Skjót upp størri vekt, tá málið fyri endurtøkur er rokkið',
   'raw.cover': 'Forsíðumynd til venjing',
   'raw.photo': 'Vel mynd',
   'raw.buttons': 'Knøttar',

@@ -1,5 +1,13 @@
 # CRESUM shift status
 
+## 2027-01-02 — Saved workouts 04.1 (#738)
+
+Agent A · [#738](https://github.com/FazuzuDE/CRESUM/issues/738) · work/issue-738
+from develop 91a969729ff5cb25536319458c90beca1d437e35.
+[Audit](RAW_FEATURE_AUDIT_RU.md) rows 11, 12, 15, 16, 79.
+[Replay](VISUAL_GALLERY.md#saved-738). Issue tracks exact head, CI,
+merge and native follow-up. Next scope 04.2.
+
 ## 2027-01-02 — Superset history (#734)
 
 Agent A · [Issue #734](https://github.com/FazuzuDE/CRESUM/issues/734)

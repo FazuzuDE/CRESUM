@@ -20,6 +20,7 @@ export function GlassDialog({
   onClose,
   visible = true,
   bottom = false,
+  edgeSheet = false,
   opaque = false,
   transparency = 26.5,
   avoidKeyboard = false,
@@ -28,6 +29,7 @@ export function GlassDialog({
   onClose: () => void;
   visible?: boolean;
   bottom?: boolean;
+  edgeSheet?: boolean;
   opaque?: boolean;
   transparency?: number;
   avoidKeyboard?: boolean;
@@ -47,7 +49,12 @@ export function GlassDialog({
       <SafeAreaView style={[s.safeArea, { backgroundColor: dialogScrim }]}>
         <Overlay
           testID="glass-dialog-overlay"
-          style={[s.overlay, overlay, bottom && { justifyContent: 'flex-end' }]}
+          style={[
+            s.overlay,
+            overlay,
+            bottom && { justifyContent: 'flex-end' },
+            edgeSheet && { paddingHorizontal: 0, paddingBottom: 0 },
+          ]}
           {...(avoidKeyboard
             ? {
                 behavior:
@@ -64,7 +71,11 @@ export function GlassDialog({
           />
           <View
             testID="glass-dialog-panel"
-            style={[s.panel, { paddingHorizontal: panel }]}
+            style={[
+              s.panel,
+              edgeSheet && { maxWidth: 480 },
+              { paddingHorizontal: panel },
+            ]}
             accessibilityViewIsModal
           >
             <GlassMaterial

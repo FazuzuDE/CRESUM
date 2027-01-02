@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'کاپي',
+  'saved.activeGym': 'فعال جم',
+  'saved.suggest': 'د تکرار ټاکلي شمېر ته په رسېدو د وزن زیاتولو وړاندیز وکړه',
   'raw.cover': 'د روزنې پوښ',
   'raw.photo': 'انځور وټاکئ',
   'raw.buttons': 'تڼۍ',

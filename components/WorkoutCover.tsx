@@ -263,6 +263,7 @@ export async function pickLocalPhoto() {
   return result.canceled ? undefined : result.assets[0].uri;
 }
 export function CoverPicker({
+  inline = false,
   layout,
   title,
   hero = false,
@@ -274,6 +275,7 @@ export function CoverPicker({
   value?: string;
   preview?: string;
   hero?: boolean;
+  inline?: boolean;
   onChange: (value?: string, preview?: string) => void;
   disabled: boolean;
 } & HeaderLayout) {
@@ -312,64 +314,66 @@ export function CoverPicker({
       ) : null}
     </>
   );
-  const options = open ? (
-    <View style={{ gap: spacing.sm }}>
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
-        {coverIds.map((id) => {
-          const selected = value === id && !preview;
-          return (
-            <Pressable
-              key={id}
-              accessibilityRole="button"
-              accessibilityLabel={t('raw.cover') + ' ' + id}
-              accessibilityState={{ selected }}
-              disabled={disabled || loading}
-              onPress={() => {
-                setError(false);
-                onChange(selected && !hero ? undefined : id);
-                if (hero) setOpen(false);
-              }}
-              style={{
-                width: hero ? '33.333%' : '25%',
-                minHeight: 48,
-                aspectRatio: 1,
-                padding: 2,
-              }}
-            >
-              <WorkoutCover
-                coverId={id}
-                style={{
-                  width: '100%',
-                  height: '100%',
-                  borderRadius: radius.sm,
-                  borderWidth: selected ? 3 : 0,
-                  borderColor: colors.primary,
+  const options =
+    open || inline ? (
+      <View style={{ gap: spacing.sm }}>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
+          {coverIds.map((id) => {
+            const selected = value === id && !preview;
+            return (
+              <Pressable
+                key={id}
+                accessibilityRole="button"
+                accessibilityLabel={t('raw.cover') + ' ' + id}
+                accessibilityState={{ selected }}
+                disabled={disabled || loading}
+                onPress={() => {
+                  setError(false);
+                  onChange(selected && !hero ? undefined : id);
+                  if (hero) setOpen(false);
                 }}
-              />
-              {selected ? (
-                <View
+                style={{
+                  width: hero || inline ? '33.333%' : '25%',
+                  minHeight: 48,
+                  aspectRatio: 1,
+                  padding: 2,
+                }}
+              >
+                <WorkoutCover
+                  coverId={id}
                   style={{
-                    position: 'absolute',
-                    right: 4,
-                    top: 4,
-                    borderRadius: 12,
-                    backgroundColor: colors.primary,
+                    width: '100%',
+                    height: '100%',
+                    borderRadius: radius.sm,
+                    borderWidth: selected ? 3 : 0,
+                    borderColor: colors.primary,
                   }}
-                >
-                  <DirectionalIcon
-                    name="checkmark"
-                    size={20}
-                    color={colors.surface}
-                  />
-                </View>
-              ) : null}
-            </Pressable>
-          );
-        })}
+                />
+                {selected ? (
+                  <View
+                    style={{
+                      position: 'absolute',
+                      right: 4,
+                      top: 4,
+                      borderRadius: 12,
+                      backgroundColor: colors.primary,
+                    }}
+                  >
+                    <DirectionalIcon
+                      name="checkmark"
+                      size={20}
+                      color={colors.surface}
+                    />
+                  </View>
+                ) : null}
+              </Pressable>
+            );
+          })}
+        </View>
+        {hero ? null : photoAction}
       </View>
-      {hero ? null : photoAction}
-    </View>
-  ) : null;
+    ) : null;
+  if (inline) return options;
   if (hero)
     return (
       <>

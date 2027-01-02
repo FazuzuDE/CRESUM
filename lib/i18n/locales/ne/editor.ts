@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'प्रतिलिपि',
+  'saved.activeGym': 'सक्रिय जिम',
+  'saved.suggest': 'दोहोर्‍याउने लक्ष्य पुगेपछि तौल बढाउन सुझाव दिनुहोस्',
   'raw.cover': 'कसरतको आवरण',
   'raw.photo': 'फोटो छान्नुहोस्',
   'raw.buttons': 'बटनहरू',

@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Bản sao',
+  'saved.activeGym': 'Phòng tập đang dùng',
+  'saved.suggest': 'Đề xuất tăng tạ khi đạt số lần lặp mục tiêu',
   'raw.cover': 'Ảnh bìa buổi tập',
   'raw.photo': 'Chọn ảnh',
   'raw.buttons': 'Nút',

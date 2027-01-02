@@ -1,5 +1,21 @@
 # Визуальная галерея CRESUM
 
+## 2027-01-02 — Saved workouts 04.1 (#738)
+
+<a id="saved-738"></a>
+
+Approved CRESUM 04.1, [issue #738](https://github.com/FazuzuDE/CRESUM/issues/738).
+Raw dark, Russian. Use 398 × 918, 374 × 700 and 320 × 640. Use one
+personal four-exercise workout, two built-ins and two gym branches.
+
+1. Compare title, ellipsis and Play targets. Open all six personal actions. Check photo preview and built-in cover selection.
+2. Cancel, then save an independent copy. Change only its gym. Toggle progression and verify after restart. Slide to delete the copy and compare history.
+3. Hide a built-in. Restore from Hidden workouts after reload. Confirm the original remains protected and the custom copy is independent.
+
+Use the shared composition and confirmed-start screens. Preserve complex
+set plans. Repeat with a physical keyboard, photo permission denied and
+larger text on both mobile platforms.
+
 ## History (#734)
 
 Use the [approved group frame](#supersets-718) in Russian Raw dark.

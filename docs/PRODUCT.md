@@ -1,5 +1,15 @@
 # CRESUM — Product Definition
 
+## 2027-01-02 — Saved workouts 04.1 (#738)
+
+Personal workouts in Raw Gym offer editing, an independently named copy,
+cover and gym selection, eligible smart progression and confirmed deletion.
+Copies have fresh IDs. Keep exercises, groups, slots, targets and pauses.
+A saved binding can follow the active gym, explicitly use Any gym or point
+to a branch. Changing the binding never changes the active gym. Keep that
+choice across edits. Built-ins can be copied or hidden and restored in Gym
+and Profile. Keep the assigned plan separate and preserve workout history.
+
 ## 2027-01-02 — Mixed weight columns (#735)
 
 Hevy and Strong imports read the weight from the populated column of each

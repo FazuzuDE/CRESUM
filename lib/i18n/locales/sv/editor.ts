@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Kopia',
+  'saved.activeGym': 'Aktivt gym',
+  'saved.suggest': 'Föreslå högre vikt när målet för repetitioner nås',
   'raw.cover': 'Träningsomslag',
   'raw.photo': 'Välj foto',
   'raw.buttons': 'Knappar',

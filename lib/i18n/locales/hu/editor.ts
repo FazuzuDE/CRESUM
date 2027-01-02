@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Másolat',
+  'saved.activeGym': 'Aktív edzőterem',
+  'saved.suggest': 'Javasolj nagyobb súlyt a kitűzött ismétlésszám elérésekor',
   'raw.cover': 'Edzés borítóképe',
   'raw.photo': 'Fotó kiválasztása',
   'raw.buttons': 'Gombok',

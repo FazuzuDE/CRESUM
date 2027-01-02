@@ -1,4 +1,8 @@
 export default {
+  'saved.copy': 'Kopie',
+  'saved.activeGym': 'Aktive Fitnessstudio',
+  'saved.suggest':
+    'Méi Gewiicht virschloen, wann d’Zil u Widderhuelungen erreecht ass',
   'raw.cover': 'Cover fir d’Trainingseenheet',
   'raw.photo': 'Foto auswielen',
   'raw.buttons': 'Knäppercher',

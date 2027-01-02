@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'कॉपी',
+  'saved.activeGym': 'सक्रिय जिम',
+  'saved.suggest': 'रेप का लक्ष्य पूरा होने पर वज़न बढ़ाने का सुझाव दें',
   'raw.cover': 'वर्कआउट कवर',
   'raw.photo': 'फ़ोटो चुनें',
   'raw.buttons': 'बटन',

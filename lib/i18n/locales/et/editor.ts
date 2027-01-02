@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Koopia',
+  'saved.activeGym': 'Aktiivne jõusaal',
+  'saved.suggest': 'Soovita korduste eesmärgi saavutamisel suuremat raskust',
   'raw.cover': 'Treeningu kaanepilt',
   'raw.photo': 'Vali foto',
   'raw.buttons': 'Nupud',

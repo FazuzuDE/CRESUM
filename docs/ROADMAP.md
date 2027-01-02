@@ -1,5 +1,12 @@
 # CRESUM — Development Roadmap
 
+## 2027-01-02 — Saved workouts 04.1 (#738)
+
+Check [04.1](https://github.com/FazuzuDE/CRESUM/issues/738) on device
+including local photos, cancellation, restore and changing the active gym.
+Continue with 04.2 on explaining progression eligibility and 04.3 on gyms.
+This adds access to existing capabilities. Delivery register counts are unchanged.
+
 ## 2027-01-02 — P0 guided transfer (#735)
 
 Verify mixed kg/lb files from preview through history conversion in both

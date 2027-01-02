@@ -127,7 +127,13 @@ export function TemplateEditor(props: Props) {
       <EditorBody
         {...props}
         onSave={(draft) =>
-          props.onSave({ ...draft, gymId: selectedId ?? null })
+          props.onSave({
+            ...draft,
+            gymId:
+              props.template && picked === undefined
+                ? undefined
+                : (selectedId ?? null),
+          })
         }
       />
     </ExerciseGyms.Provider>
