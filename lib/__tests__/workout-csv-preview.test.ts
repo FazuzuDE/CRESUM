@@ -194,3 +194,24 @@ it('reports ambiguous loads and contradictory or unsupported units without dropp
     [6, undefined, undefined],
   ]);
 });
+
+it('respects zeros, empty values, aliases and conflicting unit hints without treating metadata as a load', () => {
+  const result = previewWorkoutCsv(
+    [
+      'Date,Workout Name,Exercise Name,Set Order,Weight (kg),Weight ( kgs ),Weight Unit,Weight Notes,Reps',
+      '2026-07-15T09:52:00Z,Pull,Row,1,,0,kg,ok,8',
+      '2026-07-15T09:52:00Z,Pull,Row,2,,,,ok,8',
+      '2026-07-15T09:52:00Z,Pull,Row,3,,40,lb,ok,8',
+      '2026-07-15T09:52:00Z,Pull,Row,4,50,50,,ok,8',
+    ].join('\n'),
+    [],
+  );
+  expect(result.issues).toEqual([
+    { line: 4, type: 'invalid', column: 'weight unit' },
+    { line: 5, type: 'invalid', column: 'weight ( kgs )' },
+  ]);
+  expect(result.workouts[0].sets.map((s) => [s.weight, s.weightUnit])).toEqual([
+    [0, 'kg'],
+    [undefined, undefined],
+  ]);
+});
