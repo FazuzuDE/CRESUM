@@ -8,6 +8,13 @@ existing rows so totals, drops and actual pauses are counted once. The
 read-only view may filter a group without editing the saved workout.
 Preserve existing ungrouped history. See [History v7](CLOUD_SYNC.md).
 
+## 2027-01-02 — CSV weight resolution (#735)
+
+Choosing a single weight header for the whole file silently lost pounds
+on rows with an empty kilogram cell. Resolve each row before grouping or
+duplicate detection. Do not let a fallback unit override conflicting
+source data. Keep the existing invalid-row and skipped-row reporting.
+
 ## 2027-01-01 — Raw V11 Start 03 (#732)
 
 Start 03 review on #733 found three assigned sessions mixed into three

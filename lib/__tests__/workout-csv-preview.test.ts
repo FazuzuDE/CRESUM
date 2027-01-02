@@ -165,3 +165,32 @@ it('rejects unsupported headers and surfaces invalid calendar dates and untermin
     { line: 3, type: 'invalid' },
   ]);
 });
+
+it('reports ambiguous loads and contradictory or unsupported units without dropping valid sets', () => {
+  const result = previewWorkoutCsv(
+    [
+      'Date,Workout Name,Exercise Name,Set Order,Weight (lb),Weight (kg),Weight,Weight Unit,Reps',
+      '2026-07-15T09:52:00Z,Pull,Row,1,100,45,,,8',
+      '2026-07-15T09:52:00Z,Pull,Row,2,,45,,lbs,8',
+      '2026-07-15T09:52:00Z,Pull,Row,3,,,10,stone,8',
+      '2026-07-15T09:52:00Z,Pull,Row,4,0, , ,LBS,8',
+      '2026-07-15T09:52:00Z,Pull,Row,5,,,-10,,8',
+      '2026-07-15T09:52:00Z,Pull,Row,6,,,,kg,8',
+      '2026-07-15T09:52:00Z,Pull,Row,7,wrong,,,,8',
+    ].join('\n'),
+    [],
+  );
+  expect(result.issues).toEqual([
+    { line: 2, type: 'invalid', column: 'weight (lb)' },
+    { line: 3, type: 'invalid', column: 'weight unit' },
+    { line: 4, type: 'invalid', column: 'weight unit' },
+    { line: 8, type: 'invalid', column: 'weight (lb)' },
+  ]);
+  expect(
+    result.workouts[0].sets.map((s) => [s.order, s.weight, s.weightUnit]),
+  ).toEqual([
+    [4, 0, 'lb'],
+    [5, -10, undefined],
+    [6, undefined, undefined],
+  ]);
+});

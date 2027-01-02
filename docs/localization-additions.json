@@ -8405,11 +8405,11 @@
   },
   {
     "file": "lib/workout-csv-preview.ts",
-    "line": 351,
+    "line": 400,
     "text": "weight unit",
-    "context": "StringLiteral/CallExpression/CallExpression/BinaryExpression/ParenthesizedExpression",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
-    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+    "reason": "Strong CSV header key used to read the source unit and identify the original column in row diagnostics."
   },
   {
     "file": "lib/workout-csv-preview.ts",
