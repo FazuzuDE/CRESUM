@@ -397,6 +397,7 @@ function weightUnit(value: string): WeightUnit | undefined {
   if (/^(lb|lbs|pounds?)$/i.test(value)) return 'lb';
 }
 
+const weightUnitKey = 'weight unit';
 const hevyHeader = ['title', 'start_time', 'exercise_title', 'set_index'];
 const strongHeader = ['workout name', 'date', 'exercise name', 'set order'];
 const hevyTypes: Record<string, SetType> = {
@@ -514,10 +515,10 @@ function adapter(source: ExternalSource, columns: string[]) {
       : weightKey?.includes('lb')
         ? 'lb'
         : undefined;
-    const unitText = weight === undefined ? '' : get('weight unit');
+    const unitText = weight === undefined ? '' : get(weightUnitKey);
     const rowUnit = weightUnit(unitText);
     if (unitText && (!rowUnit || (headerUnit && rowUnit !== headerUnit)))
-      return { invalidColumn: 'weight unit' } as const;
+      return { invalidColumn: weightUnitKey } as const;
     const reps = decimal(get('reps'));
     const seconds = decimal(get(secondsKey));
     const distance = decimal(get(distanceKey));
