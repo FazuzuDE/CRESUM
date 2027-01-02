@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'نسخة',
+  'saved.activeGym': 'النادي النشط',
+  'saved.suggest': 'اقتراح زيادة الوزن عند بلوغ العدد المستهدف من التكرارات',
   'raw.cover': 'غلاف التمرين',
   'raw.photo': 'اختر صورة',
   'raw.buttons': 'الأزرار',

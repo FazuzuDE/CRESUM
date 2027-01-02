@@ -1,4 +1,8 @@
 export default {
+  'saved.copy': 'Copie',
+  'saved.activeGym': 'Salle active',
+  'saved.suggest':
+    'Proposer une charge plus lourde une fois l’objectif de répétitions atteint',
   'raw.cover': 'Couverture de la séance',
   'raw.photo': 'Choisir une photo',
   'raw.buttons': 'Boutons',

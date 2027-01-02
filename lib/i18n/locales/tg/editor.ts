@@ -1,4 +1,8 @@
 export default {
+  'saved.copy': 'Нусха',
+  'saved.activeGym': 'Толори фаъол',
+  'saved.suggest':
+    'Ҳангоми расидан ба ҳадафи такрорҳо зиёд кардани вазнро пешниҳод кун',
   'raw.cover': 'Муқоваи тамрин',
   'raw.photo': 'Интихоби акс',
   'raw.buttons': 'Тугмаҳо',

@@ -1,4 +1,8 @@
 export default {
+  'saved.copy': 'Afrit',
+  'saved.activeGym': 'Virk líkamsræktarstöð',
+  'saved.suggest':
+    'Leggja til meiri þyngd þegar markmiði um endurtekningar er náð',
   'raw.cover': 'Forsíðumynd æfingar',
   'raw.photo': 'Velja mynd',
   'raw.buttons': 'Hnappar',

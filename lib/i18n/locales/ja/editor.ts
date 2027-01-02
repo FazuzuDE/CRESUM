@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'コピー',
+  'saved.activeGym': '現在のジム',
+  'saved.suggest': '目標回数に達したら重量アップを提案する',
   'raw.cover': 'ワークアウトのカバー',
   'raw.photo': '写真を選択',
   'raw.buttons': 'ボタン',

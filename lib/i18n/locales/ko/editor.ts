@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': '사본',
+  'saved.activeGym': '현재 헬스장',
+  'saved.suggest': '목표 반복 횟수를 달성하면 더 무거운 중량 제안',
   'raw.cover': '운동 표지',
   'raw.photo': '사진 선택',
   'raw.buttons': '버튼',

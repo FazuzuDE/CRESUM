@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2027-01-02 — Saved workouts 04.1 (#738)
+
+Expose saved workout actions in Gym so users can manage a template
+without leaving the list for Profile. Keep Profile available. Use the
+existing workout, progression and hidden-workout stores. Distinguish an
+explicit return to gym inheritance from a metadata edit that omits the
+gym field. Keep the three launch states without a schema migration.
+
 ## 2027-01-02 — Group history (#734)
 
 Keep an ordered snapshot at Finish. The active workout and history use the

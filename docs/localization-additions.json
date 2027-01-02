@@ -16746,5 +16746,85 @@
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
     "reason": "Ionicons identifier for the compact or standard equipment catalog trigger."
+  },
+  {
+    "file": "components/GymHome.tsx",
+    "line": 541,
+    "text": "profile.hidden",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Localized message key for the saved or hidden list after visibility changes."
+  },
+  {
+    "file": "components/GymHome.tsx",
+    "line": 541,
+    "text": "workout.savedTemplates",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Localized message key for the saved or hidden list after visibility changes."
+  },
+  {
+    "file": "components/SavedWorkoutSheet.tsx",
+    "line": 87,
+    "text": "menu",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal initial step of the saved workout sheet."
+  },
+  {
+    "file": "components/SavedWorkoutSheet.tsx",
+    "line": 87,
+    "text": "hidden",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal initial step of the saved workout sheet."
+  },
+  {
+    "file": "components/SavedWorkoutSheet.tsx",
+    "line": 251,
+    "text": "active",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:key/JsxAttributes",
+    "kind": "internal",
+    "reason": "Stable React key for the gym mode, distinct from branch IDs."
+  },
+  {
+    "file": "components/SavedWorkoutSheet.tsx",
+    "line": 251,
+    "text": "any",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:key",
+    "kind": "internal",
+    "reason": "Stable React key for the gym mode, distinct from branch IDs."
+  },
+  {
+    "file": "components/SavedWorkoutSheet.tsx",
+    "line": 265,
+    "text": "globe-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons identifier for the gym choice or selection indicator."
+  },
+  {
+    "file": "components/SavedWorkoutSheet.tsx",
+    "line": 265,
+    "text": "barbell-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons identifier for the gym choice or selection indicator."
+  },
+  {
+    "file": "components/SavedWorkoutSheet.tsx",
+    "line": 276,
+    "text": "checkmark-circle",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons identifier for the gym choice or selection indicator."
+  },
+  {
+    "file": "components/SavedWorkoutSheet.tsx",
+    "line": 276,
+    "text": "ellipse-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons identifier for the gym choice or selection indicator."
   }
 ]

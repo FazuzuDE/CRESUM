@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'ສຳເນົາ',
+  'saved.activeGym': 'ຢິມປັດຈຸບັນ',
+  'saved.suggest': 'ແນະນຳໃຫ້ເພີ່ມນ້ຳໜັກເມື່ອເຮັດຄົບຈຳນວນຄັ້ງຕາມເປົ້າໝາຍ',
   'raw.cover': 'ຮູບປົກການຝຶກ',
   'raw.photo': 'ເລືອກຮູບພາບ',
   'raw.buttons': 'ປຸ່ມ',

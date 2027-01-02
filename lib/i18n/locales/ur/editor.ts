@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'نقل',
+  'saved.activeGym': 'فعال جم',
+  'saved.suggest': 'تکرار کا ہدف پورا ہونے پر وزن بڑھانے کی تجویز دیں',
   'raw.cover': 'ورزش کا سرورق',
   'raw.photo': 'تصویر منتخب کریں',
   'raw.buttons': 'بٹن',

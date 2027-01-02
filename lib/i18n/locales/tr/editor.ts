@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Kopya',
+  'saved.activeGym': 'Etkin spor salonu',
+  'saved.suggest': 'Tekrar hedefine ulaştığımda daha fazla ağırlık öner',
   'raw.cover': 'Antrenman kapağı',
   'raw.photo': 'Fotoğraf seç',
   'raw.buttons': 'Düğmeler',

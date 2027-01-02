@@ -581,3 +581,33 @@ describe('workout template store mutations', () => {
     expect(store.getSnapshot().data.history).toEqual([historicalWorkout]);
   });
 });
+
+it('distinguishes follow active, explicit any and a fixed gym across edits and reload', async () => {
+  const storage = memoryStorage();
+  const repo = new WorkoutRepository(storage);
+  const store = new WorkoutStore(repo);
+  await store.load();
+  const draft = createTemplateDraft(custom);
+  await store.createTemplate({ ...draft, gymId: 'original' }, () => custom.id);
+  const get = () =>
+    store.getSnapshot().data.templates.find((x) => x.id === custom.id)!;
+  await store.updateTemplate(custom.id, { ...draft, coverId: '09' });
+  expect(get().gymId).toBe('original');
+  for (const gymId of [null, 'fixed', undefined]) {
+    expect(
+      (
+        await store.updateTemplate(custom.id, {
+          ...createTemplateDraft(get()),
+          gymId,
+        })
+      ).ok,
+    ).toBe(true);
+    const loaded = new WorkoutStore(repo);
+    await loaded.load();
+    const saved = loaded
+      .getSnapshot()
+      .data.templates.find((x) => x.id === custom.id)!;
+    expect(saved.gymId).toBe(gymId);
+    expect(saved.coverId).toBe('09');
+  }
+});

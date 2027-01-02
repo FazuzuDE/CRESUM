@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'ቅጂ',
+  'saved.activeGym': 'ንቁ ጂም',
+  'saved.suggest': 'የድግግሞሽ ግቤን ስደርስ ተጨማሪ ክብደት ጠቁም',
   'raw.cover': 'የልምምድ ሽፋን',
   'raw.photo': 'ፎቶ ምረጥ',
   'raw.buttons': 'አዝራሮች',

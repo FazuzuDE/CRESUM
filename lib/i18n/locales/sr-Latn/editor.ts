@@ -1,4 +1,8 @@
 export default {
+  'saved.copy': 'Kopija',
+  'saved.activeGym': 'Aktivna teretana',
+  'saved.suggest':
+    'Predloži veću težinu kada dostignem ciljni broj ponavljanja',
   'raw.cover': 'Naslovna slika treninga',
   'raw.photo': 'Izaberi fotografiju',
   'raw.buttons': 'Dugmad',

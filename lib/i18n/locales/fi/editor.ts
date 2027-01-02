@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Kopio',
+  'saved.activeGym': 'Aktiivinen kuntosali',
+  'saved.suggest': 'Ehdota suurempaa painoa, kun saavutan toistotavoitteen',
   'raw.cover': 'Treenin kansikuva',
   'raw.photo': 'Valitse kuva',
   'raw.buttons': 'Painikkeet',

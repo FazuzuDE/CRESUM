@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Պատճեն',
+  'saved.activeGym': 'Ակտիվ մարզասրահ',
+  'saved.suggest': 'Առաջարկել ավելացնել քաշը կրկնությունների նպատակին հասնելիս',
   'raw.cover': 'Մարզման շապիկ',
   'raw.photo': 'Ընտրել լուսանկար',
   'raw.buttons': 'Կոճակներ',

@@ -1,4 +1,8 @@
 export default {
+  'saved.copy': 'Copie',
+  'saved.activeGym': 'Sală activă',
+  'saved.suggest':
+    'Propune o greutate mai mare la atingerea numărului țintă de repetări',
   'raw.cover': 'Coperta antrenamentului',
   'raw.photo': 'Alege o fotografie',
   'raw.buttons': 'Butoane',

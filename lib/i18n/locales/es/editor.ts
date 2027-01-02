@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Copia',
+  'saved.activeGym': 'Gimnasio activo',
+  'saved.suggest': 'Sugerir más peso al alcanzar el objetivo de repeticiones',
   'raw.cover': 'Portada del entrenamiento',
   'raw.photo': 'Elegir foto',
   'raw.buttons': 'Botones',

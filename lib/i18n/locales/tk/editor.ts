@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Nusga',
+  'saved.activeGym': 'Işjeň zal',
+  'saved.suggest': 'Gaýtalama maksadyna ýetilende agramy artdyrmagy teklip et',
   'raw.cover': 'Türgenleşigiň daşky suraty',
   'raw.photo': 'Surat saýla',
   'raw.buttons': 'Düwmeler',

@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Көшірме',
+  'saved.activeGym': 'Белсенді зал',
+  'saved.suggest': 'Қайталау мақсатына жеткенде салмақты арттыруды ұсыну',
   'raw.cover': 'Жаттығу мұқабасы',
   'raw.photo': 'Фото таңдау',
   'raw.buttons': 'Түймелер',

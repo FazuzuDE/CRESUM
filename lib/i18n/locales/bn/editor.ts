@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'অনুলিপি',
+  'saved.activeGym': 'সক্রিয় জিম',
+  'saved.suggest': 'পুনরাবৃত্তির লক্ষ্য পূরণ হলে ওজন বাড়ানোর পরামর্শ দিন',
   'raw.cover': 'ওয়ার্কআউটের কভার',
   'raw.photo': 'ছবি বেছে নিন',
   'raw.buttons': 'বোতাম',

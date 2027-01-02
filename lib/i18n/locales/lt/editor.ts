@@ -1,4 +1,8 @@
 export default {
+  'saved.copy': 'Kopija',
+  'saved.activeGym': 'Aktyvi sporto salė',
+  'saved.suggest':
+    'Pasiekus tikslinį pakartojimų skaičių siūlyti didesnį svorį',
   'raw.cover': 'Treniruotės viršelis',
   'raw.photo': 'Pasirinkti nuotrauką',
   'raw.buttons': 'Mygtukai',

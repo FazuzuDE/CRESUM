@@ -1,4 +1,8 @@
 export default {
+  'saved.copy': 'Kópia',
+  'saved.activeGym': 'Aktívna posilňovňa',
+  'saved.suggest':
+    'Po dosiahnutí cieľového počtu opakovaní navrhnúť vyššiu váhu',
   'raw.cover': 'Obálka tréningu',
   'raw.photo': 'Vybrať fotku',
   'raw.buttons': 'Tlačidlá',

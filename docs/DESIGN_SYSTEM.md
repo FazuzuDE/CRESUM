@@ -1,5 +1,15 @@
 # CRESUM Design System v1.0
 
+## 2027-01-02 — Saved workouts 04.1 (#738)
+
+In the saved list show cover, title, counts, gym or built-in status,
+an accessible ellipsis and a separate Play target. Tap the title to edit
+or customize and use Play to review before starting. Long press also
+opens the menu. Use the bottom GlassDialog with a scrolling body and
+paired actions for changes. Preserve the shared composition editor,
+cover grid and photo picker, gym avatars and slide confirmation.
+See the [04.1 replay](handoff/VISUAL_GALLERY.md#saved-738).
+
 ## 2027-01-02 — History of rounds (#734)
 
 Reuse the composition frame, group marks 03/12/15, connected circles and

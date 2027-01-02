@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'Kopie',
+  'saved.activeGym': 'Aktiewe gimnasium',
+  'saved.suggest': 'Stel meer gewig voor wanneer ek my herhalingsdoel bereik',
   'raw.cover': 'Oefensessie-omslag',
   'raw.photo': 'Kies foto',
   'raw.buttons': 'Knoppies',

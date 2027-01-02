@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'ކޮޕީ',
+  'saved.activeGym': 'މިހާރުގެ ޖިމް',
+  'saved.suggest': 'އަމާޒުކުރި އަދަދަށް ފޯރުނީމާ ބަރު އިތުރުކުރަން ލަފާދޭ',
   'raw.cover': 'ވޯކްއައުޓް ކަވަރ އެވެ',
   'raw.photo': 'ފޮޓޯ ހޮވާށެވެ',
   'raw.buttons': 'ބަޓަންތަކެވެ',

@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'สำเนา',
+  'saved.activeGym': 'ยิมที่ใช้งานอยู่',
+  'saved.suggest': 'แนะนำให้เพิ่มน้ำหนักเมื่อทำครบจำนวนครั้งที่ตั้งไว้',
   'raw.cover': 'ภาพปกการฝึก',
   'raw.photo': 'เลือกรูปภาพ',
   'raw.buttons': 'ปุ่ม',

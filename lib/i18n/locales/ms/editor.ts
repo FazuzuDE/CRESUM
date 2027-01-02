@@ -1,4 +1,8 @@
 export default {
+  'saved.copy': 'Salinan',
+  'saved.activeGym': 'Gim aktif',
+  'saved.suggest':
+    'Cadangkan beban lebih berat apabila sasaran ulangan dicapai',
   'raw.cover': 'Kulit latihan',
   'raw.photo': 'Pilih foto',
   'raw.buttons': 'Butang',

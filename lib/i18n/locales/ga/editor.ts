@@ -1,4 +1,8 @@
 export default {
+  'saved.copy': 'Cóip',
+  'saved.activeGym': 'Giomnáisiam gníomhach',
+  'saved.suggest':
+    'Mol meáchan níos troime nuair a bhainim an sprioc athrá amach',
   'raw.cover': 'Clúdach na traenála',
   'raw.photo': 'Roghnaigh grianghraf',
   'raw.buttons': 'Cnaipí',

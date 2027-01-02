@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'کاپی',
+  'saved.activeGym': 'کلپ فعال',
+  'saved.suggest': 'با رسیدن به تعداد تکرار مورد نظر، وزن بیشتر پیشنهاد کن',
   'raw.cover': 'تصویر روی تمرین',
   'raw.photo': 'انتخاب عکس',
   'raw.buttons': 'تکمه‌ها',

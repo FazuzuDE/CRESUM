@@ -1,4 +1,8 @@
 export default {
+  'saved.copy': 'Kopya',
+  'saved.activeGym': 'Aktibong gym',
+  'saved.suggest':
+    'Magmungkahi ng dagdag na bigat kapag naabot ang target na pag-uulit',
   'raw.cover': 'Cover ng workout',
   'raw.photo': 'Pumili ng larawan',
   'raw.buttons': 'Mga button',

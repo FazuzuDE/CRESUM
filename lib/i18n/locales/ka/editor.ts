@@ -1,4 +1,7 @@
 export default {
+  'saved.copy': 'ასლი',
+  'saved.activeGym': 'აქტიური დარბაზი',
+  'saved.suggest': 'გამეორებების მიზნის მიღწევისას შემომთავაზე წონის გაზრდა',
   'raw.cover': 'ვარჯიშის გარეკანი',
   'raw.photo': 'ფოტოს არჩევა',
   'raw.buttons': 'ღილაკები',
