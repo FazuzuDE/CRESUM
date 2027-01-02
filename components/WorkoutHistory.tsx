@@ -1,3 +1,4 @@
+import { HistorySuperset } from './HistorySuperset';
 import { useRawFace } from './RawPerformance';
 import { CoverThumbnail, WorkoutCover } from './WorkoutCover';
 import { ProgramBaseline } from './ProgramBaseline';
@@ -165,6 +166,192 @@ export function WorkoutHistory({
           })
         : undefined;
     };
+    const renderExercise = (
+      exerciseIndex: number,
+      grouped = false,
+      round?: number,
+    ) => {
+      const exercise = selected.exercises[exerciseIndex];
+      const setting = gymSetting(selected.gym, exercise.libraryId);
+      if (exercise.cardio) {
+        return exercise.cardio.elapsedMs > 0 ? (
+          <View key={exercise.id} style={s.exercise}>
+            <Text style={s.exerciseName}>
+              {workoutExerciseLabel(locale, exercise)}
+            </Text>
+            <Text style={s.setValue}>
+              {duration(exercise.cardio.elapsedMs)}
+              {exercise.cardio.intervals ? (
+                <> · {intervalSummary(exercise.cardio)}</>
+              ) : null}
+            </Text>
+            {setting ? (
+              <Text style={s.metadata}>
+                {t('gym.setup')} · {setting}
+              </Text>
+            ) : null}
+          </View>
+        ) : null;
+      }
+      const working = exercise.sets.filter((set) => set.type !== 'warmup');
+      const completedSets = grouped
+        ? round === undefined
+          ? exercise.sets.filter(
+              (set) => set.type !== 'warmup' || isSetComplete(set),
+            )
+          : working.slice(round, round + 1)
+        : exercise.sets.filter(isSetComplete);
+      const original = exercise.alternativeTo
+        ? findExercise(exercise.alternativeTo)
+        : undefined;
+      return (
+        <View key={exercise.id} style={s.exercise}>
+          {exercise.exerciseGroup &&
+          selected.exercises[exerciseIndex - 1]?.exerciseGroup?.id !==
+            exercise.exerciseGroup.id ? (
+            <Text accessibilityRole="header" style={s.detailTitle}>
+              {exercise.exerciseGroup.name}
+            </Text>
+          ) : null}
+          {grouped ? (
+            <View style={s.memberTitle}>
+              <Text style={[s.exerciseName, { flex: 1 }]}>
+                {workoutExerciseLabel(locale, exercise)}
+              </Text>
+              <ExerciseEquipmentCatalog
+                compact
+                exerciseId={exercise.libraryId}
+              />
+            </View>
+          ) : (
+            <Text style={s.exerciseName}>
+              {workoutExerciseLabel(locale, exercise)}
+            </Text>
+          )}
+          {original ? (
+            <Text style={s.metadata}>
+              {t('workout.originalExercise', {
+                name: catalogLabel(
+                  locale,
+                  'exercise',
+                  original.id,
+                  original.name,
+                ),
+              })}
+            </Text>
+          ) : null}
+          {setting ? (
+            <Text style={s.metadata}>
+              {t('gym.setup')} · {setting}
+            </Text>
+          ) : null}
+          {grouped ? null : exercise.exerciseGroup ? (
+            <ExerciseEquipmentRow exerciseId={exercise.libraryId} />
+          ) : (
+            <ExerciseEquipmentCatalog exerciseId={exercise.libraryId} />
+          )}
+          <ProgramBaseline
+            baselines={baselines}
+            exercise={exercise}
+            recordedThrough={completedAt(selected)}
+          />
+          {completedSets.length ? (
+            completedSets.map((set) =>
+              !isSetComplete(set) ? (
+                <Text key={set.id} style={s.metadata}>
+                  {formatNumber(locale, working.indexOf(set) + 1)} · —
+                </Text>
+              ) : (
+                <Text key={set.id} style={s.setValue}>
+                  {grouped && set.type !== 'warmup'
+                    ? formatNumber(locale, working.indexOf(set) + 1) + ' · '
+                    : set.type
+                      ? (set.type === 'warmup'
+                          ? t('workout.setWarmup')
+                          : t('workout.setWorking')) + ' · '
+                      : ''}
+                  {grouped
+                    ? set.otherSideReps === undefined
+                      ? t('entry.singleSummary', {
+                          weight: weightText(set.weight),
+                          reps: formatEntryNumber(locale, set.reps),
+                        })
+                      : t('entry.bilateralSummary', {
+                          weight: weightText(set.weight),
+                          reps: formatEntryNumber(locale, set.reps),
+                          other: formatEntryNumber(locale, set.otherSideReps),
+                        })
+                    : set.otherSideReps === undefined
+                      ? t('history.set', {
+                          index: setNumberInGroup(
+                            selected,
+                            exerciseIndex,
+                            exercise.sets.findIndex((row) => row.id === set.id),
+                          ),
+                          ...recordedWeight(set.weight),
+                          reps: formatEntryNumber(locale, set.reps),
+                        })
+                      : t('history.bilateralSet', {
+                          index: setNumberInGroup(
+                            selected,
+                            exerciseIndex,
+                            exercise.sets.findIndex((row) => row.id === set.id),
+                          ),
+                          ...recordedWeight(set.weight),
+                          reps: formatEntryNumber(locale, set.reps),
+                          other: formatEntryNumber(locale, set.otherSideReps),
+                        })}
+                  {set.dropSegments?.map((segment, index) => (
+                    <Fragment key={segment.id}>
+                      {'\n'}
+                      {t('workout.dropStage', {
+                        index: formatNumber(locale, index + 1),
+                      })}
+                      {' · '}
+                      {segment.otherSideReps === undefined
+                        ? t('entry.singleSummary', {
+                            weight: weightText(segment.weight),
+                            reps: formatEntryNumber(locale, segment.reps),
+                          })
+                        : t('entry.bilateralSummary', {
+                            weight: weightText(segment.weight),
+                            reps: formatEntryNumber(locale, segment.reps),
+                            other: formatEntryNumber(
+                              locale,
+                              segment.otherSideReps,
+                            ),
+                          })}
+                    </Fragment>
+                  ))}
+                  {set.performedToFailure ? (
+                    <>
+                      {'\n'}
+                      {t('workout.toFailure')}
+                    </>
+                  ) : null}
+                  {set.plannedRestAfterSeconds === undefined ? null : (
+                    <>
+                      {'\n'}
+                      {t('workout.observedRest', {
+                        planned: duration(set.plannedRestAfterSeconds * 1000),
+                        actual:
+                          set.observedRestAfterMs === undefined
+                            ? t('workout.unknownRest')
+                            : duration(set.observedRestAfterMs),
+                      })}
+                    </>
+                  )}
+                </Text>
+              ),
+            )
+          ) : (
+            <Text style={s.metadata}>
+              {round !== undefined ? '—' : t('history.noSets')}
+            </Text>
+          )}
+        </View>
+      );
+    };
     return (
       <View style={s.section}>
         <View style={s.detailHeader}>
@@ -219,151 +406,24 @@ export function WorkoutHistory({
               {timer?.intervals ? <> · {intervalSummary(timer)}</> : null}
             </Text>
           ) : null}
-          {selected.exercises.map((exercise, exerciseIndex) => {
-            const setting = gymSetting(selected.gym, exercise.libraryId);
-            if (exercise.cardio) {
-              return exercise.cardio.elapsedMs > 0 ? (
-                <View key={exercise.id} style={s.exercise}>
-                  <Text style={s.exerciseName}>
-                    {workoutExerciseLabel(locale, exercise)}
-                  </Text>
-                  <Text style={s.setValue}>
-                    {duration(exercise.cardio.elapsedMs)}
-                    {exercise.cardio.intervals ? (
-                      <> · {intervalSummary(exercise.cardio)}</>
-                    ) : null}
-                  </Text>
-                  {setting ? (
-                    <Text style={s.metadata}>
-                      {t('gym.setup')} · {setting}
-                    </Text>
-                  ) : null}
-                </View>
-              ) : null;
-            }
-            const completedSets = exercise.sets.filter(isSetComplete);
-            const original = exercise.alternativeTo
-              ? findExercise(exercise.alternativeTo)
-              : undefined;
+          {selected.exercises.map((exercise, index) => {
+            const group = selected.supersets?.find((g) =>
+              g.exerciseIds.includes(exercise.id),
+            );
+            if (!group) return renderExercise(index);
+            if (
+              selected.exercises
+                .slice(0, index)
+                .some((e) => group.exerciseIds.includes(e.id))
+            )
+              return null;
             return (
-              <View key={exercise.id} style={s.exercise}>
-                {exercise.exerciseGroup &&
-                selected.exercises[exerciseIndex - 1]?.exerciseGroup?.id !==
-                  exercise.exerciseGroup.id ? (
-                  <Text accessibilityRole="header" style={s.detailTitle}>
-                    {exercise.exerciseGroup.name}
-                  </Text>
-                ) : null}
-                <Text style={s.exerciseName}>
-                  {workoutExerciseLabel(locale, exercise)}
-                </Text>
-                {original ? (
-                  <Text style={s.metadata}>
-                    {t('workout.originalExercise', {
-                      name: catalogLabel(
-                        locale,
-                        'exercise',
-                        original.id,
-                        original.name,
-                      ),
-                    })}
-                  </Text>
-                ) : null}
-                {setting ? (
-                  <Text style={s.metadata}>
-                    {t('gym.setup')} · {setting}
-                  </Text>
-                ) : null}
-                {exercise.exerciseGroup ? (
-                  <ExerciseEquipmentRow exerciseId={exercise.libraryId} />
-                ) : (
-                  <ExerciseEquipmentCatalog exerciseId={exercise.libraryId} />
-                )}
-                <ProgramBaseline
-                  baselines={baselines}
-                  exercise={exercise}
-                  recordedThrough={completedAt(selected)}
-                />
-                {completedSets.length ? (
-                  completedSets.map((set) => (
-                    <Text key={set.id} style={s.setValue}>
-                      {set.type
-                        ? (set.type === 'warmup'
-                            ? t('workout.setWarmup')
-                            : t('workout.setWorking')) + ' · '
-                        : ''}
-                      {set.otherSideReps === undefined
-                        ? t('history.set', {
-                            index: setNumberInGroup(
-                              selected,
-                              exerciseIndex,
-                              exercise.sets.findIndex(
-                                (row) => row.id === set.id,
-                              ),
-                            ),
-                            ...recordedWeight(set.weight),
-                            reps: formatEntryNumber(locale, set.reps),
-                          })
-                        : t('history.bilateralSet', {
-                            index: setNumberInGroup(
-                              selected,
-                              exerciseIndex,
-                              exercise.sets.findIndex(
-                                (row) => row.id === set.id,
-                              ),
-                            ),
-                            ...recordedWeight(set.weight),
-                            reps: formatEntryNumber(locale, set.reps),
-                            other: formatEntryNumber(locale, set.otherSideReps),
-                          })}
-                      {set.dropSegments?.map((segment, index) => (
-                        <Fragment key={segment.id}>
-                          {'\n'}
-                          {t('workout.dropStage', {
-                            index: formatNumber(locale, index + 1),
-                          })}
-                          {' · '}
-                          {segment.otherSideReps === undefined
-                            ? t('entry.singleSummary', {
-                                weight: weightText(segment.weight),
-                                reps: formatEntryNumber(locale, segment.reps),
-                              })
-                            : t('entry.bilateralSummary', {
-                                weight: weightText(segment.weight),
-                                reps: formatEntryNumber(locale, segment.reps),
-                                other: formatEntryNumber(
-                                  locale,
-                                  segment.otherSideReps,
-                                ),
-                              })}
-                        </Fragment>
-                      ))}
-                      {set.performedToFailure ? (
-                        <>
-                          {'\n'}
-                          {t('workout.toFailure')}
-                        </>
-                      ) : null}
-                      {set.plannedRestAfterSeconds === undefined ? null : (
-                        <>
-                          {'\n'}
-                          {t('workout.observedRest', {
-                            planned: duration(
-                              set.plannedRestAfterSeconds * 1000,
-                            ),
-                            actual:
-                              set.observedRestAfterMs === undefined
-                                ? t('workout.unknownRest')
-                                : duration(set.observedRestAfterMs),
-                          })}
-                        </>
-                      )}
-                    </Text>
-                  ))
-                ) : (
-                  <Text style={s.metadata}>{t('history.noSets')}</Text>
-                )}
-              </View>
+              <HistorySuperset
+                key={selected.id + ':' + group.exerciseIds[0]}
+                session={selected}
+                group={group}
+                renderMember={(i, round) => renderExercise(i, true, round)}
+              />
             );
           })}
         </GlassCard>
@@ -572,6 +632,7 @@ const useStyles = createThemedStyles((colors) => ({
     borderTopWidth: 1,
     borderTopColor: colors.separator,
   },
+  memberTitle: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap' },
   exerciseName: { ...typography.headline, color: colors.textPrimary },
   setValue: {
     ...typography.body,

@@ -456,7 +456,7 @@ it('resumes a 0.7.21 superset, retries the round transition and counts paired lo
   expect(templates).toEqual(groupedState.templates);
   expect(history.slice(1)).toEqual(groupedState.history);
   expect(history[0].id).toBe(pairedWorkout.id);
-  expect(history[0].supersets).toBeUndefined();
+  expect(history[0].supersets).toEqual(pairedWorkout.supersets);
   expect(history[0].exercises).toEqual(completed.exercises);
   expect(history[0].exercises[0].sets).toMatchObject(
     pairedWorkout.exercises[0].sets,

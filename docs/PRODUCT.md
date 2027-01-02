@@ -771,8 +771,14 @@ between exercises and the base rest between rounds. Working sets advance
 to the earliest pending round in group order. Every set requires manual
 completion. Warm-ups use their own rest. Active-session reordering preserves
 the chosen sequence. Restore the group and timer on reopening. Session-only
-changes do not rewrite the saved workout. Finished workouts retain individual
-results. Round-by-round history is separate work.
+changes do not rewrite the saved workout. Finishing snapshots the final group order and rest
+settings alongside individual results ([#734](https://github.com/FazuzuDE/CRESUM/issues/734)).
+History derives a round from the same working-set position in each member.
+Exclude warm-ups, count each drop chain once, keep skipped positions, and
+count a round as complete only when every prescribed position in it is
+recorded. Shorter members have no prescription in later rounds. Preserve
+groups in local backups and [v7 sync](CLOUD_SYNC.md). Never infer links in
+older ungrouped history or reconstruct mid-workout membership changes.
 
 ## Fast set entry and Profile personalization — approved 2026-11-29
 

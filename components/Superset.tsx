@@ -151,7 +151,7 @@ export function GroupFooter({
   show,
 }: {
   group: WorkoutSuperset;
-  show: (page: Page) => void;
+  show?: (page: Page) => void;
 }) {
   const { t, locale } = useLocalization(),
     s = styles(),
@@ -161,12 +161,19 @@ export function GroupFooter({
       {(['memberRestSeconds', 'roundRestSeconds'] as const).map((field, i) => (
         <Pressable
           key={field}
-          accessibilityRole="button"
-          accessibilityLabel={t(
-            i ? 'workout.supersetRoundRest' : 'workout.supersetMemberRest',
-          )}
+          accessibilityRole={show ? 'button' : undefined}
+          accessibilityLabel={
+            show
+              ? t(
+                  i
+                    ? 'workout.supersetRoundRest'
+                    : 'workout.supersetMemberRest',
+                )
+              : undefined
+          }
           style={s.rest}
-          onPress={() => show(field)}
+          disabled={!show}
+          onPress={show ? () => show(field) : undefined}
         >
           <Icon
             name={i ? 'repeat-outline' : 'stopwatch-outline'}

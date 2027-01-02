@@ -482,10 +482,7 @@ function session(
   });
   if (!validGroupSequence(exercises)) return invalid();
   const supersets = value.supersets;
-  if (
-    supersets !== undefined &&
-    (kind !== 'active' || !validWorkoutSupersets(supersets, exercises))
-  )
+  if (supersets !== undefined && !validWorkoutSupersets(supersets, exercises))
     return invalid();
   if (
     !legacy &&
@@ -548,7 +545,7 @@ function session(
       : {
           supersets: supersets.map(
             ({ exerciseIds, memberRestSeconds, roundRestSeconds }) => ({
-              exerciseIds,
+              exerciseIds: [...exerciseIds],
               memberRestSeconds,
               roundRestSeconds,
             }),

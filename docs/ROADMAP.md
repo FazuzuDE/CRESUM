@@ -48,7 +48,10 @@ measurement and visual acceptance stay open.
 
 Verify the [multi-exercise flow](handoff/VISUAL_GALLERY.md#supersets-718)
 on iPhone and Android, including gesture arbitration, numeric entry, modal
-return and active recovery. Track history of completed rounds separately.
+return and active recovery. [History of rounds #734](https://github.com/FazuzuDE/CRESUM/issues/734)
+covers saved membership, round review, backup and the v7 contract.
+Check the [replay](handoff/VISUAL_GALLERY.md#history-734) on iOS and Android
+and complete deployed sync acceptance separately.
 
 ## 2026-12-30 — Approved refinements (approved 2026-12-31)
 

@@ -119,6 +119,12 @@ const historyEndpoints = {
     publish: 'publish_completed_workout_v4',
     pull: 'pull_completed_workouts_v4',
   },
+  7: {
+    get: 'get_completed_workout_v7',
+    resolve: 'resolve_completed_workout_v7',
+    publish: 'publish_completed_workout_v7',
+    pull: 'pull_completed_workouts_v7',
+  },
   6: {
     get: 'get_completed_workout_v6',
     resolve: 'resolve_completed_workout_v6',
@@ -179,12 +185,15 @@ export class HistoryRpc {
       !typed
     )
       throw new HistoryProtocolError('unsupported');
-    if (
+    const loads =
       extended &&
       object(capabilities) &&
-      capabilities.historyLoadEvidence === 1
-    )
-      return 6;
+      capabilities.historyLoadEvidence === 1;
+    if (loads && object(capabilities) && capabilities.historySupersets === 1)
+      return 7;
+    if (payload?.supersets?.length)
+      throw new HistoryProtocolError('unsupported');
+    if (loads) return 6;
     if (
       payload?.exercises.some((e) =>
         e.sets.some((s) => s.load_evidence !== undefined),

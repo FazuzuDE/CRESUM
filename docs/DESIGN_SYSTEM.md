@@ -1,5 +1,12 @@
 # CRESUM Design System v1.0
 
+## 2027-01-02 — History of rounds (#734)
+
+Reuse the composition frame, group marks 03/12/15, connected circles and
+pause summary in History. Show completed rounds and allow filtering by a
+numbered round or all rounds. Show a dash for missing results. Keep warm-up
+results in the full view only. Never expose editing actions in this frame.
+
 ## 2027-01-01 — Raw V11 Gym launch (#732)
 
 Keep the wordmark and gym selector in the Gym header. The next-session cover

@@ -932,7 +932,8 @@ export const finishWorkout = (
   delete completed.baseRestSeconds;
   delete completed.setTypeRestSeconds;
   delete completed.restTrackingSetId;
-  delete completed.supersets;
+  if (session.supersets?.length) completed.supersets = clone(session.supersets);
+  else delete completed.supersets;
   return {
     ...completed,
     ...(session.programSlot && completedSetCount(session) === 0

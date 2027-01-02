@@ -17,6 +17,11 @@ export function validWorkoutSupersets(
   const available = new Set(
     exercises.filter(canJoinSuperset).map(({ id }) => id),
   );
+  if (
+    value.length &&
+    new Set(exercises.map((e) => e.id)).size !== exercises.length
+  )
+    return false;
   return validGroupIds(value, available);
 }
 
@@ -107,4 +112,29 @@ export function nextSupersetSet(
       ? group.roundRestSeconds
       : group.memberRestSeconds,
   };
+}
+
+// Use the same ordinal as nextSupersetSet. Filtering to completed sets
+// before indexing would move a later result into an earlier skipped round.
+export function supersetHistory(
+  session: WorkoutSession,
+  group: WorkoutSuperset,
+) {
+  const members = group.exerciseIds.map((id) => {
+    const index = session.exercises.findIndex((e) => e.id === id);
+    const exercise = session.exercises[index];
+    return {
+      exercise,
+      index,
+      working: exercise.sets.filter((s) => s.type !== 'warmup'),
+    };
+  });
+  const rounds: { done: number; total: number }[] = [];
+  for (const { working } of members)
+    working.forEach((set, index) => {
+      const round = (rounds[index] ??= { done: 0, total: 0 });
+      round.total++;
+      if (isSetComplete(set)) round.done++;
+    });
+  return { members, rounds };
 }

@@ -1,5 +1,16 @@
 # Визуальная галерея CRESUM
 
+## History (#734)
+
+Use the [approved group frame](#supersets-718) in Russian Raw dark.
+Check 398 × 918, 374 × 700 and 320 × 640. Save a pair, trio and four-member
+group with reversed order, a warm-up, one complete round, a partial round
+and a skipped round. Open History → workout.
+
+1. Compare frame, marks, member order, rest labels and completed count.
+2. Select round 2. Show only its recorded results and gaps. Tap All to recover the full list and warm-up. Never show unlogged target loads.
+3. Reopen after restore. Verify unchanged totals, drop details, and old unlinked records. Repeat on physical iOS and Android.
+
 ## Start 03
 
 Reference: owner-approved Start 03, [issue #732](https://github.com/FazuzuDE/CRESUM/issues/732).
