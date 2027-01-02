@@ -16261,17 +16261,17 @@
   },
   {
     "file": "components/Superset.tsx",
-    "line": 166,
+    "line": 169,
     "text": "workout.supersetRoundRest",
-    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/JsxExpression",
     "kind": "internal",
     "reason": "Localization key for an exercise or superset action."
   },
   {
     "file": "components/Superset.tsx",
-    "line": 166,
+    "line": 170,
     "text": "workout.supersetMemberRest",
-    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/JsxExpression",
     "kind": "internal",
     "reason": "Localization key for an exercise or superset action."
   },
@@ -16730,5 +16730,21 @@
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/IfStatement",
     "kind": "internal",
     "reason": "Gym launch route, date fragment, program key, accessibility role, icon or translation identifier. User-facing text uses the locale catalog."
+  },
+  {
+    "file": "components/ExerciseEquipmentCatalog.tsx",
+    "line": 283,
+    "text": "barbell-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons identifier for the compact or standard equipment catalog trigger."
+  },
+  {
+    "file": "components/ExerciseEquipmentCatalog.tsx",
+    "line": 283,
+    "text": "chevron-forward",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons identifier for the compact or standard equipment catalog trigger."
   }
 ]

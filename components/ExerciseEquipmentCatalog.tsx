@@ -112,8 +112,10 @@ function Artwork({ item, size }: { item: EquipmentItem; size: number }) {
 
 export function ExerciseEquipmentCatalog({
   exerciseId,
+  compact = false,
 }: {
   exerciseId: string;
+  compact?: boolean;
 }) {
   const colors = useAppColors();
   const s = useStyles();
@@ -274,11 +276,11 @@ export function ExerciseEquipmentCatalog({
         accessibilityLabel={title}
         onPress={open}
         disabled={opening}
-        style={s.row}
+        style={compact ? s.compact : s.row}
       >
-        <Text style={[s.title, s.rowTitle]}>{title}</Text>
+        {compact ? null : <Text style={[s.title, s.rowTitle]}>{title}</Text>}
         <Ionicons
-          name="chevron-forward"
+          name={compact ? 'barbell-outline' : 'chevron-forward'}
           size={20}
           color={colors.textSecondary}
         />
@@ -457,6 +459,12 @@ const useStyles = createThemedStyles((colors) => ({
     flexShrink: 1,
   },
   body: { gap: spacing.sm },
+  compact: {
+    minWidth: 44,
+    minHeight: 44,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
   row: {
     flexDirection: 'row',
     alignItems: 'center',

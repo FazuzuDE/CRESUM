@@ -1,5 +1,19 @@
 # Cloud Sync Foundation and History Integration
 
+## Supersets in completed history (v7)
+
+Apply `20270102003000_history_supersets.sql` after v6 before enabling
+grouped history sync. Check `historySupersets: 1` plus all v6 capabilities.
+The optional `supersets` JSONB array holds ordered exercise instance IDs
+and two configured rest durations in seconds. The source of round results
+is the saved set array of each member. No result rows are duplicated.
+
+Publish, get, pull and conflict copies use v7. Older servers still handle
+ordinary workouts. The app refuses to send linked entries to them. Older
+endpoints on the upgraded server block reads or overwrites that would strip
+membership. Verify publish, offline retry, old clients and conflict copies
+on two devices after deployment. A merged migration is not a deployment.
+
 ## Completed workout loads (History protocol v6)
 
 Apply `20261229211000_history_load_evidence.sql` before rolling out clients

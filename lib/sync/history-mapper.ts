@@ -26,6 +26,7 @@ export type CloudHistoryWorkout = {
   rest_duration_seconds: number;
   rest_override_seconds: number | null;
   program_slot: ProgramSlotContext | null;
+  supersets?: WorkoutSession['supersets'];
   exercises: {
     exercise_index: number;
     exercise_id: string;
@@ -77,6 +78,7 @@ export function encodeHistoryWorkout(
     rest_duration_seconds: w.restDurationSeconds,
     rest_override_seconds: w.restOverrideSeconds ?? null,
     program_slot: w.programSlot ?? null,
+    ...(w.supersets?.length ? { supersets: w.supersets } : {}),
     exercises: w.exercises.map((e, exercise_index) => ({
       exercise_index,
       exercise_id: e.id,
@@ -126,6 +128,7 @@ export function decodeHistoryWorkout(value: unknown): WorkoutSession {
       ? {}
       : { restOverrideSeconds: w.rest_override_seconds }),
     ...(w.program_slot == null ? {} : { programSlot: w.program_slot }),
+    ...(w.supersets === undefined ? {} : { supersets: w.supersets }),
     exercises: array(w.exercises).map((item, i) => {
       const e = record(item);
       if (e.exercise_index !== i) return invalid();

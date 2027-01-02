@@ -101,5 +101,6 @@ psql=("$pgbin/psql" -X --no-password --host="$work/socket" --port=5432
   cat supabase/tests/history-set-types.sql
   cat supabase/tests/history-time-context.sql
   cat supabase/tests/history-set-extensions.sql
+  cat supabase/tests/history-supersets.sql
   cat supabase/tests/account-deletion.sql
 } | "${psql[@]}"

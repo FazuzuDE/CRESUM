@@ -1,5 +1,12 @@
 # CRESUM shift status
 
+## 2027-01-02 — Superset history (#734)
+
+Agent A · [Issue #734](https://github.com/FazuzuDE/CRESUM/issues/734)
+· work/issue-734 · reconciled with #733 at 241fa0da0fb70d7ebd055705545453fd090af276.
+See [audit row 26](RAW_FEATURE_AUDIT_RU.md) and [replay](VISUAL_GALLERY.md#history-734).
+Issue tracks PR, exact checks and remaining physical and cloud acceptance.
+
 ## 2027-01-01 — Raw V11 Start 03 (#732)
 
 Agent B → Lead, [PR #733](https://github.com/FazuzuDE/CRESUM/pull/733), 0.7.33.

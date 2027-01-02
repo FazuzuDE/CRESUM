@@ -49,7 +49,7 @@ it('moves between members and rounds with separate pauses and never completes th
   expect(restartRest(second, 4000).restEndsAt).toBe(69_000);
   expect(second.exercises[0].sets[1].completedAt).toBeUndefined();
   const finished = finishWorkout(second, 4000);
-  expect(finished.supersets).toBeUndefined();
+  expect(finished.supersets).toEqual(second.supersets);
   expect(finished.exercises[1].sets[0].completedAt).toBe(3000);
 });
 

@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2027-01-02 — Group history (#734)
+
+Keep an ordered snapshot at Finish. The active workout and history use the
+same exercise instance IDs and working-set ordinals. Results stay on the
+existing rows so totals, drops and actual pauses are counted once. The
+read-only view may filter a group without editing the saved workout.
+Preserve existing ungrouped history. See [History v7](CLOUD_SYNC.md).
+
 ## 2027-01-01 — Raw V11 Start 03 (#732)
 
 Start 03 review on #733 found three assigned sessions mixed into three

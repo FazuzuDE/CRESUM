@@ -66,6 +66,44 @@ const summary = (view: ReturnType<typeof create>, name: string) =>
     );
 
 describe('WorkoutHistory', () => {
+  it('links history rows in the selected order, filters rounds, and hides unrecorded prescriptions', () => {
+    const workout = completed({
+      supersets: [
+        {
+          exerciseIds: ['partial-exercise', 'saved-exercise'],
+          memberRestSeconds: 5,
+          roundRestSeconds: 90,
+        },
+      ],
+    });
+    workout.exercises[0].sets[0].dropSegments = [
+      { id: 'd', weight: '35', reps: '7' },
+    ];
+    const view = render(
+      <WorkoutHistory history={[workout]} initialWorkoutId={workout.id} />,
+    );
+    const data = serialized(view);
+    expect(data).toContain('Superset');
+    expect(data).toContain('Completed rounds 0 of 2');
+    expect(data).toContain('50 kg × 10');
+    expect(data).toContain('35 kg × 7');
+    expect(data).not.toContain('200 kg');
+    const choose = (label: string) =>
+      act(() =>
+        view.root
+          .findAll(isPressable)
+          .find((n: { props: { accessibilityLabel?: string } }) =>
+            n.props.accessibilityLabel?.startsWith(label),
+          )
+          .props.onPress(),
+      );
+    choose('Rounds 2');
+    expect(serialized(view)).not.toContain('50 kg × 10');
+    expect(serialized(view)).not.toContain('200 kg');
+    choose('All');
+    expect(serialized(view)).toContain('50 kg × 10');
+    act(() => view.unmount());
+  });
   it('shows saved drop stages and the failure marker under a single completed set', () => {
     const workout = completed();
     Object.assign(workout.exercises[0].sets[0], {

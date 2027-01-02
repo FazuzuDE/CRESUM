@@ -81,7 +81,9 @@ and conservative timing review remain open. No additional acceptance ID.
   requirements, not newly delivered runtime features.
 - [#720](https://github.com/FazuzuDE/CRESUM/pull/720) integrates Raw V11
   supersets/trisets/giant sets; [develop CI 13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/53122071089).
-  Native grouped-workout interaction and history of rounds remain separate.
+  [Round history #734](https://github.com/FazuzuDE/CRESUM/issues/734)
+  covers the saved group, review, backup and [v7](CLOUD_SYNC.md).
+  Native interaction and deployed sync remain open. No change to checklist counts.
 - [#721](https://github.com/FazuzuDE/CRESUM/pull/721) records the paired Web
   measurements; [develop CI 13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/53130575481).
 - [#726](https://github.com/FazuzuDE/CRESUM/pull/726) adds grouped workout and
