@@ -439,16 +439,11 @@ function adapter(source: ExternalSource, columns: string[]) {
   const [titleKey, dateKey, exerciseKey, orderKey] = hevy
     ? hevyHeader
     : strongHeader;
-  const weightKey = (
+  const weightKeys = (
     hevy
       ? ['weight_kg', 'weight_lbs']
       : ['weight (kg)', 'weight (lbs)', 'weight (lb)', 'weight']
-  ).find(has);
-  const headerWeightUnit = weightKey?.includes('kg')
-    ? 'kg'
-    : weightKey?.includes('lb')
-      ? 'lb'
-      : undefined;
+  ).filter(has);
   const distanceKey = (
     hevy
       ? ['distance_km', 'distance_miles']
@@ -511,7 +506,18 @@ function adapter(source: ExternalSource, columns: string[]) {
       : durationKey === 'duration (sec)'
         ? decimal(get(durationKey))
         : strongDuration(get(durationKey));
+    const [weightKey, conflictingKey] = weightKeys.filter((key) => get(key));
+    if (conflictingKey) return { invalidColumn: conflictingKey } as const;
     const weight = decimal(get(weightKey));
+    const headerUnit = weightKey?.includes('kg')
+      ? 'kg'
+      : weightKey?.includes('lb')
+        ? 'lb'
+        : undefined;
+    const unitText = weight === undefined ? '' : get('weight unit');
+    const rowUnit = weightUnit(unitText);
+    if (unitText && (!rowUnit || (headerUnit && rowUnit !== headerUnit)))
+      return { invalidColumn: 'weight unit' } as const;
     const reps = decimal(get('reps'));
     const seconds = decimal(get(secondsKey));
     const distance = decimal(get(distanceKey));
@@ -539,10 +545,7 @@ function adapter(source: ExternalSource, columns: string[]) {
       order,
       type: type ?? 'normal',
       weight,
-      weightUnit:
-        weight === undefined
-          ? undefined
-          : (headerWeightUnit ?? weightUnit(get('weight unit'))),
+      weightUnit: headerUnit ?? rowUnit,
       reps,
       seconds,
       distance,
