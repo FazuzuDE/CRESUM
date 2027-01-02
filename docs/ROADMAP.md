@@ -1,5 +1,12 @@
 # CRESUM — Development Roadmap
 
+## 2027-01-02 — P0 guided transfer (#740)
+
+Preserve explicit kg/lb aliases in Hevy and Strong headers. Report conflicting
+values and unsupported mass units such as oz by file line. Keep empty weights
+empty and preserve manual unit choice for plain Strong Weight. Check the same
+synthetic inputs with both native pickers before closing C24-01.
+
 ## 2027-01-02 — Saved workouts 04.1 (#738)
 
 Check [04.1](https://github.com/FazuzuDE/CRESUM/issues/738) on device

@@ -440,11 +440,28 @@ function adapter(source: ExternalSource, columns: string[]) {
   const [titleKey, dateKey, exerciseKey, orderKey] = hevy
     ? hevyHeader
     : strongHeader;
-  const weightKeys = (
-    hevy
-      ? ['weight_kg', 'weight_lbs']
-      : ['weight (kg)', 'weight (lbs)', 'weight (lb)', 'weight']
-  ).filter(has);
+  // Resolve header aliases once. Keep the existing kg-before-lb diagnostic
+  // order, but check for ambiguous values on each individual row.
+  const weightColumns = columns.flatMap((key) => {
+    if (!hevy && key === 'weight')
+      return [{ key, unit: undefined, explicit: false }];
+    const suffix = hevy
+      ? /^weight_([a-z]+)$/.exec(key)?.[1]
+      : /^weight *\(([^()]+)\)$/.exec(key)?.[1].trim();
+    if (!suffix) return [];
+    const unit = weightUnit(suffix);
+    // Hevy can have unrelated weight_* metadata alongside the load.
+    if (
+      hevy &&
+      !unit &&
+      !/^(?:mg|g|grams?|oz|ounces?|st|stones?|t|tonnes?)$/.test(suffix)
+    )
+      return [];
+    return [{ key, unit, explicit: true }];
+  });
+  const rank = (unit?: WeightUnit) =>
+    unit === 'kg' ? 0 : unit === 'lb' ? 1 : 2;
+  weightColumns.sort((a, b) => rank(a.unit) - rank(b.unit));
   const distanceKey = (
     hevy
       ? ['distance_km', 'distance_miles']
@@ -507,14 +524,13 @@ function adapter(source: ExternalSource, columns: string[]) {
       : durationKey === 'duration (sec)'
         ? decimal(get(durationKey))
         : strongDuration(get(durationKey));
-    const [weightKey, conflictingKey] = weightKeys.filter((key) => get(key));
-    if (conflictingKey) return { invalidColumn: conflictingKey } as const;
+    const [load, conflict] = weightColumns.filter(({ key }) => get(key));
+    if (conflict) return { invalidColumn: conflict.key } as const;
+    if (load?.explicit && !load.unit)
+      return { invalidColumn: load.key } as const;
+    const weightKey = load?.key;
     const weight = decimal(get(weightKey));
-    const headerUnit = weightKey?.includes('kg')
-      ? 'kg'
-      : weightKey?.includes('lb')
-        ? 'lb'
-        : undefined;
+    const headerUnit = load?.unit;
     const unitText = weight === undefined ? '' : get(weightUnitKey);
     const rowUnit = weightUnit(unitText);
     if (unitText && (!rowUnit || (headerUnit && rowUnit !== headerUnit)))

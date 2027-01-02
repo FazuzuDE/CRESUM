@@ -1797,3 +1797,45 @@ it.each([
     ]);
   },
 );
+
+it.each([
+  [
+    'Hevy',
+    'title,start_time,exercise_title,set_index,weight_kgs,weight_lb,weight_oz,reps',
+    'Upper,2026-07-15T09:52:00Z,Bench Press (Barbell)',
+    'weight_oz',
+  ],
+  [
+    'Strong',
+    'Workout Name,Date,Exercise Name,Set Order,Weight (Kilograms),Weight (Pounds),Weight (oz),Reps',
+    'Upper,2026-07-15T09:52:00Z,Bench Press (Barbell)',
+    'weight (oz)',
+  ],
+])(
+  'preserves %s header units and reports unsupported loads instead of storing empty weights',
+  async (source, header, prefix, unsupported) => {
+    const csv = [
+      header,
+      prefix + ',1,50,,,8',
+      prefix + ',2,,100,,6',
+      prefix + ',3,,,32,4',
+      prefix + ',4,40,,8,5',
+    ].join('\n');
+    const preview = previewWorkoutCsv(csv, []);
+    expect(preview.source).toBe(source);
+    expect(preview.issues).toEqual(
+      [4, 5].map((line) => ({
+        type: 'invalid',
+        line,
+        column: unsupported,
+      })),
+    );
+    const review = csvImportReview(preview, [], new Map(), 'lb');
+    expect(review).toMatchObject({ skippedRows: 2, needsUnit: false });
+    const [{ workout }] = await finalizeCsvHistory(review.entries);
+    expect(workout.exercises[0].sets.map((s) => [s.weight, s.reps])).toEqual([
+      ['50', '8'],
+      ['45.359237', '6'],
+    ]);
+  },
+);
